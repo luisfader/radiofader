@@ -2,7 +2,7 @@
 
 Radio por internet con **programación fija**: música y podcasts de Luis Fader, las 24 horas, sincronizada como una radio de verdad (todos los oyentes escuchan lo mismo en el mismo momento).
 
-- **Радио Фейдер** (ruso): `ru/` · hora de Moscú
+- **Radio Fader** (ruso): `ru/` · hora de Moscú
 - Radio Fader en español: próximamente (ver «Agregar una estación»)
 
 ## Cómo funciona
