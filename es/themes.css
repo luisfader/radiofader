@@ -1,0 +1,108 @@
+[data-radio-theme] .radio-studio {
+  color-scheme: dark;
+  --bg: #241611;
+  --glow: #5a3222;
+  --card: #36231a;
+  --ink: #fff3e3;
+  --muted: #dfc7ab;
+  --accent: #ffbf78;
+  --accent2: #ffdaa8;
+  --line: #805740;
+  --button-ink: #241611;
+  background: radial-gradient(ellipse at 38% 0, var(--glow) 0, transparent 70%) no-repeat var(--bg);
+}
+
+[data-radio-theme="romantico"] .radio-studio {
+  --bg: #281629;
+  --glow: #57324d;
+  --card: #382439;
+  --ink: #fff1f6;
+  --muted: #e4c4d6;
+  --accent: #f3a5be;
+  --accent2: #ffd1d7;
+  --line: #845a79;
+  --button-ink: #281629;
+}
+
+[data-radio-theme="ruso"] .radio-studio {
+  --bg: #111a2d;
+  --glow: #283d60;
+  --card: #1b2b45;
+  --ink: #f2f6ff;
+  --muted: #c3d0e7;
+  --accent: #9dc8ff;
+  --accent2: #f1ce98;
+  --line: #566d94;
+  --button-ink: #111a2d;
+}
+
+[data-radio-theme="europeo"] .radio-studio {
+  color-scheme: light;
+  --bg: #f0e9dd;
+  --glow: #fffaf0;
+  --card: #fffaf3;
+  --ink: #242d42;
+  --muted: #525970;
+  --accent: #3a5079;
+  --accent2: #77472f;
+  --line: #b7ad9f;
+  --button-ink: #fffaf3;
+}
+
+[data-radio-theme="tanguero"] .radio-studio {
+  --bg: #1b1117;
+  --glow: #512030;
+  --card: #2b1822;
+  --ink: #fff2ea;
+  --muted: #e0c3c8;
+  --accent: #ff8e9b;
+  --accent2: #ffd09e;
+  --line: #825163;
+  --button-ink: #28121b;
+}
+
+.radio-studio .station-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 14px 28px;
+}
+
+.theme-picker {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.theme-picker select {
+  min-width: 10rem;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--card);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.radio-studio .theme-picker select:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 4px;
+}
+
+[data-radio-theme] .radio-studio .play {
+  color: var(--button-ink);
+}
+
+[data-radio-theme] .radio-studio .dot {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+[data-radio-theme] .radio-studio .grid tr.cur td,
+[data-radio-theme] .radio-studio .now {
+  background: color-mix(in srgb, var(--accent) 10%, var(--card));
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-radio-theme="mendocino">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,12 +7,26 @@
 <meta name="description" content="Radio Fader: la música y los podcasts de Luis Fader, las 24 horas, con programación fija.">
 <link rel="stylesheet" href="../player/style.css">
 <link rel="stylesheet" href="../ru/studio.css">
+<link rel="stylesheet" href="themes.css">
+<script src="themes.js"></script>
 </head>
 <body class="radio-studio" data-station="../stations/es/">
 <main class="wrap">
-  <header>
-    <div class="logo"><span class="dot"></span><h1 id="name">Radio Fader</h1></div>
-    <p id="tagline"></p>
+  <header class="station-header">
+    <div>
+      <div class="logo"><span class="dot"></span><h1 id="name">Radio Fader</h1></div>
+      <p id="tagline"></p>
+    </div>
+    <label class="theme-picker" for="radio-theme">
+      Tema visual
+      <select id="radio-theme">
+        <option value="romantico">Romántico</option>
+        <option value="mendocino" selected>Mendocino</option>
+        <option value="ruso">Ruso</option>
+        <option value="europeo">Europeo</option>
+        <option value="tanguero">Tanguero</option>
+      </select>
+    </label>
   </header>
 
   <div class="studio-layout">
