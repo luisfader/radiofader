@@ -50,6 +50,7 @@ for (const w of P.worlds) {
         world: w.id,
         worldTitle: w.title,
         disc: (disc.name && (disc.name.ru || disc.name.es)) || w.title,
+        discNames: disc.name && typeof disc.name === "object" ? disc.name : undefined,
         worldLang: w.lang,
         voice: (disc.voice || "")[i] === "S" ? "song" : "instrumental",
         mood: (disc.mood || "")[i] || "E", // A любовь, L дождь, F борьба, M тайна, E надежда

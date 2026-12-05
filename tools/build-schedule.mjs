@@ -38,7 +38,6 @@ const shortEps = eps.filter(p => p.duration < bigMin);
 const parts = S.dayparts.map(p => ({ ...p, a: hm(p.from), b: hm(p.to) }));
 const bigSlots = parts.reduce((n, p) => n + (p.big || 0), 0);
 const shortSlots = parts.reduce((n, p) => n + (p.podcasts || 0) - (p.big || 0), 0);
-const hhmm = m => Math.floor(m / 60) + " ч " + Math.round(m % 60) + " мин";
 
 const sepSec = S.rules.songSeparationMin * 60;
 const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
@@ -99,9 +98,11 @@ for (let wd = 0; wd < 7; wd++) {
 }
 
 // ---------- запись ----------
+// если подкастов для части нет (пока не записаны), берём описание без них: descNoPodcasts
+for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
-for (const x of pool) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: x.disc, voice: x.voice, duration: x.duration, src: x.src };
+for (const x of pool) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
 const out = {
@@ -114,9 +115,12 @@ const out = {
 fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");
 
 const W = S.strings.weekdays;
-let md = `# ${S.name} — программа передач\n\n${S.tagline}. ${S.strings.timeNote}.\n\n`;
-md += `Фонотека станции: ${pool.length} треков (${pool.filter(x => x.voice === "song").length} песен, ${pool.filter(x => x.voice === "instrumental").length} инструменталов), ${hhmm(pool.reduce((a, x) => a + x.duration, 0) / 60)} музыки; подкастов: ${eps.length}.\n\n`;
-md += `## Сетка\n\n| Время | Передача | Что звучит |\n|---|---|---|\n`;
+// подписи для schedule.md: strings.md в station.json (по умолчанию — по-русски)
+const D = Object.assign({ title: "программа передач", library: "Фонотека станции", tracks: "треков", songs: "песен", instrumentals: "инструменталов", music: "музыки", podcasts: "подкастов", grid: "Сетка", time: "Время", show: "Передача", what: "Что звучит", h: "ч", min: "мин" }, S.strings.md || {});
+const hhmm = m => Math.floor(m / 60) + " " + D.h + " " + Math.round(m % 60) + " " + D.min;
+let md = `# ${S.name} — ${D.title}\n\n${S.tagline}. ${S.strings.timeNote}.\n\n`;
+md += `${D.library}: ${pool.length} ${D.tracks} (${pool.filter(x => x.voice === "song").length} ${D.songs}, ${pool.filter(x => x.voice === "instrumental").length} ${D.instrumentals}), ${hhmm(pool.reduce((a, x) => a + x.duration, 0) / 60)} ${D.music}; ${D.podcasts}: ${eps.length}.\n\n`;
+md += `## ${D.grid}\n\n| ${D.time} | ${D.show} | ${D.what} |\n|---|---|---|\n`;
 for (const p of parts) md += `| ${p.from}–${p.to} | **${p.name}** | ${p.desc} |\n`;
 for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
   md += `\n## ${W[d.weekday]}\n`;
@@ -125,7 +129,7 @@ for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
     if (i.part !== cur) { cur = i.part; md += `\n**${cur}**\n\n`; }
     const x = library[i.id];
     md += i.type === "podcast"
-      ? `- ${clock(i.t)} 🎙 **${S.strings.podcast}: «${x.title}»**${i.rerun ? " (повтор)" : ""} (${mmss(x.duration)})\n`
+      ? `- ${clock(i.t)} 🎙 **${S.strings.podcast}: «${x.title}»**${i.rerun ? " (" + S.strings.rerun + ")" : ""} (${mmss(x.duration)})\n`
       : `- ${clock(i.t)} ${x.voice === "song" ? "♪" : "𝄞"} ${x.title}${x.artist ? " — " + x.artist : ""} · _${x.from}_ (${mmss(x.duration)})\n`;
   }
 }

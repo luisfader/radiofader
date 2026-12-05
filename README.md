@@ -3,7 +3,7 @@
 Radio por internet con **programación fija**: música y podcasts de Luis Fader, las 24 horas, sincronizada como una radio de verdad (todos los oyentes escuchan lo mismo en el mismo momento).
 
 - **Radio Fader** (ruso): `ru/` · hora de Moscú
-- Radio Fader en español: próximamente (ver «Agregar una estación»)
+- **Radio Fader en español**: `es/` · hora de Mendoza · canciones cantadas en castellano + instrumentales de todos los mundos; los podcasts en castellano se suman solos cuando se registren en `PODCASTS.es` de litmir
 
 ## Cómo funciona
 
