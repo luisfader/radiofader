@@ -74,7 +74,7 @@ for (const [lang, sec_] of Object.entries(PODCASTS)) {
     podcasts.push({
       id: file.replace(/^.*\//, "").replace(/\.mp3$/, ""),
       lang,
-      series: sec_.title === "Подкасты" ? "Страницы в эфире" : (it.issue || "").split(" · ")[0],
+      series: (it.issue || "").split(" · ")[0] || sec_.title,
       title: it.name.replace(/[«»]/g, "").trim(),
       issue: it.issue,
       novel: it.novel,

@@ -129,7 +129,7 @@ for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
     if (i.part !== cur) { cur = i.part; md += `\n**${cur}**\n\n`; }
     const x = library[i.id];
     md += i.type === "podcast"
-      ? `- ${clock(i.t)} 🎙 **${S.strings.podcast}: «${x.title}»**${i.rerun ? " (" + S.strings.rerun + ")" : ""} (${mmss(x.duration)})\n`
+      ? `- ${clock(i.t)} 🎙 **${x.from || S.strings.podcast}: «${x.title}»**${i.rerun ? " (" + S.strings.rerun + ")" : ""} (${mmss(x.duration)})\n`
       : `- ${clock(i.t)} ${x.voice === "song" ? "♪" : "𝄞"} ${x.title}${x.artist ? " — " + x.artist : ""} · _${x.from}_ (${mmss(x.duration)})\n`;
   }
 }
