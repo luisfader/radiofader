@@ -1,0 +1,48 @@
+# Radio Fader
+
+Radio por internet con **programación fija**: música y podcasts de Luis Fader, las 24 horas, sincronizada como una radio de verdad (todos los oyentes escuchan lo mismo en el mismo momento).
+
+- **Радио Фейдер** (ruso): `ru/` · hora de Moscú
+- Radio Fader en español: próximamente (ver «Agregar una estación»)
+
+## Cómo funciona
+
+1. **Catálogo** (`catalog/`): se arma solo, a partir de lo que ya existe:
+   - `catalog/music.json` ← `luisfadermusica/data.js` (246 pistas: título, duración, ánimo, voz/instrumental, URL).
+   - `catalog/podcasts.json` ← la constante `PODCASTS` de `litmir/index.html` (20 episodios; 18 en ruso).
+   - Los MP3 **no se copian**: se reproducen desde los sitios donde ya están (`luisfader.github.io/...`).
+2. **Estación** (`stations/<idioma>/station.json`): nombre, textos de la interfaz, zona horaria, qué música entra y la grilla del día (franjas, ánimos, cuánto instrumental, cuántos podcasts).
+3. **Programación** (`stations/<idioma>/schedule.json` y `schedule.md`): la genera `tools/build-schedule.mjs`. Es una semana fija (lunes a domingo), siempre igual mientras no cambie el catálogo o la configuración.
+4. **Reproductor** (`player/`): mira la hora de la estación, busca qué suena ahora y desde qué segundo, y sigue la programación. Si pausás y volvés, vuelve al «en vivo».
+
+## Grilla de la estación rusa (hora de Moscú)
+
+| Hora | Programa | Qué suena |
+|---|---|---|
+| 00–06 | Ночная волна | Solo música, sobre todo instrumental y tranquila |
+| 06–07 | Рассвет | Solo música, luminosa |
+| 07–10 | Доброе утро, Синея | Bloques de ~5 canciones + podcast corto |
+| 10–13 | Страницы в эфире | Bloques de ~5 canciones + podcasts, con un episodio largo |
+| 13–14 | Обеденный перерыв | Solo música |
+| 14–17 | Дневной эфир | Bloques de ~5 canciones + podcasts, con un episodio largo |
+| 17–19 | Вечерний драйв | Canciones con más energía, pocos podcasts |
+| 19–20 | Большой выпуск | El gran episodio del día |
+| 20–22 | Вечер любви | Canciones de amor + un episodio largo |
+| 22–24 | Тихий час | Solo música, lluvia, misterio y ternura |
+
+Reglas: una canción no se repite antes de 3 horas; nunca más de 2 seguidas del mismo mundo; los episodios cortos suenan dos veces por día (estreno y повтор ~7 h después), los largos una vez.
+
+Música de la estación rusa: todas las pistas de los mundos en ruso (cantadas e instrumentales) + los instrumentales de los demás mundos (El misterio de los Fader, Ondas de amor…). Quedan fuera las canciones cantadas en castellano/italiano/inglés/serbio de mundos no rusos, y el disco «Onde d'amore» (son los mismos instrumentales de «Волны любви» con otro nombre). Todo eso se cambia en `station.json`.
+
+## Actualizar cuando hay música o podcasts nuevos
+
+```sh
+node tools/build-catalog.mjs          # baja data.js y litmir/index.html de luisfader.github.io
+node tools/build-schedule.mjs ru      # rehace la programación de la estación rusa
+```
+
+## Agregar una estación (por ejemplo, en español)
+
+1. Copiar `stations/ru/station.json` a `stations/es/station.json`: traducir `name`, `tagline`, `strings` y los nombres de las franjas; poner `"lang": "es"`, la zona horaria (p. ej. `America/Argentina/Mendoza`), `"worldLangs": ["es"]` y `"podcasts": {"langs": ["es"]}`.
+2. `node tools/build-schedule.mjs es`
+3. Copiar `ru/index.html` a `es/index.html` y cambiar `data-station="../stations/es/"` y los textos fijos.

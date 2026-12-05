@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Радио Фейдер</title>
+<meta name="description" content="Радио Фейдер — музыка и подкасты Луиса Фадера круглые сутки, по фиксированной программе.">
+<link rel="stylesheet" href="../player/style.css">
+</head>
+<body data-station="../stations/ru/">
+<main class="wrap">
+  <header>
+    <div class="logo"><span class="dot"></span><h1 id="name">Радио Фейдер</h1></div>
+    <p id="tagline"></p>
+  </header>
+
+  <section class="onair">
+    <div class="live"><span class="pulse"></span> <span>В эфире</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+    <h2 id="program"></h2>
+    <p id="programDesc" class="muted"></p>
+    <div class="now">
+      <div id="kind" class="kind"></div>
+      <div id="title" class="title"></div>
+      <div id="from" class="muted"></div>
+      <p id="desc" class="desc"></p>
+      <div class="progress"><div id="bar"></div></div>
+      <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+    </div>
+    <div class="controls">
+      <button id="play" class="play">▶ Слушать</button>
+      <input id="vol" type="range" min="0" max="1" step="0.01">
+    </div>
+  </section>
+
+  <section>
+    <h3 id="nextH">Далее</h3>
+    <ol id="next" class="next"></ol>
+  </section>
+
+  <section>
+    <h3 id="todayH">Программа на сегодня</h3>
+    <table id="today" class="grid"></table>
+    <p class="muted"><a href="https://github.com/luisfader/radiofader/blob/main/stations/ru/schedule.md">Полная программа на неделю</a></p>
+  </section>
+</main>
+<script src="../player/player.js"></script>
+</body>
+</html>

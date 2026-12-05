@@ -1,0 +1,136 @@
+#!/usr/bin/env node
+/*
+ * Строит фиксированную недельную программу станции.
+ *   node tools/build-schedule.mjs ru
+ * Читает stations/<id>/station.json и catalog/*.json,
+ * пишет stations/<id>/schedule.json (для плеера) и stations/<id>/schedule.md (для людей).
+ * Генерация детерминирована (seed в station.json): одинаковые входные данные → одинаковая программа.
+ */
+import fs from "node:fs";
+
+const id = process.argv[2] || "ru";
+const dir = `stations/${id}`;
+const S = JSON.parse(fs.readFileSync(`${dir}/station.json`, "utf8"));
+const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
+const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
+const DAY = 86400;
+const hm = s => { const [h, m] = s.split(":").map(Number); return h * 3600 + m * 60; };
+const clock = t => { t = Math.round(t) % DAY; return String(Math.floor(t / 3600)).padStart(2, "0") + ":" + String(Math.floor(t / 60) % 60).padStart(2, "0"); };
+const mmss = d => Math.floor(d / 60) + ":" + String(Math.round(d) % 60).padStart(2, "0");
+
+// детерминированный ГСЧ
+let seed = S.seed >>> 0;
+const rnd = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const pickWeighted = (arr, w) => { const ws = arr.map(w); const sum = ws.reduce((a, b) => a + b, 0); let r = rnd() * sum; for (let i = 0; i < arr.length; i++) { r -= ws[i]; if (r <= 0) return arr[i]; } return arr[arr.length - 1]; };
+
+// ---------- фонотека станции ----------
+const M = S.music;
+const pool = music.filter(t =>
+  t.duration >= (M.minDuration || 0) &&
+  !(M.excludeWorlds || []).includes(t.world) &&
+  !(M.excludeTracks || []).includes(t.id) &&
+  (M.worldLangs.includes(t.worldLang) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
+const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id));
+const bigMin = S.podcasts.bigEpisodeMin || 600;
+const bigEps = eps.filter(p => p.duration >= bigMin);
+const shortEps = eps.filter(p => p.duration < bigMin);
+
+const parts = S.dayparts.map(p => ({ ...p, a: hm(p.from), b: hm(p.to) }));
+const bigSlots = parts.reduce((n, p) => n + (p.big || 0), 0);
+const shortSlots = parts.reduce((n, p) => n + (p.podcasts || 0) - (p.big || 0), 0);
+const hhmm = m => Math.floor(m / 60) + " ч " + Math.round(m % 60) + " мин";
+
+const sepSec = S.rules.songSeparationMin * 60;
+const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
+const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
+const plays = new Map();
+const recentWorlds = [];
+
+function chooseSong(part, absT) {
+  const wantInstr = rnd() < part.instrumental;
+  const blockedWorld = recentWorlds.length >= S.rules.maxSameWorldInRow &&
+    recentWorlds.slice(-S.rules.maxSameWorldInRow).every(w => w === recentWorlds.at(-1)) ? recentWorlds.at(-1) : null;
+  const ok = (t, sep) => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep && t.world !== blockedWorld;
+  let c = pool.filter(t => ok(t, sepSec) && (t.voice === "instrumental") === wantInstr);
+  if (!c.length) c = pool.filter(t => ok(t, sepSec));
+  if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
+  if (!c.length) c = pool;
+  return pickWeighted(c, t => (part.moods.includes(t.mood) ? 3 : 0.6) / (1 + (plays.get(t.id) || 0)));
+}
+
+const days = [];
+for (let wd = 0; wd < 7; wd++) {
+  // подкасты дня: каждый выпуск звучит раз в сутки, порядок сдвигается по дням недели
+  const rot = (arr, k) => arr.length ? arr.map((_, i) => arr[(i + k) % arr.length]) : [];
+  const bigQ = rot(bigEps, wd), firstRun = rot(shortEps, wd * 3);
+  // повтор коротких выпусков в том же порядке: между эфиром и повтором проходит ~7 часов
+  const shortQ = S.podcasts.repeatShort ? [...firstRun, ...firstRun] : firstRun;
+  const items = [];
+  const seenToday = new Set();
+  let t = 0;
+  for (const part of parts) {
+    const list = [];
+    for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
+    for (let k = 0; k < (part.podcasts || 0) - (part.big || 0) && shortQ.length; k++) list.push(shortQ.shift());
+    // большой выпуск — в середине части, короткие — вокруг
+    if (list.length > 1 && part.big) list.splice(Math.floor(list.length / 2), 0, list.shift());
+    const len = part.b - part.a;
+    let k = 0, since = 0;
+    while (t < part.b) {
+      const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
+      const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
+      if (due && t + list[k].duration <= part.b + 300) {
+        const p = list[k++];
+        items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
+        seenToday.add(p.id);
+        t += p.duration; since = 0;
+        continue;
+      }
+      const abs = wd * DAY + t;
+      const s = chooseSong(part, abs);
+      lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
+      recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
+      items.push({ t, type: "song", id: s.id, part: part.name });
+      t += s.duration; since++;
+    }
+    if (k < list.length) console.warn(`день ${wd}, «${part.name}»: не поместилось ${list.length - k} выпуск(ов)`);
+  }
+  days.push({ weekday: wd, items });
+}
+
+// ---------- запись ----------
+const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
+const library = {};
+for (const x of pool) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: x.disc, voice: x.voice, duration: x.duration, src: x.src };
+for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+
+const out = {
+  station: S.id, name: S.name, timezone: S.timezone,
+  note: "Сгенерировано tools/build-schedule.mjs — не редактировать вручную",
+  dayparts: parts.map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })),
+  days: days.map(d => ({ weekday: d.weekday, items: d.items.map(i => i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
+  library,
+};
+fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");
+
+const W = S.strings.weekdays;
+let md = `# ${S.name} — программа передач\n\n${S.tagline}. ${S.strings.timeNote}.\n\n`;
+md += `Фонотека станции: ${pool.length} треков (${pool.filter(x => x.voice === "song").length} песен, ${pool.filter(x => x.voice === "instrumental").length} инструменталов), ${hhmm(pool.reduce((a, x) => a + x.duration, 0) / 60)} музыки; подкастов: ${eps.length}.\n\n`;
+md += `## Сетка\n\n| Время | Передача | Что звучит |\n|---|---|---|\n`;
+for (const p of parts) md += `| ${p.from}–${p.to} | **${p.name}** | ${p.desc} |\n`;
+for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
+  md += `\n## ${W[d.weekday]}\n`;
+  let cur = "";
+  for (const i of d.items) {
+    if (i.part !== cur) { cur = i.part; md += `\n**${cur}**\n\n`; }
+    const x = library[i.id];
+    md += i.type === "podcast"
+      ? `- ${clock(i.t)} 🎙 **${S.strings.podcast}: «${x.title}»**${i.rerun ? " (повтор)" : ""} (${mmss(x.duration)})\n`
+      : `- ${clock(i.t)} ${x.voice === "song" ? "♪" : "𝄞"} ${x.title}${x.artist ? " — " + x.artist : ""} · _${x.from}_ (${mmss(x.duration)})\n`;
+  }
+}
+fs.writeFileSync(`${dir}/schedule.md`, md);
+
+const songs = days[1].items.filter(i => i.type === "song").length;
+console.log(`фонотека: ${pool.length}, подкасты: ${eps.length} (больших ${bigEps.length}/${bigSlots} мест, коротких ${shortEps.length}${S.podcasts.repeatShort ? "×2" : ""}/${shortSlots} мест)`);
+console.log(`в понедельник: ${songs} треков, ${days[1].items.length - songs} подкастов; использовано разных треков за неделю: ${[...used].filter(x => library[x] && library[x].voice).length}`);
