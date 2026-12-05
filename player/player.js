@@ -95,7 +95,7 @@
     const part = partAt(L.item[0]);
     $("#program").textContent = part.name;
     $("#programDesc").textContent = part.desc;
-    $("#kind").textContent = isPod ? "🎙 " + T.podcast + (L.item[2] ? " · " + T.rerun : "") : (x.voice === "song" ? "♪ " + T.song : "𝄞 " + T.instrumental);
+    $("#kind").textContent = isPod ? "🎙 " + T.podcast + (L.item[2] ? " · " + T.rerun : "") : (x.voice === "spot" ? "📻 " + T.spot : x.voice === "song" ? "♪ " + T.song : "𝄞 " + T.instrumental);
     $("#title").textContent = isPod ? "«" + x.title + "»" : x.title;
     $("#from").textContent = isPod ? (x.issue || x.from) : [x.artist, x.from].filter(Boolean).join(" · ");
     $("#desc").textContent = isPod ? (x.desc || "") : "";

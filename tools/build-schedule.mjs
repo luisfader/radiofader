@@ -41,6 +41,9 @@ const shortSlots = parts.reduce((n, p) => n + (p.podcasts || 0) - (p.big || 0), 
 
 const sepSec = S.rules.songSeparationMin * 60;
 const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
+const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
+const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
+let calmI = 0, dayI = 0;
 const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
 const plays = new Map();
 const recentWorlds = [];
@@ -66,7 +69,7 @@ for (let wd = 0; wd < 7; wd++) {
   const shortQ = S.podcasts.repeatShort ? [...firstRun, ...firstRun] : firstRun;
   const items = [];
   const seenToday = new Set();
-  let t = 0;
+  let t = 0, nextSpot = 0;
   for (const part of parts) {
     const list = [];
     for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
@@ -76,6 +79,15 @@ for (let wd = 0; wd < 7; wd++) {
     const len = part.b - part.a;
     let k = 0, since = 0;
     while (t < part.b) {
+      if (SP && t >= nextSpot) { // позывной станции каждые N минут, между треками
+        const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
+        const set = night ? calmSpots : SP.items;
+        const sp = set[(night ? calmI++ : dayI++) % set.length];
+        items.push({ t, type: "spot", id: sp.id, part: part.name });
+        t += sp.duration;
+        nextSpot = (Math.floor(t / (SP.everyMin * 60)) + 1) * SP.everyMin * 60;
+        continue;
+      }
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
       if (due && t + list[k].duration <= part.b + 300) {
@@ -103,6 +115,7 @@ for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i =>
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
 for (const x of pool) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
 const out = {
@@ -128,6 +141,7 @@ for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
   for (const i of d.items) {
     if (i.part !== cur) { cur = i.part; md += `\n**${cur}**\n\n`; }
     const x = library[i.id];
+    if (i.type === "spot") { md += `- ${clock(i.t)} 📻 _${x.from}_\n`; continue; }
     md += i.type === "podcast"
       ? `- ${clock(i.t)} 🎙 **${x.from || S.strings.podcast}: «${x.title}»**${i.rerun ? " (" + S.strings.rerun + ")" : ""} (${mmss(x.duration)})\n`
       : `- ${clock(i.t)} ${x.voice === "song" ? "♪" : "𝄞"} ${x.title}${x.artist ? " — " + x.artist : ""} · _${x.from}_ (${mmss(x.duration)})\n`;
@@ -136,5 +150,6 @@ for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
 fs.writeFileSync(`${dir}/schedule.md`, md);
 
 const songs = days[1].items.filter(i => i.type === "song").length;
+console.log(`позывных в понедельник: ${days[1].items.filter(i => i.type === "spot").length}`);
 console.log(`фонотека: ${pool.length}, подкасты: ${eps.length} (больших ${bigEps.length}/${bigSlots} мест, коротких ${shortEps.length}${S.podcasts.repeatShort ? "×2" : ""}/${shortSlots} мест)`);
-console.log(`в понедельник: ${songs} треков, ${days[1].items.length - songs} подкастов; использовано разных треков за неделю: ${[...used].filter(x => library[x] && library[x].voice).length}`);
+console.log(`в понедельник: ${songs} треков, ${days[1].items.filter(i => i.type === "podcast").length} подкастов; использовано разных треков за неделю: ${[...used].filter(x => library[x] && library[x].voice && library[x].voice !== "spot").length}`);

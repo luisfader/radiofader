@@ -29,7 +29,8 @@
    "Суббота"
   ],
   "from": "из",
-  "rerun": "повтор"
+  "rerun": "повтор",
+  "spot": "Позывной"
  },
  "music": {
   "worldLangs": [
@@ -155,5 +156,61 @@
    "instrumental": 0.6,
    "podcasts": 0
   }
- ]
+ ],
+ "spots": {
+  "_note": "Позывной каждые 30 минут: ставится между треками сразу после :00 и :30. Ночью (части с instrumental ≥ 0.6) — спокойные, днём — все семь по кругу.",
+  "everyMin": 30,
+  "calmFrom": 0.6,
+  "items": [
+   {
+    "id": "spot-ru-1-verdegrad",
+    "music": "Вердеград",
+    "mood": "calm",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-1-verdegrad.mp3"
+   },
+   {
+    "id": "spot-ru-2-volny-lyubvi",
+    "music": "Волны любви",
+    "mood": "calm",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-2-volny-lyubvi.mp3"
+   },
+   {
+    "id": "spot-ru-3-gimn-verdegrada",
+    "music": "Гимн Вердеграда",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-3-gimn-verdegrada.mp3"
+   },
+   {
+    "id": "spot-ru-4-motivacion-38",
+    "music": "Motivación 38",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-4-motivacion-38.mp3"
+   },
+   {
+    "id": "spot-ru-5-strasti-boevaya",
+    "music": "Страсти (Versión de combate)",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-5-strasti-boevaya.mp3"
+   },
+   {
+    "id": "spot-ru-6-buri-serdca",
+    "music": "Бури сердца",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-6-buri-serdca.mp3"
+   },
+   {
+    "id": "spot-ru-7-almas-rebeldes",
+    "music": "Almas rebeldes",
+    "mood": "upbeat",
+    "duration": 18.23,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-7-almas-rebeldes.mp3"
+   }
+  ]
+ }
 }
