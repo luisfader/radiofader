@@ -226,6 +226,17 @@
    "src": "https://luisfader.github.io/podcasts/podcasts/anomalnyj-chas-ru.mp3"
   },
   {
+   "id": "el-tren-fantasma-es",
+   "lang": "es",
+   "series": "Páginas al aire",
+   "title": "Cómo un tren fantasma enseña español",
+   "issue": "Páginas al aire · Episodio 1 · 5 de diciembre de 2026",
+   "novel": "el-tren-fantasma",
+   "duration": 1259,
+   "desc": "El primer episodio en español: «El tren fantasma», la novela para aprender español. Marcos, detective de Sinea, busca a Alicia en un tren que aparece de noche, con vagones imposibles, zombis que cantan desafinados y un juez inflexible. Cómo una comedia de misterio enseña el idioma paso a paso.",
+   "src": "https://luisfader.github.io/podcasts/podcasts/el-tren-fantasma-es.mp3"
+  },
+  {
    "id": "antonio-e-il-segreto-di-roma-it",
    "lang": "it",
    "series": "Pagine in onda",
