@@ -6129,6 +6129,23 @@
    "mood": "A",
    "duration": 186,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/pasion-para-dos.mp3"
+  },
+  {
+   "id": "es-new-danza-con-las-estrellas",
+   "title": "Danza con las estrellas",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 212,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-con-las-estrellas.mp3"
   }
  ]
 }
