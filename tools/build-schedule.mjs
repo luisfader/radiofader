@@ -118,6 +118,11 @@ for (const x of pool) if (used.has(x.id)) library[x.id] = { title: x.title, arti
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
+// переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
+const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};
+for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && TR[x[k]]) x[k] = TR[x[k]];
+if (S.lang !== "ru") for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && /[а-яё]/i.test(x[k])) console.warn(`без перевода (${k}): ${x[k]} → добавьте в ${dir}/translations.json`);
+
 const out = {
   station: S.id, name: S.name, timezone: S.timezone,
   note: "Сгенерировано tools/build-schedule.mjs — не редактировать вручную",
