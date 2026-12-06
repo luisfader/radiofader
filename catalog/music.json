@@ -6360,6 +6360,96 @@
    "mood": "M",
    "duration": 210,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/spyashchaya-krasavica.mp3"
+  },
+  {
+   "id": "it-new-il-sorriso-proibito",
+   "title": "Il sorriso proibito",
+   "artist": "La Città Triste",
+   "world": "extra-la-citta-triste",
+   "worldTitle": "La Città Triste",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 220,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-sorriso-proibito.mp3"
+  },
+  {
+   "id": "es-new-juego-peligroso",
+   "title": "Juego peligroso",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 141,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/juego-peligroso.mp3"
+  },
+  {
+   "id": "es-new-nevada-justiciera",
+   "title": "Nevada justiciera",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 172,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/nevada-justiciera.mp3"
+  },
+  {
+   "id": "es-new-ataque-de-nieve",
+   "title": "Ataque de nieve",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 130,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/ataque-de-nieve.mp3"
+  },
+  {
+   "id": "es-new-perdoname",
+   "title": "Perdóname",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 148,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/perdoname.mp3"
   }
  ]
 }
