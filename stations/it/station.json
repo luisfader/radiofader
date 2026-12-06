@@ -69,7 +69,12 @@
    "volny-1-13-dozhd",
    "volny-1-15-glubina-lyubvi"
   ],
-  "minDuration": 90
+  "minDuration": 90,
+  "homeLangs": [
+   "es",
+   "it",
+   "ru"
+  ]
  },
  "podcasts": {
   "langs": [
@@ -155,13 +160,24 @@
   },
   {
    "from": "18:00",
-   "to": "22:00",
+   "to": "21:00",
    "name": "Serata d'amore",
    "desc": "La sera e la cena: le canzoni più romantiche.",
    "moods": "A",
    "instrumental": 0.1,
    "podcasts": 2,
    "big": 1
+  },
+  {
+   "from": "21:00",
+   "to": "22:00",
+   "name": "L'ora internazionale",
+   "desc": "Canzoni dal mondo: in serbo, inglese, francese, turco e altre lingue. La musica di Luis Fader che non è in italiano, russo o spagnolo.",
+   "moods": "AEF",
+   "instrumental": 0,
+   "intl": true,
+   "sepMin": 30,
+   "podcasts": 0
   },
   {
    "from": "22:00",

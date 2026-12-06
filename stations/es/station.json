@@ -60,7 +60,12 @@
   "excludeTracks": [
    "ondas-1-snova-osen"
   ],
-  "minDuration": 90
+  "minDuration": 90,
+  "homeLangs": [
+   "es",
+   "it",
+   "ru"
+  ]
  },
  "podcasts": {
   "_note": "Todavía no hay podcasts en castellano en litmir. Cuando se registren en PODCASTS.es, se suman solos a las franjas que tienen lugar para podcasts.",
@@ -151,7 +156,7 @@
   },
   {
    "from": "18:00",
-   "to": "22:00",
+   "to": "21:00",
    "name": "Noches de amor",
    "desc": "La tardecita y la cena: las canciones más románticas.",
    "moods": "A",
@@ -159,6 +164,17 @@
    "podcasts": 4,
    "big": 2,
    "descNoPodcasts": "Canciones de amor para la noche."
+  },
+  {
+   "from": "21:00",
+   "to": "22:00",
+   "name": "La hora internacional",
+   "desc": "Canciones del mundo: en serbio, inglés, francés, turco y otros idiomas. La música de Luis Fader que no está en castellano, ruso ni italiano.",
+   "moods": "AEF",
+   "instrumental": 0,
+   "intl": true,
+   "sepMin": 30,
+   "podcasts": 0
   },
   {
    "from": "22:00",
