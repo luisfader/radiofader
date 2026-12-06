@@ -6623,6 +6623,23 @@
    "program": "a-tavola-con-lucrezia",
    "duration": 61,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/lucrezia-carbonara-5.mp3"
+  },
+  {
+   "id": "fr-new-ecoute-la-voix",
+   "title": "Écoute la voix",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-fr",
+   "worldTitle": "Luis Fader",
+   "disc": "Chansons",
+   "discNames": {
+    "es": "Canciones en francés",
+    "ru": "Песни на французском"
+   },
+   "worldLang": "fr",
+   "voice": "song",
+   "mood": "A",
+   "duration": 202,
+   "src": "https://luisfader.github.io/radiofader/audio/music/fr/ecoute-la-voix.mp3"
   }
  ]
 }
