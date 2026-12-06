@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "intervyu-franko-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Интервью Франко",
+   "issue": "Страницы в эфире · Интервью · 7 декабря 2026",
+   "duration": 450,
+   "desc": "Интервью с Франко.",
+   "credit": "Музыка: La Città Triste — «Il sorriso proibito» и «La gioia vincerà».",
+   "src": "https://luisfader.github.io/podcasts/podcasts/intervyu-franko-ru.mp3"
+  },
+  {
    "id": "borhes-internet-ru",
    "lang": "ru",
    "series": "Литературный понедельник",
