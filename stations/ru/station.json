@@ -52,7 +52,23 @@
    "it",
    "ru"
   ],
-  "intlAllDay": true
+  "intlAllDay": true,
+  "fixed": [
+   {
+    "_note": "Луис, 2026-12-06: «Космический снегопад» каждый день ровно в 01:00 МСК (и только тогда).",
+    "id": "ru-new-kosmicheskij-snegopad",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "01:00"
+   }
+  ]
  },
  "podcasts": {
   "langs": [

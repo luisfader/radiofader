@@ -6762,6 +6762,25 @@
    ],
    "duration": 230,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-moonlight.mp3"
+  },
+  {
+   "id": "ru-new-kosmicheskij-snegopad",
+   "title": "Космический снегопад",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "program": "fixed-time",
+   "duration": 268,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/kosmicheskij-snegopad.mp3"
   }
  ]
 }
