@@ -85,7 +85,8 @@
   "songsBetweenPodcasts": [
    4,
    7
-  ]
+  ],
+  "gapSec": 3
  },
  "dayparts": [
   {

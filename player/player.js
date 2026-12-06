@@ -50,31 +50,37 @@
   audio.preload = "auto";
   let on = false, cur = null, retry = null;
 
-  function tune() {
+  // auto = переход по окончании трека: новый трек всегда начинается с нуля (после паузы между треками),
+  // перематываем только если отстали от эфира больше чем на 12 секунд. При включении — сразу «в эфир».
+  const pre = new Audio(); pre.preload = "auto";
+  function tune(auto) {
     clearTimeout(retry);
     const L = locate(now());
     const x = lib(L.item[1]);
-    if (L.offset > x.duration - 1) { // трек короче, чем в каталоге: ждём следующий по расписанию
+    if (L.offset > x.duration - 1) { // пауза между треками (или трек короче каталога): ждём следующий
       const items = dayItems(L.wd), nx = items[L.i + 1];
-      retry = setTimeout(tune, Math.max(500, ((nx ? nx[0] : DAY) - now().s) * 1000));
+      retry = setTimeout(() => tune(true), Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000));
       return;
     }
     cur = L;
     $("#status").textContent = T.loading;
     audio.src = x.src;
-    const seek = () => { const off = now().s - L.item[0]; if (off > 1.5 && off < x.duration) audio.currentTime = off; };
+    const seek = () => { const off = now().s - L.item[0]; if (off > (auto ? 12 : 1.5) && off < x.duration) audio.currentTime = off; };
     audio.addEventListener("loadedmetadata", seek, { once: true });
     if (on) audio.play().catch(() => {});
+    // заранее подгружаем следующий трек, чтобы он начался без задержки
+    const items = dayItems(L.wd), nx = items[L.i + 1];
+    if (nx) pre.src = lib(nx[1]).src;
     render();
   }
 
   audio.addEventListener("playing", () => { $("#status").textContent = ""; });
-  audio.addEventListener("ended", () => tune());
+  audio.addEventListener("ended", () => tune(true));
   audio.addEventListener("error", () => {
     if (!on) return;
     $("#status").textContent = T.error;
     const items = dayItems(cur.wd), nx = items[cur.i + 1];
-    retry = setTimeout(tune, Math.min(15000, Math.max(1000, ((nx ? nx[0] : DAY) - now().s) * 1000)));
+    retry = setTimeout(() => tune(true), Math.min(15000, Math.max(1000, ((nx ? nx[0] : DAY) - now().s) * 1000)));
   });
 
   $("#play").addEventListener("click", () => {

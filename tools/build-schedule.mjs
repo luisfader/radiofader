@@ -40,6 +40,7 @@ const bigSlots = parts.reduce((n, p) => n + (p.big || 0), 0);
 const shortSlots = parts.reduce((n, p) => n + (p.podcasts || 0) - (p.big || 0), 0);
 
 const sepSec = S.rules.songSeparationMin * 60;
+const GAP = S.rules.gapSec ?? 3; // тишина между любыми двумя элементами эфира, сек
 const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
 const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
 const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
@@ -84,7 +85,7 @@ for (let wd = 0; wd < 7; wd++) {
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];
         items.push({ t, type: "spot", id: sp.id, part: part.name });
-        t += sp.duration;
+        t += sp.duration + GAP;
         nextSpot = (Math.floor(t / (SP.everyMin * 60)) + 1) * SP.everyMin * 60;
         continue;
       }
@@ -94,7 +95,7 @@ for (let wd = 0; wd < 7; wd++) {
         const p = list[k++];
         items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
         seenToday.add(p.id);
-        t += p.duration; since = 0;
+        t += p.duration + GAP; since = 0;
         continue;
       }
       const abs = wd * DAY + t;
@@ -102,7 +103,7 @@ for (let wd = 0; wd < 7; wd++) {
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
-      t += s.duration; since++;
+      t += s.duration + GAP; since++;
     }
     if (k < list.length) console.warn(`день ${wd}, «${part.name}»: не поместилось ${list.length - k} выпуск(ов)`);
   }
