@@ -169,5 +169,68 @@
    "instrumental": 0.7,
    "podcasts": 0
   }
- ]
+ ],
+ "spots": {
+  "_note": "Sigla ogni 20 minuti, tra un brano e l'altro, dopo :00, :20 e :40. Di notte le tre tranquille; di giorno tutte e otto a rotazione.",
+  "everyMin": 20,
+  "calmFrom": 0.6,
+  "items": [
+   {
+    "id": "spot-it-1-onde-d-amore-tema",
+    "music": "Onde d'amore (tema)",
+    "mood": "calm",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-1-onde-d-amore-tema.mp3"
+   },
+   {
+    "id": "spot-it-2-la-profondita-dell-amore",
+    "music": "La profondità dell'amore",
+    "mood": "calm",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-2-la-profondita-dell-amore.mp3"
+   },
+   {
+    "id": "spot-it-3-la-pioggia",
+    "music": "La pioggia",
+    "mood": "calm",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-3-la-pioggia.mp3"
+   },
+   {
+    "id": "spot-it-4-il-segreto-verde",
+    "music": "Il segreto verde",
+    "mood": "upbeat",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-4-il-segreto-verde.mp3"
+   },
+   {
+    "id": "spot-it-5-il-tocco-della-verita",
+    "music": "Il tocco della verità",
+    "mood": "upbeat",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-5-il-tocco-della-verita.mp3"
+   },
+   {
+    "id": "spot-it-6-penombra-misteriosa",
+    "music": "Penombra misteriosa",
+    "mood": "upbeat",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-6-penombra-misteriosa.mp3"
+   },
+   {
+    "id": "spot-it-7-inno-di-verdegrado",
+    "music": "Inno di Verdegrado",
+    "mood": "upbeat",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-7-inno-di-verdegrado.mp3"
+   },
+   {
+    "id": "spot-it-8-maschera-di-venezia-ii",
+    "music": "Maschera di Venezia (II)",
+    "mood": "upbeat",
+    "duration": 14.03,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-8-maschera-di-venezia-ii.mp3"
+   }
+  ]
+ }
 }
