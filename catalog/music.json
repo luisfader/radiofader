@@ -5536,6 +5536,294 @@
    "mood": "*",
    "duration": 173,
    "src": "https://luisfader.github.io/animaitaliana/assets/audio/amoremio.mp3"
+  },
+  {
+   "id": "it-new-comincia-il-bene",
+   "title": "Comincia il bene",
+   "artist": "Anna e Lisa",
+   "world": "extra-anna-e-lisa",
+   "worldTitle": "Anna e Lisa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 191,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/comincia-il-bene.mp3"
+  },
+  {
+   "id": "it-new-si-sono-una-strega",
+   "title": "Sì, sono una strega",
+   "artist": "Il Treno Fantasma",
+   "world": "extra-il-treno-fantasma",
+   "worldTitle": "Il Treno Fantasma",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 196,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/si-sono-una-strega.mp3"
+  },
+  {
+   "id": "it-new-il-fuoco-dell-anima",
+   "title": "Il fuoco dell'anima",
+   "artist": "Presentimento",
+   "world": "extra-presentimento",
+   "worldTitle": "Presentimento",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 209,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-fuoco-dell-anima.mp3"
+  },
+  {
+   "id": "it-new-nella-nebbia",
+   "title": "Nella nebbia",
+   "artist": "La Rosa Rossa",
+   "world": "extra-la-rosa-rossa",
+   "worldTitle": "La Rosa Rossa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 207,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/nella-nebbia.mp3"
+  },
+  {
+   "id": "it-new-il-mistero-del-nostro-amore",
+   "title": "Il mistero del nostro amore",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-mistero-del-nostro-amore.mp3"
+  },
+  {
+   "id": "it-new-un-dramma-non-scritto",
+   "title": "Un dramma non scritto",
+   "artist": "La Nevicata Rosa",
+   "world": "extra-la-nevicata-rosa",
+   "worldTitle": "La Nevicata Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 247,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/un-dramma-non-scritto.mp3"
+  },
+  {
+   "id": "it-new-il-re-del-mare",
+   "title": "Il re del mare",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 185,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-re-del-mare.mp3"
+  },
+  {
+   "id": "it-new-innamoramento",
+   "title": "Innamoramento",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 288,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/innamoramento.mp3"
+  },
+  {
+   "id": "it-new-contro-il-muro",
+   "title": "Contro il muro",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 215,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/contro-il-muro.mp3"
+  },
+  {
+   "id": "it-new-treno-dell-illusione",
+   "title": "Treno dell'illusione",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 172,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/treno-dell-illusione.mp3"
+  },
+  {
+   "id": "it-new-addio-con-le-lacrime-negli-occhi",
+   "title": "Addio con le lacrime negli occhi",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 210,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/addio-con-le-lacrime-negli-occhi.mp3"
+  },
+  {
+   "id": "it-new-aspettavo-te",
+   "title": "Aspettavo te",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 171,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/aspettavo-te.mp3"
+  },
+  {
+   "id": "it-new-citta-segreta",
+   "title": "Città segreta",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 191,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/citta-segreta.mp3"
+  },
+  {
+   "id": "it-new-l-unica",
+   "title": "L'unica",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 184,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/l-unica.mp3"
+  },
+  {
+   "id": "it-new-non-credere-a-hollywood",
+   "title": "Non credere a Hollywood",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/non-credere-a-hollywood.mp3"
+  },
+  {
+   "id": "it-new-quasi-amore",
+   "title": "Quasi amore",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 191,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/quasi-amore.mp3"
   }
  ]
 }
