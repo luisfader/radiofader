@@ -286,5 +286,43 @@
    "podcasts": 0,
    "program": "romanticheskij-vecher"
   }
+ ],
+ "adBlocks": [
+  {
+   "_note": "Реклама романа «Венецианская маска» (одобрено Луисом 2026-12-06): каждый ролик раз в день, между роликами — две песни из саундтрека романа. Блок каждый день в 19:30 МСК, порядок роликов сдвигается по дням.",
+   "label": "Реклама",
+   "at": "19:30",
+   "songsBetween": 2,
+   "songsAfterLast": true,
+   "songWorlds": [
+    "maska"
+   ],
+   "ads": [
+    {
+     "id": "spot-ru-maska-1-amore-lunare",
+     "music": "Amore lunare",
+     "duration": 44.8,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-1-amore-lunare.mp3"
+    },
+    {
+     "id": "spot-ru-maska-2-maschera-di-venezia-ii",
+     "music": "Maschera di Venezia (II)",
+     "duration": 44.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-2-maschera-di-venezia-ii.mp3"
+    },
+    {
+     "id": "spot-ru-maska-3-notte-di-mistero",
+     "music": "Notte di mistero",
+     "duration": 44.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-3-notte-di-mistero.mp3"
+    },
+    {
+     "id": "spot-ru-maska-4-il-canto-delle-sirene",
+     "music": "Il canto delle sirene",
+     "duration": 44.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-4-il-canto-delle-sirene.mp3"
+    }
+   ]
+  }
  ]
 }

@@ -55,6 +55,8 @@ const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
 const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
 const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
 let calmI = 0, dayI = 0, xI = 0;
+// рекламные блоки (S.adBlocks): в заданное время — реклама, N песен, реклама, N песен… (каждая реклама раз в день)
+const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm(b.at), songs: music.filter(t => t.voice === "song" && (b.songWorlds || []).includes(t.world)) }));
 const XS = S.extraSpots && S.extraSpots.items && S.extraSpots.items.length ? S.extraSpots : null;
 const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
 const plays = new Map();
@@ -100,6 +102,7 @@ for (let wd = 0; wd < 7; wd++) {
   const items = [];
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
+  const abToday = AB.filter(b => !b.days || b.days.includes(wd)).map(b => ({ ...b }));
   const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
   // сезонные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
   let nextX = XS ? XS.offsetMin * 60 : Infinity;
@@ -138,6 +141,27 @@ for (let wd = 0; wd < 7; wd++) {
         const s = progQ.shift();
         items.push({ t, type: "song", id: s.id, part: part.name });
         lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP; afterProg = true;
+        continue;
+      }
+      const ab = abToday.find(b => !b.done && t >= b.at);
+      if (ab) {
+        ab.done = true;
+        const ads = ab.ads.map((_, k) => ab.ads[(k + wd) % ab.ads.length]);
+        ads.forEach((ad, k) => {
+          items.push({ t, type: "spot", id: ad.id, part: part.name }); t += ad.duration + GAP;
+          if (k === ads.length - 1 && !ab.songsAfterLast) return;
+          for (let n = 0; n < (ab.songsBetween || 2); n++) {
+            const abs = wd * DAY + t;
+            let c = ab.songs.filter(x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec);
+            if (!c.length) c = ab.songs;
+            const sg = pickWeighted(c, x => 1 / (1 + 0.3 * (plays.get(x.id) || 0)));
+            lastPlayed.set(sg.id, abs); plays.set(sg.id, (plays.get(sg.id) || 0) + 1);
+            items.push({ t, type: "song", id: sg.id, part: part.name }); t += sg.duration + GAP;
+          }
+        });
+        // позывной — не сразу после блока
+        if (SP) nextSpot = Math.max(nextSpot, (Math.floor(t / (SP.everyMin * 60)) + 1) * SP.everyMin * 60);
+        since = 0;
         continue;
       }
       // фиксированный выпуск начинается ровно в срок: перед ним ставим только то, что успевает закончиться
@@ -207,6 +231,8 @@ const library = {};
 for (const x of [...pool, ...intlPool, ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 // речь в передачах (voice "talk") показывается как выпуск, а не как песня
 for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
+for (const b of AB) for (const x of b.ads) if (used.has(x.id)) library[x.id] = { title: S.name, from: (b.label || S.strings.spot) + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
+for (const b of AB) for (const x of b.songs) if (used.has(x.id) && !library[x.id]) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 if (XS) for (const x of XS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of [...eps, ...FIX.map(f => f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
