@@ -1,0 +1,173 @@
+{
+ "id": "it",
+ "lang": "it",
+ "timezone": "Europe/Rome",
+ "seed": 1861,
+ "name": "Onda alla Fader",
+ "tagline": "La musica e le storie di Luis Fader, 24 ore su 24",
+ "strings": {
+  "listen": "Ascolta",
+  "pause": "Pausa",
+  "live": "In diretta",
+  "now": "In onda",
+  "next": "A seguire",
+  "today": "Il palinsesto di oggi",
+  "podcast": "Podcast",
+  "song": "Canzone",
+  "instrumental": "Strumentale",
+  "loading": "Ci sintonizziamo…",
+  "error": "Brano non disponibile, passiamo al prossimo…",
+  "volume": "Volume",
+  "timeNote": "Ora di Roma",
+  "weekdays": [
+   "Domenica",
+   "Lunedì",
+   "Martedì",
+   "Mercoledì",
+   "Giovedì",
+   "Venerdì",
+   "Sabato"
+  ],
+  "from": "da",
+  "rerun": "replica",
+  "spot": "Sigla",
+  "md": {
+   "title": "palinsesto",
+   "library": "Discoteca della stazione",
+   "tracks": "brani",
+   "songs": "canzoni",
+   "instrumentals": "strumentali",
+   "music": "di musica",
+   "podcasts": "podcast",
+   "grid": "Palinsesto",
+   "time": "Ora",
+   "show": "Programma",
+   "what": "Cosa va in onda",
+   "h": "h",
+   "min": "min"
+  }
+ },
+ "music": {
+  "_note": "Canzoni: quelle cantate in italiano (mondi in italiano, «Anima italiana» e «Венецианская маска», cantata in italiano). Strumentali: da tutti i mondi; esclusi i 9 di «Волны любви» che in «Onde d'amore» hanno già il titolo italiano. tr: le canzoni in turco vanno in tutte le stazioni.",
+  "worldLangs": [
+   "it",
+   "tr"
+  ],
+  "includeWorlds": [
+   "maska"
+  ],
+  "instrumentalsFromAllWorlds": true,
+  "excludeWorlds": [],
+  "excludeTracks": [
+   "volny-2-07-prikosnovenie-istiny",
+   "volny-2-01-verdegrad",
+   "volny-1-05-volny-lyubvi",
+   "volny-2-02-zelyonaya-tajna",
+   "volny-2-03-krepost-v-polumrake",
+   "volny-2-04-tainstvennyj-polumrak",
+   "volny-2-09-gimn-verdegrada",
+   "volny-1-13-dozhd",
+   "volny-1-15-glubina-lyubvi"
+  ],
+  "minDuration": 90
+ },
+ "podcasts": {
+  "langs": [
+   "it"
+  ],
+  "bigEpisodeMin": 600,
+  "repeatShort": true,
+  "exclude": []
+ },
+ "rules": {
+  "songSeparationMin": 150,
+  "maxSameWorldInRow": 2,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ]
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "06:00",
+   "name": "Notte fonda",
+   "desc": "Solo musica: strumentali tranquilli fino all'alba.",
+   "moods": "MLA",
+   "instrumental": 0.8,
+   "podcasts": 0
+  },
+  {
+   "from": "06:00",
+   "to": "07:00",
+   "name": "Alba",
+   "desc": "Un risveglio dolce, con musica luminosa.",
+   "moods": "EA",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "from": "07:00",
+   "to": "10:00",
+   "name": "Buongiorno, Sinea",
+   "desc": "Canzoni piene di speranza per cominciare la giornata.",
+   "moods": "EAF",
+   "instrumental": 0.3,
+   "podcasts": 1
+  },
+  {
+   "from": "10:00",
+   "to": "13:00",
+   "name": "Pagine in onda",
+   "desc": "Blocchi di canzoni e i romanzi di Robert Fader raccontati a voce.",
+   "moods": "AMEL",
+   "instrumental": 0.35,
+   "podcasts": 1
+  },
+  {
+   "from": "13:00",
+   "to": "14:00",
+   "name": "Pausa pranzo",
+   "desc": "Un'ora di musica senza parole.",
+   "moods": "ALE",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "from": "14:00",
+   "to": "17:00",
+   "name": "Pomeriggio veneziano",
+   "desc": "Maschere, gondole e misteri: musica per il pomeriggio.",
+   "moods": "MEAF",
+   "instrumental": 0.35,
+   "podcasts": 1
+  },
+  {
+   "from": "17:00",
+   "to": "19:00",
+   "name": "Controcorrente",
+   "desc": "Canzoni con energia per il ritorno a casa.",
+   "moods": "FEM",
+   "instrumental": 0.25,
+   "podcasts": 0
+  },
+  {
+   "from": "19:00",
+   "to": "22:00",
+   "name": "Serata d'amore",
+   "desc": "Canzoni d'amore e un'ultima storia prima di dormire.",
+   "moods": "AL",
+   "instrumental": 0.35,
+   "podcasts": 1
+  },
+  {
+   "from": "22:00",
+   "to": "24:00",
+   "name": "Notte di insonnia",
+   "desc": "Solo musica: pioggia, mistero e tenerezza.",
+   "moods": "LMA",
+   "instrumental": 0.7,
+   "podcasts": 0
+  }
+ ]
+}

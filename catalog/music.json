@@ -5400,6 +5400,142 @@
    "mood": "*",
    "duration": 193,
    "src": "https://luisfader.github.io/radiofader/audio/music/tr/kotu-sultan.mp3"
+  },
+  {
+   "id": "animaitaliana-violoncello-fortezza",
+   "title": "Il violoncello nella fortezza",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 170,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/violoncello-fortezza.mp3"
+  },
+  {
+   "id": "animaitaliana-onde-amore",
+   "title": "Onde d'amore",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 188,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/onde-amore.mp3"
+  },
+  {
+   "id": "animaitaliana-donna-misteriosa",
+   "title": "Donna misteriosa",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 160,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/donna-misteriosa.mp3"
+  },
+  {
+   "id": "animaitaliana-primavera",
+   "title": "Primavera",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 207,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/primavera.mp3"
+  },
+  {
+   "id": "animaitaliana-sei-mia-ispirazione",
+   "title": "Sei la mia ispirazione",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 239,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/sei-mia-ispirazione.mp3"
+  },
+  {
+   "id": "animaitaliana-tu-sei-mio-segreto",
+   "title": "Tu sei il mio segreto",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 145,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/tu-sei-mio-segreto.mp3"
+  },
+  {
+   "id": "animaitaliana-sotto-la-pioggia",
+   "title": "Sotto la pioggia",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 147,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/sotto-la-pioggia.mp3"
+  },
+  {
+   "id": "animaitaliana-amore-mio",
+   "title": "Amore mio",
+   "world": "animaitaliana",
+   "worldTitle": "Anima italiana",
+   "disc": "Anima italiana",
+   "discNames": {
+    "it": "Anima italiana",
+    "es": "Anima italiana",
+    "ru": "Anima italiana"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 173,
+   "src": "https://luisfader.github.io/animaitaliana/assets/audio/amoremio.mp3"
   }
  ]
 }

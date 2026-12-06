@@ -5,6 +5,8 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 - **Radio Fader** (ruso): `ru/` · hora de Moscú
 - **Radio Fader en español**: `es/` · hora de Mendoza · canciones cantadas en castellano + instrumentales de todos los mundos; los podcasts en castellano se suman solos cuando se registren en `PODCASTS.es` de litmir
 
+- **Onda alla Fader** (italiano): `it/` · hora de Roma · canciones cantadas en italiano (incluida «Венецианская маска» y el álbum «Anima italiana») + instrumentales + podcasts «Pagine in onda»
+
 ## Cómo funciona
 
 1. **Catálogo** (`catalog/`): se arma solo, a partir de lo que ya existe:

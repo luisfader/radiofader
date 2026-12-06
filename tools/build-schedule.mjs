@@ -29,7 +29,7 @@ const pool = music.filter(t =>
   t.duration >= (M.minDuration || 0) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
-  (M.worldLangs.includes(t.worldLang) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
+  (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id));
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
