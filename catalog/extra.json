@@ -1359,6 +1359,258 @@
    "mood": "*",
    "duration": 191,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/quasi-amore.mp3"
+  },
+  {
+   "id": "it-new-il-tuo-nome-magico-ii",
+   "title": "Il tuo nome magico II",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 256,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-tuo-nome-magico-ii.mp3"
+  },
+  {
+   "id": "it-new-il-gioco-inumano",
+   "title": "Il gioco inumano",
+   "artist": "Donna Crudele",
+   "world": "extra-donna-crudele",
+   "worldTitle": "Donna Crudele",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 155,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-gioco-inumano.mp3"
+  },
+  {
+   "id": "it-new-perche-ti-amo",
+   "title": "Perché ti amo",
+   "artist": "Il Lupo",
+   "world": "extra-il-lupo",
+   "worldTitle": "Il Lupo",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 224,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/perche-ti-amo.mp3"
+  },
+  {
+   "id": "it-new-sotto-le-stelle",
+   "title": "Sotto le stelle",
+   "artist": "Luciano Pauroso",
+   "world": "extra-luciano-pauroso",
+   "worldTitle": "Luciano Pauroso",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 174,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/sotto-le-stelle.mp3"
+  },
+  {
+   "id": "it-new-il-volo-del-mio-bacio",
+   "title": "Il volo del mio bacio",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 153,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-volo-del-mio-bacio.mp3"
+  },
+  {
+   "id": "it-new-l-estate-nel-tuo-cuore",
+   "title": "L'estate nel tuo cuore",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 180,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/l-estate-nel-tuo-cuore.mp3"
+  },
+  {
+   "id": "it-new-pizza-al-salmone",
+   "title": "Pizza al salmone",
+   "artist": "Annapizza",
+   "world": "extra-annapizza",
+   "worldTitle": "Annapizza",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 173,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/pizza-al-salmone.mp3"
+  },
+  {
+   "id": "it-new-non-piangere",
+   "title": "Non piangere!",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 150,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/non-piangere.mp3"
+  },
+  {
+   "id": "it-new-la-donna-delle-piante",
+   "title": "La donna delle piante",
+   "artist": "Marco",
+   "world": "extra-marco",
+   "worldTitle": "Marco",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 225,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/la-donna-delle-piante.mp3"
+  },
+  {
+   "id": "it-new-mille-baci",
+   "title": "Mille baci",
+   "artist": "Donna da Paradiso",
+   "world": "extra-donna-da-paradiso",
+   "worldTitle": "Donna da Paradiso",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 223,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/mille-baci.mp3"
+  },
+  {
+   "id": "it-new-pioggia-di-felicita",
+   "title": "Pioggia di felicità",
+   "artist": "Presentimento",
+   "world": "extra-presentimento",
+   "worldTitle": "Presentimento",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/pioggia-di-felicita.mp3"
+  },
+  {
+   "id": "it-new-canzone-di-francesca",
+   "title": "Canzone di Francesca",
+   "artist": "Francesca",
+   "world": "extra-francesca",
+   "worldTitle": "Francesca",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 169,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/canzone-di-francesca.mp3"
+  },
+  {
+   "id": "it-new-cuore-di-ladro",
+   "title": "Cuore di ladro",
+   "artist": "Laura",
+   "world": "extra-laura",
+   "worldTitle": "Laura",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/cuore-di-ladro.mp3"
+  },
+  {
+   "id": "it-new-la-gioia-vincera",
+   "title": "La gioia vincerà",
+   "artist": "La Città Triste",
+   "world": "extra-la-citta-triste",
+   "worldTitle": "La Città Triste",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 160,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/la-gioia-vincera.mp3"
   }
  ]
 }
