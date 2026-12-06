@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "borhes-internet-ru",
+   "lang": "ru",
+   "series": "Литературный понедельник",
+   "title": "Как слепой Борхес предсказал интернет",
+   "issue": "Литературный понедельник · Выпуск 1 · 7 декабря 2026",
+   "duration": 1211,
+   "desc": "Первый выпуск «Литературного понедельника»: как слепой Хорхе Луис Борхес задолго до появления сети описал интернет.",
+   "src": "https://luisfader.github.io/podcasts/podcasts/borhes-internet-ru.mp3"
+  },
+  {
    "id": "ot-portovyh-bordelej-ru",
    "lang": "ru",
    "series": "Страницы в эфире",

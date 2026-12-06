@@ -112,8 +112,11 @@ for (let wd = 0; wd < 7; wd++) {
     const a = hm(sp.from), b = hm(sp.to), out = [];
     for (const p of dayParts) {
       if (p.b <= a || p.a >= b) { out.push(p); continue; }
-      if (p.a < a) out.push({ ...p, b: a, to: sp.from });
-      if (b < p.b) out.push(p.a < a ? { ...p, a: b, from: sp.to, podcasts: 0, big: 0 } : { ...p, a: b, from: sp.to });
+      // выпуски части делятся между кусками до и после передачи пропорционально длине
+      const l1 = Math.max(0, a - p.a), l2 = Math.max(0, p.b - b), share = l1 + l2 ? l1 / (l1 + l2) : 0;
+      const pc1 = Math.round((p.podcasts || 0) * share), bg1 = Math.min(pc1, Math.round((p.big || 0) * share));
+      if (p.a < a) out.push({ ...p, b: a, to: sp.from, podcasts: pc1, big: bg1 });
+      if (b < p.b) out.push({ ...p, a: b, from: sp.to, podcasts: (p.podcasts || 0) - pc1, big: (p.big || 0) - bg1 });
     }
     out.push({ ...sp, a, b, special: true });
     dayParts = out.sort((x, y) => x.a - y.a);
