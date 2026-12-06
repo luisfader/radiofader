@@ -3543,7 +3543,7 @@ Fonoteca de la estación: 183 temas (109 canciones, 74 instrumentales), 9 h 49 m
 - 17:54 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
 - 17:58 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 
-**Olor a tango**
+**Aroma a tango**
 
 - 18:01 📻 _Identificación · Almas rebeldes_
 - 18:01 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
