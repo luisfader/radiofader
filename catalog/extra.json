@@ -1769,6 +1769,132 @@
    "program": "nostalgia",
    "duration": 151,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/horizonte.mp3"
+  },
+  {
+   "id": "es-new-corazon-de-invierno",
+   "title": "Corazón de invierno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 164,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/corazon-de-invierno.mp3"
+  },
+  {
+   "id": "es-new-estas",
+   "title": "Estás",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 174,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/estas.mp3"
+  },
+  {
+   "id": "es-new-te-amare",
+   "title": "Te amaré",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 289,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amare.mp3"
+  },
+  {
+   "id": "es-new-eterno",
+   "title": "Eterno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 190,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/eterno.mp3"
+  },
+  {
+   "id": "es-new-niebla-esperanzadora",
+   "title": "Niebla esperanzadora",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "duration": 156,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/niebla-esperanzadora.mp3"
+  },
+  {
+   "id": "ru-new-snezhnoe-serdce",
+   "title": "Снежное сердце",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 170,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/snezhnoe-serdce.mp3"
+  },
+  {
+   "id": "ru-new-spyashchaya-krasavica",
+   "title": "Спящая красавица",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 210,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/spyashchaya-krasavica.mp3"
   }
  ]
 }
