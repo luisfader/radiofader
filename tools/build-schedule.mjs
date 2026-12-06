@@ -141,7 +141,7 @@ for (let wd = 0; wd < 7; wd++) {
     const len = part.b - part.a;
     let k = 0, since = 0, slot = 0;
     // part.interleave: выпуски передачи чередуются с песнями (блок, песня, блок, песня…); иначе все подряд в начале часа
-    const progQ = part.program ? progTracks.filter(x => x.program === part.program) : [];
+    const progQ = part.program ? [part.program, ...(part.alsoPrograms || [])].flatMap(pg => progTracks.filter(x => x.program === pg)) : [];
     if (!part.interleave) for (const s of progQ.splice(0)) {
       items.push({ t, type: "song", id: s.id, part: part.name });
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
