@@ -169,6 +169,8 @@ for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i =>
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
 for (const x of [...pool, ...intlPool, ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+// речь в передачах (voice "talk") показывается как выпуск, а не как песня
+for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
 if (XS) for (const x of XS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };

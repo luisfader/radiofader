@@ -260,5 +260,21 @@
     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-4-nevada-justiciera.mp3"
    }
   ]
- }
+ },
+ "specials": [
+  {
+   "_note": "Воскресенье 23:00–24:00 (Луис, 2026-12-06). В начале — выпуски с program=romanticheskij-vecher (extra.json), дальше романтические песни.",
+   "days": [
+    0
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Романтический вечер",
+   "desc": "Воскресный поздний вечер: истории о любви и самые нежные песни Луиса Фадер.",
+   "moods": "AL",
+   "instrumental": 0.3,
+   "podcasts": 0,
+   "program": "romanticheskij-vecher"
+  }
+ ]
 }
