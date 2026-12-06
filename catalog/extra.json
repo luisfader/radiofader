@@ -1715,6 +1715,24 @@
    "mood": "A",
    "duration": 201,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/besos-sigilosos.mp3"
+  },
+  {
+   "id": "fr-new-l-amour-n-est-pas-une-utopie",
+   "title": "L'amour n'est pas une utopie",
+   "artist": "Camille",
+   "world": "extra-camille",
+   "worldTitle": "Camille",
+   "disc": "Rêve",
+   "discNames": {
+    "es": "Rêve",
+    "ru": "Rêve",
+    "it": "Rêve"
+   },
+   "worldLang": "fr",
+   "voice": "song",
+   "mood": "A",
+   "duration": 232,
+   "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-amour-n-est-pas-une-utopie.mp3"
   }
  ]
 }
