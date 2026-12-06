@@ -4,6 +4,7 @@
  * Страница станции задаёт папку станции: <body data-station="../stations/ru/">.
  */
 (async function () {
+  const here = document.currentScript.src;
   const base = document.body.dataset.station;
   const [S, G] = await Promise.all([
     fetch(base + "station.json").then(r => r.json()),
@@ -48,6 +49,13 @@
     return { wd: n.wd, i: lo, item: items[lo], offset: n.s - items[lo][0] };
   }
 
+  // счётчик слушателей в эфире (player/listeners.js)
+  let presence = { setPlaying() {} };
+  const ls = document.createElement("script");
+  ls.src = new URL("listeners.js", here).href;
+  ls.onload = () => { presence = window.RadioFaderListeners(S.id, S.lang); presence.setPlaying(on); };
+  document.head.appendChild(ls);
+
   const audio = new Audio();
   audio.preload = "auto";
   let on = false, cur = null, retry = null;
@@ -91,6 +99,7 @@
     document.body.classList.toggle("on", on);
     if (on) tune(); // после паузы возвращаемся в живой эфир
     else audio.pause();
+    presence.setPlaying(on);
   });
   const vol = $("#vol");
   vol.value = localStorage.getItem("rf-vol") ?? 0.9;
