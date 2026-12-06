@@ -255,5 +255,28 @@
    }
   ]
  },
- "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone."
+ "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone.",
+ "specials": [
+  {
+   "_note": "Ogni giorno 18:00–19:00 (Luis, 2026-12-06). I blocchi con program=a-tavola-con-lucrezia (extra.json) si alternano con una canzone (interleave): blocco, canzone, blocco… Poi canzoni romantiche fino alle 19.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "18:00",
+   "to": "19:00",
+   "name": "A tavola con Lucrezia",
+   "desc": "La cuoca Lucrezia racconta il meraviglioso mondo della cucina italiana, tra una canzone e l'altra. Oggi: la vera carbonara romana.",
+   "moods": "AE",
+   "instrumental": 0.1,
+   "podcasts": 0,
+   "program": "a-tavola-con-lucrezia",
+   "interleave": true
+  }
+ ]
 }

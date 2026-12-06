@@ -116,7 +116,9 @@ for (let wd = 0; wd < 7; wd++) {
     dayParts = out.sort((x, y) => x.a - y.a);
   }
   dayPartsByDay[wd] = dayParts;
-  for (const part of dayParts) {
+  for (const [pi, part] of dayParts.entries()) {
+    // передача с чередованием начинается ровно в срок: песни перед ней подгоняются, как перед фиксированным выпуском
+    const hard = dayParts[pi + 1] && dayParts[pi + 1].interleave ? part.b : Infinity;
     const list = [];
     for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
     for (let k = 0; k < (part.podcasts || 0) - (part.big || 0) && shortQ.length; k++) list.push(shortQ.shift());
@@ -124,15 +126,25 @@ for (let wd = 0; wd < 7; wd++) {
     if (list.length > 1 && part.big) list.splice(Math.floor(list.length / 2), 0, list.shift());
     const len = part.b - part.a;
     let k = 0, since = 0, slot = 0;
-    for (const s of part.program ? progTracks.filter(x => x.program === part.program) : []) {
+    // part.interleave: выпуски передачи чередуются с песнями (блок, песня, блок, песня…); иначе все подряд в начале часа
+    const progQ = part.program ? progTracks.filter(x => x.program === part.program) : [];
+    if (!part.interleave) for (const s of progQ.splice(0)) {
       items.push({ t, type: "song", id: s.id, part: part.name });
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
     }
+    let afterProg = false;
     while (t < part.b) {
+      if (progQ.length && !afterProg) {
+        const s = progQ.shift();
+        items.push({ t, type: "song", id: s.id, part: part.name });
+        lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP; afterProg = true;
+        continue;
+      }
       // фиксированный выпуск начинается ровно в срок: перед ним ставим только то, что успевает закончиться
       const pend = fixToday.find(f => !f.done && f.at > t && f.at <= part.b);
-      const rem = pend ? pend.at - t : Infinity;
-      const fx = fixToday.find(f => !f.done && t >= f.at) || (pend && rem < 15 ? pend : null);
+      const remPend = pend ? pend.at - t : Infinity;
+      const rem = Math.min(remPend, hard - t);
+      const fx = fixToday.find(f => !f.done && t >= f.at) || (pend && remPend < 15 ? pend : null);
       if (fx) {
         fx.done = true;
         items.push({ t, type: "podcast", id: fx.p.id, part: part.name });
@@ -146,7 +158,7 @@ for (let wd = 0; wd < 7; wd++) {
         nextX += XS.everyMin * 60;
         continue;
       }
-      if (SP && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
+      if (SP && !progQ.length && !afterProg && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];
@@ -165,7 +177,8 @@ for (let wd = 0; wd < 7; wd++) {
         continue;
       }
       const abs = wd * DAY + t;
-      let s = chooseSong(part, abs, slot++);
+      // после блока передачи — всегда песня (не инструментал)
+      let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
       if (rem < 480) {
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
         const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
@@ -173,12 +186,13 @@ for (let wd = 0; wd < 7; wd++) {
         if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
+        else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
         else { pend.done = true; items.push({ t, type: "podcast", id: pend.p.id, part: part.name }); t += pend.p.duration + GAP; since = 0; continue; }
       }
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
-      t += s.duration + GAP; since++;
+      t += s.duration + GAP; since++; afterProg = false;
     }
     if (k < list.length) console.warn(`день ${wd}, «${part.name}»: не поместилось ${list.length - k} выпуск(ов)`);
   }
