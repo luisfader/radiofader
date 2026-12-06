@@ -5281,6 +5281,108 @@
    "mood": "*",
    "duration": 258,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/vuelves-en-primavera.mp3"
+  },
+  {
+   "id": "es-new-la-bailarina-en-la-sombra",
+   "title": "La bailarina en la sombra",
+   "artist": "Ahmed el Romántico",
+   "world": "extra-ahmed-el-romantico",
+   "worldTitle": "Ahmed el Romántico",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 180,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-bailarina-en-la-sombra.mp3"
+  },
+  {
+   "id": "es-new-tempestad-amorosa",
+   "title": "Tempestad amorosa",
+   "artist": "Elisa",
+   "world": "extra-elisa",
+   "worldTitle": "Elisa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 158,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tempestad-amorosa.mp3"
+  },
+  {
+   "id": "es-new-te-espero",
+   "title": "Te espero",
+   "artist": "La Luna Roja",
+   "world": "extra-la-luna-roja",
+   "worldTitle": "La Luna Roja",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 206,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-espero.mp3"
+  },
+  {
+   "id": "es-new-lamento-de-un-dragon-olvidado",
+   "title": "Lamento de un dragón olvidado",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 166,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/lamento-de-un-dragon-olvidado.mp3"
+  },
+  {
+   "id": "es-new-la-aurora",
+   "title": "La aurora",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 161,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-aurora.mp3"
+  },
+  {
+   "id": "es-new-soy-tuya",
+   "title": "Soy tuya",
+   "artist": "Enamorada",
+   "world": "extra-enamorada",
+   "worldTitle": "Enamorada",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 154,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/soy-tuya.mp3"
   }
  ]
 }
