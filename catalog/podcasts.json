@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "shakhmaty-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Шахматы: от древней чатуранги до нейросетей",
+   "issue": "Страницы в эфире · Спецвыпуск · 6 декабря 2026",
+   "novel": "strateg",
+   "duration": 1437,
+   "desc": "Большой спецвыпуск о шахматах: как игра родилась из древней индийской чатуранги и дошла до наших дней, когда с человеком за доской садятся нейросети. А после выпуска можно сыграть самому — против героев романов.",
+   "src": "https://luisfader.github.io/podcasts/podcasts/shakhmaty-ru.mp3"
+  },
+  {
    "id": "ostorozhno-spojler-01-ru",
    "lang": "ru",
    "series": "Осторожно, спойлер!",
@@ -224,6 +235,17 @@
    "duration": 408,
    "desc": "Случайная встреча у Патриарших прудов и Москва, которая на несколько минут проваливается в другие эпохи. Имперские пергаменты рассеяны по русской истории — от Ивана Грозного и Лжедмитрия до отступления Наполеона и 1917 года, — и найти их нужно раньше тех, кто тоже за ними охотится.",
    "src": "https://luisfader.github.io/podcasts/podcasts/anomalnyj-chas-ru.mp3"
+  },
+  {
+   "id": "ajedrez-es",
+   "lang": "es",
+   "series": "Páginas al aire",
+   "title": "Del chaturanga a la inteligencia artificial",
+   "issue": "Páginas al aire · Especial · 6 de diciembre de 2026",
+   "novel": "strateg",
+   "duration": 969,
+   "desc": "Un especial sobre el ajedrez: desde el antiguo chaturanga de la India hasta hoy, cuando las inteligencias artificiales se sientan frente al tablero. Y después del episodio, podés jugar vos contra los personajes de las novelas.",
+   "src": "https://luisfader.github.io/podcasts/podcasts/ajedrez-es.mp3"
   },
   {
    "id": "el-tren-fantasma-es",
