@@ -80,7 +80,7 @@
   "exclude": []
  },
  "rules": {
-  "songSeparationMin": 150,
+  "songSeparationMin": 90,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [
    4,
@@ -91,74 +91,75 @@
  "dayparts": [
   {
    "from": "00:00",
-   "to": "06:00",
-   "name": "Notte fonda",
-   "desc": "Solo musica: strumentali tranquilli fino all'alba.",
-   "moods": "MLA",
-   "instrumental": 0.8,
+   "to": "01:00",
+   "name": "Mezzanotte",
+   "desc": "Canzoni romantiche e musica tranquilla dopo mezzanotte.",
+   "moods": "ALM",
+   "instrumental": 0.35,
    "podcasts": 0
   },
   {
-   "from": "06:00",
+   "from": "01:00",
+   "to": "05:00",
+   "name": "Notte fonda",
+   "desc": "La notte: quattro strumentali e una canzone, e così fino all'alba.",
+   "moods": "MLA",
+   "instrumental": 0.8,
+   "pattern": "IIIIS",
+   "podcasts": 0
+  },
+  {
+   "from": "05:00",
    "to": "07:00",
    "name": "Alba",
    "desc": "Un risveglio dolce, con musica luminosa.",
    "moods": "EA",
-   "instrumental": 0.6,
+   "instrumental": 0.3,
    "podcasts": 0
   },
   {
    "from": "07:00",
    "to": "10:00",
    "name": "Buongiorno, Sinea",
-   "desc": "Canzoni piene di speranza per cominciare la giornata.",
-   "moods": "EAF",
-   "instrumental": 0.3,
+   "desc": "La mattina: le canzoni più allegre.",
+   "moods": "EA",
+   "instrumental": 0.1,
    "podcasts": 1
   },
   {
    "from": "10:00",
    "to": "13:00",
    "name": "Pagine in onda",
-   "desc": "Blocchi di canzoni e i romanzi di Robert Fader raccontati a voce.",
-   "moods": "AMEL",
-   "instrumental": 0.35,
+   "desc": "Canzoni allegre e i romanzi di Robert Fader raccontati a voce.",
+   "moods": "EAF",
+   "instrumental": 0.1,
    "podcasts": 1
   },
   {
    "from": "13:00",
    "to": "14:00",
-   "name": "Pausa pranzo",
-   "desc": "Un'ora di musica senza parole.",
-   "moods": "ALE",
-   "instrumental": 0.6,
+   "name": "Mezzogiorno",
+   "desc": "Canzoni allegre per il pranzo.",
+   "moods": "EF",
+   "instrumental": 0.1,
    "podcasts": 0
   },
   {
    "from": "14:00",
-   "to": "17:00",
-   "name": "Pomeriggio veneziano",
-   "desc": "Maschere, gondole e misteri: musica per il pomeriggio.",
-   "moods": "MEAF",
-   "instrumental": 0.35,
+   "to": "18:00",
+   "name": "Pomeriggio a tutto ritmo",
+   "desc": "Il pomeriggio: le canzoni più ritmate e piene di energia.",
+   "moods": "FEM",
+   "instrumental": 0.1,
    "podcasts": 1
   },
   {
-   "from": "17:00",
-   "to": "19:00",
-   "name": "Controcorrente",
-   "desc": "Canzoni con energia per il ritorno a casa.",
-   "moods": "FEM",
-   "instrumental": 0.25,
-   "podcasts": 0
-  },
-  {
-   "from": "19:00",
+   "from": "18:00",
    "to": "22:00",
    "name": "Serata d'amore",
-   "desc": "Canzoni d'amore e la grande storia della sera, raccontata a voce.",
-   "moods": "AL",
-   "instrumental": 0.35,
+   "desc": "La sera e la cena: le canzoni più romantiche.",
+   "moods": "A",
+   "instrumental": 0.1,
    "podcasts": 2,
    "big": 1
   },
@@ -166,16 +167,16 @@
    "from": "22:00",
    "to": "24:00",
    "name": "Notte di insonnia",
-   "desc": "Solo musica: pioggia, mistero e tenerezza.",
-   "moods": "LMA",
-   "instrumental": 0.7,
+   "desc": "Canzoni tenere e romantiche prima di dormire.",
+   "moods": "ALM",
+   "instrumental": 0.3,
    "podcasts": 0
   }
  ],
  "spots": {
   "_note": "Sigla ogni 20 minuti, tra un brano e l'altro, dopo :00, :20 e :40. Di notte le tre tranquille; di giorno tutte e otto a rotazione.",
   "everyMin": 20,
-  "calmFrom": 0.6,
+  "calmFrom": 0.3,
   "items": [
    {
     "id": "spot-it-1-onde-d-amore-tema",
@@ -234,5 +235,6 @@
     "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-8-maschera-di-venezia-ii.mp3"
    }
   ]
- }
+ },
+ "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone."
 }

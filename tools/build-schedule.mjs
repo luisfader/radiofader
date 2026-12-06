@@ -49,8 +49,11 @@ const lastPlayed = new Map();   // id → абсолютное время (се�
 const plays = new Map();
 const recentWorlds = [];
 
-function chooseSong(part, absT) {
-  const wantInstr = rnd() < part.instrumental;
+// вес по настроению: первое настроение части — главное (утро: E, день: F, вечер: A …)
+const moodW = (part, m) => { if (m === "*") return 1; const i = part.moods.indexOf(m); return i < 0 ? 0.3 : [8, 3, 1.5, 1, 1][i]; };
+function chooseSong(part, absT, slot) {
+  // pattern, например "IIIIS": четыре инструментала, потом песня — по кругу
+  const wantInstr = part.pattern ? part.pattern[slot % part.pattern.length] === "I" : rnd() < part.instrumental;
   const blockedWorld = recentWorlds.length >= S.rules.maxSameWorldInRow &&
     recentWorlds.slice(-S.rules.maxSameWorldInRow).every(w => w === recentWorlds.at(-1)) ? recentWorlds.at(-1) : null;
   const ok = (t, sep) => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep && t.world !== blockedWorld;
@@ -58,7 +61,7 @@ function chooseSong(part, absT) {
   if (!c.length) c = pool.filter(t => ok(t, sepSec));
   if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
   if (!c.length) c = pool;
-  return pickWeighted(c, t => (t.mood === "*" ? 2 : part.moods.includes(t.mood) ? 3 : 0.6) / (1 + (plays.get(t.id) || 0)));
+  return pickWeighted(c, t => moodW(part, t.mood) / (1 + 0.3 * (plays.get(t.id) || 0)));
 }
 
 const days = [];
@@ -78,7 +81,7 @@ for (let wd = 0; wd < 7; wd++) {
     // большой выпуск — в середине части, короткие — вокруг
     if (list.length > 1 && part.big) list.splice(Math.floor(list.length / 2), 0, list.shift());
     const len = part.b - part.a;
-    let k = 0, since = 0;
+    let k = 0, since = 0, slot = 0;
     while (t < part.b) {
       if (SP && t >= nextSpot) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
@@ -99,7 +102,7 @@ for (let wd = 0; wd < 7; wd++) {
         continue;
       }
       const abs = wd * DAY + t;
-      const s = chooseSong(part, abs);
+      const s = chooseSong(part, abs, slot++);
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
