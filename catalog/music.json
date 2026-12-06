@@ -6503,6 +6503,24 @@
    "duration": 214,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/mi-locura-te-invento.mp3",
    "style": "tango"
+  },
+  {
+   "id": "es-new-dos-minutos",
+   "title": "Dos minutos",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "duration": 156,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/dos-minutos.mp3",
+   "style": "tango"
   }
  ]
 }
