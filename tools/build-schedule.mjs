@@ -25,14 +25,16 @@ const pickWeighted = (arr, w) => { const ws = arr.map(w); const sum = ws.reduce(
 
 // ---------- фонотека станции ----------
 const M = S.music;
-const pool = music.filter(t =>
+// треки передач (track.program): звучат только в своей передаче (daypart.program), в начале часа
+const progTracks = music.filter(t => t.program);
+const pool = music.filter(t => !t.program &&
   t.duration >= (M.minDuration || 0) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
   (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
 // «Международный час»: песни на языках, которых нет ни на одной станции (не es/it/ru)
 const HOME = M.homeLangs || ["es", "it", "ru"];
-const intlPool = music.filter(t => t.voice === "song" && !HOME.includes(t.worldLang) &&
+const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.includes(t.worldLang) &&
   t.duration >= (M.minDuration || 0) && !(M.excludeWorlds || []).includes(t.world) && !(M.excludeTracks || []).includes(t.id));
 // музыка на «чужих» языках может звучать и весь день (music.intlAllDay)
 if (M.intlAllDay) for (const t of intlPool) if (!pool.includes(t)) pool.push(t);
@@ -95,6 +97,10 @@ for (let wd = 0; wd < 7; wd++) {
     if (list.length > 1 && part.big) list.splice(Math.floor(list.length / 2), 0, list.shift());
     const len = part.b - part.a;
     let k = 0, since = 0, slot = 0;
+    for (const s of part.program ? progTracks.filter(x => x.program === part.program) : []) {
+      items.push({ t, type: "song", id: s.id, part: part.name });
+      lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
+    }
     while (t < part.b) {
       if (SP && t >= nextSpot) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
@@ -131,7 +137,7 @@ for (let wd = 0; wd < 7; wd++) {
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
-for (const x of [...pool, ...intlPool]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+for (const x of [...pool, ...intlPool, ...progTracks]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 

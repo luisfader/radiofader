@@ -1750,6 +1750,25 @@
    "mood": "A",
    "duration": 218,
    "src": "https://luisfader.github.io/radiofader/audio/music/fr/tu-es-mon-etoile.mp3"
+  },
+  {
+   "id": "nostalgia-horizonte",
+   "title": "Horizonte",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Horizonte",
+   "discNames": {
+    "es": "Horizonte",
+    "ru": "Horizonte",
+    "it": "Horizonte"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia",
+   "duration": 151,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/horizonte.mp3"
   }
  ]
 }

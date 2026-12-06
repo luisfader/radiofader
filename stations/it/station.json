@@ -98,11 +98,12 @@
   {
    "from": "00:00",
    "to": "01:00",
-   "name": "Mezzanotte",
-   "desc": "Canzoni romantiche e musica tranquilla dopo mezzanotte.",
-   "moods": "ALM",
+   "name": "Nostalgia",
+   "desc": "Il programma di mezzanotte, per ciò che è passato e non si dimentica. Si apre con «Horizonte» di Luis Fader e prosegue con canzoni di dolce malinconia.",
+   "moods": "LAM",
    "instrumental": 0.35,
-   "podcasts": 0
+   "podcasts": 0,
+   "program": "nostalgia"
   },
   {
    "from": "01:00",

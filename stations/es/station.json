@@ -90,11 +90,12 @@
   {
    "from": "00:00",
    "to": "01:00",
-   "name": "Medianoche",
-   "desc": "Canciones románticas y música tranquila después de medianoche.",
-   "moods": "ALM",
+   "name": "Nostalgia",
+   "desc": "El programa de la medianoche, para lo que pasó y no se olvida. Abre con «Horizonte» de Luis Fader y sigue con canciones de dulce melancolía.",
+   "moods": "LAM",
    "instrumental": 0.35,
-   "podcasts": 0
+   "podcasts": 0,
+   "program": "nostalgia"
   },
   {
    "from": "01:00",
