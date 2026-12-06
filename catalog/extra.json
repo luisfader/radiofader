@@ -255,6 +255,227 @@
    "mood": "*",
    "duration": 262,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/en-tu-corazon.mp3"
+  },
+  {
+   "id": "es-new-disuelto-en-tu-alma",
+   "title": "Disuelto en tu alma",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 164,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/disuelto-en-tu-alma.mp3"
+  },
+  {
+   "id": "es-new-luna-mentirosa",
+   "title": "Luna mentirosa",
+   "artist": "El Llorón",
+   "world": "extra-el-lloron",
+   "worldTitle": "El Llorón",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 190,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/luna-mentirosa.mp3"
+  },
+  {
+   "id": "es-new-sirena-de-hielo",
+   "title": "Sirena de hielo",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 184,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/sirena-de-hielo.mp3"
+  },
+  {
+   "id": "es-new-las-almas-de-la-tierra",
+   "title": "Las almas de la Tierra",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 192,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/las-almas-de-la-tierra.mp3"
+  },
+  {
+   "id": "es-new-eres-mi-luz",
+   "title": "Eres mi luz",
+   "artist": "La Enamorada",
+   "world": "extra-la-enamorada",
+   "worldTitle": "La Enamorada",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 176,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/eres-mi-luz.mp3"
+  },
+  {
+   "id": "es-new-canto-al-encanto",
+   "title": "Canto al encanto",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 165,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/canto-al-encanto.mp3"
+  },
+  {
+   "id": "es-new-un-rinconcito-en-tu-corazon",
+   "title": "Un rinconcito en tu corazón",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 178,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/un-rinconcito-en-tu-corazon.mp3"
+  },
+  {
+   "id": "es-new-dame-tu-fantasia",
+   "title": "Dame tu fantasía",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 199,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/dame-tu-fantasia.mp3"
+  },
+  {
+   "id": "es-new-amanecer-cruel",
+   "title": "Amanecer cruel",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 154,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-cruel.mp3"
+  },
+  {
+   "id": "es-new-despertame-por-la-noche",
+   "title": "Despertame por la noche",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 217,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/despertame-por-la-noche.mp3"
+  },
+  {
+   "id": "es-new-una-noche-con-vos",
+   "title": "Una noche con vos",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 153,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/una-noche-con-vos.mp3"
+  },
+  {
+   "id": "es-new-la-tragedia-de-amarte",
+   "title": "La tragedia de amarte",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 185,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia-de-amarte.mp3"
+  },
+  {
+   "id": "es-new-el-tren-fantasma-y-alicia",
+   "title": "El tren fantasma y Alicia",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 195,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-fantasma-y-alicia.mp3"
   }
  ]
 }
