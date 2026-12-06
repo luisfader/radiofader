@@ -2063,6 +2063,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/02-zov.mp3"
   },
   {
+   "id": "volny-6-03-ya-stanu-utrom",
+   "title": "Я стану утром",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 227,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/03-ya-stanu-utrom.mp3"
+  },
+  {
    "id": "predchuvstvie-1-ty-moya-krepost",
    "title": "Ты — моя крепость",
    "world": "predchuvstvie",
