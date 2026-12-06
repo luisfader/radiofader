@@ -12,6 +12,18 @@
   background: radial-gradient(ellipse at 38% 0, var(--glow) 0, transparent 70%) no-repeat var(--bg);
 }
 
+[data-radio-theme="veneziano"] .radio-studio {
+  --bg: #191629;
+  --glow: #413152;
+  --card: #282239;
+  --ink: #fff3e4;
+  --muted: #d7c9df;
+  --accent: #e8bd82;
+  --accent2: #c9caff;
+  --line: #6f6085;
+  --button-ink: #241a2c;
+}
+
 [data-radio-theme="romantico"] .radio-studio {
   --bg: #281629;
   --glow: #57324d;

@@ -1,7 +1,9 @@
 (() => {
-  const storageKey = "rf-es-theme";
-  const themes = new Set(["romantico", "mendocino", "ruso", "europeo", "tanguero"]);
   const page = document.documentElement;
+  const storageKey = `rf-${page.lang}-theme`;
+  const themes = new Set([
+    page.dataset.radioTheme, "romantico", "mendocino", "ruso", "europeo", "tanguero",
+  ]);
 
   try {
     const savedTheme = localStorage.getItem(storageKey);

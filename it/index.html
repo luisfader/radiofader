@@ -1,47 +1,70 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-radio-theme="veneziano">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="Onda alla Fader: la musica e i podcast di Luis Fader, 24 ore su 24, con un palinsesto fisso.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onda alla Fader</title>
 <meta name="description" content="Onda alla Fader: la musica e i podcast di Luis Fader, 24 ore su 24, con un palinsesto fisso.">
 <link rel="stylesheet" href="../player/style.css">
+<link rel="stylesheet" href="../ru/studio.css">
+<link rel="stylesheet" href="../es/themes.css">
+<script src="../es/themes.js"></script>
 </head>
-<body data-station="../stations/it/">
+<body class="radio-studio" data-station="../stations/it/">
 <main class="wrap">
-  <header>
-    <div class="logo"><span class="dot"></span><h1 id="name">Onda alla Fader</h1></div>
-    <p id="tagline"></p>
+  <header class="station-header">
+    <div>
+      <div class="logo"><span class="dot"></span><h1 id="name">Onda alla Fader</h1></div>
+      <p id="tagline"></p>
+    </div>
+    <label class="theme-picker" for="radio-theme">
+      Tema visivo
+      <select id="radio-theme">
+        <option value="veneziano" selected>Veneziano</option>
+        <option value="romantico">Romantico</option>
+        <option value="mendocino">Mendocino</option>
+        <option value="ruso">Russo</option>
+        <option value="europeo">Europeo</option>
+        <option value="tanguero">Tango</option>
+      </select>
+    </label>
   </header>
 
-  <section class="onair">
-    <div class="live"><span class="pulse"></span> <span>In diretta</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
-    <h2 id="program"></h2>
-    <p id="programDesc" class="muted"></p>
-    <div class="now">
-      <div id="kind" class="kind"></div>
-      <div id="title" class="title"></div>
-      <div id="from" class="muted"></div>
-      <p id="desc" class="desc"></p>
-      <div class="progress"><div id="bar"></div></div>
-      <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
-    </div>
-    <div class="controls">
-      <button id="play" class="play">▶ Ascolta</button>
-      <input id="vol" type="range" min="0" max="1" step="0.01">
-    </div>
-  </section>
+  <div class="studio-layout">
+    <img class="studio-art" src="studio.webp" width="1536" height="1024"
+         alt="Natalia veneziana conduce al microfono, con la maschera d’argento sul tavolo e gli altri personaggi riuniti nello studio. Alle loro spalle, Venezia al crepuscolo."
+         fetchpriority="high">
+    <section class="onair">
+      <div class="live"><span class="pulse"></span> <span>In diretta</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <h2 id="program"></h2>
+      <p id="programDesc" class="muted"></p>
+      <div class="now">
+        <div id="kind" class="kind"></div>
+        <div id="title" class="title"></div>
+        <div id="from" class="muted"></div>
+        <p id="desc" class="desc"></p>
+        <div class="progress"><div id="bar"></div></div>
+        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+      </div>
+      <div class="controls">
+        <button id="play" class="play">▶ Ascolta</button>
+        <input id="vol" type="range" min="0" max="1" step="0.01">
+      </div>
+    </section>
+  </div>
 
-  <section>
-    <h3 id="nextH">A seguire</h3>
-    <ol id="next" class="next"></ol>
-  </section>
+  <div class="schedule-layout">
+    <section>
+      <h3 id="nextH">A seguire</h3>
+      <ol id="next" class="next"></ol>
+    </section>
 
-  <section>
-    <h3 id="todayH">Il palinsesto di oggi</h3>
-    <table id="today" class="grid"></table>
-    <p class="muted"><a href="https://github.com/luisfader/radiofader/blob/main/stations/it/schedule.md">Il palinsesto completo della settimana</a></p>
-  </section>
+    <section>
+      <h3 id="todayH">Il palinsesto di oggi</h3>
+      <table id="today" class="grid"></table>
+      <p class="muted"><a href="https://github.com/luisfader/radiofader/blob/main/stations/it/schedule.md">Il palinsesto completo della settimana</a></p>
+    </section>
+  </div>
 </main>
 <script src="../player/player.js"></script>
 </body>
