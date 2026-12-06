@@ -6485,6 +6485,24 @@
    "style": "tango",
    "duration": 205,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/estrellas-de-julio.mp3"
+  },
+  {
+   "id": "es-new-mi-locura-te-invento",
+   "title": "Mi locura te inventó",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 214,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/mi-locura-te-invento.mp3",
+   "style": "tango"
   }
  ]
 }
