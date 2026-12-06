@@ -2056,6 +2056,23 @@
    "duration": 156,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/dos-minutos.mp3",
    "style": "tango"
+  },
+  {
+   "id": "rv-v-chetyre-ruki-volny-lyubvi",
+   "title": "В четыре руки",
+   "artist": "Luis Fader",
+   "series": "Романтический вечер",
+   "issue": "Волны любви · В четыре руки",
+   "desc": "Рассказ об альбоме «В четыре руки» из цикла «Волны любви» под музыку из этого же альбома.",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "В четыре руки",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "A",
+   "program": "romanticheskij-vecher",
+   "duration": 289,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/v-chetyre-ruki-volny-lyubvi.mp3"
   }
  ]
 }
