@@ -44,7 +44,8 @@
    "what": "Qué suena",
    "h": "h",
    "min": "min"
-  }
+  },
+  "spot": "Identificación"
  },
  "music": {
   "_note": "Canciones: solo las cantadas en castellano (mundos en castellano). Instrumentales: de todos los mundos. onde: son los instrumentales de «Волны любви» con otro nombre; «Снова осень» está cantada en ruso.",
@@ -177,5 +178,61 @@
    "instrumental": 0.8,
    "podcasts": 0
   }
- ]
+ ],
+ "spots": {
+  "_note": "Identificación cada 20 minutos, entre temas, después de :00, :20 y :40. De noche (franjas con instrumental ≥ 0.6) las tranquilas; de día las siete en rotación.",
+  "everyMin": 20,
+  "calmFrom": 0.6,
+  "items": [
+   {
+    "id": "spot-es-1-otono-mendocino",
+    "music": "Otoño mendocino",
+    "mood": "calm",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-1-otono-mendocino.mp3"
+   },
+   {
+    "id": "spot-es-2-los-andes",
+    "music": "Los Andes",
+    "mood": "calm",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-2-los-andes.mp3"
+   },
+   {
+    "id": "spot-es-3-buen-despertar",
+    "music": "Buen despertar",
+    "mood": "upbeat",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-3-buen-despertar.mp3"
+   },
+   {
+    "id": "spot-es-4-noche-sin-calma",
+    "music": "Noche sin calma",
+    "mood": "upbeat",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-4-noche-sin-calma.mp3"
+   },
+   {
+    "id": "spot-es-5-empezar-de-nuevo",
+    "music": "Empezar de nuevo",
+    "mood": "upbeat",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-5-empezar-de-nuevo.mp3"
+   },
+   {
+    "id": "spot-es-6-almas-rebeldes",
+    "music": "Almas rebeldes",
+    "mood": "upbeat",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-6-almas-rebeldes.mp3"
+   },
+   {
+    "id": "spot-es-7-motivacion-38",
+    "music": "Motivación 38",
+    "mood": "upbeat",
+    "duration": 18.73,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-7-motivacion-38.mp3"
+   }
+  ]
+ }
 }
