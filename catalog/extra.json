@@ -476,6 +476,278 @@
    "mood": "*",
    "duration": 195,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-fantasma-y-alicia.mp3"
+  },
+  {
+   "id": "es-new-cancion-criogenica",
+   "title": "Canción criogénica",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 203,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/cancion-criogenica.mp3"
+  },
+  {
+   "id": "es-new-hay-todo-un-mundo-por-descubrir",
+   "title": "Hay todo un mundo por descubrir",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 207,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/hay-todo-un-mundo-por-descubrir.mp3"
+  },
+  {
+   "id": "es-new-labios-de-poesia",
+   "title": "Labios de poesía",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 189,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/labios-de-poesia.mp3"
+  },
+  {
+   "id": "es-new-explosion-de-amor",
+   "title": "Explosión de amor",
+   "artist": "Elisa",
+   "world": "extra-elisa",
+   "worldTitle": "Elisa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 175,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/explosion-de-amor.mp3"
+  },
+  {
+   "id": "es-new-mascara-de-venecia",
+   "title": "Máscara de Venecia",
+   "artist": "Gallina Blanca",
+   "world": "extra-gallina-blanca",
+   "worldTitle": "Gallina Blanca",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 162,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/mascara-de-venecia.mp3"
+  },
+  {
+   "id": "es-new-la-linea-del-horizonte",
+   "title": "La línea del horizonte",
+   "artist": "N Immortal",
+   "world": "extra-n-immortal",
+   "worldTitle": "N Immortal",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 192,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-linea-del-horizonte.mp3"
+  },
+  {
+   "id": "es-new-manana-va-a-llover",
+   "title": "Mañana va a llover",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 214,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-va-a-llover.mp3"
+  },
+  {
+   "id": "es-new-el-lienzo-de-dolor",
+   "title": "El lienzo de dolor",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 211,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-lienzo-de-dolor.mp3"
+  },
+  {
+   "id": "es-new-la-mujer-de-mi-vida",
+   "title": "La mujer de mi vida",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-mujer-de-mi-vida.mp3"
+  },
+  {
+   "id": "es-new-tu-recuerdo-en-la-manana",
+   "title": "Tu recuerdo en la mañana",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 197,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-recuerdo-en-la-manana.mp3"
+  },
+  {
+   "id": "es-new-sos-mi-felicidad",
+   "title": "Sos mi felicidad",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 155,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/sos-mi-felicidad.mp3"
+  },
+  {
+   "id": "es-new-de-donde-saliste",
+   "title": "¿De dónde saliste?",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/de-donde-saliste.mp3"
+  },
+  {
+   "id": "es-new-el-castigo",
+   "title": "El castigo",
+   "artist": "Amorosa",
+   "world": "extra-amorosa",
+   "worldTitle": "Amorosa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 134,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-castigo.mp3"
+  },
+  {
+   "id": "es-new-prisionero-de-tu-alma",
+   "title": "Prisionero de tu alma",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 194,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/prisionero-de-tu-alma.mp3"
+  },
+  {
+   "id": "es-new-te-amo-una-vez-mas",
+   "title": "Te amo una vez más",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 194,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amo-una-vez-mas.mp3"
+  },
+  {
+   "id": "es-new-demostracion-empirica",
+   "title": "Demostración empírica",
+   "artist": "Enamoradiza",
+   "world": "extra-enamoradiza",
+   "worldTitle": "Enamoradiza",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 160,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/demostracion-empirica.mp3"
   }
  ]
 }
