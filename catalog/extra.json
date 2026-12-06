@@ -1681,6 +1681,23 @@
    "mood": "A",
    "duration": 212,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-con-las-estrellas.mp3"
+  },
+  {
+   "id": "es-new-danza-con-las-estrellas-version-2",
+   "title": "Danza con las estrellas (versión 2)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 216,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-con-las-estrellas-version-2.mp3"
   }
  ]
 }
