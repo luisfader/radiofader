@@ -52,7 +52,8 @@ const GAP = S.rules.gapSec ?? 3; // тишина между любыми дву�
 const [minSongs, maxSongs] = S.rules.songsBetweenPodcasts;
 const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
 const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
-let calmI = 0, dayI = 0;
+let calmI = 0, dayI = 0, xI = 0;
+const XS = S.extraSpots && S.extraSpots.items && S.extraSpots.items.length ? S.extraSpots : null;
 const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
 const plays = new Map();
 const recentWorlds = [];
@@ -97,6 +98,8 @@ for (let wd = 0; wd < 7; wd++) {
   const items = [];
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
+  // сезонные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
+  let nextX = XS ? XS.offsetMin * 60 : Infinity;
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
   let dayParts = parts;
   for (const sp of (S.specials || []).filter(x => x.days.includes(wd))) {
@@ -123,6 +126,13 @@ for (let wd = 0; wd < 7; wd++) {
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
     }
     while (t < part.b) {
+      if (XS && t >= nextX) {
+        const x = XS.items[xI++ % XS.items.length];
+        items.push({ t, type: "spot", id: x.id, part: part.name });
+        t += x.duration + GAP;
+        nextX += XS.everyMin * 60;
+        continue;
+      }
       if (SP && t >= nextSpot) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
@@ -159,6 +169,7 @@ for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i =>
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
 for (const x of [...pool, ...intlPool, ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+if (XS) for (const x of XS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
