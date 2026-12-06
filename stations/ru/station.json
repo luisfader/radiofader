@@ -365,6 +365,54 @@
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-4-il-canto-delle-sirene.mp3"
     }
    ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (утро), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "08:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-1-volny-lyubvi",
+     "music": "Волны любви",
+     "duration": 38.03,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-volny-1-volny-lyubvi.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (день), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "15:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-3-dozhd",
+     "music": "Дождь",
+     "duration": 38.03,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-volny-3-dozhd.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Волны любви» (перед сном), одобрено Луисом 2026-12-06: три раза в день, у каждого времени свой вариант.",
+   "label": "Реклама",
+   "at": "22:50",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-volny-2-glubina-lyubvi",
+     "music": "Глубина любви",
+     "duration": 38.03,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-volny-2-glubina-lyubvi.mp3"
+    }
+   ]
   }
  ],
  "featured": [
