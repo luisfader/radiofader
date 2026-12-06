@@ -57,7 +57,7 @@ function chooseSong(part, absT) {
   if (!c.length) c = pool.filter(t => ok(t, sepSec));
   if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
   if (!c.length) c = pool;
-  return pickWeighted(c, t => (part.moods.includes(t.mood) ? 3 : 0.6) / (1 + (plays.get(t.id) || 0)));
+  return pickWeighted(c, t => (t.mood === "*" ? 2 : part.moods.includes(t.mood) ? 3 : 0.6) / (1 + (plays.get(t.id) || 0)));
 }
 
 const days = [];

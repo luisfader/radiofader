@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "source": "luisfadermusica/data.js",
  "tracks": [
   {
@@ -4465,6 +4465,261 @@
    "mood": "A",
    "duration": 163,
    "src": "https://luisfader.github.io/luisfadermusica/audio/zhenshchina-iz-lepestkov/01-zhenshchina-iz-lepestkov.mp3"
+  },
+  {
+   "id": "es-new-fuegos-artificiales",
+   "title": "Fuegos artificiales",
+   "artist": "Elisa",
+   "world": "extra-elisa",
+   "worldTitle": "Elisa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 177,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/fuegos-artificiales.mp3"
+  },
+  {
+   "id": "es-new-ingrata-y-traicionera",
+   "title": "Ingrata y traicionera",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 188,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/ingrata-y-traicionera.mp3"
+  },
+  {
+   "id": "es-new-el-misterio-del-retrato",
+   "title": "El misterio del retrato",
+   "artist": "Los Desertores",
+   "world": "extra-los-desertores",
+   "worldTitle": "Los Desertores",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 187,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-misterio-del-retrato.mp3"
+  },
+  {
+   "id": "es-new-epidemia-de-rechazos",
+   "title": "Epidemia de rechazos",
+   "artist": "Los Desertores",
+   "world": "extra-los-desertores",
+   "worldTitle": "Los Desertores",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 185,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/epidemia-de-rechazos.mp3"
+  },
+  {
+   "id": "es-new-explorarte",
+   "title": "Explorarte",
+   "artist": null,
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 130,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/explorarte.mp3"
+  },
+  {
+   "id": "es-new-el-tren-de-los-pobres-pecadores",
+   "title": "El tren de los pobres pecadores",
+   "artist": "El Tren Fantasma",
+   "world": "extra-el-tren-fantasma",
+   "worldTitle": "El Tren Fantasma",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 179,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-de-los-pobres-pecadores.mp3"
+  },
+  {
+   "id": "es-new-los-cisnes-enamorados",
+   "title": "Los cisnes enamorados",
+   "artist": "La Corazonada",
+   "world": "extra-la-corazonada",
+   "worldTitle": "La Corazonada",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/los-cisnes-enamorados.mp3"
+  },
+  {
+   "id": "es-new-idioma-inexistente",
+   "title": "Idioma inexistente",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 207,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/idioma-inexistente.mp3"
+  },
+  {
+   "id": "es-new-princesa-del-encanto",
+   "title": "Princesa del encanto",
+   "artist": "Buena Onda",
+   "world": "extra-buena-onda",
+   "worldTitle": "Buena Onda",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 169,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/princesa-del-encanto.mp3"
+  },
+  {
+   "id": "es-new-greda-y-cardon",
+   "title": "Greda y cardón",
+   "artist": "Martín Hierro",
+   "world": "extra-martin-hierro",
+   "worldTitle": "Martín Hierro",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 243,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/greda-y-cardon.mp3"
+  },
+  {
+   "id": "es-new-el-malon",
+   "title": "El malón",
+   "artist": "Antitango",
+   "world": "extra-antitango",
+   "worldTitle": "Antitango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 151,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-malon.mp3"
+  },
+  {
+   "id": "es-new-mi-inspiracion",
+   "title": "Mi inspiración",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 262,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/mi-inspiracion.mp3"
+  },
+  {
+   "id": "es-new-alba-solitaria",
+   "title": "Alba solitaria",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 191,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/alba-solitaria.mp3"
+  },
+  {
+   "id": "es-new-manana-siempre-es-mejor-version-para-oxana",
+   "title": "Mañana siempre es mejor (versión para Oxana)",
+   "artist": "La Corazonada",
+   "world": "extra-la-corazonada",
+   "worldTitle": "La Corazonada",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 214,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-siempre-es-mejor-version-para-oxana.mp3"
+  },
+  {
+   "id": "es-new-en-tu-corazon",
+   "title": "En tu corazón",
+   "artist": "Los Enamorados",
+   "world": "extra-los-enamorados",
+   "worldTitle": "Los Enamorados",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 262,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/en-tu-corazon.mp3"
   }
  ]
 }
