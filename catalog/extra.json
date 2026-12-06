@@ -918,6 +918,23 @@
    "mood": "*",
    "duration": 154,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/soy-tuya.mp3"
+  },
+  {
+   "id": "tr-new-kotu-sultan",
+   "title": "Kötü sultan",
+   "artist": "Yanan Gül",
+   "world": "extra-yanan-gul",
+   "worldTitle": "Yanan Gül",
+   "disc": "Şarkılar",
+   "discNames": {
+    "es": "Canciones en turco",
+    "ru": "Песни на турецком"
+   },
+   "worldLang": "tr",
+   "voice": "song",
+   "mood": "*",
+   "duration": 193,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tr/kotu-sultan.mp3"
   }
  ]
 }

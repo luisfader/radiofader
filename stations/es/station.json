@@ -48,9 +48,10 @@
   "spot": "Identificación"
  },
  "music": {
-  "_note": "Canciones: solo las cantadas en castellano (mundos en castellano). Instrumentales: de todos los mundos. onde: son los instrumentales de «Волны любви» con otro nombre; «Снова осень» está cantada en ruso.",
+  "_note": "Canciones: solo las cantadas en castellano (mundos en castellano). Instrumentales: de todos los mundos. onde: son los instrumentales de «Волны любви» con otro nombre; «Снова осень» está cantada en ruso. tr: las canciones en turco suenan en las dos radios (decisión de Luis).",
   "worldLangs": [
-   "es"
+   "es",
+   "tr"
   ],
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
