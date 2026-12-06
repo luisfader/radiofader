@@ -6640,6 +6640,82 @@
    "mood": "A",
    "duration": 202,
    "src": "https://luisfader.github.io/radiofader/audio/music/fr/ecoute-la-voix.mp3"
+  },
+  {
+   "id": "es-new-enamorada-natalia",
+   "title": "Enamorada",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "program": "natalia-de-arte",
+   "duration": 138,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/enamorada-natalia.mp3"
+  },
+  {
+   "id": "es-new-tu-silencio",
+   "title": "Tu silencio",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "natalia-de-arte",
+   "duration": 179,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-silencio.mp3"
+  },
+  {
+   "id": "es-new-lineas-finas",
+   "title": "Líneas finas",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "program": "natalia-de-arte",
+   "duration": 147,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/lineas-finas.mp3"
+  },
+  {
+   "id": "es-new-cuando-no-estas",
+   "title": "Cuando no estás",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "natalia-de-arte",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/cuando-no-estas.mp3"
   }
  ]
 }

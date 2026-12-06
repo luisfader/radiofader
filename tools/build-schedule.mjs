@@ -102,6 +102,8 @@ for (let wd = 0; wd < 7; wd++) {
   const items = [];
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
+  // S.featured: песни передачи (track.program) в окне from–to, через одну с обычными песнями
+  const ftToday = (S.featured || []).map(f => { const q = progTracks.filter(x => x.program === f.program); return { a: hm(f.from), b: hm(f.to), q: q.map((_, i) => q[(i + wd) % q.length]), prevFt: false }; });
   const abToday = AB.filter(b => !b.days || b.days.includes(wd)).map(b => ({ ...b }));
   const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
   // сезонные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
@@ -206,6 +208,15 @@ for (let wd = 0; wd < 7; wd++) {
       const abs = wd * DAY + t;
       // после блока передачи — всегда песня (не инструментал)
       let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
+      const ft = ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
+      if (ft && !ft.prevFt) {
+        const x = ft.q.shift(); ft.prevFt = true;
+        lastPlayed.set(x.id, abs); plays.set(x.id, (plays.get(x.id) || 0) + 1);
+        items.push({ t, type: "song", id: x.id, part: part.name });
+        t += x.duration + GAP; since++; afterProg = false;
+        continue;
+      }
+      if (ft) ft.prevFt = false;
       if (rem < 480) {
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
         const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;

@@ -287,5 +287,13 @@
     "corazonada-3-14-aquella-vez"
    ]
   }
+ ],
+ "featured": [
+  {
+   "_note": "Natalia de Arte (Luis, 2026-12-06): todos los días de 16:00 a 16:30 de Mendoza (22:00–22:30 de Moscú), intercaladas con otras canciones, nunca seguidas. Solo suenan en esa media hora.",
+   "from": "16:00",
+   "to": "16:30",
+   "program": "natalia-de-arte"
+  }
  ]
 }
