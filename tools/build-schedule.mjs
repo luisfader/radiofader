@@ -37,7 +37,8 @@ const HOME = M.homeLangs || ["es", "it", "ru"];
 const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.includes(t.worldLang) &&
   t.duration >= (M.minDuration || 0) && !(M.excludeWorlds || []).includes(t.world) && !(M.excludeTracks || []).includes(t.id));
 // музыка на «чужих» языках может звучать и весь день (music.intlAllDay)
-if (M.intlAllDay) for (const t of intlPool) if (!pool.includes(t)) pool.push(t);
+// track.intlOnly — только в «Международном часе»; track.days — только в эти дни недели
+if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 const FIX = (S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), at: hm(f.at) })).filter(f => f.p);
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
@@ -76,8 +77,11 @@ function chooseSong(part, absT, slot) {
   if (part.intl && intlPool.length) {
     // свой разнос повторов внутри часа (песен мало, повторы допустимы)
     const sep = (part.sepMin ?? 30) * 60;
-    let c = intlPool.filter(t => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep);
-    if (!c.length) c = intlPool;
+    const wdNow = Math.floor(absT / DAY), todays = intlPool.filter(t => !t.days || t.days.includes(wdNow));
+    const due = todays.filter(t => t.days && !lastPlayed.has(t.id + "@" + wdNow));
+    if (due.length) { const x = due[0]; lastPlayed.set(x.id + "@" + wdNow, absT); return x; }
+    let c = todays.filter(t => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep);
+    if (!c.length) c = todays;
     return pickWeighted(c, t => moodW(part, t.mood) / (1 + 0.3 * (plays.get(t.id) || 0)));
   }
   const wantInstr = part.pattern ? part.pattern[slot % part.pattern.length] === "I" : rnd() < part.instrumental;

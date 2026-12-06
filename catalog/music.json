@@ -6716,6 +6716,52 @@
    "program": "natalia-de-arte",
    "duration": 208,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/cuando-no-estas.mp3"
+  },
+  {
+   "id": "en-new-let-me-dream",
+   "title": "Let me dream",
+   "artist": "The Robert Project",
+   "world": "extra-the-robert-project",
+   "worldTitle": "The Robert Project",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "intlOnly": true,
+   "days": [
+    1
+   ],
+   "duration": 178,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/let-me-dream.mp3"
+  },
+  {
+   "id": "en-new-in-the-moonlight",
+   "title": "In the moonlight",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "intlOnly": true,
+   "days": [
+    1
+   ],
+   "duration": 230,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-moonlight.mp3"
   }
  ]
 }
