@@ -38,7 +38,9 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
   t.duration >= (M.minDuration || 0) && !(M.excludeWorlds || []).includes(t.world) && !(M.excludeTracks || []).includes(t.id));
 // музыка на «чужих» языках может звучать и весь день (music.intlAllDay)
 if (M.intlAllDay) for (const t of intlPool) if (!pool.includes(t)) pool.push(t);
-const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id));
+// выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
+const FIX = (S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), at: hm(f.at) })).filter(f => f.p);
+const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
 const shortEps = eps.filter(p => p.duration < bigMin);
@@ -98,6 +100,7 @@ for (let wd = 0; wd < 7; wd++) {
   const items = [];
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
+  const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
   // сезонные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
   let nextX = XS ? XS.offsetMin * 60 : Infinity;
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
@@ -126,6 +129,16 @@ for (let wd = 0; wd < 7; wd++) {
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
     }
     while (t < part.b) {
+      // фиксированный выпуск начинается ровно в срок: перед ним ставим только то, что успевает закончиться
+      const pend = fixToday.find(f => !f.done && f.at > t && f.at <= part.b);
+      const rem = pend ? pend.at - t : Infinity;
+      const fx = fixToday.find(f => !f.done && t >= f.at) || (pend && rem < 15 ? pend : null);
+      if (fx) {
+        fx.done = true;
+        items.push({ t, type: "podcast", id: fx.p.id, part: part.name });
+        t += fx.p.duration + GAP; since = 0;
+        continue;
+      }
       if (XS && t >= nextX) {
         const x = XS.items[xI++ % XS.items.length];
         items.push({ t, type: "spot", id: x.id, part: part.name });
@@ -133,7 +146,7 @@ for (let wd = 0; wd < 7; wd++) {
         nextX += XS.everyMin * 60;
         continue;
       }
-      if (SP && t >= nextSpot) { // позывной станции каждые N минут, между треками
+      if (SP && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];
@@ -152,7 +165,16 @@ for (let wd = 0; wd < 7; wd++) {
         continue;
       }
       const abs = wd * DAY + t;
-      const s = chooseSong(part, abs, slot++);
+      let s = chooseSong(part, abs, slot++);
+      if (rem < 480) {
+        // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
+        const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
+        let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
+        if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
+        if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
+        else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
+        else { pend.done = true; items.push({ t, type: "podcast", id: pend.p.id, part: part.name }); t += pend.p.duration + GAP; since = 0; continue; }
+      }
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
@@ -173,7 +195,7 @@ for (const x of [...pool, ...intlPool, ...progTracks, ...music.filter(t => (S.sp
 for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
 if (XS) for (const x of XS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
-for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+for (const p of [...eps, ...FIX.map(f => f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
 const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};
