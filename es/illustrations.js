@@ -1,0 +1,27 @@
+import { rotateIllustrations } from "../player/illustrations.js";
+
+rotateIllustrations("America/Argentina/Mendoza", [
+  { src: "art/anomalia-01.webp", alt: "Julieta descubre una luz violeta entre las rocas." },
+  { src: "art/anomalia-02.webp", alt: "Julieta consulta su brújula frente a una quebrada." },
+  { src: "art/anomalia-03.webp", alt: "Julieta escribe en su cuaderno junto a una acequia mendocina." },
+  { src: "art/anomalia-04.webp", alt: "Julieta sigue un reflejo violeta entre las rocas al caer la tarde." },
+  { src: "art/mendoza-01.webp", alt: "Luis toma mate al amanecer con la cordillera al fondo." },
+  { src: "art/mendoza-02.webp", alt: "Luis consulta un cuaderno en un sendero de montaña." },
+  { src: "art/mendoza-03.webp", alt: "Luis y Julieta conversan en una vereda arbolada de Mendoza." },
+  { src: "art/mendoza-04.webp", alt: "Luis contempla las luces de la ciudad y la cordillera desde un mirador." },
+  { src: "art/viajes-01.webp", alt: "Camille hojea un libro en un puesto callejero de París." },
+  { src: "art/viajes-02.webp", alt: "Camille revisa un mapa en una biblioteca parisina." },
+  { src: "art/viajes-03.webp", alt: "Lucy dibuja el paisaje de Londres a orillas del Támesis." },
+  { src: "art/viajes-04.webp", alt: "Lucy pinta una acuarela junto a una ventana bajo la lluvia." },
+  { src: "art/musica-01.webp", alt: "Natalia de Ondas de amor mira el mar con su zorro." },
+  { src: "art/musica-02.webp", alt: "Natalia abre una caja de recuerdos junto a una partitura." },
+  { src: "art/musica-03.webp", alt: "Natalia toca el piano mientras llueve y su zorro descansa." },
+  { src: "art/musica-04.webp", alt: "Natalia guarda una carta en su cuaderno en un patio iluminado." },
+  { src: "art/radio-01.webp", alt: "Julieta entrevista a Camille en un estudio mendocino." },
+  { src: "art/radio-02.webp", alt: "Luis prepara una grabación junto a la consola del estudio." },
+  { src: "art/radio-03.webp", alt: "Lucy y Natalia leen frente a dos micrófonos de radio." },
+  { src: "art/radio-04.webp", alt: "Franco elige los discos de la tarde en el estudio." },
+  { src: "art/folclore-01.webp", alt: "Luis presenta un tango al micrófono, con un bandoneón a su lado." },
+  { src: "art/folclore-02.webp", alt: "Julieta y Luis hacen una pausa en un sendero del piedemonte." },
+  { src: "art/folclore-03.webp", alt: "Julieta conduce un programa desde un patio mendocino." },
+]);
