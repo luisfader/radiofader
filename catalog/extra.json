@@ -1629,6 +1629,24 @@
    "mood": "*",
    "duration": 202,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/penso-a-te.mp3"
+  },
+  {
+   "id": "it-new-una-citta-per-te",
+   "title": "Una città per te",
+   "artist": "Mio Fratello",
+   "world": "extra-mio-fratello",
+   "worldTitle": "Mio Fratello",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 195,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/una-citta-per-te.mp3"
   }
  ]
 }
