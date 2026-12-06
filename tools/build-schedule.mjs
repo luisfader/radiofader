@@ -34,6 +34,8 @@ const pool = music.filter(t =>
 const HOME = M.homeLangs || ["es", "it", "ru"];
 const intlPool = music.filter(t => t.voice === "song" && !HOME.includes(t.worldLang) &&
   t.duration >= (M.minDuration || 0) && !(M.excludeWorlds || []).includes(t.world) && !(M.excludeTracks || []).includes(t.id));
+// музыка на «чужих» языках может звучать и весь день (music.intlAllDay)
+if (M.intlAllDay) for (const t of intlPool) if (!pool.includes(t)) pool.push(t);
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id));
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);

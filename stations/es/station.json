@@ -65,7 +65,8 @@
    "es",
    "it",
    "ru"
-  ]
+  ],
+  "intlAllDay": true
  },
  "podcasts": {
   "_note": "Todavía no hay podcasts en castellano en litmir. Cuando se registren en PODCASTS.es, se suman solos a las franjas que tienen lugar para podcasts.",
