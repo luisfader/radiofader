@@ -748,6 +748,74 @@
    "mood": "*",
    "duration": 160,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/demostracion-empirica.mp3"
+  },
+  {
+   "id": "fr-new-l-ombre-de-toi",
+   "title": "L'Ombre de toi",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Chansons",
+   "discNames": {
+    "es": "Canciones en francés",
+    "ru": "Песни на французском"
+   },
+   "worldLang": "fr",
+   "voice": "song",
+   "mood": "*",
+   "duration": 277,
+   "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-ombre-de-toi.mp3"
+  },
+  {
+   "id": "fr-new-lune-doree",
+   "title": "Lune dorée",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Chansons",
+   "discNames": {
+    "es": "Canciones en francés",
+    "ru": "Песни на французском"
+   },
+   "worldLang": "fr",
+   "voice": "song",
+   "mood": "*",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/fr/lune-doree.mp3"
+  },
+  {
+   "id": "es-new-cancion-del-amor-inexistente",
+   "title": "Canción del amor inexistente",
+   "artist": "Elisa",
+   "world": "extra-elisa",
+   "worldTitle": "Elisa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 154,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/cancion-del-amor-inexistente.mp3"
+  },
+  {
+   "id": "es-new-vuelves-en-primavera",
+   "title": "Vuelves en primavera",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 258,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/vuelves-en-primavera.mp3"
   }
  ]
 }
