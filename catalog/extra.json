@@ -1647,6 +1647,23 @@
    "mood": "A",
    "duration": 195,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/una-citta-per-te.mp3"
+  },
+  {
+   "id": "es-new-pasion-para-dos",
+   "title": "Pasión para dos",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 186,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/pasion-para-dos.mp3"
   }
  ]
 }
