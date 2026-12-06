@@ -156,10 +156,11 @@
    "from": "19:00",
    "to": "22:00",
    "name": "Serata d'amore",
-   "desc": "Canzoni d'amore e un'ultima storia prima di dormire.",
+   "desc": "Canzoni d'amore e la grande storia della sera, raccontata a voce.",
    "moods": "AL",
    "instrumental": 0.35,
-   "podcasts": 1
+   "podcasts": 2,
+   "big": 1
   },
   {
    "from": "22:00",

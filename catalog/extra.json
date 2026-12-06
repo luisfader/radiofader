@@ -1611,6 +1611,24 @@
    "mood": "*",
    "duration": 160,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/la-gioia-vincera.mp3"
+  },
+  {
+   "id": "it-new-penso-a-te",
+   "title": "Penso a te",
+   "artist": "Jennifer",
+   "world": "extra-jennifer",
+   "worldTitle": "Jennifer",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 202,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/penso-a-te.mp3"
   }
  ]
 }
