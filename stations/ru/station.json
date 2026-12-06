@@ -115,7 +115,10 @@
    "moods": "LAM",
    "instrumental": 0.35,
    "podcasts": 0,
-   "program": "nostalgia"
+   "program": "nostalgia",
+   "alsoPrograms": [
+    "natalia-de-arte"
+   ]
   },
   {
    "from": "01:00",
@@ -362,6 +365,14 @@
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-4-il-canto-delle-sirene.mp3"
     }
    ]
+  }
+ ],
+ "featured": [
+  {
+   "_note": "Natalia de Arte (Луис, 2026-12-06): каждый день 22:00–22:30 МСК, через одну с другими песнями.",
+   "from": "22:00",
+   "to": "22:30",
+   "program": "natalia-de-arte"
   }
  ]
 }
