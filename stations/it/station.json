@@ -272,6 +272,21 @@
    "podcasts": 0,
    "program": "a-tavola-con-lucrezia",
    "interleave": true
+  },
+  {
+   "_note": "Replica straordinaria, lunedì 7 dicembre 2026 alle 10:00 di Roma (12:00 di Mosca), con musica di sottofondo più allegra (Luis, 2026-12-06). Da togliere dopo la messa in onda.",
+   "days": [
+    1
+   ],
+   "from": "10:00",
+   "to": "11:00",
+   "name": "A tavola con Lucrezia (replica)",
+   "desc": "La replica della domenica: la cuoca Lucrezia e la vera carbonara romana, tra una canzone e l'altra.",
+   "moods": "EA",
+   "instrumental": 0.1,
+   "podcasts": 0,
+   "program": "a-tavola-con-lucrezia-replica",
+   "interleave": true
   }
  ]
 }
