@@ -244,5 +244,40 @@
    }
   ]
  },
- "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción."
+ "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción.",
+ "specials": [
+  {
+   "_note": "Domingos 18–19: la hora del tango (Luis, 2026-12-06). Va todo lo de Antitango y lo que suene a tango (electrotango incluido): sumar los ids acá.",
+   "days": [
+    0
+   ],
+   "from": "18:00",
+   "to": "19:00",
+   "name": "Olor a tango",
+   "desc": "Domingo a la tardecita, la hora del tango: Antitango, electrotango y todo lo que tenga perfume de arrabal.",
+   "moods": "AML",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-ingrata-y-traicionera",
+    "es-new-el-malon",
+    "es-new-canto-al-encanto",
+    "es-new-un-rinconcito-en-tu-corazon",
+    "es-new-dame-tu-fantasia",
+    "es-new-amanecer-cruel",
+    "es-new-despertame-por-la-noche",
+    "es-new-una-noche-con-vos",
+    "es-new-la-tragedia-de-amarte",
+    "es-new-el-tren-fantasma-y-alicia",
+    "es-new-la-mujer-de-mi-vida",
+    "es-new-tu-recuerdo-en-la-manana",
+    "es-new-sos-mi-felicidad",
+    "es-new-de-donde-saliste",
+    "es-new-prisionero-de-tu-alma",
+    "es-new-te-amo-una-vez-mas",
+    "es-new-estrellas-de-julio",
+    "corazonada-3-15-el-tango-de-la-confusion"
+   ]
+  }
+ ]
 }

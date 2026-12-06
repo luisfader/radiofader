@@ -61,6 +61,13 @@ const recentWorlds = [];
 const moodW = (part, m) => { if (m === "*") return 1; const i = part.moods.indexOf(m); return i < 0 ? 0.3 : [8, 3, 1.5, 1, 1][i]; };
 function chooseSong(part, absT, slot) {
   // pattern, например "IIIIS": четыре инструментала, потом песня — по кругу
+  if (part.tracks) {
+    // передача со своим списком (например, «Olor a tango»)
+    const own = part.tracks.map(id => music.find(t => t.id === id)).filter(Boolean);
+    let c = own.filter(t => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= 3600);
+    if (!c.length) c = own;
+    if (c.length) return pickWeighted(c, t => 1 / (1 + 0.3 * (plays.get(t.id) || 0)));
+  }
   if (part.intl && intlPool.length) {
     // свой разнос повторов внутри часа (песен мало, повторы допустимы)
     const sep = (part.sepMin ?? 30) * 60;
@@ -80,6 +87,7 @@ function chooseSong(part, absT, slot) {
 }
 
 const days = [];
+const dayPartsByDay = [];
 for (let wd = 0; wd < 7; wd++) {
   // подкасты дня: каждый выпуск звучит раз в сутки, порядок сдвигается по дням недели
   const rot = (arr, k) => arr.length ? arr.map((_, i) => arr[(i + k) % arr.length]) : [];
@@ -89,7 +97,20 @@ for (let wd = 0; wd < 7; wd++) {
   const items = [];
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
-  for (const part of parts) {
+  // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
+  let dayParts = parts;
+  for (const sp of (S.specials || []).filter(x => x.days.includes(wd))) {
+    const a = hm(sp.from), b = hm(sp.to), out = [];
+    for (const p of dayParts) {
+      if (p.b <= a || p.a >= b) { out.push(p); continue; }
+      if (p.a < a) out.push({ ...p, b: a, to: sp.from });
+      if (b < p.b) out.push(p.a < a ? { ...p, a: b, from: sp.to, podcasts: 0, big: 0 } : { ...p, a: b, from: sp.to });
+    }
+    out.push({ ...sp, a, b, special: true });
+    dayParts = out.sort((x, y) => x.a - y.a);
+  }
+  dayPartsByDay[wd] = dayParts;
+  for (const part of dayParts) {
     const list = [];
     for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
     for (let k = 0; k < (part.podcasts || 0) - (part.big || 0) && shortQ.length; k++) list.push(shortQ.shift());
@@ -137,7 +158,7 @@ for (let wd = 0; wd < 7; wd++) {
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
-for (const x of [...pool, ...intlPool, ...progTracks]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+for (const x of [...pool, ...intlPool, ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of eps) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
@@ -150,7 +171,7 @@ const out = {
   station: S.id, name: S.name, timezone: S.timezone,
   note: "Сгенерировано tools/build-schedule.mjs — не редактировать вручную",
   dayparts: parts.map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })),
-  days: days.map(d => ({ weekday: d.weekday, items: d.items.map(i => i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
+  days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
   library,
 };
 fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");

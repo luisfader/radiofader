@@ -4498,7 +4498,8 @@
    "voice": "song",
    "mood": "L",
    "duration": 188,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/ingrata-y-traicionera.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/ingrata-y-traicionera.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-el-misterio-del-retrato",
@@ -4651,7 +4652,8 @@
    "voice": "song",
    "mood": "F",
    "duration": 151,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-malon.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-malon.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-mi-inspiracion",
@@ -4821,7 +4823,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 165,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/canto-al-encanto.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/canto-al-encanto.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-un-rinconcito-en-tu-corazon",
@@ -4838,7 +4841,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 178,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/un-rinconcito-en-tu-corazon.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/un-rinconcito-en-tu-corazon.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-dame-tu-fantasia",
@@ -4855,7 +4859,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 199,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/dame-tu-fantasia.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/dame-tu-fantasia.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-amanecer-cruel",
@@ -4872,7 +4877,8 @@
    "voice": "song",
    "mood": "L",
    "duration": 154,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-cruel.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-cruel.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-despertame-por-la-noche",
@@ -4889,7 +4895,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 217,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/despertame-por-la-noche.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/despertame-por-la-noche.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-una-noche-con-vos",
@@ -4906,7 +4913,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 153,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/una-noche-con-vos.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/una-noche-con-vos.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-la-tragedia-de-amarte",
@@ -4923,7 +4931,8 @@
    "voice": "song",
    "mood": "L",
    "duration": 185,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia-de-amarte.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia-de-amarte.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-el-tren-fantasma-y-alicia",
@@ -4940,7 +4949,8 @@
    "voice": "song",
    "mood": "M",
    "duration": 195,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-fantasma-y-alicia.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-fantasma-y-alicia.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-cancion-criogenica",
@@ -5093,7 +5103,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 200,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-mujer-de-mi-vida.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-mujer-de-mi-vida.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-tu-recuerdo-en-la-manana",
@@ -5110,7 +5121,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 197,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-recuerdo-en-la-manana.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-recuerdo-en-la-manana.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-sos-mi-felicidad",
@@ -5127,7 +5139,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 155,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/sos-mi-felicidad.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/sos-mi-felicidad.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-de-donde-saliste",
@@ -5144,7 +5157,8 @@
    "voice": "song",
    "mood": "F",
    "duration": 208,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/de-donde-saliste.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/de-donde-saliste.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-el-castigo",
@@ -5178,7 +5192,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 194,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/prisionero-de-tu-alma.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/prisionero-de-tu-alma.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-te-amo-una-vez-mas",
@@ -5195,7 +5210,8 @@
    "voice": "song",
    "mood": "A",
    "duration": 194,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amo-una-vez-mas.mp3"
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amo-una-vez-mas.mp3",
+   "style": "tango"
   },
   {
    "id": "es-new-demostracion-empirica",
@@ -6450,6 +6466,25 @@
    "mood": "L",
    "duration": 148,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/perdoname.mp3"
+  },
+  {
+   "id": "es-new-estrellas-de-julio",
+   "title": "Estrellas de julio",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 205,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/estrellas-de-julio.mp3"
   }
  ]
 }

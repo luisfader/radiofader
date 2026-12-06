@@ -35,7 +35,9 @@
 
   const dayItems = wd => G.days.find(d => d.weekday === wd).items;
   const lib = id => G.library[id];
-  const partAt = s => G.dayparts.find(p => s >= hms(p.from) && s < hms(p.to)) || G.dayparts[0];
+  // у дня может быть своя сетка (передачи только по воскресеньям и т. п.)
+  const partsOf = wd => (G.days.find(d => d.weekday === wd) || {}).dayparts || G.dayparts;
+  const partAt = (s, wd) => { const P = partsOf(wd); return P.find(p => s >= hms(p.from) && s < hms(p.to)) || P[0]; };
   function hms(x) { const [h, m] = x.split(":").map(Number); return h * 3600 + m * 60; }
 
   // что звучит в момент n: индекс в программе дня и смещение внутри трека
@@ -98,7 +100,7 @@
   function render() {
     const L = cur || locate(now());
     const x = lib(L.item[1]), isPod = !x.voice;
-    const part = partAt(L.item[0]);
+    const part = partAt(L.item[0], L.wd);
     $("#program").textContent = part.name;
     $("#programDesc").textContent = part.desc;
     $("#kind").textContent = isPod ? "🎙 " + T.podcast + (L.item[2] ? " · " + T.rerun : "") : (x.voice === "spot" ? "📻 " + T.spot : x.voice === "song" ? "♪ " + T.song : "𝄞 " + T.instrumental);
@@ -113,7 +115,7 @@
       return `<li class="${p ? "pod" : ""}"><time>${clock(t)}</time> ${p ? "🎙 «" + esc(y.title) + "»" + (rr ? " · " + T.rerun : "") : esc(y.title) + ` <small>${esc(y.from)}</small>`}</li>`;
     }).join("");
 
-    $("#today").innerHTML = `<caption>${esc(T.weekdays[L.wd])}</caption>` + G.dayparts.map(p =>
+    $("#today").innerHTML = `<caption>${esc(T.weekdays[L.wd])}</caption>` + partsOf(L.wd).map(p =>
       `<tr class="${p === part ? "cur" : ""}"><td>${p.from}–${p.to}</td><td><b>${esc(p.name)}</b><br><small>${esc(p.desc)}</small></td></tr>`).join("");
   }
 
