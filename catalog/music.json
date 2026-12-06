@@ -6198,6 +6198,23 @@
    "mood": "A",
    "duration": 232,
    "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-amour-n-est-pas-une-utopie.mp3"
+  },
+  {
+   "id": "fr-new-tu-es-mon-etoile",
+   "title": "Tu es mon étoile",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-fr",
+   "worldTitle": "Luis Fader",
+   "disc": "Chansons",
+   "discNames": {
+    "es": "Canciones en francés",
+    "ru": "Песни на французском"
+   },
+   "worldLang": "fr",
+   "voice": "song",
+   "mood": "A",
+   "duration": 218,
+   "src": "https://luisfader.github.io/radiofader/audio/music/fr/tu-es-mon-etoile.mp3"
   }
  ]
 }
