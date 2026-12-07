@@ -7,7 +7,7 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 
 - **Onda alla Fader** (italiano): `it/` · hora de Venecia · canciones cantadas en italiano (incluida «Венецианская маска» y el álbum «Anima italiana») + instrumentales + podcasts «Pagine in onda»
 
-- **Radio Onde d'amore**: `onde/` · hora de Venecia · solo la banda sonora de la novela «Onde d'amore» (en italiano) y «Ondas de amor» (en castellano), sin podcasts
+- **Волны любви**: `onde/` · hora de Moscú · interfaz en ruso · solo la música del mundo «Волны любви»: todos sus discos en ruso + «Onde d'amore» (italiano) + «Ondas de amor» (castellano), con los títulos en su idioma original; sin podcasts
 
 ## Cómo funciona
 

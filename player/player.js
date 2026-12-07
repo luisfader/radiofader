@@ -58,7 +58,7 @@
 
   // botón «Cambiar de radio» (player/switcher.js)
   const sw = document.createElement("script");
-  sw.src = new URL("switcher.js?v=20261207", here).href;
+  sw.src = new URL("switcher.js?v=20261207b", here).href;
   document.head.appendChild(sw);
 
   const audio = new Audio();
