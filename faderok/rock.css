@@ -1,0 +1,23 @@
+/* Faderok: тема «рок» — чёрный, кроваво-красный и огонь */
+.radio-studio.faderok {
+  color-scheme: dark;
+  --bg: #110909;
+  --glow: #5c1410;
+  --card: #1d1111;
+  --ink: #fff1e2;
+  --muted: #d9b9a6;
+  --accent: #ff7a2e;
+  --accent2: #ffc56b;
+  --line: #5a2a22;
+  --button-ink: #1a0b08;
+  background: radial-gradient(ellipse at 38% 0, var(--glow) 0, transparent 70%) no-repeat var(--bg);
+}
+.radio-studio.faderok .logo h1 {
+  font: 900 clamp(46px, 7vw, 88px)/1 Impact, "Arial Black", "Helvetica Neue", sans-serif;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent2);
+  text-shadow: 0 0 18px rgba(255, 90, 40, .45);
+}
+.radio-studio.faderok .dot { background: var(--accent); box-shadow: 0 0 14px var(--accent); }
+.radio-studio.faderok .play { background: var(--accent); color: var(--button-ink); }
