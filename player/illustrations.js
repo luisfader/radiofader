@@ -36,21 +36,30 @@ export function rotateIllustrations(timeZone, scenes) {
   }
 
   function pick(timestamp) {
+    if (gallery.length === 1) return studio;
+    if (gallery.length === 2) return gallery[Math.floor(timestamp / HOUR) & 1];
+
     const { year, month, day } = localParts(timestamp);
     const date = Date.UTC(year, month - 1, day);
     const midnight = localMidnight(date);
     const slot = Math.floor((timestamp - midnight) / HOUR);
     const order = shuffle(date);
+    const index = slot % order.length;
+    const lastSlot = (localMidnight(date + DAY) - midnight) / HOUR - 1;
+    const lastIndex = lastSlot % order.length;
 
-    // In autumn the day has 25 hours. Use a scene different from the one just shown.
-    if (slot === gallery.length) return order[1];
+    // Keep the last scene independent of the swap used to start the day.
+    if (slot === lastSlot && lastIndex === 0) return order[1];
 
-    // Avoid showing the same scene twice across midnight, even on a clock-change weekend.
     const yesterday = date - DAY;
-    const previousSlots = (midnight - localMidnight(yesterday)) / HOUR;
-    const previousLast = shuffle(yesterday)[previousSlots > gallery.length ? 1 : previousSlots - 1];
-    if (order[0] === previousLast) [order[0], order[1]] = [order[1], order[0]];
-    return order[slot];
+    const previousSlot = (midnight - localMidnight(yesterday)) / HOUR - 1;
+    const previousIndex = previousSlot % order.length || 1;
+    const previousLast = shuffle(yesterday)[previousIndex];
+    if (order[0] === previousLast) {
+      const swap = lastIndex === 1 ? 2 : 1;
+      [order[0], order[swap]] = [order[swap], order[0]];
+    }
+    return order[index];
   }
 
   let timer;
