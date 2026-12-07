@@ -2507,6 +2507,22 @@
    "program": "fixed-time",
    "duration": 242,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/gorod-na-pauze.mp3"
+  },
+  {
+   "id": "tr-new-sen-benim-kalemsin",
+   "title": "Sen Benim Kalemsin",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-tr",
+   "worldTitle": "Luis Fader",
+   "disc": "★ ПРЕМЬЕРА! Новая песня",
+   "discNames": {
+    "ru": "★ ПРЕМЬЕРА! Новая песня"
+   },
+   "worldLang": "tr",
+   "voice": "song",
+   "mood": "F",
+   "duration": 248,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tr/sen-benim-kalemsin.mp3"
   }
  ]
 }
