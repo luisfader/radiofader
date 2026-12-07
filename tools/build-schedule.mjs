@@ -31,7 +31,7 @@ const pool = music.filter(t => !t.program &&
   t.duration >= (M.minDuration || 0) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
-  (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
+  (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.includeTracks || []).includes(t.id) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
 // «Международный час»: песни на языках, которых нет ни на одной станции (не es/it/ru)
 const HOME = M.homeLangs || ["es", "it", "ru"];
 const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.includes(t.worldLang) &&

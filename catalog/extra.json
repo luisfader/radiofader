@@ -2418,6 +2418,24 @@
    "program": "pagine-della-storia",
    "duration": 171,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/pagine-della-storia-garibaldi-v2.mp3"
+  },
+  {
+   "id": "es-new-amor-sin-limites",
+   "title": "Amor sin límites",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 183,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amor-sin-limites.mp3"
   }
  ]
 }
