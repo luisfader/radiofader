@@ -18,7 +18,7 @@
   "loading": "Настраиваемся на волну…",
   "error": "Не удалось загрузить трек, переключаемся…",
   "volume": "Громкость",
-  "timeNote": "Время московское",
+  "timeNote": "Время Вердеграда",
   "weekdays": [
    "Воскресенье",
    "Понедельник",
@@ -61,7 +61,24 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
-   "es-new-amor-sin-limites"
+   "es-new-amor-sin-limites",
+   "es-new-te-amare"
+  ],
+  "fixed": [
+   {
+    "_note": "Луис, 2026-12-07: «Сила скрипки» каждый день ровно в 06:00 (и только тогда), на всех четырёх радио.",
+    "id": "ru-new-sila-skripki",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "06:00"
+   }
   ]
  },
  "podcasts": {
@@ -125,5 +142,6 @@
    "instrumental": 0.4,
    "podcasts": 0
   }
- ]
+ ],
+ "timeNote": "Время Вердеграда"
 }

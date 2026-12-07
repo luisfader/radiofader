@@ -67,7 +67,23 @@
    "it",
    "ru"
   ],
-  "intlAllDay": true
+  "intlAllDay": true,
+  "fixed": [
+   {
+    "_note": "Луис, 2026-12-07: «Сила скрипки» каждый день ровно в 06:00 (и только тогда), на всех четырёх радио.",
+    "id": "ru-new-sila-skripki",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "06:00"
+   }
+  ]
  },
  "podcasts": {
   "_note": "Todavía no hay podcasts en castellano en litmir. Cuando se registren en PODCASTS.es, se suman solos a las franjas que tienen lugar para podcasts.",

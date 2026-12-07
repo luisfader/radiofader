@@ -6955,6 +6955,41 @@
    "mood": "A",
    "duration": 183,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/amor-sin-limites.mp3"
+  },
+  {
+   "id": "es-new-te-amare",
+   "title": "Te amaré",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 289,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amare.mp3"
+  },
+  {
+   "id": "ru-new-sila-skripki",
+   "title": "Сила скрипки",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Любовь в космосе",
+   "discNames": {
+    "ru": "Любовь в космосе"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 265,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/sila-skripki.mp3"
   }
  ]
 }

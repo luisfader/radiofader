@@ -249,6 +249,7 @@ for (let wd = 0; wd < 7; wd++) {
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
         const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
         let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
+        if (!fit.length) fit = pool.filter(x => x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
         if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
