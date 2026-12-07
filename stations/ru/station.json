@@ -80,12 +80,14 @@
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "fixed": [
    {
-    "_note": "Премьера: понедельник 7 декабря 2026, 10:00 МСК (Луис). Каждый понедельник в 10:00, пока Луис не скажет иначе.",
+    "_note": "«Notas argentinas» (Луис, 2026-12-07): постоянная передача о танго и Аргентине, каждый понедельник в 10:00 МСК. Премьера — 7 декабря 2026.",
     "id": "ot-portovyh-bordelej-ru",
     "days": [
      1
     ],
-    "at": "10:00"
+    "at": "10:00",
+    "series": "Notas argentinas",
+    "issue": "Notas argentinas · Выпуск 1 · 7 декабря 2026"
    },
    {
     "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес.",
@@ -342,6 +344,40 @@
    "moods": "AEM",
    "instrumental": 0.1,
    "podcasts": 0
+  },
+  {
+   "_note": "Понедельник 10:00–11:00: «Notas argentinas» (Луис, 2026-12-07) — выпуск в 10:00 (podcasts.fixed), потом танго Antitango.",
+   "days": [
+    1
+   ],
+   "from": "10:00",
+   "to": "11:00",
+   "name": "Notas argentinas",
+   "desc": "Каждый понедельник в 10:00 — передача о танго и Аргентине, а потом танго Antitango и Луиса Фадера.",
+   "moods": "ALM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-estrellas-de-julio",
+    "es-new-el-malon",
+    "es-new-una-noche-con-vos",
+    "es-new-dame-tu-fantasia",
+    "es-new-canto-al-encanto",
+    "es-new-prisionero-de-tu-alma",
+    "es-new-la-tragedia-de-amarte",
+    "es-new-mi-locura-te-invento",
+    "es-new-ingrata-y-traicionera",
+    "es-new-un-rinconcito-en-tu-corazon",
+    "es-new-amanecer-cruel",
+    "es-new-despertame-por-la-noche",
+    "es-new-el-tren-fantasma-y-alicia",
+    "es-new-la-mujer-de-mi-vida",
+    "es-new-tu-recuerdo-en-la-manana",
+    "es-new-sos-mi-felicidad",
+    "es-new-de-donde-saliste",
+    "es-new-te-amo-una-vez-mas",
+    "es-new-dos-minutos"
+   ]
   }
  ],
  "adBlocks": [
