@@ -252,7 +252,11 @@ for (let wd = 0; wd < 7; wd++) {
         const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
         let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
         if (!fit.length) fit = pool.filter(x => x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
-        if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
+        // перед фиксированным: остаток после песни либо большой (ещё несколько песен), либо закрывается одной песней точно — иначе оно началось бы раньше
+        const closes = r => !(pend && remPend === rem) || r >= 300 || pool.some(y => y.duration + GAP <= r && y.duration + GAP >= r - 15);
+        if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120 && closes(rem - x.duration - GAP));
+        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => fresh(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
+        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
