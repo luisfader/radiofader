@@ -41,8 +41,8 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
 if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
-// f.series / f.issue — передача, к которой станция относит выпуск (например, «Notas argentinas»), вместо серии из каталога
-const withShow = (p, f) => p && (f.series || f.issue) ? { ...p, ...(f.series ? { series: f.series } : {}), ...(f.issue ? { issue: f.issue } : {}) } : p;
+// f.series / f.issue / f.title — как станция показывает выпуск (например, передача «Notas argentinas»), вместо данных каталога
+const withShow = (p, f) => p && { ...p, ...Object.fromEntries(["series", "issue", "title"].filter(k => f[k]).map(k => [k, f[k]])) };
 const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: withShow(pods.find(p => p.id === f.id), f), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
