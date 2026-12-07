@@ -6990,6 +6990,25 @@
    "program": "fixed-time",
    "duration": 265,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/sila-skripki.mp3"
+  },
+  {
+   "id": "ru-new-ty-ne-lyubila",
+   "title": "Ты не любила",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "program": "dramaticheskij-chas",
+   "duration": 151,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/ty-ne-lyubila.mp3"
   }
  ]
 }
