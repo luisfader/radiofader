@@ -7009,6 +7009,25 @@
    "program": "dramaticheskij-chas",
    "duration": 151,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/ty-ne-lyubila.mp3"
+  },
+  {
+   "id": "ru-new-gorod-na-pauze",
+   "title": "Город на паузе",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "program": "fixed-time",
+   "duration": 242,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/gorod-na-pauze.mp3"
   }
  ]
 }
