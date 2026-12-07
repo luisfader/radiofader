@@ -6,7 +6,7 @@
     { id: "ru", path: "../ru/", name: "Radio Fader", note: "по-русски" },
     { id: "es", path: "../es/", name: "Radio Fader", note: "en español" },
     { id: "it", path: "../it/", name: "Onda alla Fader", note: "in italiano" },
-    { id: "onde", path: "../onde/", name: "Radio Onde d'amore", note: "la colonna sonora" },
+    { id: "onde", path: "../onde/", name: "Волны любви", note: "музыка романа" },
   ];
   const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it" data-radio-theme="romantico">
+<html lang="ru" data-radio-theme="romantico">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radio Onde d'amore</title>
-<meta name="description" content="Radio Onde d'amore: la colonna sonora del romanzo di Robert Fader, 24 ore su 24, con un palinsesto fisso.">
+<title>Волны любви</title>
+<meta name="description" content="Волны любви: музыка романа Роберта Фадера круглые сутки, по фиксированной программе.">
 <link rel="stylesheet" href="../player/style.css">
 <link rel="stylesheet" href="../ru/studio.css">
 <link rel="stylesheet" href="../es/themes.css">
@@ -14,28 +14,28 @@
 <main class="wrap">
   <header class="station-header">
     <div>
-      <div class="logo"><span class="dot"></span><h1 id="name">Radio Onde d'amore</h1></div>
+      <div class="logo"><span class="dot"></span><h1 id="name">Волны любви</h1></div>
       <p id="tagline"></p>
     </div>
     <label class="theme-picker" for="radio-theme">
-      Tema visivo
+      Оформление
       <select id="radio-theme">
-        <option value="romantico" selected>Romantico</option>
-        <option value="veneziano">Veneziano</option>
-        <option value="mendocino">Mendocino</option>
-        <option value="ruso">Russo</option>
-        <option value="europeo">Europeo</option>
-        <option value="tanguero">Tango</option>
+        <option value="romantico" selected>Романтическое</option>
+        <option value="veneziano">Венецианское</option>
+        <option value="mendocino">Мендоса</option>
+        <option value="ruso">Русское</option>
+        <option value="europeo">Европейское</option>
+        <option value="tanguero">Танго</option>
       </select>
     </label>
   </header>
 
   <div class="studio-layout">
     <img class="studio-art" src="../it/art/onde-01.webp" width="768" height="512"
-         alt="Natalia di Onde d’amore posa vicino alla finestra, con la volpe accanto."
+         alt="Наталья из «Волн любви» у окна, рядом с ней лиса."
          fetchpriority="high">
     <section class="onair">
-      <div class="live"><span class="pulse"></span> <span>In diretta</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <div class="live"><span class="pulse"></span> <span>В эфире</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
       <h2 id="program"></h2>
       <p id="programDesc" class="muted"></p>
       <div class="now">
@@ -47,7 +47,7 @@
         <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
       </div>
       <div class="controls">
-        <button id="play" class="play">▶ Ascolta</button>
+        <button id="play" class="play">▶ Слушать</button>
         <input id="vol" type="range" min="0" max="1" step="0.01">
       </div>
     </section>
@@ -55,17 +55,17 @@
 
   <div class="schedule-layout">
     <section>
-      <h3 id="nextH">A seguire</h3>
+      <h3 id="nextH">Далее</h3>
       <ol id="next" class="next"></ol>
     </section>
 
     <section>
-      <h3 id="todayH">Il palinsesto di oggi</h3>
+      <h3 id="todayH">Программа на сегодня</h3>
       <table id="today" class="grid"></table>
     </section>
   </div>
 </main>
-<script src="../player/player.js?v=20261207"></script>
+<script src="../player/player.js?v=20261207b"></script>
 <script src="illustrations.js"></script>
 </body>
 </html>
