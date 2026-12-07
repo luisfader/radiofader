@@ -41,7 +41,9 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
 if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
-const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
+// f.series / f.issue / f.title — как станция показывает выпуск (например, передача «Notas argentinas»), вместо данных каталога
+const withShow = (p, f) => p && { ...p, ...Object.fromEntries(["series", "issue", "title"].filter(k => f[k]).map(k => [k, f[k]])) };
+const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: withShow(pods.find(p => p.id === f.id), f), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
 const bigMin = S.podcasts.bigEpisodeMin || 600;
@@ -227,8 +229,11 @@ for (let wd = 0; wd < 7; wd++) {
       if (rem < 480) {
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
         const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
-        let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
-        if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
+        // передача со своим списком (part.tracks) подгоняет конец своими же песнями
+        const own = part.tracks ? part.tracks.map(id => music.find(t => t.id === id)).filter(Boolean) : [];
+        const fitPool = own.length ? own : pool;
+        let fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
+        if (!fit.length) fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem - 120);
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
