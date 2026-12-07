@@ -1,0 +1,17 @@
+/* Оформление станции «Волны любви»: по мотивам романа. */
+[data-radio-theme="natalya"] .radio-studio {
+  --bg: #2a1424; --glow: #6b2f55; --card: #3c1f35; --ink: #fff0f6; --muted: #f0c6db;
+  --accent: #ff8fc0; --accent2: #ffc8de; --line: #8c4f73; --button-ink: #2a1424;
+}
+[data-radio-theme="sineya"] .radio-studio {
+  --bg: #0f1c2e; --glow: #1f4a6e; --card: #17304a; --ink: #eef7ff; --muted: #b9d3ea;
+  --accent: #7cc4ff; --accent2: #a8e6ff; --line: #3f6688; --button-ink: #0f1c2e;
+}
+[data-radio-theme="verdegrad"] .radio-studio {
+  --bg: #0f1f18; --glow: #24513b; --card: #173226; --ink: #eefcf3; --muted: #b8dcc7;
+  --accent: #6fdc9b; --accent2: #c8f0a0; --line: #3e6e55; --button-ink: #0f1f18;
+}
+[data-radio-theme="lisyonok"] .radio-studio {
+  --bg: #24140c; --glow: #6a3214; --card: #36200f; --ink: #fff2e6; --muted: #efc9a8;
+  --accent: #ff9a4d; --accent2: #ffd3a6; --line: #85522f; --button-ink: #24140c;
+}
