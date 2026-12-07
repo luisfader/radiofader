@@ -298,5 +298,21 @@
    "to": "16:30",
    "program": "natalia-de-arte"
   }
+ ],
+ "extraSpots": [
+  {
+   "_note": "Spot rockero de Luis (2026-12-07): su voz sobre «Los justos» (Справедливые). Cada 2 horas, hacia hh:50 de las horas impares (hora de Mendoza), entre los spots de cada 20 minutos; el generador nunca lo pone pegado a otro spot.",
+   "everyMin": 120,
+   "offsetMin": 110,
+   "items": [
+    {
+     "id": "spot-es-8-rock-los-justos",
+     "music": "Los justos",
+     "mood": "rock",
+     "duration": 25.05,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-8-rock-los-justos.mp3"
+    }
+   ]
+  }
  ]
 }
