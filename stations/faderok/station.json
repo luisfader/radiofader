@@ -1,0 +1,163 @@
+{
+ "id": "faderok",
+ "lang": "ru",
+ "timezone": "Europe/Moscow",
+ "seed": 1977,
+ "name": "Faderok",
+ "tagline": "Только рок: все рок-песни Луиса Фадера круглые сутки — на русском, испанском, итальянском и не только",
+ "strings": {
+  "listen": "Слушать",
+  "pause": "Пауза",
+  "live": "В эфире",
+  "now": "Сейчас звучит",
+  "next": "Далее",
+  "today": "Программа на сегодня",
+  "podcast": "Подкаст",
+  "song": "Песня",
+  "instrumental": "Инструментал",
+  "loading": "Подключаем усилители…",
+  "error": "Не удалось загрузить трек, переключаемся…",
+  "volume": "Громкость",
+  "timeNote": "Московское время",
+  "weekdays": [
+   "Воскресенье",
+   "Понедельник",
+   "Вторник",
+   "Среда",
+   "Четверг",
+   "Пятница",
+   "Суббота"
+  ],
+  "from": "из",
+  "rerun": "повтор",
+  "spot": "Позывной"
+ },
+ "music": {
+  "_note": "Луис, 2026-12-07: только рок. Все песни Луиса в стиле рок или его поджанрах (ню-метал, рок-баллада, эпик-рок…), на любом языке. Отобраны по жанровому анализу аудио (модель musicnn, теги rock/metal/alternative/hard rock…) и по стилю Suno в текстах «Proyecto R». Названия — в оригинале. Новые рок-песни: добавить id в includeTracks и пересобрать.",
+  "worldLangs": [],
+  "includeWorlds": [],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "homeLangs": [
+   "es",
+   "it",
+   "ru"
+  ],
+  "intlAllDay": false,
+  "includeTracks": [
+   "es-new-lamento-de-un-dragon-olvidado",
+   "horizonte-1-03-zavtra-budet-dozhd",
+   "es-new-la-aurora",
+   "es-new-el-misterio-del-retrato",
+   "es-new-alba-solitaria",
+   "corazonada-2-03-mi-corazonada",
+   "es-new-idioma-inexistente",
+   "predchuvstvie-1-06-spravedlivye",
+   "es-new-epidemia-de-rechazos",
+   "es-new-labios-de-poesia",
+   "it-new-perche-ti-amo",
+   "corazonada-2-04-mi-corazonada-version-melodica",
+   "en-new-let-me-dream",
+   "predchuvstvie-1-09-almas-rebeldes",
+   "maschera-1-06-baci-fantasma",
+   "es-new-manana-va-a-llover",
+   "it-new-il-tuo-nome-magico-ii",
+   "drakon-1-05-iscelennoe-serdce",
+   "corazonada-2-05-rutas",
+   "it-new-il-sorriso-proibito",
+   "it-new-pizza-al-salmone",
+   "horizonte-1-16-polozhim-klyuchi",
+   "maschera-1-10-duecento-anni",
+   "horizonte-1-17-o-chyom-my-mechtaem",
+   "horizonte-1-19-ona-ne-dyshit",
+   "es-new-te-espero",
+   "predchuvstvie-1-strasti-version-de-combate",
+   "misterio-1-12-noche-sin-calma",
+   "predchuvstvie-1-11-empezar-de-nuevo",
+   "it-new-il-mistero-del-nostro-amore",
+   "momento-1-01-tre-fermate-dopo",
+   "corazonada-2-10-imperfeccion",
+   "corazonada-2-01-la-lucha-de-a-dos",
+   "es-new-la-bailarina-en-la-sombra",
+   "volny-4-08-begi",
+   "es-new-greda-y-cardon",
+   "it-new-canzone-di-francesca",
+   "predchuvstvie-1-ty-moya-krepost",
+   "predchuvstvie-1-03-my-vernyomsya",
+   "corazonada-3-13-mujer-intrigadora",
+   "retrato-1-el-espejo",
+   "corazonada-2-07-humanidad",
+   "predchuvstvie-1-07b-romanticheskij-haos-oksana",
+   "horizonte-1-13-gryaznye-gryozy",
+   "horizonte-1-08-tvoya-zadnica",
+   "maska-2-15-il-mistero-piu-grande",
+   "it-new-non-piangere",
+   "it-new-contro-il-muro"
+  ]
+ },
+ "podcasts": {
+  "langs": [],
+  "bigEpisodeMin": 600,
+  "repeatShort": true,
+  "exclude": []
+ },
+ "rules": {
+  "songSeparationMin": 100,
+  "maxSameWorldInRow": 2,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ],
+  "gapSec": 3
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "06:00",
+   "name": "Ночной рок",
+   "desc": "Ночь: рок-баллады и тёмные, загадочные треки.",
+   "moods": "LMA",
+   "instrumental": 0.15,
+   "podcasts": 0
+  },
+  {
+   "from": "06:00",
+   "to": "10:00",
+   "name": "Рок-подъём",
+   "desc": "Утро: бодрый рок, чтобы проснуться.",
+   "moods": "EFA",
+   "instrumental": 0.1,
+   "podcasts": 0
+  },
+  {
+   "from": "10:00",
+   "to": "18:00",
+   "name": "Дневной драйв",
+   "desc": "Днём — самый мощный и быстрый рок.",
+   "moods": "FEMA",
+   "instrumental": 0.12,
+   "podcasts": 0
+  },
+  {
+   "from": "18:00",
+   "to": "21:00",
+   "name": "Рок-баллады",
+   "desc": "Вечер: романтический рок и баллады.",
+   "moods": "AL",
+   "instrumental": 0.05,
+   "podcasts": 0
+  },
+  {
+   "from": "21:00",
+   "to": "24:00",
+   "name": "Тяжёлый вечер",
+   "desc": "Поздний вечер: громко, тяжело, с огнём.",
+   "moods": "FME",
+   "instrumental": 0.12,
+   "podcasts": 0
+  }
+ ],
+ "timeNote": "Московское время"
+}

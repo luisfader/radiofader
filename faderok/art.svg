@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#7a1712"/><stop offset=".55" stop-color="#2a0b0b"/><stop offset="1" stop-color="#0d0707"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe7a1"/><stop offset=".5" stop-color="#ffb02e"/><stop offset="1" stop-color="#e2401b"/>
+    </linearGradient>
+    <pattern id="grill" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.6" fill="#000" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="768" height="512" fill="url(#glow)"/>
+  <g fill="none" stroke="#ff5a2a" stroke-opacity=".18">
+    <circle cx="384" cy="230" r="230" stroke-width="2"/><circle cx="384" cy="230" r="190" stroke-width="2"/>
+    <circle cx="384" cy="230" r="150" stroke-width="3"/>
+  </g>
+  <!-- amplificadores -->
+  <g>
+    <rect x="36" y="150" width="150" height="250" rx="10" fill="#1b1010" stroke="#4a2a22" stroke-width="4"/>
+    <rect x="50" y="190" width="122" height="196" rx="6" fill="#2a1712"/><rect x="50" y="190" width="122" height="196" rx="6" fill="url(#grill)"/>
+    <circle cx="111" cy="250" r="44" fill="#120909" stroke="#3a211b" stroke-width="5"/><circle cx="111" cy="250" r="14" fill="#2c1914"/>
+    <circle cx="111" cy="340" r="34" fill="#120909" stroke="#3a211b" stroke-width="5"/><circle cx="111" cy="340" r="11" fill="#2c1914"/>
+    <g fill="#c9a26b"><circle cx="66" cy="170" r="5"/><circle cx="88" cy="170" r="5"/><circle cx="110" cy="170" r="5"/><circle cx="132" cy="170" r="5"/></g>
+    <rect x="582" y="150" width="150" height="250" rx="10" fill="#1b1010" stroke="#4a2a22" stroke-width="4"/>
+    <rect x="596" y="190" width="122" height="196" rx="6" fill="#2a1712"/><rect x="596" y="190" width="122" height="196" rx="6" fill="url(#grill)"/>
+    <circle cx="657" cy="250" r="44" fill="#120909" stroke="#3a211b" stroke-width="5"/><circle cx="657" cy="250" r="14" fill="#2c1914"/>
+    <circle cx="657" cy="340" r="34" fill="#120909" stroke="#3a211b" stroke-width="5"/><circle cx="657" cy="340" r="11" fill="#2c1914"/>
+    <g fill="#c9a26b"><circle cx="612" cy="170" r="5"/><circle cx="634" cy="170" r="5"/><circle cx="656" cy="170" r="5"/><circle cx="678" cy="170" r="5"/></g>
+  </g>
+  <!-- rayo -->
+  <path d="M420 40 L318 250 L380 250 L336 440 L470 196 L404 196 L452 40 Z" fill="url(#bolt)" stroke="#fff2c4" stroke-width="3" stroke-linejoin="round"/>
+  <!-- escenario -->
+  <rect x="0" y="412" width="768" height="100" fill="#0a0505"/>
+  <g fill="#ffb02e" opacity=".22"><path d="M120 0 L60 412 L180 412 Z"/><path d="M648 0 L588 412 L708 412 Z"/></g>
+  <text x="384" y="484" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="64" letter-spacing="10" fill="#ffe7a1" stroke="#7a1712" stroke-width="2">FADEROK</text>
+</svg>

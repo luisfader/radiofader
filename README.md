@@ -9,6 +9,8 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 
 - **Волны любви**: `onde/` · hora de Moscú · interfaz en ruso · solo la música del mundo «Волны любви»: todos sus discos en ruso + «Onde d'amore» (italiano) + «Ondas de amor» (castellano), con los títulos en su idioma original; sin podcasts
 
+- **Faderok**: `faderok/` · hora de Moscú · interfaz en ruso · solo rock: todas las canciones de Luis con estilo rock o subgénero (ню-метал, rock-balada, épico…), en cualquier idioma, con títulos originales; elegidas por análisis de género del audio (musicnn) + estilos de Suno. Para sumar una canción: su id en `music.includeTracks` de `stations/faderok/station.json`
+
 ## Cómo funciona
 
 1. **Catálogo** (`catalog/`): se arma solo, a partir de lo que ya existe:
