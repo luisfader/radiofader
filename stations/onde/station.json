@@ -1,0 +1,130 @@
+{
+ "id": "onde",
+ "lang": "it",
+ "timezone": "Europe/Rome",
+ "seed": 1913,
+ "name": "Radio Onde d'amore",
+ "tagline": "La colonna sonora di «Onde d'amore», il romanzo di Robert Fader, 24 ore su 24",
+ "strings": {
+  "listen": "Ascolta",
+  "pause": "Pausa",
+  "live": "In diretta",
+  "now": "In onda",
+  "next": "A seguire",
+  "today": "Il palinsesto di oggi",
+  "podcast": "Podcast",
+  "song": "Canzone",
+  "instrumental": "Strumentale",
+  "loading": "Ci sintonizziamo…",
+  "error": "Brano non disponibile, passiamo al prossimo…",
+  "volume": "Volume",
+  "timeNote": "Ora di Venezia",
+  "weekdays": [
+   "Domenica",
+   "Lunedì",
+   "Martedì",
+   "Mercoledì",
+   "Giovedì",
+   "Venerdì",
+   "Sabato"
+  ],
+  "from": "da",
+  "rerun": "replica",
+  "spot": "Sigla",
+  "md": {
+   "title": "palinsesto",
+   "library": "Discoteca della stazione",
+   "tracks": "brani",
+   "songs": "canzoni",
+   "instrumentals": "strumentali",
+   "music": "di musica",
+   "podcasts": "podcast",
+   "grid": "Palinsesto",
+   "time": "Ora",
+   "show": "Programma",
+   "what": "Cosa va in onda",
+   "h": "h",
+   "min": "min"
+  }
+ },
+ "music": {
+  "_note": "Solo la colonna sonora del romanzo: «Onde d'amore» (in italiano) e «Ondas de amor» (la versione spagnola).",
+  "worldLangs": [],
+  "includeWorlds": [
+   "onde",
+   "ondas"
+  ],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "homeLangs": [
+   "es",
+   "it",
+   "ru"
+  ],
+  "intlAllDay": false
+ },
+ "podcasts": {
+  "langs": [],
+  "bigEpisodeMin": 600,
+  "repeatShort": true,
+  "exclude": []
+ },
+ "rules": {
+  "songSeparationMin": 60,
+  "maxSameWorldInRow": 99,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ],
+  "gapSec": 3
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "06:00",
+   "name": "Notte a Sinea",
+   "desc": "La notte: gli strumentali del romanzo e le canzoni più tenere.",
+   "moods": "LMA",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "from": "06:00",
+   "to": "10:00",
+   "name": "Buongiorno, Sinea",
+   "desc": "La mattina: le canzoni più luminose di «Onde d'amore».",
+   "moods": "EAF",
+   "instrumental": 0.3,
+   "podcasts": 0
+  },
+  {
+   "from": "10:00",
+   "to": "18:00",
+   "name": "Le onde del giorno",
+   "desc": "Tutta la colonna sonora, dalle canzoni più ritmate ai temi di Verdegrado.",
+   "moods": "FEMA",
+   "instrumental": 0.35,
+   "podcasts": 0
+  },
+  {
+   "from": "18:00",
+   "to": "22:00",
+   "name": "Serata d'amore",
+   "desc": "La sera: le canzoni più romantiche del romanzo.",
+   "moods": "AL",
+   "instrumental": 0.25,
+   "podcasts": 0
+  },
+  {
+   "from": "22:00",
+   "to": "24:00",
+   "name": "Pioggia segreta",
+   "desc": "Prima di dormire: pioggia, mistero e tenerezza.",
+   "moods": "LMA",
+   "instrumental": 0.5,
+   "podcasts": 0
+  }
+ ]
+}

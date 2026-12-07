@@ -6,6 +6,7 @@
     { id: "ru", path: "../ru/", name: "Radio Fader", note: "по-русски" },
     { id: "es", path: "../es/", name: "Radio Fader", note: "en español" },
     { id: "it", path: "../it/", name: "Onda alla Fader", note: "in italiano" },
+    { id: "onde", path: "../onde/", name: "Radio Onde d'amore", note: "la colonna sonora" },
   ];
   const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);
@@ -21,7 +22,7 @@
 .rf-switch>button:hover,.rf-switch>button[aria-expanded=true]{background:rgba(255,255,255,.14)}
 .rf-switch ul{position:absolute;z-index:50;top:calc(100% + 6px);left:0;min-width:220px;margin:0;padding:6px;list-style:none;background:var(--card,#171b31);border:1px solid var(--line,#2a2f4d);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .rf-switch ul[hidden]{display:none}
-.rf-switch a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink,#f3f1ea);text-decoration:none;font-size:15px}
+.rf-switch a{display:block;white-space:nowrap;padding:8px 10px;border-radius:8px;color:var(--ink,#f3f1ea);text-decoration:none;font-size:15px}
 .rf-switch a:hover{background:rgba(255,255,255,.08)}
 .rf-switch a small{color:var(--muted,#a9a8b8);margin-left:6px}
 .rf-switch a[aria-current]{color:var(--accent2,#45c7c0);pointer-events:none}
