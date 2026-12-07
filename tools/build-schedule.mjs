@@ -129,6 +129,7 @@ for (let wd = 0; wd < 7; wd++) {
   const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
   // песня с фиксированным временем не звучит в ротации незадолго до своего часа (премьера — значит премьера)
   for (const f of fixToday) if (f.type === "song" && !((lastPlayed.get(f.id) ?? -1e9) > wd * DAY + f.at)) lastPlayed.set(f.id, wd * DAY + f.at);
+  for (const f of FIX) if (f.type === "song" && f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, (wd + 1) * DAY + f.at)); // и накануне поздно вечером
   // дополнительные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
   const nextXs = XSL.map(x => x.offsetMin * 60);
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
