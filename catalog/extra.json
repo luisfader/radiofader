@@ -2523,6 +2523,23 @@
    "mood": "F",
    "duration": 248,
    "src": "https://luisfader.github.io/radiofader/audio/music/tr/sen-benim-kalemsin.mp3"
+  },
+  {
+   "id": "audioroman-volny-lyubvi-01",
+   "title": "Глава 1. Кафе в центре",
+   "artist": "Luis Fader",
+   "series": "Аудиороман «Волны любви»",
+   "issue": "Глава 1 · Кафе в центре",
+   "desc": "Роман Луиса Фадера «Волны любви» вслух, глава за главой. Каждый вечер в 20:00 по времени Вердеграда.",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Аудиороман «Волны любви»",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "A",
+   "program": "audioroman-volny-lyubvi",
+   "duration": 394,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/audioroman-volny-lyubvi-01.mp3"
   }
  ]
 }
