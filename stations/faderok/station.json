@@ -94,7 +94,18 @@
    "horizonte-1-08-tvoya-zadnica",
    "maska-2-15-il-mistero-piu-grande",
    "it-new-non-piangere",
-   "it-new-contro-il-muro"
+   "it-new-contro-il-muro",
+   "tr-new-sen-benim-kalemsin"
+  ],
+  "fixed": [
+   {
+    "_note": "Луис, 2026-12-07: премьера «Sen Benim Kalemsin» сегодня (понедельник 7 декабря) в 22:40 МСК (разовая — убрать после эфира).",
+    "id": "tr-new-sen-benim-kalemsin",
+    "days": [
+     1
+    ],
+    "at": "22:40"
+   }
   ]
  },
  "podcasts": {
