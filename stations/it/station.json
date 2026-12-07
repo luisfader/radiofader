@@ -18,7 +18,7 @@
   "loading": "Ci sintonizziamo…",
   "error": "Brano non disponibile, passiamo al prossimo…",
   "volume": "Volume",
-  "timeNote": "Ora di Roma",
+  "timeNote": "Ora di Venezia",
   "weekdays": [
    "Domenica",
    "Lunedì",
@@ -76,7 +76,27 @@
    "it",
    "ru"
   ],
-  "intlAllDay": true
+  "intlAllDay": true,
+  "fixed": [
+   {
+    "_note": "Luis, 2026-12-07: «Pagine della storia» (Garibaldi) oggi alle 13:00 di Venezia = 15:00 di Mosca, preceduto da «La vita è bella con te» e dalla sigla. Solo una volta.",
+    "id": "pds-garibaldi",
+    "days": [
+     1
+    ],
+    "at": "13:00",
+    "before": [
+     {
+      "type": "song",
+      "id": "onde-1-08-la-vita-e-bella-con-te"
+     },
+     {
+      "type": "spot",
+      "id": "spot-it-1-onde-d-amore-tema"
+     }
+    ]
+   }
+  ]
  },
  "podcasts": {
   "langs": [

@@ -2401,6 +2401,23 @@
    "program": "a-tavola-con-lucrezia-replica",
    "duration": 61,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/lucrezia-carbonara-allegra-5.mp3"
+  },
+  {
+   "id": "pds-garibaldi",
+   "title": "L'Unità d'Italia e Giuseppe Garibaldi",
+   "artist": "Luis Fader",
+   "series": "Pagine della storia",
+   "issue": "L'Unità d'Italia e Giuseppe Garibaldi",
+   "desc": "Pagine della storia: l'Unità d'Italia e l'avventura di Giuseppe Garibaldi.",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Pagine della storia",
+   "worldLang": "it",
+   "voice": "talk",
+   "mood": "E",
+   "program": "pagine-della-storia",
+   "duration": 244,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/pagine-della-storia-garibaldi.mp3"
   }
  ]
 }

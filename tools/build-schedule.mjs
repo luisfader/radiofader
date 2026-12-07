@@ -43,6 +43,20 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
 const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
+// f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
+const GAP0 = S.rules.gapSec ?? 3;
+for (const f of FIX) {
+  if (!f.before) continue;
+  const pre = f.before.map(b => ({ type: b.type, p: b.type === "spot" ? (S.spots?.items || []).find(x => x.id === b.id) : music.find(t => t.id === b.id) })).filter(b => b.p);
+  const preDur = pre.reduce((n, b) => n + b.p.duration + GAP0, 0);
+  const main = { type: f.type, p: f.p };
+  f.seq = [...pre, main]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + main.p.duration };
+}
+const pushFix = (items, fx, t, part, wd) => {
+  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name }); return t + fx.p.duration + GAP0; }
+  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
+  return t;
+};
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
@@ -183,8 +197,7 @@ for (let wd = 0; wd < 7; wd++) {
       if (fx) {
         fx.done = true;
         if (t < fx.at) t = fx.at; // ровно в срок: если чуть раньше — короткая пауза (до ~15 с)
-        items.push({ t, type: fx.type, id: fx.p.id, part: part.name });
-        t += fx.p.duration + GAP; since = 0;
+        t = pushFix(items, fx, t, part, wd); since = 0;
         continue;
       }
       if (XS && t >= nextX) {
@@ -232,7 +245,7 @@ for (let wd = 0; wd < 7; wd++) {
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
-        else { pend.done = true; if (pend.at - t <= 20) t = pend.at; items.push({ t, type: pend.type, id: pend.p.id, part: part.name }); t += pend.p.duration + GAP; since = 0; continue; }
+        else { pend.done = true; if (pend.at - t <= 20) t = pend.at; t = pushFix(items, pend, t, part, wd); since = 0; continue; }
       }
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
@@ -249,14 +262,14 @@ for (let wd = 0; wd < 7; wd++) {
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
-for (const x of [...pool, ...intlPool, ...FIX.filter(f => f.type === "song").map(f => f.p), ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+for (const x of [...pool, ...intlPool, ...FIX.filter(f => f.type === "song").map(f => f.real || f.p), ...FIX.flatMap(f => (f.seq || []).filter(x => x.type === "song").map(x => x.p)), ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 // речь в передачах (voice "talk") показывается как выпуск, а не как песня
 for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
 for (const b of AB) for (const x of b.ads) if (used.has(x.id)) library[x.id] = { title: S.name, from: (b.label || S.strings.spot) + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const b of AB) for (const x of b.songs) if (used.has(x.id) && !library[x.id]) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 if (XS) for (const x of XS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
-for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
 const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};
