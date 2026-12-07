@@ -6,10 +6,13 @@
 (async function () {
   const here = document.currentScript.src;
   const base = document.body.dataset.station;
-  const [S, G] = await Promise.all([
-    fetch(base + "station.json").then(r => r.json()),
-    fetch(base + "schedule.json").then(r => r.json()),
-  ]);
+  // no-cache: el navegador pregunta al servidor si hay versión nueva (si no la hay, no baja nada)
+  const getJSON = f => fetch(base + f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
+  let S, G;
+  for (let k = 0; ; k++) { // sin red al abrir la página: reintentamos en vez de quedar muda
+    try { [S, G] = await Promise.all([getJSON("station.json"), getJSON("schedule.json")]); break; }
+    catch (e) { await new Promise(r => setTimeout(r, Math.min(30000, 2000 * 2 ** k))); }
+  }
   const T = S.strings, DAY = 86400;
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -63,7 +66,59 @@
 
   const audio = new Audio();
   audio.preload = "auto";
-  let on = false, cur = null, retry = null;
+  let on = false, cur = null, retry = null, nextSrc = null;
+
+  // Programa al día: una pestaña abierta durante horas vuelve a pedir schedule.json
+  // (cada 15 min y al volver a la pestaña), así no pide archivos que ya cambiaron.
+  let loadedAt = Date.now();
+  async function refresh() {
+    if (Date.now() - loadedAt < 15 * 60000) return;
+    loadedAt = Date.now();
+    try { G = await getJSON("schedule.json"); } catch { loadedAt -= 13 * 60000; }
+  }
+  setInterval(refresh, 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+
+  // Guardián: si un tema no empieza a sonar en 15 s (red lenta, archivo que no responde)
+  // lo intentamos una vez más; si vuelve a fallar, ponemos un instrumental de relleno
+  // hasta que empiece lo siguiente de la programación.
+  const TAP = { es: "Tocá ▶ para escuchar", it: "Tocca ▶ per ascoltare", ru: "Нажмите ▶, чтобы слушать" };
+  let watchdog = null, fails = 0, failedKey = null;
+  const keyOf = L => L.wd + ":" + L.i + ":" + L.item[1];
+  function guard() {
+    clearTimeout(watchdog);
+    watchdog = setTimeout(() => { if (on && audio.src !== SILENCE) fail(); }, 15000);
+  }
+  function fail() {
+    clearTimeout(watchdog);
+    if (!on || !cur) return;
+    const k = keyOf(cur);
+    fails = failedKey === k ? fails + 1 : 1;
+    failedKey = k;
+    $("#status").textContent = T.error;
+    if (fails < 2) { setTimeout(() => { if (on) tune(); }, 1500); return; }
+    setTimeout(() => { if (on && failedKey === k) filler(); }, fails > 2 ? 5000 : 500); // sin red: no martillar el servidor
+  }
+  function filler() {
+    const items = dayItems(cur.wd), nx = items[cur.i + 1];
+    const ms = Math.max(1000, ((nx ? nx[0] : DAY) - now().s) * 1000);
+    clearTimeout(retry);
+    retry = setTimeout(() => tune(true), ms); // a la hora del próximo ítem volvemos a la programación
+    const pool = Object.values(G.library).filter(y => y.voice === "instrumental" && y.src !== lib(cur.item[1]).src);
+    if (!pool.length) { hold(ms); return; }
+    const y = pool[Math.floor(Math.random() * pool.length)];
+    audio.loop = false;
+    audio.src = y.src;
+    play();
+    guard();
+  }
+  function play() {
+    if (!on) return;
+    audio.play().catch(e => {
+      // el navegador no deja sonar sin un toque del usuario: mostramos ▶ en vez de quedar «sintonizando»
+      if (e && e.name === "NotAllowedError") { toggle(false); $("#status").textContent = T.tapToPlay || TAP[S.lang] || TAP.ru; }
+    });
+  }
 
   // auto = переход по окончании трека: новый трек всегда начинается с нуля (после паузы между треками),
   // перематываем только если отстали от эфира больше чем на 12 секунд. При включении — сразу «в эфир».
@@ -80,12 +135,13 @@
   let waitUntil = 0; // Date.now(), когда пора включать следующий трек
   function hold(ms) {
     clearTimeout(retry);
+    clearTimeout(watchdog);
     waitUntil = Date.now() + ms;
     retry = setTimeout(() => tune(true), ms);
     if (!on) return;
     audio.loop = true;
     audio.src = SILENCE;
-    audio.play().catch(() => {});
+    play();
   }
   audio.addEventListener("timeupdate", () => { if (waitUntil && on && Date.now() >= waitUntil) tune(true); });
 
@@ -94,6 +150,8 @@
     waitUntil = 0;
     const L = locate(now());
     const x = lib(L.item[1]);
+    // este tema ya falló dos veces: seguimos con relleno hasta el siguiente
+    if (on && fails >= 2 && failedKey === keyOf(L)) { cur = L; render(); filler(); return; }
     if (L.offset > x.duration - 1) { // пауза между треками (или трек короче каталога): ждём следующий
       const items = dayItems(L.wd), nx = items[L.i + 1];
       hold(Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000));
@@ -103,23 +161,35 @@
     $("#status").textContent = T.loading;
     audio.loop = false;
     audio.src = x.src;
-    const seek = () => { const off = now().s - L.item[0]; if (off > (auto ? 12 : 1.5) && off < x.duration) audio.currentTime = off; };
+    const seek = () => {
+      const off = now().s - L.item[0];
+      // el archivo real es más corto que lo que dice el catálogo: no lo repetimos en bucle, esperamos al siguiente
+      if (audio.duration && off >= audio.duration - 0.5) { const nx = dayItems(L.wd)[L.i + 1]; hold(Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000)); return; }
+      if (off > (auto ? 12 : 1.5) && off < x.duration) audio.currentTime = off;
+    };
     audio.addEventListener("loadedmetadata", seek, { once: true });
-    if (on) audio.play().catch(() => {});
+    play();
+    if (on) guard();
     // заранее подгружаем следующий трек, чтобы он начался без задержки
+    // (recién cuando el actual ya suena, para no robarle ancho de banda en conexiones lentas)
     const items = dayItems(L.wd), nx = items[L.i + 1];
-    if (nx) pre.src = lib(nx[1]).src;
+    nextSrc = nx ? lib(nx[1]).src : null;
     render();
   }
 
-  audio.addEventListener("playing", () => { $("#status").textContent = ""; });
+  audio.addEventListener("playing", () => {
+    clearTimeout(watchdog);
+    $("#status").textContent = "";
+    if (nextSrc && pre.src !== nextSrc) pre.src = nextSrc;
+    if (cur && failedKey === keyOf(cur) && fails < 2) fails = 0; // sonó bien: olvidamos el fallo
+  });
+  // se cortó la red a mitad de un tema: si no se recupera en 15 s, el guardián actúa
+  audio.addEventListener("waiting", () => { if (on && audio.src !== SILENCE) guard(); });
+  audio.addEventListener("stalled", () => { if (on && audio.src !== SILENCE) guard(); });
   audio.addEventListener("ended", () => tune(true));
   audio.addEventListener("error", () => {
-    if (!on) return;
-    $("#status").textContent = T.error;
-    const items = dayItems(cur.wd), nx = items[cur.i + 1];
-    if (audio.src === SILENCE) return;
-    hold(Math.min(15000, Math.max(1000, ((nx ? nx[0] : DAY) - now().s) * 1000)));
+    if (!on || audio.src === SILENCE || !audio.getAttribute("src")) return;
+    fail();
   });
 
   function toggle(want) {
@@ -128,7 +198,7 @@
     $("#play").textContent = on ? "❚❚ " + T.pause : "▶ " + T.listen;
     document.body.classList.toggle("on", on);
     if (on) tune(); // после паузы возвращаемся в живой эфир
-    else { waitUntil = 0; clearTimeout(retry); audio.pause(); }
+    else { waitUntil = 0; clearTimeout(retry); clearTimeout(watchdog); audio.pause(); }
     presence.setPlaying(on);
   }
   $("#play").addEventListener("click", () => toggle(!on));
