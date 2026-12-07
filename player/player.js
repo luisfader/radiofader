@@ -56,6 +56,11 @@
   ls.onload = () => { presence = window.RadioFaderListeners(S.id, S.lang); presence.setPlaying(on); };
   document.head.appendChild(ls);
 
+  // botón «Cambiar de radio» (player/switcher.js)
+  const sw = document.createElement("script");
+  sw.src = new URL("switcher.js", here).href;
+  document.head.appendChild(sw);
+
   const audio = new Audio();
   audio.preload = "auto";
   let on = false, cur = null, retry = null;
