@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "source": "luisfadermusica/data.js",
  "tracks": [
   {
@@ -4212,6 +4212,24 @@
    "mood": "M",
    "duration": 272,
    "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/14-nessuno-ci-ha-visto.mp3"
+  },
+  {
+   "id": "maska-2-15-il-mistero-piu-grande",
+   "title": "Il mistero più grande",
+   "world": "maska",
+   "worldTitle": "Венецианская маска",
+   "disc": "Песнь сирен",
+   "discNames": {
+    "es": "Песнь сирен",
+    "ru": "Песнь сирен",
+    "en": "Песнь сирен",
+    "it": "Песнь сирен"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 260,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/15-il-mistero-piu-grande.mp3"
   },
   {
    "id": "golos-1-01-la-ciudad-acechada",
