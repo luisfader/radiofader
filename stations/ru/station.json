@@ -280,41 +280,57 @@
   ]
  },
  "_logic": "Логика дня (для всех станций): утро — радостные (E), день — энергичные (F), вечер и ужин — очень романтичные (A, повторы допустимы), 01–05 — ночь: 4 инструментала + 1 песня.",
- "extraSpots": {
-  "_note": "Новогодние спо́ты (одобрены Луисом 2026-12-06): по одному каждые 3 часа по кругу, в hh:10 после 00, 03, 06… — посередине между позывными каждые 20 минут.",
-  "everyMin": 180,
-  "offsetMin": 10,
-  "items": [
-   {
-    "id": "spot-ru-ng-1-zimnij-den",
-    "music": "Зимний день",
-    "mood": "newyear",
-    "duration": 19.54,
-    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-1-zimnij-den.mp3"
-   },
-   {
-    "id": "spot-ru-ng-2-snezhnoe-serdce",
-    "music": "Снежное сердце",
-    "mood": "newyear",
-    "duration": 19.54,
-    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-2-snezhnoe-serdce.mp3"
-   },
-   {
-    "id": "spot-ru-ng-3-corazon-de-invierno",
-    "music": "Corazón de invierno",
-    "mood": "newyear",
-    "duration": 19.54,
-    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-3-corazon-de-invierno.mp3"
-   },
-   {
-    "id": "spot-ru-ng-4-nevada-justiciera",
-    "music": "Nevada justiciera",
-    "mood": "newyear",
-    "duration": 19.54,
-    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-4-nevada-justiciera.mp3"
-   }
-  ]
- },
+ "extraSpots": [
+  {
+   "_note": "Новогодние спо́ты (одобрены Луисом 2026-12-06): по одному каждые 3 часа по кругу, в hh:10 после 00, 03, 06… — посередине между позывными каждые 20 минут.",
+   "everyMin": 180,
+   "offsetMin": 10,
+   "items": [
+    {
+     "id": "spot-ru-ng-1-zimnij-den",
+     "music": "Зимний день",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-1-zimnij-den.mp3"
+    },
+    {
+     "id": "spot-ru-ng-2-snezhnoe-serdce",
+     "music": "Снежное сердце",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-2-snezhnoe-serdce.mp3"
+    },
+    {
+     "id": "spot-ru-ng-3-corazon-de-invierno",
+     "music": "Corazón de invierno",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-3-corazon-de-invierno.mp3"
+    },
+    {
+     "id": "spot-ru-ng-4-nevada-justiciera",
+     "music": "Nevada justiciera",
+     "mood": "newyear",
+     "duration": 19.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-4-nevada-justiciera.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Эпический спот Луиса (2026-12-07): голос Луиса с эпическими эффектами на фоне «Страсти (Versión de combate)». Раз в 2 часа, в hh:50 после 01, 03, 05… — между позывными; генератор не ставит его вплотную к другим спо́там и рекламе.",
+   "everyMin": 120,
+   "offsetMin": 110,
+   "items": [
+    {
+     "id": "spot-ru-epic-1-strasti",
+     "music": "Страсти (Versión de combate)",
+     "mood": "epic",
+     "duration": 18.55,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-epic-1-strasti.mp3"
+    }
+   ]
+  }
+ ],
  "specials": [
   {
    "_note": "Воскресенье 23:00–24:00 (Луис, 2026-12-06). В начале — выпуски с program=romanticheskij-vecher (extra.json), дальше романтические песни.",
