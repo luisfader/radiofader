@@ -330,6 +330,20 @@
      "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-8-rock-los-justos.mp3"
     }
    ]
+  },
+  {
+   "_note": "Spot «Rinconcito» (Luis, 2026-12-08): voz femenina rioplatense sobre «Un rincón en tu corazón» (Уголок в твоём сердце). Cada 2 horas, hacia hh:30 de las horas pares (hora de Mendoza): lejos del spot rockero (hh:50 de las impares) y entre los spots de cada 20 minutos.",
+   "everyMin": 120,
+   "offsetMin": 30,
+   "items": [
+    {
+     "id": "spot-es-9-rinconcito",
+     "music": "Un rincón en tu corazón",
+     "mood": "calm",
+     "duration": 28.55,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-9-rinconcito.mp3"
+    }
+   ]
   }
  ],
  "sections": {
