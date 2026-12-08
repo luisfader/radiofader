@@ -611,5 +611,17 @@
    "11:00": "Книжная полка",
    "11:30": "Послесловие"
   }
- }
+ },
+ "trackIntros": [
+  {
+   "_note": "Луис, 2026-12-08: спот Софии («Северная любовь») звучит прямо перед «Статуя плачет», каждый раз.",
+   "track": "severnaya-1-05",
+   "spot": {
+    "id": "spot-ru-sofia",
+    "music": "София · Северная любовь",
+    "duration": 20.04,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-sofia.mp3"
+   }
+  }
+ ]
 }
