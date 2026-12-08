@@ -290,5 +290,58 @@
    "program": "a-tavola-con-lucrezia",
    "interleave": true
   }
- ]
+ ],
+ "sections": {
+  "Nostalgia": {
+   "00:00": "Vecchie lettere",
+   "00:30": "Il cassetto delle foto"
+  },
+  "Notte fonda": {
+   "01:00": "Sentiero di luna",
+   "02:00": "La città dorme",
+   "03:00": "L'ora dell'astronomo",
+   "04:00": "Prima dell'alba"
+  },
+  "Alba": {
+   "05:00": "Primi raggi",
+   "06:00": "Caffè alla finestra"
+  },
+  "Buongiorno, Sinea": {
+   "07:00": "Sveglia col sorriso",
+   "08:00": "Il tram del mattino",
+   "09:00": "Sole su Sinea"
+  },
+  "Pagine in onda": {
+   "10:00": "Apriamo il libro",
+   "11:00": "Il capitolo continua",
+   "12:00": "Segnalibro di mezzogiorno"
+  },
+  "Mezzogiorno": {
+   "13:00": "A tavola!",
+   "13:30": "Il dolce"
+  },
+  "Pomeriggio a tutto ritmo": {
+   "14:00": "A tutta velocità",
+   "15:00": "Ritmo di città",
+   "16:00": "Si balla in ufficio",
+   "17:00": "Ora di punta"
+  },
+  "Serata d'amore": {
+   "18:00": "Aperitivo per due",
+   "19:00": "Confessioni",
+   "20:00": "Lenti e abbracciati"
+  },
+  "L'ora internazionale": {
+   "21:00": "Il giro del mondo",
+   "21:30": "Cartoline da lontano"
+  },
+  "Notte di insonnia": {
+   "22:00": "Gondole al buio",
+   "23:00": "Ninna nanna per grandi"
+  },
+  "A tavola con Lucrezia": {
+   "18:00": "In cucina con Lucrezia",
+   "18:30": "Il segreto della ricetta"
+  }
+ }
 }

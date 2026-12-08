@@ -331,5 +331,58 @@
     }
    ]
   }
- ]
+ ],
+ "sections": {
+  "Nostalgia": {
+   "00:00": "Cartas viejas",
+   "00:30": "La caja de fotos"
+  },
+  "Trasnoche": {
+   "01:00": "Camino de luna",
+   "02:00": "La ciudad duerme",
+   "03:00": "La hora del desvelo",
+   "04:00": "Antes del alba"
+  },
+  "Amanecer": {
+   "05:00": "Primeros rayos",
+   "06:00": "Mate en la ventana"
+  },
+  "Buen día, Mendoza": {
+   "07:00": "Arriba, que hay sol",
+   "08:00": "Camino al trabajo",
+   "09:00": "Sol sobre los Andes"
+  },
+  "Páginas al aire": {
+   "10:00": "Abrimos el libro",
+   "11:00": "El capítulo que sigue",
+   "12:00": "Señalador de mediodía"
+  },
+  "Mediodía": {
+   "13:00": "Sobremesa",
+   "13:30": "Antes de la siesta"
+  },
+  "La tarde a todo ritmo": {
+   "14:00": "A toda máquina",
+   "15:00": "Ritmo de ciudad",
+   "16:00": "Bailando en la oficina",
+   "17:00": "Hora pico"
+  },
+  "Noches de amor": {
+   "18:00": "Vermut para dos",
+   "19:00": "Confesiones",
+   "20:00": "Lento y abrazados"
+  },
+  "La hora internacional": {
+   "21:00": "Vuelta al mundo",
+   "21:30": "Postales de lejos"
+  },
+  "Hora tranquila": {
+   "22:00": "Manta y té",
+   "23:00": "Canciones de cuna para grandes"
+  },
+  "Aroma a tango": {
+   "18:00": "Bandoneón y arrabal",
+   "18:30": "Milonga de domingo"
+  }
+ }
 }

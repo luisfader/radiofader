@@ -64,3 +64,5 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .prog-list li.cur time::after{content:" ▶"}
 .prog-list li.pod{color:var(--accent2)}
 .prog-list li.surprise span,.next li.surprise{color:#f2c94c;font-weight:600}
+.prog-list.sections li{font-size:15px}
+.prog-list.sections time{min-width:7.5em}

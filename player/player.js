@@ -251,11 +251,26 @@
 
   // ★ Sorpresa: los estrenos no se muestran en la grilla ni en «Далее» hasta que empiezan a sonar
   const SURPRISE = () => T.surprise || { es: "★ Sorpresa", it: "★ Sorpresa", ru: "★ Сюрприз" }[S.lang] || "★ Сюрприз";
-  const HINT = { es: "Tocá un programa para ver qué va a sonar", it: "Tocca un programma per vedere cosa suonerà", ru: "Нажмите на передачу — откроется, что в ней прозвучит" };
+  const HINT = S.sections
+    ? { es: "Tocá un programa para ver sus secciones", it: "Tocca un programma per vedere le sue sezioni", ru: "Нажмите на передачу — откроются её рубрики" }
+    : { es: "Tocá un programa para ver qué va a sonar", it: "Tocca un programma per vedere cosa suonerà", ru: "Нажмите на передачу — откроется, что в ней прозвучит" };
   const premiere = y => /★/.test((y.from || "") + (y.artist || ""));
   const hidden = (y, t, nowS) => premiere(y) && t > nowS;
   let openPart = null, scrollToCur = false;
+  // Radios con secciones (station.json «sections»): al abrir un programa se ven sus secciones
+  // de una hora o media hora, no los temas. Sin secciones (Faderok) se ven los temas.
+  function sectionsOf(p, nowS) {
+    const a = hms(p.from), b = hms(p.to);
+    const E = Object.entries(S.sections[p.name]).map(([t, n]) => [hms(t), n]).sort((x, y) => x[0] - y[0]);
+    return `<ol class="prog-list sections">` + E.map(([t, n], i) => {
+      const s = Math.max(t, a), e = Math.min(i + 1 < E.length ? E[i + 1][0] : b, b);
+      if (e <= s) return "";
+      const cls = nowS >= e ? "past" : nowS >= s ? "cur" : "";
+      return `<li class="${cls}"><time>${clock(s)}–${e >= DAY ? "24:00" : clock(e)}</time> <span>${esc(n)}</span></li>`;
+    }).join("") + `</ol>`;
+  }
   function contents(L, p, nowS) {
+    if (S.sections && S.sections[p.name]) return sectionsOf(p, nowS);
     const a = hms(p.from), b = hms(p.to), items = dayItems(L.wd);
     const li = items.map(([t, id, rr], i) => {
       if (t < a || t >= b) return "";
