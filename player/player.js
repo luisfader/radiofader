@@ -218,6 +218,8 @@
   function render() {
     const L = cur || locate(now());
     const x = lib(L.item[1]), isPod = !x.voice;
+    // las ilustraciones (player/illustrations.js) pueden cambiar según el tema que suena
+    if (window.RadioFaderTrack !== L.item[1]) { window.RadioFaderTrack = L.item[1]; document.dispatchEvent(new CustomEvent("radiofader:track", { detail: { id: L.item[1] } })); }
     const part = partAt(L.item[0], L.wd);
     $("#program").textContent = part.name;
     $("#programDesc").textContent = part.desc;
