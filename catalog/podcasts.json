@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "muzykalnyj-vtornik-1-ru",
+   "lang": "ru",
+   "series": "Музыкальный вторник",
+   "title": "От костра до наушников",
+   "issue": "Музыкальный вторник · Выпуск 1 · 8 декабря 2026",
+   "duration": 297,
+   "desc": "Первый выпуск «Музыкального вторника»: как музыка менялась на протяжении всей истории человечества — от костяных флейт первобытных людей до наших дней.",
+   "src": "https://luisfader.github.io/podcasts/podcasts/muzykalnyj-vtornik-1-ru.mp3"
+  },
+  {
    "id": "intervyu-franko-ru",
    "lang": "ru",
    "series": "Страницы в эфире",
