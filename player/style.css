@@ -66,3 +66,5 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .prog-list li.surprise span,.next li.surprise{color:#f2c94c;font-weight:600}
 .prog-list.sections li{font-size:15px}
 .prog-list.sections time{min-width:7.5em}
+/* выделенные пункты программы (highlight в station.json): золотой жирный */
+.next li.hl,.prog-list li.hl,.next li.hl small,.prog-list li.hl small,.prog-list li.hl .ic{color:#e6b422;font-weight:700}

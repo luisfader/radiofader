@@ -43,6 +43,7 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
 const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
+// f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
 for (const f of FIX) {
@@ -53,8 +54,8 @@ for (const f of FIX) {
   f.seq = [...pre, main]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + main.p.duration };
 }
 const pushFix = (items, fx, t, part, wd) => {
-  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name }); return t + fx.p.duration + GAP0; }
-  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
+  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name, hl: !!fx.highlight }); return t + fx.p.duration + GAP0; }
+  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && x.p === fx.real }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
   return t;
 };
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
@@ -304,7 +305,7 @@ const out = {
   station: S.id, name: S.name, timezone: S.timezone,
   note: "Сгенерировано tools/build-schedule.mjs — не редактировать вручную",
   dayparts: parts.map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })),
-  days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
+  days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.hl ? [i.t, i.id, i.rerun ? 1 : 0, 1] : i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
   library,
 };
 fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");

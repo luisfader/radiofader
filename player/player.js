@@ -230,10 +230,10 @@
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: x.title, artist: isPod ? x.from : (x.artist || x.from), album: S.name });
 
     const items = dayItems(L.wd), nowS = now().s;
-    $("#next").innerHTML = items.slice(L.i + 1, L.i + 7).map(([t, id, rr]) => {
+    $("#next").innerHTML = items.slice(L.i + 1, L.i + 7).map(([t, id, rr, hl]) => {
       const y = lib(id), p = !y.voice;
       if (hidden(y, t, nowS)) return `<li class="surprise"><time>${clock(t)}</time> ${esc(SURPRISE())}</li>`;
-      return `<li class="${p ? "pod" : ""}"><time>${clock(t)}</time> ${p ? "🎙 «" + esc(y.title) + "»" + (rr ? " · " + T.rerun : "") : esc(y.title) + ` <small>${esc(y.from)}</small>`}</li>`;
+      return `<li class="${p ? "pod" : ""}${hl ? " hl" : ""}"><time>${clock(t)}</time> ${p ? "🎙 «" + esc(y.title) + "»" + (rr ? " · " + T.rerun : "") : esc(y.title) + ` <small>${esc(y.from)}</small>`}</li>`;
     }).join("");
 
     // Grilla del día: cada programa se abre y muestra lo que va a sonar, en orden.
@@ -274,14 +274,14 @@
   function contents(L, p, nowS) {
     if (S.sections && S.sections[p.name]) return sectionsOf(p, nowS);
     const a = hms(p.from), b = hms(p.to), items = dayItems(L.wd);
-    const li = items.map(([t, id, rr], i) => {
+    const li = items.map(([t, id, rr, hl], i) => {
       if (t < a || t >= b) return "";
       const y = lib(id), cls = i === L.i ? "cur" : t < L.item[0] ? "past" : "";
       if (hidden(y, t, nowS)) return `<li class="surprise ${cls}"><time>${clock(t)}</time> <span>${esc(SURPRISE())}</span></li>`;
       const icon = !y.voice || y.voice === "talk" ? "🎙" : y.voice === "spot" ? "📻" : y.voice === "song" ? "♪" : "𝄞";
       const title = !y.voice ? "«" + y.title + "»" : y.title;
       const sub = !y.voice ? (y.issue || y.from) + (rr ? " · " + T.rerun : "") : [y.artist, y.from].filter(Boolean).join(" · ");
-      return `<li class="${cls}${!y.voice ? " pod" : ""}${y.voice === "spot" ? " spot" : ""}"><time>${clock(t)}</time> <span class="ic">${icon}</span> <span>${esc(title)}${sub ? ` <small>${esc(sub)}</small>` : ""}</span></li>`;
+      return `<li class="${cls}${!y.voice ? " pod" : ""}${y.voice === "spot" ? " spot" : ""}${hl ? " hl" : ""}"><time>${clock(t)}</time> <span class="ic">${icon}</span> <span>${esc(title)}${sub ? ` <small>${esc(sub)}</small>` : ""}</span></li>`;
     }).join("");
     return `<ol class="prog-list">${li}</ol>`;
   }
