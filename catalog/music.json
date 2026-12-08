@@ -7077,6 +7077,25 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/es/lucecita.mp3"
   },
   {
+   "id": "it-new-dolce-capriccio",
+   "title": "Dolce capriccio",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "ru": "Новые песни",
+    "es": "Nuevos temas"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "program": "faderok-notturno",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/dolce-capriccio.mp3"
+  },
+  {
    "id": "ru-new-padayushchaya-zvezda",
    "title": "Падающая звезда",
    "artist": "Luis Fader",
