@@ -48,10 +48,9 @@
   }
  },
  "music": {
-  "_note": "Canzoni: quelle cantate in italiano (mondi in italiano, «Anima italiana» e «Венецианская маска», cantata in italiano). Strumentali: da tutti i mondi; esclusi i 9 di «Волны любви» che in «Onde d'amore» hanno già il titolo italiano. tr: le canzoni in turco vanno in tutte le stazioni.",
+  "_note": "Canzoni: quelle cantate in italiano (mondi in italiano, «Anima italiana» e «Венецианская маска», cantata in italiano). Strumentali: da tutti i mondi; esclusi i 9 di «Волны любви» che in «Onde d'amore» hanno già il titolo italiano. Luis, 2026-12-08: le canzoni cantate NON in italiano (serbo, francese, inglese, turco, spagnolo…) suonano SOLO nell'«L'ora internazionale» (21–22); fuori da lì solo canzoni in italiano (incl. «Венецианская маска», cantata in italiano) e strumentali.",
   "worldLangs": [
-   "it",
-   "tr"
+   "it"
   ],
   "includeWorlds": [
    "maska"
@@ -77,7 +76,7 @@
    "it",
    "ru"
   ],
-  "intlAllDay": true,
+  "intlAllDay": false,
   "fixed": [
    {
     "_note": "Луис, 2026-12-07: «Сила скрипки» каждый день ровно в 06:00 (и только тогда), на всех четырёх радио.",
