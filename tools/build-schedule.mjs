@@ -307,6 +307,9 @@ for (let wd = 0; wd < 7; wd++) {
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
         else { pend.done = true; if (pend.at - t <= 20) t = pend.at; t = pushFix(items, pend, t, part, wd); since = 0; continue; }
       }
+      // S.trackIntros: [{track, spot}] — спот звучит прямо перед этим треком, где бы тот ни стоял (если помещается)
+      const intro = (S.trackIntros || []).find(x => x.track === s.id);
+      if (intro && intro.spot.duration + GAP + s.duration + GAP <= rem) { items.push({ t, type: "spot", id: intro.spot.id, part: part.name }); t += intro.spot.duration + GAP; }
       lastPlayed.set(s.id, abs); plays.set(s.id, (plays.get(s.id) || 0) + 1);
       recentWorlds.push(s.world); if (recentWorlds.length > 5) recentWorlds.shift();
       items.push({ t, type: "song", id: s.id, part: part.name });
@@ -342,6 +345,7 @@ for (const b of AB) for (const x of b.ads) if (used.has(x.id)) library[x.id] = {
 for (const b of AB) for (const x of b.songs) if (used.has(x.id) && !library[x.id]) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 for (const X of XSL) for (const x of X.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const id of afterHourSong) { const x = music.find(m => m.id === id); if (x && used.has(id) && !library[id]) library[id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src }; }
+for (const x of (S.trackIntros || []).map(i => i.spot)) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
