@@ -2671,6 +2671,24 @@
    "program": "dnevnye-temy-luisa",
    "duration": 200,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/pasiones-dramaticas.mp3"
+  },
+  {
+   "id": "es-new-llantos-apagados",
+   "title": "Llantos apagados (Приглушённый плач)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-es",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "program": "faderok-notturno",
+   "duration": 195,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/llantos-apagados.mp3"
   }
  ],
  "blocked": [
