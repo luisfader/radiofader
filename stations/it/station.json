@@ -150,13 +150,19 @@
     "at": "23:00"
    },
    {
-    "_note": "Luis, 2026-12-08: lezione di italiano (per gli studenti russi) solo martedì 8 e mercoledì 9 dicembre, ora di Mosca. Martedì sera alle 22:00 (Luis, per promuoverla). Una tantum: togliere dopo mercoledì 9.",
+    "_note": "Luis, 2026-12-08: lezione di italiano (per gli studenti russi) solo martedì 8 e mercoledì 9 dicembre, ora di Mosca. Martedì sera alle 22:00 (Luis, per promuoverla). Una tantum: togliere dopo mercoledì 9. Dopo ogni lezione suona «Duecento inverni» (after).",
     "id": "it-lezione-italiano-01",
     "days": [
      2
     ],
     "at": "17:30",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -164,7 +170,13 @@
      2
     ],
     "at": "19:30",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -172,7 +184,13 @@
      2
     ],
     "at": "22:00",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -180,7 +198,13 @@
      2
     ],
     "at": "23:30",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -188,7 +212,13 @@
      3
     ],
     "at": "12:00",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -196,7 +226,13 @@
      3
     ],
     "at": "15:00",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -204,7 +240,13 @@
      3
     ],
     "at": "19:00",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    },
    {
     "id": "it-lezione-italiano-01",
@@ -212,7 +254,13 @@
      3
     ],
     "at": "22:00",
-    "highlight": true
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "maska-1-17-duecento-inverni"
+     }
+    ]
    }
   ]
  },
