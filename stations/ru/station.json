@@ -44,9 +44,10 @@
   ],
   "excludeTracks": [
    "es-new-ataque-de-nieve",
-   "horizonte-1-08-tvoya-zadnica"
+   "horizonte-1-08-tvoya-zadnica",
+   "ru-new-my-vdvoyom"
   ],
-  "_noteExclude": "Луис, 2026-12-08: «Ядерный взрыв» (Таракан) — только на Faderok, не на Radio Fader.",
+  "_noteExclude": "Луис, 2026-12-08: «Ядерный взрыв» (Таракан) и «Мы вдвоём» — только на Faderok, не на Radio Fader.",
   "minDuration": 90,
   "_note": "onde: итальянские названия тех же инструменталов, что уже есть в «Волнах любви» fr: песни на французском тоже звучат на русской станции (решение Луиса). tr: песни на турецком звучат на обеих станциях (решение Луиса).",
   "homeLangs": [
