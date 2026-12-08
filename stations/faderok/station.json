@@ -93,7 +93,8 @@
    "maska-2-15-il-mistero-piu-grande",
    "it-new-non-piangere",
    "it-new-contro-il-muro",
-   "tr-new-sen-benim-kalemsin"
+   "tr-new-sen-benim-kalemsin",
+   "predchuvstvie-1-10-motivacion-38"
   ],
   "fixed": [],
   "_removed": [
@@ -168,7 +169,7 @@
  "timeNote": "Московское время",
  "featured": [
   {
-   "_note": "Луис, 2026-12-08: «Dolce capriccio» — ночная музыка, звучит только ночью: около 23:00 и около 03:00 МСК. Новые ночные песни: program \"faderok-notturno\" в extra.json.",
+   "_note": "Луис, 2026-12-08: «Dolce capriccio» и «Llantos apagados» — ночная музыка, звучат только ночью: около 23:00 и около 03:00 МСК. Новые ночные песни: program \"faderok-notturno\" в extra.json.",
    "from": "23:00",
    "to": "24:00",
    "program": "faderok-notturno"

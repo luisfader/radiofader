@@ -508,6 +508,21 @@
     "predchuvstvie-1-strasti"
    ],
    "spread": true
+  },
+  {
+   "_note": "Луис, 2026-12-08: «Llantos apagados» на русской станции — только ночью: около 23:30 и около 02:00 МСК.",
+   "from": "23:30",
+   "to": "24:00",
+   "tracks": [
+    "es-new-llantos-apagados"
+   ]
+  },
+  {
+   "from": "02:00",
+   "to": "03:00",
+   "tracks": [
+    "es-new-llantos-apagados"
+   ]
   }
  ],
  "sections": {
