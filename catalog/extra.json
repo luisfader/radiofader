@@ -834,23 +834,6 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/es/vuelves-en-primavera.mp3"
   },
   {
-   "id": "es-new-la-bailarina-en-la-sombra",
-   "title": "La bailarina en la sombra",
-   "artist": "Ahmed el Romántico",
-   "world": "extra-ahmed-el-romantico",
-   "worldTitle": "Ahmed el Romántico",
-   "disc": "Nuevos temas",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
-   },
-   "worldLang": "es",
-   "voice": "song",
-   "mood": "M",
-   "duration": 180,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-bailarina-en-la-sombra.mp3"
-  },
-  {
    "id": "es-new-tempestad-amorosa",
    "title": "Tempestad amorosa",
    "artist": "Elisa",
@@ -2540,6 +2523,13 @@
    "program": "audioroman-volny-lyubvi",
    "duration": 394,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/audioroman-volny-lyubvi-01.mp3"
+  }
+ ],
+ "blocked": [
+  {
+   "id": "es-new-la-bailarina-en-la-sombra",
+   "title": "La bailarina en la sombra",
+   "why": "Luis, 2026-12-07: «borrarlo, es horrible, que no suene en ningún lado» — en ninguna radio"
   }
  ]
 }

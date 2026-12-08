@@ -62,9 +62,16 @@ for (const w of P.worlds) {
 }
 
 // ---------- дополнительные треки (загружены прямо в радио: catalog/extra.json) ----------
+let blocked = [];
 if (fs.existsSync("catalog/extra.json")) {
-  for (const x of JSON.parse(fs.readFileSync("catalog/extra.json", "utf8")).tracks) if (!seen.has(x.src)) { seen.add(x.src); music.push(x); }
+  const extra = JSON.parse(fs.readFileSync("catalog/extra.json", "utf8"));
+  for (const x of extra.tracks) if (!seen.has(x.src)) { seen.add(x.src); music.push(x); }
+  blocked = extra.blocked || [];
 }
+// catalog/extra.json → blocked: песни, которые Луис запретил везде (по id или названию, без учёта регистра)
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+const isBlocked = t => blocked.some(b => b.id === t.id || (b.title && norm(b.title) === norm(t.title)));
+for (let i = music.length - 1; i >= 0; i--) if (isBlocked(music[i])) music.splice(i, 1);
 
 // ---------- подкасты ----------
 const litmir = await load(litmirArg, BASE + "litmir/index.html");

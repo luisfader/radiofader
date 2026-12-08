@@ -5353,23 +5353,6 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/es/vuelves-en-primavera.mp3"
   },
   {
-   "id": "es-new-la-bailarina-en-la-sombra",
-   "title": "La bailarina en la sombra",
-   "artist": "Ahmed el Romántico",
-   "world": "extra-ahmed-el-romantico",
-   "worldTitle": "Ahmed el Romántico",
-   "disc": "Nuevos temas",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
-   },
-   "worldLang": "es",
-   "voice": "song",
-   "mood": "M",
-   "duration": 180,
-   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-bailarina-en-la-sombra.mp3"
-  },
-  {
    "id": "es-new-tempestad-amorosa",
    "title": "Tempestad amorosa",
    "artist": "Elisa",
