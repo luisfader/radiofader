@@ -46,12 +46,16 @@ const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.i
 // f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
+// f.after: [{type:"song"|"spot", id}] — звучит подряд сразу после фиксированного элемента
+const seqItem = b => ({ type: b.type, p: b.type === "spot" ? (S.spots?.items || []).find(x => x.id === b.id) : music.find(t => t.id === b.id) });
 for (const f of FIX) {
-  if (!f.before) continue;
-  const pre = f.before.map(b => ({ type: b.type, p: b.type === "spot" ? (S.spots?.items || []).find(x => x.id === b.id) : music.find(t => t.id === b.id) })).filter(b => b.p);
+  if (!f.before && !f.after) continue;
+  const pre = (f.before || []).map(seqItem).filter(b => b.p);
+  const post = (f.after || []).map(seqItem).filter(b => b.p);
   const preDur = pre.reduce((n, b) => n + b.p.duration + GAP0, 0);
+  const postDur = post.reduce((n, b) => n + GAP0 + b.p.duration, 0);
   const main = { type: f.type, p: f.p };
-  f.seq = [...pre, main]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + main.p.duration };
+  f.seq = [...pre, main, ...post]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + main.p.duration + postDur };
 }
 const pushFix = (items, fx, t, part, wd) => {
   if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name, hl: !!fx.highlight }); return t + fx.p.duration + GAP0; }
