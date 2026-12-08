@@ -4,33 +4,140 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radio Fader</title>
-<link rel="stylesheet" href="player/style.css">
+<meta name="description" content="Radio Fader: las emisoras de Luis Fader. Elige una y escucha, las 24 horas.">
+<meta property="og:title" content="Radio Fader">
+<meta property="og:image" content="ru/studio.webp">
+<link rel="preload" as="image" href="ru/studio.webp">
+<style>
+:root{--bg:#0b0d1a;--ink:#f6f2ea;--muted:#b9b6c6;--accent:#e0577f;--accent2:#45c7c0;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
+  radial-gradient(900px 500px at 15% -5%,rgba(122,74,180,.35),transparent 60%),
+  radial-gradient(800px 500px at 95% 10%,rgba(224,87,127,.18),transparent 60%),var(--bg);min-height:100vh}
+a{color:inherit;text-decoration:none}
+
+/* portada */
+.hero{position:relative;min-height:340px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;z-index:-2;transform:scale(1.04);animation:drift 30s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,13,26,.15) 0%,rgba(11,13,26,.55) 55%,var(--bg) 100%)}
+@keyframes drift{to{transform:scale(1.12) translateY(-2%)}}
+.hero-in{width:100%;max-width:1080px;margin:0 auto;padding:40px 20px 22px}
+.logo{display:flex;align-items:center;gap:12px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(224,87,127,.28);animation:on 1.6s infinite}
+@keyframes on{50%{box-shadow:0 0 0 9px rgba(224,87,127,.05)}}
+.hero h1{margin:0;font-size:clamp(38px,7vw,64px);line-height:1;letter-spacing:.5px;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.hero p{margin:10px 0 0;font-size:clamp(16px,2.4vw,19px);color:#e9e4f2;text-shadow:0 1px 12px rgba(0,0,0,.7);max-width:620px}
+.onair{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;background:rgba(255,77,77,.16);border:1px solid rgba(255,77,77,.45);color:#ffb3b3}
+.onair i{width:7px;height:7px;border-radius:50%;background:#ff4d4d;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* emisoras */
+.wrap{max-width:1080px;margin:0 auto;padding:8px 20px 60px}
+.pick{margin:8px 0 16px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.st{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px;border-radius:20px;overflow:hidden;isolation:isolate;
+  border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .35s,box-shadow .35s,border-color .35s}
+.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(1.02)}
+.st::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(8,9,20,.55) 60%,rgba(8,9,20,.92) 100%)}
+.st:hover,.st:focus-visible{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 1px var(--c);border-color:var(--c);outline:0}
+.st:hover img,.st:focus-visible img{transform:scale(1.07);filter:saturate(1.15)}
+.st.wide{grid-column:1/-1;min-height:380px}
+.body{padding:20px 22px 20px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tag.clock{font-variant-numeric:tabular-nums}
+.st h2{margin:0;font-size:clamp(24px,3.4vw,32px);line-height:1.15;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.st p{margin:6px 0 0;color:#ddd9e6;font-size:15px;max-width:560px}
+.go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:9px 18px;border-radius:999px;font-weight:700;font-size:15px;color:#fff;background:var(--c);box-shadow:0 4px 18px rgba(0,0,0,.35);transition:gap .3s}
+.st:hover .go{gap:14px}
+.go svg{width:14px;height:14px}
+footer{margin-top:34px;text-align:center;font-size:13px;color:var(--muted)}
+@media (max-width:720px){.grid{grid-template-columns:1fr}.st,.st.wide{min-height:280px}.hero{min-height:280px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<main class="wrap">
-  <header>
+<header class="hero">
+  <img src="ru/studio.webp" alt="" fetchpriority="high">
+  <div class="hero-in">
     <div class="logo"><span class="dot"></span><h1>Radio Fader</h1></div>
-  </header>
-  <section>
-    <h2><a href="es/">Radio Fader en español</a></h2>
-    <p class="muted">Canciones en castellano, instrumentales y podcasts · hora de Mendoza</p>
-  </section>
-  <section>
-    <h2><a href="it/">Onda alla Fader</a></h2>
-    <p class="muted">Canzoni in italiano, strumentali e podcast · ora di Roma</p>
-  </section>
-  <section>
-    <h2><a href="onde/">Волны любви</a></h2>
-    <p class="muted">Музыка романа «Волны любви» на русском, итальянском и испанском · московское время</p>
-  </section>
-  <section>
-    <h2><a href="faderok/">Faderok</a></h2>
-    <p class="muted">Только рок: все рок-песни Луиса Фадера на всех языках · московское время</p>
-  </section>
-  <section>
-    <h2><a href="ru/">Radio Fader по-русски</a></h2>
-    <p class="muted">Песни, инструменталы и подкасты · московское время</p>
-  </section>
+    <p>La música y los podcasts de Luis Fader, las 24 horas. Elige tu emisora.</p>
+    <span class="onair"><i></i>En el aire</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="pick">Emisoras</h2>
+  <div class="grid">
+
+    <a class="st wide" href="ru/" lang="ru" style="--c:#c0392b">
+      <img src="ru/art/norte-04.webp" alt="" loading="lazy" style="object-position:center 20%">
+      <div class="body">
+        <div class="tags"><span class="tag">🇷🇺 По-русски</span><span class="tag clock" data-tz="Europe/Moscow" data-label="Москва"></span></div>
+        <h2>Radio Fader по-русски</h2>
+        <p>Песни, инструменталы и подкасты Луиса Фадера круглые сутки.</p>
+        <span class="go">Слушать <svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg></span>
+      </div>
+    </a>
+
+    <a class="st" href="es/" style="--c:#d9822b">
+      <img src="es/art/mendoza-03.webp" alt="" loading="lazy">
+      <div class="body">
+        <div class="tags"><span class="tag">🇦🇷 En español</span><span class="tag clock" data-tz="America/Argentina/Mendoza" data-label="Mendoza"></span></div>
+        <h2>Radio Fader en español</h2>
+        <p>Canciones en castellano, instrumentales y podcasts, con los Andes de fondo.</p>
+        <span class="go">Escuchar <svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg></span>
+      </div>
+    </a>
+
+    <a class="st" href="it/" lang="it" style="--c:#2a7fba">
+      <img src="it/art/venezia-01.webp" alt="" loading="lazy">
+      <div class="body">
+        <div class="tags"><span class="tag">🇮🇹 In italiano</span><span class="tag clock" data-tz="Europe/Rome" data-label="Venezia"></span></div>
+        <h2>Onda alla Fader</h2>
+        <p>Canzoni in italiano, strumentali, podcast e lezioni, da Venezia.</p>
+        <span class="go">Ascolta <svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg></span>
+      </div>
+    </a>
+
+    <a class="st" href="onde/" lang="ru" style="--c:#c2607a">
+      <img src="onde/art/natalia-02.webp" alt="" loading="lazy">
+      <div class="body">
+        <div class="tags"><span class="tag">🌊 Роман в музыке</span><span class="tag clock" data-tz="Europe/Moscow" data-label="Москва"></span></div>
+        <h2>Волны любви</h2>
+        <p>Музыка романа «Волны любви» на русском, итальянском и испанском.</p>
+        <span class="go">Слушать <svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg></span>
+      </div>
+    </a>
+
+    <a class="st" href="faderok/" lang="ru" style="--c:#1fb5ad">
+      <img src="faderok/art/rayo-01.webp" alt="" loading="lazy">
+      <div class="body">
+        <div class="tags"><span class="tag">⚡ Только рок</span><span class="tag clock" data-tz="Europe/Moscow" data-label="Москва"></span></div>
+        <h2>Faderok</h2>
+        <p>Все рок-песни Луиса Фадера на всех языках.</p>
+        <span class="go">Слушать <svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg></span>
+      </div>
+    </a>
+
+  </div>
+  <footer>Radio Fader · Luis Fader</footer>
 </main>
+
+<script>
+(function(){
+  var tags=document.querySelectorAll('.clock');
+  function tick(){
+    tags.forEach(function(t){
+      try{
+        var s=new Intl.DateTimeFormat('es',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:t.dataset.tz}).format(new Date());
+        t.textContent='🕒 '+t.dataset.label+' '+s;
+      }catch(e){t.remove()}
+    });
+  }
+  tick();setInterval(tick,20000);
+})();
+</script>
 </body>
 </html>
