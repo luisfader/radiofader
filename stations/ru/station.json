@@ -110,6 +110,15 @@
   ],
   "includeTracks": [
    "es-new-lucecita"
+  ],
+  "swaps": [
+   {
+    "_note": "Луис, 2026-12-08: сегодня в 21:00 после «Постановления номер один» — «Lucecita» вместо сербской песни. Разово.",
+    "day": 2,
+    "at": "21:00",
+    "from": "dikij-1-04-hladnoca-na-planini",
+    "to": "es-new-lucecita"
+   }
   ]
  },
  "podcasts": {
