@@ -7042,6 +7042,22 @@
    "program": "audioroman-volny-lyubvi",
    "duration": 394,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/audioroman-volny-lyubvi-01.mp3"
+  },
+  {
+   "id": "it-new-amore-d-inverno",
+   "title": "Amore d'inverno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "★ PRIMA ASSOLUTA! Nuova canzone",
+   "discNames": {
+    "it": "★ PRIMA ASSOLUTA! Nuova canzone"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 187,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-d-inverno.mp3"
   }
  ]
 }
