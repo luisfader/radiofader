@@ -7058,6 +7058,23 @@
    "mood": "*",
    "duration": 187,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-d-inverno.mp3"
+  },
+  {
+   "id": "es-new-lucecita",
+   "title": "Lucecita (Огонёк)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-es",
+   "worldTitle": "Luis Fader",
+   "disc": "★ ¡ESTRENO! Nuevo tema",
+   "discNames": {
+    "ru": "★ ПРЕМЬЕРА! Новая песня",
+    "es": "★ ¡ESTRENO! Nuevo tema"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/lucecita.mp3"
   }
  ]
 }
