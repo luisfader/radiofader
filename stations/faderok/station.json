@@ -95,16 +95,7 @@
    "it-new-contro-il-muro",
    "tr-new-sen-benim-kalemsin"
   ],
-  "fixed": [
-   {
-    "_note": "Луис, 2026-12-07: премьера «Sen Benim Kalemsin» перенесена на вторник 8 декабря 00:00 МСК (в 23:00 не вышла — GitHub Pages не успел обновиться). Разовая — убрать после эфира.",
-    "id": "tr-new-sen-benim-kalemsin",
-    "days": [
-     2
-    ],
-    "at": "00:00"
-   }
-  ],
+  "fixed": [],
   "_removed": [
    {
     "id": "corazonada-3-13-mujer-intrigadora",
