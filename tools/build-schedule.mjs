@@ -124,7 +124,15 @@ for (let wd = 0; wd < 7; wd++) {
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
   // S.featured: песни передачи (track.program) в окне from–to, через одну с обычными песнями
-  const ftToday = (S.featured || []).map(f => { const q = progTracks.filter(x => x.program === f.program); return { a: hm(f.from), b: hm(f.to), q: q.map((_, i) => q[(i + wd) % q.length]), prevFt: false }; });
+  // featured.days — только в эти дни; featured.tracks — ещё и обычные треки по id (в ротации остаются);
+  // featured.spread — песни передачи равномерно по всему окну (k-я не раньше a + (b−a)·k/n), а не через одну подряд
+  const ftToday = (S.featured || []).filter(f => !f.days || f.days.includes(wd)).map(f => {
+    const q = [...(f.program ? progTracks.filter(x => x.program === f.program) : []), ...(f.tracks || []).map(id => music.find(x => x.id === id)).filter(Boolean)];
+    const a = hm(f.from), b = hm(f.to);
+    // обычный трек из featured.tracks не звучит в ротации в этот день до окна
+    for (const x of q) if (!x.program && !((lastPlayed.get(x.id) ?? -1e9) > wd * DAY + a)) lastPlayed.set(x.id, wd * DAY + a);
+    return { a, b, spread: !!f.spread, n: q.length, done: 0, q: q.map((_, i) => q[(i + wd) % q.length]), prevFt: false };
+  });
   const abToday = AB.filter(b => !b.days || b.days.includes(wd)).map(b => ({ ...b }));
   const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
   // песня с фиксированным временем не звучит в ротации незадолго до своего часа (премьера — значит премьера)
@@ -240,8 +248,8 @@ for (let wd = 0; wd < 7; wd++) {
       // после блока передачи — всегда песня (не инструментал)
       let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
       const ft = ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
-      if (ft && !ft.prevFt) {
-        const x = ft.q.shift(); ft.prevFt = true;
+      if (ft && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
+        const x = ft.q.shift(); ft.prevFt = true; ft.done++;
         lastPlayed.set(x.id, abs); plays.set(x.id, (plays.get(x.id) || 0) + 1);
         items.push({ t, type: "song", id: x.id, part: part.name });
         t += x.duration + GAP; since++; afterProg = false;
