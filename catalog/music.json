@@ -7075,6 +7075,101 @@
    "mood": "*",
    "duration": 208,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/lucecita.mp3"
+  },
+  {
+   "id": "ru-new-padayushchaya-zvezda",
+   "title": "Падающая звезда",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "dnevnye-temy-luisa",
+   "duration": 261,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/padayushchaya-zvezda.mp3"
+  },
+  {
+   "id": "ru-new-ledyanoj-zamok",
+   "title": "Ледяной замок",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "dnevnye-temy-luisa",
+   "duration": 168,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/ledyanoj-zamok.mp3"
+  },
+  {
+   "id": "ru-new-strasti-na-royale",
+   "title": "Страсти (на рояле)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "dnevnye-temy-luisa",
+   "duration": 222,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/strasti-na-royale.mp3"
+  },
+  {
+   "id": "ru-new-plach-s-severa-na-royale",
+   "title": "Плач с севера (на рояле)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "dnevnye-temy-luisa",
+   "duration": 389,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/plach-s-severa-na-royale.mp3"
+  },
+  {
+   "id": "ru-new-pasiones-dramaticas",
+   "title": "Pasiones dramáticas (Драматические страсти)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "dnevnye-temy-luisa",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/pasiones-dramaticas.mp3"
   }
  ]
 }
