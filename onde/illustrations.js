@@ -1,4 +1,4 @@
-import("../player/illustrations.js?v=gallery-loop").then(({ rotateIllustrations }) => {
+import("../player/illustrations.js?v=15min").then(({ rotateIllustrations }) => {
   rotateIllustrations("Europe/Moscow", [
     { src: "../it/art/onde-01.webp", alt: "Наталья из «Волн любви» у окна, рядом с ней лиса." },
     { src: "../it/art/onde-02.webp", alt: "Наталья играет на фортепиано в кафе начала XX века." },

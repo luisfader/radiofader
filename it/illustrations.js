@@ -1,4 +1,4 @@
-import("../player/illustrations.js").then(({ rotateIllustrations }) => {
+import("../player/illustrations.js?v=15min").then(({ rotateIllustrations }) => {
   rotateIllustrations("Europe/Rome", [
     { src: "art/venezia-01.webp", alt: "Natalia veneziana sul balcone di un palazzo, con la maschera d’argento e Rialto sullo sfondo." },
     { src: "art/venezia-02.webp", alt: "Alessio e Laura studiano una vecchia mappa veneziana durante la cena." },

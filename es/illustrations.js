@@ -1,4 +1,4 @@
-import { rotateIllustrations } from "../player/illustrations.js";
+import { rotateIllustrations } from "../player/illustrations.js?v=15min";
 
 rotateIllustrations("America/Argentina/Mendoza", [
   { src: "art/anomalia-01.webp", alt: "Julieta descubre una luz violeta entre las rocas." },
@@ -24,4 +24,6 @@ rotateIllustrations("America/Argentina/Mendoza", [
   { src: "art/folclore-01.webp", alt: "Luis presenta un tango al micrófono, con un bandoneón a su lado." },
   { src: "art/folclore-02.webp", alt: "Julieta y Luis hacen una pausa en un sendero del piedemonte." },
   { src: "art/folclore-03.webp", alt: "Julieta conduce un programa desde un patio mendocino." },
+  { src: "art/lucecita-01.webp", alt: "Una chica de trenza toma té caliente junto a una ventana nevada; al lado, el estuche abierto de un violín.",
+    tracks: ["es-new-lucecita"], at: ["19:30", "22:00", "00:30", "03:00", "05:30"] },
 ]);

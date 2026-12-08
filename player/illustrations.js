@@ -1,8 +1,22 @@
+/* Radio Fader — ilustraciones de la estación.
+ * Cambian cada 15 minutos (hora de la estación). Todas las radios ven la misma imagen a la misma hora.
+ * Opciones por escena:
+ *   at: ["19:30", "22:00"]  → sale SOLO en esos turnos de 15 min (no entra en la rotación normal).
+ *   tracks: ["es-new-lucecita"] → sale mientras suena ese tema (manda sobre todo lo demás).
+ * player.js avisa qué suena con el evento "radiofader:track" (y window.RadioFaderTrack).
+ */
 export function rotateIllustrations(timeZone, scenes) {
   const illustration = document.querySelector(".studio-art");
   const studio = { src: illustration.getAttribute("src"), alt: illustration.alt };
-  const gallery = [studio, ...scenes];
+  const all = [studio, ...scenes];
+  const gallery = all.filter(scene => !scene.at);
+  const pinned = new Map();
+  for (const scene of all) for (const at of scene.at || []) {
+    const [h, m] = at.split(":").map(Number);
+    pinned.set((h * 60 + m) / 15 | 0, scene);
+  }
 
+  const SLOT = 15 * 60 * 1000;
   const HOUR = 60 * 60 * 1000;
   const DAY = 24 * HOUR;
   const stationClock = new Intl.DateTimeFormat("en-GB", {
@@ -22,9 +36,9 @@ export function rotateIllustrations(timeZone, scenes) {
     return calendarDate - (localClock - calendarDate);
   }
 
-  function shuffle(calendarDate) {
+  function shuffle(seedBase) {
     const order = [...gallery];
-    let seed = Math.imul(calendarDate / DAY, 0x9e3779b1);
+    let seed = Math.imul(seedBase, 0x9e3779b1) || 1;
     for (let index = order.length - 1; index > 0; index--) {
       seed ^= seed << 13;
       seed ^= seed >>> 17;
@@ -35,31 +49,39 @@ export function rotateIllustrations(timeZone, scenes) {
     return order;
   }
 
-  function pick(timestamp) {
-    if (gallery.length === 1) return studio;
-    if (gallery.length === 2) return gallery[Math.floor(timestamp / HOUR) & 1];
+  // La secuencia de un día: barajadas seguidas, sin repetir imagen en la unión.
+  const days = new Map();
+  function sequence(date, depth = 0) {
+    if (days.has(date)) return days.get(date);
+    const midnight = localMidnight(date);
+    const slots = Math.round((localMidnight(date + DAY) - midnight) / SLOT);
+    const before = depth < 1 ? sequence(date - DAY, depth + 1).list : [];
+    let previous = before[before.length - 1];
+    const list = [];
+    for (let round = 0; list.length < slots; round++) {
+      const order = shuffle(date / DAY * 16 + round);
+      if (order.length > 1 && order[0] === previous) [order[0], order[1]] = [order[1], order[0]];
+      list.push(...order);
+      previous = order[order.length - 1];
+    }
+    list.length = slots;
+    for (const [slot, scene] of pinned) if (slot < slots) list[slot] = scene;
+    const result = { midnight, list };
+    if (depth === 0) days.set(date, result);
+    return result;
+  }
 
+  let track = window.RadioFaderTrack;
+
+  function pick(timestamp) {
+    const byTrack = scenes.find(scene => scene.tracks && scene.tracks.includes(track));
+    if (byTrack) return byTrack;
+    if (gallery.length === 1 && !pinned.size) return studio;
     const { year, month, day } = localParts(timestamp);
     const date = Date.UTC(year, month - 1, day);
-    const midnight = localMidnight(date);
-    const slot = Math.floor((timestamp - midnight) / HOUR);
-    const order = shuffle(date);
-    const index = slot % order.length;
-    const lastSlot = (localMidnight(date + DAY) - midnight) / HOUR - 1;
-    const lastIndex = lastSlot % order.length;
-
-    // Keep the last scene independent of the swap used to start the day.
-    if (slot === lastSlot && lastIndex === 0) return order[1];
-
-    const yesterday = date - DAY;
-    const previousSlot = (midnight - localMidnight(yesterday)) / HOUR - 1;
-    const previousIndex = previousSlot % order.length || 1;
-    const previousLast = shuffle(yesterday)[previousIndex];
-    if (order[0] === previousLast) {
-      const swap = lastIndex === 1 ? 2 : 1;
-      [order[0], order[swap]] = [order[swap], order[0]];
-    }
-    return order[index];
+    const { midnight, list } = sequence(date);
+    const slot = Math.min(list.length - 1, Math.floor((timestamp - midnight) / SLOT));
+    return list[slot];
   }
 
   let timer;
@@ -86,9 +108,13 @@ export function rotateIllustrations(timeZone, scenes) {
       };
       next.src = scene.src;
     }
-    timer = setTimeout(update, HOUR - now % HOUR);
+    timer = setTimeout(update, SLOT - now % SLOT + 50);
   }
 
+  document.addEventListener("radiofader:track", event => {
+    track = event.detail.id;
+    update();
+  });
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) update();
   });

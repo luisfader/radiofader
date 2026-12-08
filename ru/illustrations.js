@@ -1,4 +1,4 @@
-import { rotateIllustrations } from "../player/illustrations.js";
+import { rotateIllustrations } from "../player/illustrations.js?v=15min";
 
 rotateIllustrations("Europe/Moscow", [
   { src: "art/norte-01.webp", alt: "София с фонарём на заснеженной тропе в сосновом лесу." },
@@ -28,4 +28,6 @@ rotateIllustrations("Europe/Moscow", [
   { src: "art/romance-02.webp?v=ondas-luis", alt: "Под шум дождя Луис целует Наталью в лоб. В её руках красная роза." },
   { src: "art/romance-03.webp", alt: "София склоняет голову на плечо Романа со скрипкой на зимней веранде." },
   { src: "art/romance-04.webp", alt: "Алессио и Лаура держатся за руки у венецианского канала в сумерках." },
+  { src: "art/lucecita-01.webp", alt: "Девочка с косой пьёт горячий чай у заснеженного окна; рядом — открытый футляр со скрипкой.",
+    tracks: ["es-new-lucecita"], at: ["19:30", "22:00", "00:30", "03:00", "05:30"] },
 ]);
