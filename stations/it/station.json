@@ -94,12 +94,19 @@
     "at": "06:00"
    },
    {
-    "_note": "Luis, 2026-12-08: «Amore d'inverno» oggi (martedì) alle 11:00 MSK = 09:00 Venezia, poi ogni 2 ore fino alle 23:00 MSK (21:00 Venezia). Una tantum: togliere stasera (altrimenti si ripete ogni martedì).",
+    "_note": "Luis, 2026-12-08: «Amore d'inverno» oggi (martedì) 09:00 Venezia, poi 09:20 (= 11:20 MSK, Luis), poi ogni 2 ore fino alle 21:00 Venezia. Una tantum: togliere stasera.",
     "id": "it-new-amore-d-inverno",
     "days": [
      2
     ],
     "at": "09:00"
+   },
+   {
+    "id": "it-new-amore-d-inverno",
+    "days": [
+     2
+    ],
+    "at": "09:20"
    },
    {
     "id": "it-new-amore-d-inverno",
