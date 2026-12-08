@@ -1,8 +1,27 @@
-import { rotateIllustrations } from "../player/illustrations.js?v=15min";
+import { rotateIllustrations } from "../player/illustrations.js?v=hora";
 
 rotateIllustrations("Europe/Moscow", [
-  {
-    src: "proyecto-r.webp",
-    alt: "Оксана поёт в микрофон на фоне крепости под бирюзовым сиянием. На переднем плане — надпись FADEROK.",
-  },
-]);
+  { src: "art/escenario-01.webp", alt: "Вокалист выступает под дождём у бирюзовой крепости." },
+  { src: "art/escenario-02.webp", alt: "Вокалист начинает концерт на рассвете." },
+  { src: "art/escenario-03.webp", alt: "Вокалист ведёт ритм перед слушателями." },
+  { src: "art/escenario-04.webp", alt: "После концерта вокалист остаётся на пустой сцене." },
+  { src: "art/estudio-01.webp", alt: "Вокалист записывает партию в студии «Проекта R»." },
+  { src: "art/estudio-02.webp", alt: "Вокалист слушает запись у пульта." },
+  { src: "art/estudio-03.webp", alt: "Вокалист правит текст перед репетицией." },
+  { src: "art/estudio-04.webp", alt: "Вокалист настраивает микрофон перед выходом." },
+  { src: "art/bastion-01.webp", alt: "Вокалист идёт через двор крепости «Наша утопия»." },
+  { src: "art/bastion-02.webp", alt: "Вокалист репетирует в бирюзовой башне." },
+  { src: "art/bastion-03.webp", alt: "Вокалист смотрит на северное сияние со стены крепости." },
+  { src: "art/bastion-04.webp", alt: "Вокалист спускается по ступеням бирюзовой крепости." },
+  { src: "art/banda-01.webp", alt: "Оксана и вокалист репетируют у двух микрофонов." },
+  { src: "art/banda-02.webp", alt: "Оксана показывает рифф, вокалист держит ритм." },
+  { src: "art/banda-03.webp", alt: "Музыканты проверяют звук на открытой сцене." },
+  { src: "art/banda-04.webp", alt: "Оксана и вокалист выступают на фоне бирюзовой крепости." },
+  { src: "art/musicos-01.webp", alt: "Оксана настраивает гитару перед репетицией." },
+  { src: "art/musicos-02.webp", alt: "Оксана играет акустический проигрыш на стене крепости." },
+  { src: "art/musicos-03.webp", alt: "Оксана и вокалист обсуждают запись в аппаратной." },
+  { src: "art/musicos-04.webp", alt: "Оксана и вокалист сворачивают кабели после концерта." },
+  { src: "art/camino-01.webp", alt: "Вокалист несёт усилитель к воротам крепости." },
+  { src: "art/camino-02.webp", alt: "Вокалист идёт по ущелью к бирюзовой крепости." },
+  { src: "art/rayo-01.webp", alt: "Оксана одна на сцене. Из её гитары вырывается золотая молния." },
+], { minutes: 60 });

@@ -1,11 +1,11 @@
 /* Radio Fader — ilustraciones de la estación.
- * Cambian cada 15 minutos (hora de la estación). Todas las radios ven la misma imagen a la misma hora.
+ * Cambian cada 15 minutos por defecto, según la hora de la estación.
  * Opciones por escena:
- *   at: ["19:30", "22:00"]  → sale SOLO en esos turnos de 15 min (no entra en la rotación normal).
+ *   at: ["19:30", "22:00"]  → sale SOLO en esos turnos (no entra en la rotación normal).
  *   tracks: ["es-new-lucecita"] → sale mientras suena ese tema (manda sobre todo lo demás).
  * player.js avisa qué suena con el evento "radiofader:track" (y window.RadioFaderTrack).
  */
-export function rotateIllustrations(timeZone, scenes) {
+export function rotateIllustrations(timeZone, scenes, { minutes = 15 } = {}) {
   const illustration = document.querySelector(".studio-art");
   const studio = { src: illustration.getAttribute("src"), alt: illustration.alt };
   const all = [studio, ...scenes];
@@ -13,10 +13,10 @@ export function rotateIllustrations(timeZone, scenes) {
   const pinned = new Map();
   for (const scene of all) for (const at of scene.at || []) {
     const [h, m] = at.split(":").map(Number);
-    pinned.set((h * 60 + m) / 15 | 0, scene);
+    pinned.set(Math.floor((h * 60 + m) / minutes), scene);
   }
 
-  const SLOT = 15 * 60 * 1000;
+  const SLOT = minutes * 60 * 1000;
   const HOUR = 60 * 60 * 1000;
   const DAY = 24 * HOUR;
   const stationClock = new Intl.DateTimeFormat("en-GB", {
