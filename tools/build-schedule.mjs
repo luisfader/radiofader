@@ -78,6 +78,15 @@ const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm(b.at), songs: music.filte
 // S.extraSpots: один набор или список наборов, у каждого свой everyMin/offsetMin и своя очередь
 const XSL = [].concat(S.extraSpots || []).filter(x => x.items && x.items.length).map(x => ({ ...x, i: 0 }));
 const lastPlayed = new Map();   // id → абсолютное время (сек от начала недели)
+// rules.maxPerDay: одна и та же песня — не больше N раз за сутки (считаются все песни дня, включая фиксированные)
+const MAXD = S.rules.maxPerDay || Infinity;
+let dayItems = [], dayScan = 0;
+const dayCnt = new Map();
+const playsToday = id => { while (dayScan < dayItems.length) { const x = dayItems[dayScan++]; if (x.type === "song") dayCnt.set(x.id, (dayCnt.get(x.id) || 0) + 1); } return dayCnt.get(id) || 0; };
+const capOk = t => playsToday(t.id) < MAXD;
+// rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
+const VP = S.rules.varietyPower || 1;
+const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
 const plays = new Map();
 const recentWorlds = [];
 
@@ -88,7 +97,8 @@ function chooseSong(part, absT, slot) {
   if (part.tracks) {
     // передача со своим списком (например, «Olor a tango»)
     const own = part.tracks.map(id => music.find(t => t.id === id)).filter(Boolean);
-    let c = own.filter(t => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= 3600);
+    let c = own.filter(t => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= 3600);
+    if (!c.length) c = own.filter(capOk);
     if (!c.length) c = own;
     if (c.length) return pickWeighted(c, t => 1 / (1 + 0.3 * (plays.get(t.id) || 0)));
   }
@@ -98,19 +108,21 @@ function chooseSong(part, absT, slot) {
     const wdNow = Math.floor(absT / DAY), todays = intlPool.filter(t => !t.days || t.days.includes(wdNow));
     const due = todays.filter(t => t.days && !lastPlayed.has(t.id + "@" + wdNow));
     if (due.length) { const x = due[0]; lastPlayed.set(x.id + "@" + wdNow, absT); return x; }
-    let c = todays.filter(t => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep);
+    let c = todays.filter(t => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep);
+    if (!c.length) c = todays.filter(capOk);
     if (!c.length) c = todays;
-    return pickWeighted(c, t => moodW(part, t.mood) / (1 + 0.3 * (plays.get(t.id) || 0)));
+    return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
   }
   const wantInstr = part.pattern ? part.pattern[slot % part.pattern.length] === "I" : rnd() < part.instrumental;
   const blockedWorld = recentWorlds.length >= S.rules.maxSameWorldInRow &&
     recentWorlds.slice(-S.rules.maxSameWorldInRow).every(w => w === recentWorlds.at(-1)) ? recentWorlds.at(-1) : null;
-  const ok = (t, sep) => (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep && t.world !== blockedWorld;
+  const ok = (t, sep) => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep && t.world !== blockedWorld;
   let c = pool.filter(t => ok(t, sepSec) && (t.voice === "instrumental") === wantInstr);
   if (!c.length) c = pool.filter(t => ok(t, sepSec));
   if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
+  if (!c.length) c = pool.filter(capOk);
   if (!c.length) c = pool;
-  return pickWeighted(c, t => moodW(part, t.mood) / (1 + 0.3 * (plays.get(t.id) || 0)));
+  return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
 }
 
 const days = [];
@@ -122,6 +134,7 @@ for (let wd = 0; wd < 7; wd++) {
   // повтор коротких выпусков в том же порядке: между эфиром и повтором проходит ~7 часов
   const shortQ = S.podcasts.repeatShort ? [...firstRun, ...firstRun] : firstRun;
   const items = [];
+  dayItems = items; dayScan = 0; dayCnt.clear();
   const seenToday = new Set();
   let t = 0, nextSpot = 0;
   // S.featured: песни передачи (track.program) в окне from–to, через одну с обычными песнями
@@ -190,7 +203,8 @@ for (let wd = 0; wd < 7; wd++) {
           if (k === ads.length - 1 && !ab.songsAfterLast) return;
           for (let n = 0; n < (ab.songsBetween || 2); n++) {
             const abs = wd * DAY + t;
-            let c = ab.songs.filter(x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec);
+            let c = ab.songs.filter(x => capOk(x) && (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec);
+            if (!c.length) c = ab.songs.filter(capOk);
             if (!c.length) c = ab.songs;
             const sg = pickWeighted(c, x => 1 / (1 + 0.3 * (plays.get(x.id) || 0)));
             lastPlayed.set(sg.id, abs); plays.set(sg.id, (plays.get(sg.id) || 0) + 1);
@@ -259,15 +273,15 @@ for (let wd = 0; wd < 7; wd++) {
       if (ft) ft.prevFt = false;
       if (rem < 480) {
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
-        const fresh = x => (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
+        const fresh = x => capOk(x) && (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
         let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
-        if (!fit.length) fit = pool.filter(x => x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
+        if (!fit.length) fit = pool.filter(x => capOk(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
         // перед фиксированным: остаток после песни либо большой (ещё несколько песен), либо закрывается одной песней точно — иначе оно началось бы раньше
         const closes = r => !(pend && remPend === rem) || r >= 300 || pool.some(y => y.duration + GAP <= r && y.duration + GAP >= r - 15);
         if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120 && closes(rem - x.duration - GAP));
         if (!fit.length && pend && remPend === rem) fit = pool.filter(x => fresh(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
-        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
-        if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood));
+        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => capOk(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
+        if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood) * (S.rules.varietyPower ? freshW(x) : 1));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
         else { pend.done = true; if (pend.at - t <= 20) t = pend.at; t = pushFix(items, pend, t, part, wd); since = 0; continue; }

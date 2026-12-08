@@ -36,7 +36,7 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 | 20–22 | Вечер любви | Canciones de amor + un episodio largo |
 | 22–24 | Тихий час | Solo música, lluvia, misterio y ternura |
 
-Reglas: una canción no se repite antes de 3 horas; nunca más de 2 seguidas del mismo mundo; los episodios cortos suenan dos veces por día (estreno y повтор ~7 h después), los largos una vez.
+Reglas: una canción no suena más de 3 veces por día (`rules.maxPerDay`) y la rotación da prioridad a las que menos sonaron en la semana (`rules.varietyPower`); no se repite antes de 3 horas; nunca más de 2 seguidas del mismo mundo; los episodios cortos suenan dos veces por día (estreno y повтор ~7 h después), los largos una vez.
 
 Música de la estación rusa: todas las pistas de los mundos en ruso (cantadas e instrumentales) + los instrumentales de los demás mundos (El misterio de los Fader, Ondas de amor…). Quedan fuera las canciones cantadas en castellano/italiano/inglés/serbio de mundos no rusos, y el disco «Onde d'amore» (son los mismos instrumentales de «Волны любви» con otro nombre). Todo eso se cambia en `station.json`.
 

@@ -166,6 +166,9 @@
  },
  "rules": {
   "songSeparationMin": 90,
+  "maxPerDay": 3,
+  "varietyPower": 2,
+  "_noteVariety": "Луис, 2026-12-08: одна песня — не больше 3 раз в день; ротация разнообразнее (редкие песни в приоритете).",
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [
    4,
