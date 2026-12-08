@@ -2689,6 +2689,23 @@
    "program": "faderok-notturno",
    "duration": 195,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/llantos-apagados.mp3"
+  },
+  {
+   "id": "it-lezione-italiano-01",
+   "title": "Lezione 1: Duecento inverni",
+   "artist": "Luis Fader",
+   "series": "Урок итальянского",
+   "issue": "Lezione 1 · Duecento inverni: времена года и сотни",
+   "desc": "Урок итальянского для русскоязычных слушателей: времена года (inverno, primavera, estate, autunno) и сотни (cento, duecento). Объяснения по-русски, примеры по-итальянски. Фоном — «Verdegrado».",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Урок итальянского",
+   "worldLang": "it",
+   "voice": "talk",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 206,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/lezione-italiano-01.mp3"
   }
  ],
  "blocked": [

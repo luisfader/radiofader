@@ -148,6 +148,71 @@
      2
     ],
     "at": "21:00"
+   },
+   {
+    "_note": "Luis, 2026-12-08: lezione di italiano (per gli studenti russi) 4 volte al giorno solo martedì 8 e mercoledì 9 dicembre. Una tantum: togliere dopo mercoledì 9.",
+    "id": "it-lezione-italiano-01",
+    "days": [
+     2
+    ],
+    "at": "15:30",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     2
+    ],
+    "at": "17:30",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     2
+    ],
+    "at": "19:30",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     2
+    ],
+    "at": "21:30",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     3
+    ],
+    "at": "10:00",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     3
+    ],
+    "at": "13:00",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     3
+    ],
+    "at": "17:00",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     3
+    ],
+    "at": "20:00",
+    "highlight": true
    }
   ]
  },
