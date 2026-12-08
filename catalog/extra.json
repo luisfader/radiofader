@@ -2236,6 +2236,63 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/es/cuando-no-estas.mp3"
   },
   {
+   "id": "es-new-pensando-en-vos-remix-i",
+   "title": "Pensando en vos (Remix I)",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "program": "natalia-de-arte-madrugada",
+   "duration": 102,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/pensando-en-vos-remix-i.mp3"
+  },
+  {
+   "id": "es-new-aire",
+   "title": "Aire",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "program": "natalia-de-arte-madrugada",
+   "duration": 114,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/aire.mp3"
+  },
+  {
+   "id": "es-new-somos-las-nubes",
+   "title": "Somos las nubes",
+   "artist": "Natalia de Arte",
+   "world": "extra-natalia-de-arte",
+   "worldTitle": "Natalia de Arte",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "program": "natalia-de-arte-madrugada",
+   "duration": 180,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/somos-las-nubes.mp3"
+  },
+  {
    "id": "en-new-let-me-dream",
    "title": "Let me dream",
    "artist": "The Robert Project",

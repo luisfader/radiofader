@@ -120,6 +120,31 @@
   },
   {
    "from": "01:00",
+   "to": "03:00",
+   "name": "Trasnoche",
+   "desc": "La noche: cuatro instrumentales y una canción, y así toda la noche.",
+   "moods": "MLA",
+   "instrumental": 0.8,
+   "pattern": "IIIIS",
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-08: cuatro canciones de Natalia de Arte todos los días a las 03:00 de Mendoza (09:00 de Moscú), intercaladas con otras románticas (canción de Natalia, romántica, canción de Natalia…). Solo suenan acá (Tu silencio también en su franja de las 16:00).",
+   "from": "03:00",
+   "to": "03:30",
+   "name": "Madrugada con Natalia de Arte",
+   "desc": "Las canciones nuevas de Natalia de Arte, cada una seguida de una canción de amor.",
+   "moods": "A",
+   "instrumental": 0,
+   "podcasts": 0,
+   "program": "natalia-de-arte-madrugada",
+   "programTracks": [
+    "es-new-tu-silencio"
+   ],
+   "interleave": true
+  },
+  {
+   "from": "03:30",
    "to": "05:00",
    "name": "Trasnoche",
    "desc": "La noche: cuatro instrumentales y una canción, y así toda la noche.",
@@ -354,7 +379,7 @@
   "Trasnoche": {
    "01:00": "Camino de luna",
    "02:00": "La ciudad duerme",
-   "03:00": "La hora del desvelo",
+   "03:30": "La hora del desvelo",
    "04:00": "Antes del alba"
   },
   "Amanecer": {
@@ -397,6 +422,9 @@
   "Aroma a tango": {
    "18:00": "Bandoneón y arrabal",
    "18:30": "Milonga de domingo"
+  },
+  "Madrugada con Natalia de Arte": {
+   "03:00": "Pensando en vos"
   }
  }
 }
