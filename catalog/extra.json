@@ -2689,6 +2689,24 @@
    "program": "faderok-notturno",
    "duration": 195,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/llantos-apagados.mp3"
+  },
+  {
+   "id": "ru-new-my-vdvoyom",
+   "title": "Мы вдвоём",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 197,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/my-vdvoyom.mp3"
   }
  ],
  "blocked": [
