@@ -165,5 +165,18 @@
    "podcasts": 0
   }
  ],
- "timeNote": "Московское время"
+ "timeNote": "Московское время",
+ "featured": [
+  {
+   "_note": "Луис, 2026-12-08: «Dolce capriccio» — ночная музыка, звучит только ночью: около 23:00 и около 03:00 МСК. Новые ночные песни: program \"faderok-notturno\" в extra.json.",
+   "from": "23:00",
+   "to": "24:00",
+   "program": "faderok-notturno"
+  },
+  {
+   "from": "03:00",
+   "to": "04:00",
+   "program": "faderok-notturno"
+  }
+ ]
 }
