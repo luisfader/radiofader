@@ -110,15 +110,6 @@
   ],
   "includeTracks": [
    "es-new-lucecita"
-  ],
-  "swaps": [
-   {
-    "_note": "Луис, 2026-12-08: сегодня в 21:00 после «Постановления номер один» — «Lucecita» вместо сербской песни. Разово.",
-    "day": 2,
-    "at": "21:00",
-    "from": "dikij-1-04-hladnoca-na-planini",
-    "to": "es-new-lucecita"
-   }
   ]
  },
  "podcasts": {
@@ -347,6 +338,13 @@
     "mood": "comedy",
     "duration": 31.76,
     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-comunicado-1.mp3"
+   }
+  ],
+  "after": [
+   {
+    "_note": "Луис, 2026-12-08: каждый день в 21:00 сразу после «Постановления номер один» — «Lucecita». Позывной этого часа — после неё.",
+    "hour": 21,
+    "id": "es-new-lucecita"
    }
   ]
  },
