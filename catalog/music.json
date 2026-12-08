@@ -4106,6 +4106,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/15-duecento-inverni-e-unestate.mp3"
   },
   {
+   "id": "maska-1-17-duecento-inverni",
+   "title": "Duecento inverni",
+   "world": "maska",
+   "worldTitle": "Венецианская маска",
+   "disc": "Венецианская маска",
+   "discNames": {
+    "es": "Венецианская маска",
+    "ru": "Венецианская маска",
+    "en": "Венецианская маска",
+    "it": "Венецианская маска"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 156,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/17-duecento-inverni.mp3"
+  },
+  {
    "id": "maska-2-09-il-canto-delle-sirene",
    "title": "Il canto delle sirene",
    "world": "maska",
