@@ -310,6 +310,19 @@ for (let wd = 0; wd < 7; wd++) {
   days.push({ weekday: wd, items });
 }
 
+// S.music.swaps: разовая замена трека в готовой сетке, без пересчёта остального дня
+// {day, at:"HH:MM", from:id, to:id}: первый from не раньше at; следующие элементы сдвигаются на разницу длительностей до ближайшего фиксированного/конца часа
+for (const w of (S.music.swaps || [])) {
+  const d = days.find(x => x.weekday === w.day); if (!d) continue;
+  const at = hm(w.at), i = d.items.findIndex(x => x.t >= at && x.id === w.from);
+  const to = music.find(x => x.id === w.to), fr = music.find(x => x.id === w.from);
+  if (i < 0 || !to || !fr) { console.warn("swap не найден:", w.from, "→", w.to); continue; }
+  d.items[i].id = to.id; pool.includes(to) || pool.push(to);
+  const delta = to.duration - fr.duration;
+  const stop = d.items.findIndex((x, k) => k > i && FIX.some(f => f.days.includes(w.day) && Math.abs(f.at - x.t) < 1));
+  for (let k = i + 1; k < (stop < 0 ? d.items.length : stop); k++) d.items[k].t += delta;
+}
+
 // ---------- запись ----------
 // если подкастов для части нет (пока не записаны), берём описание без них: descNoPodcasts
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
