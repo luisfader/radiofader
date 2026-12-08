@@ -44,3 +44,23 @@ a{color:var(--accent2)}
 .listeners b{color:var(--ink)}
 .listeners .ear{color:var(--accent2);font-size:10px;margin-right:2px}
 body.on .listeners .ear{animation:p 1.4s infinite}
+/* programas que se abren: lo que va a sonar, en orden */
+.grid caption .hint{display:block;font-size:12px;opacity:.8}
+.grid tr.prog{cursor:pointer}
+.grid tr.prog:hover td,.grid tr.prog:focus-visible td{background:rgba(255,255,255,.04)}
+.grid tr.prog:focus-visible{outline:2px solid var(--accent2);outline-offset:-2px}
+.grid .chev{display:inline-block;color:var(--muted);font-size:12px;transition:transform .2s}
+.grid tr.open .chev{transform:rotate(180deg)}
+.grid tr.prog-items td{padding:0 0 8px;border-top:0}
+.grid tr.prog-items td:first-child{white-space:normal}
+.prog-list{list-style:none;margin:0;padding:4px 8px;max-height:340px;overflow:auto;border-radius:10px;background:rgba(0,0,0,.18);color:var(--ink)}
+.prog-list li{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+.prog-list li:last-child{border:0}
+.prog-list time{color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.prog-list .ic{flex:none;width:1.2em;text-align:center;color:var(--accent2)}
+.prog-list small{color:var(--muted)}
+.prog-list li.past{opacity:.45}
+.prog-list li.cur{color:var(--accent);font-weight:600}
+.prog-list li.cur time::after{content:" ▶"}
+.prog-list li.pod{color:var(--accent2)}
+.prog-list li.surprise span,.next li.surprise{color:#f2c94c;font-weight:600}
