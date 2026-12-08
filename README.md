@@ -5,7 +5,7 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 - **Radio Fader** (ruso): `ru/` · hora de Moscú
 - **Radio Fader en español**: `es/` · hora de Mendoza · canciones cantadas en castellano + instrumentales de todos los mundos; los podcasts en castellano se suman solos cuando se registren en `PODCASTS.es` de litmir
 
-- **Onda alla Fader** (italiano): `it/` · hora de Venecia · canciones cantadas en italiano (incluida «Венецианская маска» y el álbum «Anima italiana») + instrumentales + podcasts «Pagine in onda»
+- **Onda alla Fader** (italiano): `it/` · hora de Moscú (en la página: «In onda da Venezia · ora di Mosca») · canciones cantadas en italiano (incluida «Венецианская маска» y el álbum «Anima italiana») + instrumentales + podcasts «Pagine in onda»
 
 - **Волны любви**: `onde/` · hora de Moscú · interfaz en ruso · solo la música del mundo «Волны любви»: todos sus discos en ruso + «Onde d'amore» (italiano) + «Ondas de amor» (castellano), con los títulos en su idioma original; sin podcasts
 

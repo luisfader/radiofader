@@ -1,7 +1,7 @@
 {
  "id": "it",
  "lang": "it",
- "timezone": "Europe/Rome",
+ "timezone": "Europe/Moscow",
  "seed": 1861,
  "name": "Onda alla Fader",
  "tagline": "La musica e le storie di Luis Fader, 24 ore su 24",
@@ -18,7 +18,7 @@
   "loading": "Ci sintonizziamo…",
   "error": "Brano non disponibile, passiamo al prossimo…",
   "volume": "Volume",
-  "timeNote": "Ora di Venezia",
+  "timeNote": "In onda da Venezia · ora di Mosca",
   "weekdays": [
    "Domenica",
    "Lunedì",
@@ -98,21 +98,14 @@
     "days": [
      2
     ],
-    "at": "09:00"
-   },
-   {
-    "id": "it-new-amore-d-inverno",
-    "days": [
-     2
-    ],
-    "at": "09:20"
-   },
-   {
-    "id": "it-new-amore-d-inverno",
-    "days": [
-     2
-    ],
     "at": "11:00"
+   },
+   {
+    "id": "it-new-amore-d-inverno",
+    "days": [
+     2
+    ],
+    "at": "11:20"
    },
    {
     "id": "it-new-amore-d-inverno",
@@ -150,15 +143,14 @@
     "at": "21:00"
    },
    {
-    "_note": "Luis, 2026-12-08: lezione di italiano (per gli studenti russi) 4 volte al giorno solo martedì 8 e mercoledì 9 dicembre. Una tantum: togliere dopo mercoledì 9.",
-    "id": "it-lezione-italiano-01",
+    "id": "it-new-amore-d-inverno",
     "days": [
      2
     ],
-    "at": "15:30",
-    "highlight": true
+    "at": "23:00"
    },
    {
+    "_note": "Luis, 2026-12-08: lezione di italiano (per gli studenti russi) solo martedì 8 e mercoledì 9 dicembre, ora di Mosca. Martedì sera alle 22:00 (Luis, per promuoverla). Una tantum: togliere dopo mercoledì 9.",
     "id": "it-lezione-italiano-01",
     "days": [
      2
@@ -179,7 +171,15 @@
     "days": [
      2
     ],
-    "at": "21:30",
+    "at": "22:00",
+    "highlight": true
+   },
+   {
+    "id": "it-lezione-italiano-01",
+    "days": [
+     2
+    ],
+    "at": "23:30",
     "highlight": true
    },
    {
@@ -187,7 +187,7 @@
     "days": [
      3
     ],
-    "at": "10:00",
+    "at": "12:00",
     "highlight": true
    },
    {
@@ -195,7 +195,7 @@
     "days": [
      3
     ],
-    "at": "13:00",
+    "at": "15:00",
     "highlight": true
    },
    {
@@ -203,7 +203,7 @@
     "days": [
      3
     ],
-    "at": "17:00",
+    "at": "19:00",
     "highlight": true
    },
    {
@@ -211,7 +211,7 @@
     "days": [
      3
     ],
-    "at": "20:00",
+    "at": "22:00",
     "highlight": true
    }
   ]
@@ -464,5 +464,6 @@
    "18:00": "In cucina con Lucrezia",
    "18:30": "Il segreto della ricetta"
   }
- }
+ },
+ "_tzNote": "Luis, 2026-12-08: la stazione usa l'ora di Mosca (i suoi studenti sono russi); sulla pagina «In onda da Venezia · ora di Mosca». La griglia (dayparts, fixed) è in ora di Mosca."
 }
