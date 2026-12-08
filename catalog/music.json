@@ -7190,6 +7190,28 @@
    "program": "dnevnye-temy-luisa",
    "duration": 200,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/pasiones-dramaticas.mp3"
+  },
+  {
+   "id": "ru-new-ya-rastvorilsya-v-tvoej-dushe",
+   "title": "Я растворился в твоей душе",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "intlStations": [
+    "es",
+    "it"
+   ],
+   "duration": 144,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/ya-rastvorilsya-v-tvoej-dushe.mp3"
   }
  ]
 }
