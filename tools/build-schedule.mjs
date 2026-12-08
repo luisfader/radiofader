@@ -126,7 +126,7 @@ for (let wd = 0; wd < 7; wd++) {
   // S.featured: песни передачи (track.program) в окне from–to, через одну с обычными песнями
   const ftToday = (S.featured || []).map(f => { const q = progTracks.filter(x => x.program === f.program); return { a: hm(f.from), b: hm(f.to), q: q.map((_, i) => q[(i + wd) % q.length]), prevFt: false }; });
   const abToday = AB.filter(b => !b.days || b.days.includes(wd)).map(b => ({ ...b }));
-  const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
+  const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f })).sort((x, y) => x.at - y.at); // ближайший — первым
   // песня с фиксированным временем не звучит в ротации незадолго до своего часа (премьера — значит премьера)
   for (const f of fixToday) if (f.type === "song" && !((lastPlayed.get(f.id) ?? -1e9) > wd * DAY + f.at)) lastPlayed.set(f.id, wd * DAY + f.at);
   for (const f of FIX) if (f.type === "song" && f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, (wd + 1) * DAY + f.at)); // и накануне поздно вечером
@@ -229,7 +229,7 @@ for (let wd = 0; wd < 7; wd++) {
       }
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
-      if (due && t + list[k].duration <= part.b + 300) {
+      if (due && t + list[k].duration <= part.b + 300 && (!pend || remPend - list[k].duration - GAP >= 300)) { // не перед самым фиксированным выпуском
         const p = list[k++];
         items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
         seenToday.add(p.id);
