@@ -124,6 +124,20 @@
   ],
   "gapSec": 3
  },
+ "spots": {
+  "_note": "Позывной «Волны любви» каждые 15 минут: между треками сразу после :00, :15, :30 и :45 (Luis, 2026-12-08).",
+  "everyMin": 15,
+  "calmFrom": 0.3,
+  "items": [
+   {
+    "id": "spot-onde-1-volny-lyubvi",
+    "music": "Волны любви",
+    "mood": "calm",
+    "duration": 18.55,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/onde/spot-onde-1-volny-lyubvi.mp3"
+   }
+  ]
+ },
  "dayparts": [
   {
    "from": "00:00",
