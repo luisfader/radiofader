@@ -622,6 +622,38 @@
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-volny-2-glubina-lyubvi.mp3"
     }
    ]
+  },
+  {
+   "_note": "Реклама романа «Венецианская маска», ролик «Венецианская маска 3» (день), Луис 2026-12-09: два раза в день, 12:30 и 17:30 МСК, постоянно.",
+   "label": "Реклама",
+   "at": "12:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-maska-5-venezianskaya-maska-3",
+     "music": "Венецианская маска",
+     "duration": 43.02,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-5-venezianskaya-maska-3.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Реклама романа «Венецианская маска», ролик «Венецианская маска 3» (вечер), Луис 2026-12-09: два раза в день, 12:30 и 17:30 МСК, постоянно.",
+   "label": "Реклама",
+   "at": "17:30",
+   "songsBetween": 0,
+   "songsAfterLast": false,
+   "songWorlds": [],
+   "ads": [
+    {
+     "id": "spot-ru-maska-5-venezianskaya-maska-3",
+     "music": "Венецианская маска",
+     "duration": 43.02,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-maska-5-venezianskaya-maska-3.mp3"
+    }
+   ]
   }
  ],
  "featured": [
