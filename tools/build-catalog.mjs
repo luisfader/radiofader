@@ -62,9 +62,9 @@ for (const w of P.worlds) {
 }
 
 // ---------- дополнительные треки (загружены прямо в радио: catalog/extra.json) ----------
-let blocked = [];
+let blocked = [], extra = {};
 if (fs.existsSync("catalog/extra.json")) {
-  const extra = JSON.parse(fs.readFileSync("catalog/extra.json", "utf8"));
+  extra = JSON.parse(fs.readFileSync("catalog/extra.json", "utf8"));
   for (const x of extra.tracks) if (!seen.has(x.src)) { seen.add(x.src); music.push(x); }
   blocked = extra.blocked || [];
 }
@@ -72,6 +72,8 @@ if (fs.existsSync("catalog/extra.json")) {
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
 const isBlocked = t => blocked.some(b => b.id === t.id || (b.title && norm(b.title) === norm(t.title)));
 for (let i = music.length - 1; i >= 0; i--) if (isBlocked(music[i])) music.splice(i, 1);
+// catalog/extra.json → intlOnly: [{id, title, why}] — песни, которые звучат ТОЛЬКО в «Международном часе» (по решению Луиса)
+for (const t of music) if ((extra.intlOnly || []).some(x => x.id === t.id)) t.intlOnly = true;
 
 // ---------- подкасты ----------
 const litmir = await load(litmirArg, BASE + "litmir/index.html");
