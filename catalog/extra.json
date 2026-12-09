@@ -2848,6 +2848,23 @@
    "program": "fixed-time",
    "duration": 263,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/spasibo-druzya.mp3"
+  },
+  {
+   "id": "ru-new-caricias-misteriosas",
+   "title": "Caricias misteriosas (Таинственные ласки)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Luis Fader",
+   "discNames": {
+    "ru": "Luis Fader"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "fixed-time",
+   "duration": 170,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/caricias-misteriosas.mp3"
   }
  ],
  "blocked": [
