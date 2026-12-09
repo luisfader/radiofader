@@ -2,7 +2,7 @@
 
 La música y las historias de Luis Fader, las 24 horas. Desde Mendoza, con amor para todo el mundo · hora de Moscú.
 
-Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 min de música; podcasts: 2.
+Fonoteca de la estación: 192 temas (111 canciones, 81 instrumentales), 10 h 25 min de música; podcasts: 2.
 
 ## Grilla
 
@@ -29,538 +29,538 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Los Andes_
-- 00:14 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 00:17 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 00:20 📻 _Identificación · Otoño mendocino_
-- 00:21 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 00:23 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 00:26 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 00:14 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 00:17 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 00:21 📻 _Identificación · Otoño mendocino_
+- 00:22 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 00:25 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
 - 00:30 📻 _Identificación · Un rincón en tu corazón_
 - 00:30 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 00:34 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 00:37 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 00:41 📻 _Identificación · Los Andes_
-- 00:41 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 00:44 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 00:48 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 00:51 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 00:54 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 00:57 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 00:34 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 00:37 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 00:40 📻 _Identificación · Los Andes_
+- 00:40 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 00:44 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 00:46 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 00:50 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 00:53 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 00:56 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 00:59 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
 
 **Trasnoche**
 
-- 01:00 📻 _Identificación · Otoño mendocino_
-- 01:01 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 01:03 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 01:05 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 01:08 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 01:13 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 01:15 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 01:18 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 01:02 📻 _Identificación · Otoño mendocino_
+- 01:03 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 01:06 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 01:09 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 01:12 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 01:17 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 01:19 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
 - 01:22 📻 _Identificación · Los Andes_
-- 01:22 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 01:26 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 01:30 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 01:34 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 01:38 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 01:40 📻 _Identificación · Otoño mendocino_
-- 01:41 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:44 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 01:49 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 01:51 📻 _Identificación · Los justos_
-- 01:52 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 01:55 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:58 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 02:00 📻 _Identificación · Los Andes_
-- 02:01 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 02:04 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 02:08 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 02:11 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 02:14 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 02:17 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 02:19 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 02:23 📻 _Identificación · Otoño mendocino_
-- 02:23 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 02:26 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 02:30 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 02:34 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:37 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 02:41 📻 _Identificación · Los Andes_
-- 02:41 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 02:43 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 02:46 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 02:50 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 02:53 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 02:57 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
-- 03:01 📻 _Identificación · Otoño mendocino_
-- 03:01 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 03:04 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 01:22 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 01:25 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
+- 01:28 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 01:32 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 01:35 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 01:38 𝄞 Cae la nieve — Luis Fader · _Treinta y tres_ (7:39)
+- 01:46 📻 _Identificación · Otoño mendocino_
+- 01:46 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 01:49 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 01:52 📻 _Identificación · Los justos_
+- 01:52 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 01:56 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 01:59 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 02:02 📻 _Identificación · Los Andes_
+- 02:03 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 02:06 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 02:08 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 02:12 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 02:16 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 02:19 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 02:21 📻 _Identificación · Otoño mendocino_
+- 02:22 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 02:25 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 02:28 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 02:33 📻 _Identificación · Un rincón en tu corazón_
+- 02:33 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 02:37 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 02:40 📻 _Identificación · Los Andes_
+- 02:41 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 02:44 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 02:47 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 02:50 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 02:53 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 02:56 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 02:59 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 03:03 📻 _Identificación · Otoño mendocino_
+- 03:03 𝄞 Caída — Luis Fader · _Treinta y tres_ (3:52)
 - 03:07 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 03:10 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 03:14 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 03:17 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 03:20 📻 _Identificación · Los Andes_
-- 03:20 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 03:22 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 03:24 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 03:27 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 03:30 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 03:34 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 03:39 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 03:42 📻 _Identificación · Otoño mendocino_
-- 03:43 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 03:46 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 03:49 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 03:52 📻 _Identificación · Los justos_
-- 03:53 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 03:55 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 03:58 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 04:01 📻 _Identificación · Los Andes_
-- 04:02 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 04:06 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 04:09 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 04:12 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 04:15 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 04:18 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 03:10 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 03:13 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 03:17 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 03:21 📻 _Identificación · Los Andes_
+- 03:21 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 03:25 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
+- 03:28 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 03:31 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 03:33 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 03:36 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 03:39 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 03:43 📻 _Identificación · Otoño mendocino_
+- 03:43 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 03:45 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 03:48 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 03:50 📻 _Identificación · Los justos_
+- 03:51 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
+- 03:53 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 03:55 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 03:58 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 04:03 📻 _Identificación · Los Andes_
+- 04:03 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 04:06 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 04:08 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 04:12 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 04:15 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 04:18 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
 - 04:21 📻 _Identificación · Otoño mendocino_
-- 04:22 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 04:25 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 04:29 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 04:32 📻 _Identificación · Un rincón en tu corazón_
-- 04:33 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 04:37 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 04:40 📻 _Identificación · Los Andes_
-- 04:40 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 04:45 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 04:48 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 04:50 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 04:54 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 04:57 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 04:59 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 04:22 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 04:25 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 04:27 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 04:30 📻 _Identificación · Un rincón en tu corazón_
+- 04:31 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 04:34 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 04:37 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 04:41 📻 _Identificación · Los Andes_
+- 04:41 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 04:45 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 04:47 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 04:50 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 04:53 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 04:56 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 04:59 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
 
 **Amanecer**
 
 - 05:02 📻 _Identificación · Otoño mendocino_
-- 05:03 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 05:06 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 05:09 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 05:12 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 05:15 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 05:18 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 05:22 📻 _Identificación · Los Andes_
-- 05:22 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 05:27 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 05:29 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 05:32 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 05:36 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 05:39 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 05:42 📻 _Identificación · Otoño mendocino_
-- 05:43 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 05:47 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 05:50 📻 _Identificación · Los justos_
-- 05:50 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 05:54 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 05:56 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 05:02 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 05:05 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 05:08 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 05:11 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 05:14 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 05:16 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 05:19 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 05:23 📻 _Identificación · Los Andes_
+- 05:23 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 05:26 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 05:30 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 05:33 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 05:37 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 05:41 📻 _Identificación · Otoño mendocino_
+- 05:41 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 05:44 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 05:47 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 05:52 📻 _Identificación · Los justos_
+- 05:52 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 05:56 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Los Andes_
-- 06:04 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 06:08 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 06:11 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 06:13 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 06:17 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 06:20 📻 _Identificación · Otoño mendocino_
-- 06:21 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 06:24 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 06:28 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 06:31 📻 _Identificación · Un rincón en tu corazón_
-- 06:32 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 06:35 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 06:38 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 06:43 📻 _Identificación · Los Andes_
-- 06:43 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 06:47 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 06:50 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 06:53 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 06:58 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 06:04 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 06:08 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 06:12 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 06:16 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 06:19 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 06:22 📻 _Identificación · Otoño mendocino_
+- 06:23 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 06:26 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 06:28 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 06:32 📻 _Identificación · Un rincón en tu corazón_
+- 06:32 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 06:36 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 06:40 📻 _Identificación · Los Andes_
+- 06:40 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 06:44 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 06:47 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 06:51 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 06:54 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 06:58 𝄞 Divino encanto · _La Corazonada_ (3:33)
 
 **Buen día, Mendoza**
 
-- 07:03 📻 _Identificación · Noche sin calma_
-- 07:03 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 07:06 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 07:10 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 07:12 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 07:15 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 07:18 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 07:21 📻 _Identificación · Empezar de nuevo_
-- 07:21 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 07:24 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 07:27 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 07:31 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 07:34 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 07:37 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 07:40 📻 _Identificación · Almas rebeldes_
-- 07:40 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 07:43 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 07:47 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 07:02 📻 _Identificación · Noche sin calma_
+- 07:02 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 07:06 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 07:08 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 07:12 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 07:16 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 07:19 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 07:23 📻 _Identificación · Empezar de nuevo_
+- 07:23 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 07:26 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 07:30 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 07:32 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 07:35 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 07:38 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 07:43 📻 _Identificación · Almas rebeldes_
+- 07:44 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 07:46 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
 - 07:51 📻 _Identificación · Los justos_
-- 07:51 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 07:55 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 07:59 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 08:02 📻 _Identificación · Motivación 38_
-- 08:03 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 08:06 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 08:09 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 08:13 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 08:16 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 08:19 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 07:51 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 07:54 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 07:58 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 08:01 📻 _Identificación · Motivación 38_
+- 08:01 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 08:06 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 08:09 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 08:13 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 08:16 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 08:19 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 - 08:23 📻 _Identificación · Otoño mendocino_
-- 08:23 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 08:26 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 08:23 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 08:27 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 - 08:30 📻 _Identificación · Un rincón en tu corazón_
-- 08:30 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 08:34 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 08:31 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 08:34 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
 - 08:38 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 08:41 📻 _Identificación · Los Andes_
-- 08:42 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 08:45 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 08:50 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 08:53 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 08:56 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 08:58 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 09:02 📻 _Identificación · Buen despertar_
-- 09:02 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 09:06 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 09:09 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 09:12 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 09:16 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 09:18 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 09:21 📻 _Identificación · Noche sin calma_
-- 09:22 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 09:25 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 09:28 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 09:30 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 08:42 📻 _Identificación · Los Andes_
+- 08:42 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 08:45 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 08:48 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 08:52 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 08:54 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 08:57 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 09:00 📻 _Identificación · Buen despertar_
+- 09:00 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 09:04 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 09:06 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 09:10 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 09:14 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 09:17 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 09:20 📻 _Identificación · Noche sin calma_
+- 09:21 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 09:24 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 09:28 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 09:30 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
 - 09:33 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 09:36 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 09:39 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 09:35 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 09:39 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 09:42 📻 _Identificación · Empezar de nuevo_
-- 09:42 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 09:46 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 09:42 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 09:45 𝄞 Volveremos · _La Corazonada_ (4:02)
 - 09:50 📻 _Identificación · Los justos_
-- 09:50 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 09:50 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
 - 09:54 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 09:59 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 
 **Páginas al aire**
 
 - 10:03 📻 _Identificación · Almas rebeldes_
-- 10:03 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 10:07 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 10:10 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 10:15 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 10:17 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
-- 10:21 📻 _Identificación · Motivación 38_
-- 10:22 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 10:25 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 10:29 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 10:31 📻 _Identificación · Un rincón en tu corazón_
-- 10:32 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 10:36 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 10:39 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 11:01 📻 _Identificación · Otoño mendocino_
-- 11:01 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 11:05 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 11:08 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 11:12 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 10:04 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 10:06 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 10:09 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 10:12 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 10:15 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 10:18 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 10:22 📻 _Identificación · Motivación 38_
+- 10:22 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 10:26 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 10:29 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 10:32 📻 _Identificación · Un rincón en tu corazón_
+- 10:33 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 10:36 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 10:57 📻 _Identificación · Otoño mendocino_
+- 10:57 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 11:01 📻 _Identificación · Los Andes_
+- 11:02 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
+- 11:04 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 11:08 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 11:11 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
 - 11:15 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 11:19 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 11:23 📻 _Identificación · Los Andes_
-- 11:23 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 11:26 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 11:29 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 11:33 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 11:37 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 11:41 📻 _Identificación · Buen despertar_
-- 11:41 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 11:44 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 11:49 ♪ Kralica · _La hora salvaje_ (2:42)
-- 11:51 📻 _Identificación · Los justos_
-- 11:52 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 11:55 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 11:59 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 12:04 📻 _Identificación · Noche sin calma_
-- 12:04 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 12:07 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 12:10 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 12:13 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 12:16 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 12:19 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 12:23 📻 _Identificación · Empezar de nuevo_
-- 12:24 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 12:27 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 12:31 📻 _Identificación · Un rincón en tu corazón_
-- 12:31 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 12:35 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 12:37 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 12:40 📻 _Identificación · Almas rebeldes_
-- 12:40 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 12:43 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 12:46 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 12:51 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 12:54 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 12:57 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 11:18 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 11:23 📻 _Identificación · Buen despertar_
+- 11:23 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 11:27 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 11:31 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 11:35 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 11:38 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 11:41 📻 _Identificación · Noche sin calma_
+- 11:41 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 11:44 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 11:49 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 11:52 📻 _Identificación · Los justos_
+- 11:52 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 11:56 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 12:00 📻 _Identificación · Empezar de nuevo_
+- 12:00 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 12:03 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 12:07 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 12:09 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 12:12 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 12:15 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 12:20 📻 _Identificación · Almas rebeldes_
+- 12:20 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 12:23 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 12:26 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 12:30 📻 _Identificación · Un rincón en tu corazón_
+- 12:30 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 12:33 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 12:36 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 12:38 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 12:42 📻 _Identificación · Motivación 38_
+- 12:42 𝄞 Cae la nieve — Luis Fader · _Treinta y tres_ (7:39)
+- 12:50 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 12:53 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 12:56 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 
 **Mediodía**
 
-- 13:01 📻 _Identificación · Motivación 38_
-- 13:01 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 13:05 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 13:07 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 13:11 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 13:15 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 13:18 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 13:22 📻 _Identificación · Otoño mendocino_
-- 13:22 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 13:26 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 13:29 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 13:32 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 13:36 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 13:38 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 13:41 📻 _Identificación · Los Andes_
-- 13:42 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 13:46 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 13:48 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 13:51 📻 _Identificación · Los justos_
-- 13:52 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 13:55 ♪ Kralica · _La hora salvaje_ (2:42)
-- 13:58 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 13:00 📻 _Identificación · Otoño mendocino_
+- 13:00 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 13:03 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 13:06 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 13:10 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 13:14 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 13:17 ♪ Kralica · _La hora salvaje_ (2:42)
+- 13:20 📻 _Identificación · Los Andes_
+- 13:20 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 13:24 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 13:26 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 13:30 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 13:34 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 13:37 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 13:40 📻 _Identificación · Buen despertar_
+- 13:40 ♪ El espejo · _La chica del retrato_ (3:38)
+- 13:44 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 13:47 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 13:50 📻 _Identificación · Los justos_
+- 13:51 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 13:53 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 13:56 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 
 **La tarde a todo ritmo**
 
-- 14:02 📻 _Identificación · Buen despertar_
-- 14:02 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 14:05 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 14:00 📻 _Identificación · Noche sin calma_
+- 14:00 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 14:04 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
 - 14:08 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
-- 14:11 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 14:15 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 14:20 📻 _Identificación · Noche sin calma_
-- 14:20 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 14:23 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 14:27 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 14:30 📻 _Identificación · Un rincón en tu corazón_
-- 14:31 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 14:34 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 14:37 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 14:53 📻 _Identificación · Empezar de nuevo_
+- 14:11 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 14:14 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 14:19 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 14:22 📻 _Identificación · Empezar de nuevo_
+- 14:23 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 14:26 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 14:29 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 14:32 📻 _Identificación · Un rincón en tu corazón_
+- 14:32 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 14:36 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 14:52 📻 _Identificación · Almas rebeldes_
 - 14:53 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 14:58 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 15:01 📻 _Identificación · Almas rebeldes_
-- 15:01 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 15:04 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 15:06 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 15:10 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 15:13 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 15:17 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 15:20 📻 _Identificación · Motivación 38_
-- 15:20 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 15:23 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 15:25 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 15:29 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 15:32 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 15:34 ♪ Kralica · _La hora salvaje_ (2:42)
-- 15:37 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 15:41 📻 _Identificación · Otoño mendocino_
-- 15:41 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
-- 15:45 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 15:48 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 14:57 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 15:01 📻 _Identificación · Motivación 38_
+- 15:01 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 15:04 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 15:07 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 15:09 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 15:13 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 15:16 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 15:19 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 15:21 📻 _Identificación · Otoño mendocino_
+- 15:22 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 15:25 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 15:29 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 15:32 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 15:36 ♪ Kralica · _La hora salvaje_ (2:42)
+- 15:38 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:42 📻 _Identificación · Los Andes_
+- 15:42 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 15:47 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 15:51 📻 _Identificación · Los justos_
-- 15:52 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 15:55 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 15:58 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 16:02 📻 _Identificación · Los Andes_
-- 16:02 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:05 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 16:08 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:11 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 15:51 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 15:54 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 15:58 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 16:01 📻 _Identificación · Buen despertar_
+- 16:01 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:04 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 16:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:09 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
 - 16:13 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:17 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 16:20 📻 _Identificación · Buen despertar_
-- 16:21 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:23 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 16:26 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 16:30 📻 _Identificación · Un rincón en tu corazón_
-- 16:30 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 16:34 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 16:37 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 16:41 📻 _Identificación · Noche sin calma_
-- 16:41 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 16:45 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 16:48 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 16:51 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 16:54 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 16:58 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 17:01 📻 _Identificación · Empezar de nuevo_
-- 17:02 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 17:05 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 17:08 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 17:12 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 17:15 ♪ Kralica · _La hora salvaje_ (2:42)
-- 17:17 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 17:20 📻 _Identificación · Almas rebeldes_
-- 17:21 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 17:23 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 17:26 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 17:29 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 17:32 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 17:34 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 17:37 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 17:40 📻 _Identificación · Motivación 38_
-- 17:40 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 17:43 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 17:46 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 17:49 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 17:53 📻 _Identificación · Los justos_
-- 17:53 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 17:56 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 17:59 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 16:17 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 16:20 📻 _Identificación · Noche sin calma_
+- 16:20 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:22 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 16:25 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 16:29 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 16:31 📻 _Identificación · Un rincón en tu corazón_
+- 16:32 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 16:35 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 16:38 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 16:42 📻 _Identificación · Empezar de nuevo_
+- 16:42 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 16:46 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 16:50 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 16:54 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 16:56 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 17:00 📻 _Identificación · Almas rebeldes_
+- 17:00 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 17:03 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 17:07 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 17:11 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 17:14 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 17:17 ♪ Kralica · _La hora salvaje_ (2:42)
+- 17:20 📻 _Identificación · Motivación 38_
+- 17:20 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 17:23 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 17:26 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 17:29 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 17:31 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 17:34 ♪ El espejo · _La chica del retrato_ (3:38)
+- 17:38 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 17:40 📻 _Identificación · Otoño mendocino_
+- 17:41 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 17:44 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 17:48 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 17:50 📻 _Identificación · Los justos_
+- 17:50 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 17:53 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 17:57 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 17:59 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
 
 **Noches de amor**
 
-- 18:03 📻 _Identificación · Otoño mendocino_
-- 18:04 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 18:07 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 18:11 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 18:14 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 18:16 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 18:19 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 18:22 📻 _Identificación · Los Andes_
-- 18:23 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 18:26 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 18:29 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 18:34 📻 _Identificación · Un rincón en tu corazón_
-- 18:34 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 18:37 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 18:40 📻 _Identificación · Buen despertar_
-- 18:41 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 18:45 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 18:50 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 18:53 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 18:56 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 18:59 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 19:03 📻 _Identificación · Noche sin calma_
-- 19:03 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 19:05 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 19:09 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 19:12 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 19:15 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 19:18 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 19:22 📻 _Identificación · Empezar de nuevo_
-- 19:22 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 19:26 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 19:29 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 19:32 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 19:35 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 19:39 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 19:42 📻 _Identificación · Almas rebeldes_
-- 19:42 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 19:45 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 19:49 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 19:51 📻 _Identificación · Los justos_
-- 19:52 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 19:55 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 19:58 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
-- 20:01 📻 _Identificación · Motivación 38_
-- 20:01 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 20:06 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:09 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 20:13 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 20:16 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 20:19 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 20:22 📻 _Identificación · Otoño mendocino_
-- 20:22 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 20:26 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 20:29 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 18:02 📻 _Identificación · Los Andes_
+- 18:03 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 18:07 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 18:10 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 18:14 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 18:17 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 18:19 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 18:22 📻 _Identificación · Buen despertar_
+- 18:23 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 18:25 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 18:29 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 18:32 📻 _Identificación · Un rincón en tu corazón_
+- 18:33 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 18:36 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 18:39 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 18:42 📻 _Identificación · Noche sin calma_
+- 18:43 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 18:47 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 18:52 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 18:55 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 18:58 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 19:02 📻 _Identificación · Empezar de nuevo_
+- 19:02 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 19:06 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 19:09 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 19:13 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 19:17 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 19:20 📻 _Identificación · Almas rebeldes_
+- 19:20 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 19:24 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 19:28 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 19:31 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 19:34 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 19:38 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 19:41 📻 _Identificación · Motivación 38_
+- 19:41 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 19:44 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 19:47 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 19:50 📻 _Identificación · Los justos_
+- 19:50 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 19:55 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 19:58 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 20:03 📻 _Identificación · Otoño mendocino_
+- 20:03 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 20:06 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 20:09 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 20:12 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 20:15 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 20:19 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 20:22 📻 _Identificación · Los Andes_
+- 20:23 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 20:26 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 20:29 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
 - 20:32 📻 _Identificación · Un rincón en tu corazón_
-- 20:33 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 20:36 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 20:39 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 20:44 📻 _Identificación · Los Andes_
-- 20:44 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 20:49 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 20:53 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 20:56 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 20:59 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 20:33 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 20:36 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:40 📻 _Identificación · Buen despertar_
+- 20:40 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 20:43 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 20:47 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 20:51 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 20:55 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 20:59 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
 
 **La hora internacional**
 
-- 21:03 📻 _Identificación · Buen despertar_
-- 21:04 ♪ Let me dream — The Robert Project · _Nuevos temas_ (2:58)
-- 21:07 ♪ In the moonlight — Jennifer · _Nuevos temas_ (3:50)
-- 21:11 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:14 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:16 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:20 📻 _Identificación · Noche sin calma_
-- 21:20 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:23 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:27 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:30 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:34 ♪ Let me dream — The Robert Project · _Nuevos temas_ (2:58)
-- 21:37 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:42 📻 _Identificación · Empezar de nuevo_
-- 21:42 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:46 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:48 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:52 📻 _Identificación · Los justos_
-- 21:52 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:56 ♪ In the moonlight — Jennifer · _Nuevos temas_ (3:50)
-- 21:59 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:02 📻 _Identificación · Noche sin calma_
+- 21:02 ♪ Let me dream — The Robert Project · _Nuevos temas_ (2:58)
+- 21:05 ♪ In the moonlight — Jennifer · _Nuevos temas_ (3:50)
+- 21:09 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:13 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:15 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:19 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:24 📻 _Identificación · Empezar de nuevo_
+- 21:24 ♪ Kralica · _La hora salvaje_ (2:42)
+- 21:27 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:29 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:33 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 21:36 ♪ Let me dream — The Robert Project · _Nuevos temas_ (2:58)
+- 21:39 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:42 📻 _Identificación · Almas rebeldes_
+- 21:43 ♪ In the moonlight — Jennifer · _Nuevos temas_ (3:50)
+- 21:46 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:50 📻 _Identificación · Los justos_
+- 21:51 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:54 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:57 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:59 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 
 **Hora tranquila**
 
-- 22:02 📻 _Identificación · Otoño mendocino_
-- 22:02 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 22:05 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 22:08 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 22:11 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 22:14 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 22:17 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 22:03 📻 _Identificación · Otoño mendocino_
+- 22:03 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 22:06 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 22:09 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 22:12 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 22:15 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 22:17 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
 - 22:20 📻 _Identificación · Los Andes_
-- 22:20 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 22:24 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 22:26 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 22:30 📻 _Identificación · Un rincón en tu corazón_
-- 22:31 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 22:34 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 22:38 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 22:42 📻 _Identificación · Otoño mendocino_
-- 22:42 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 22:45 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 22:48 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 22:51 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 22:54 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 22:58 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 23:01 📻 _Identificación · Los Andes_
-- 23:01 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 23:05 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 23:09 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 23:12 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 23:15 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 23:18 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 23:20 📻 _Identificación · Otoño mendocino_
-- 23:21 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 23:23 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 23:27 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 23:29 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 23:34 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 23:38 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 22:21 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 22:24 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 22:27 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 22:31 📻 _Identificación · Un rincón en tu corazón_
+- 22:31 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 22:35 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 22:38 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 22:41 📻 _Identificación · Otoño mendocino_
+- 22:41 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 22:46 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 22:49 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 22:52 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 22:55 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 22:59 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+- 23:02 📻 _Identificación · Los Andes_
+- 23:02 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 23:06 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 23:09 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 23:13 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 23:16 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 23:19 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 23:23 📻 _Identificación · Otoño mendocino_
+- 23:23 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 23:26 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 23:29 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 23:32 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 23:35 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 23:38 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 - 23:42 📻 _Identificación · Los Andes_
-- 23:42 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 23:45 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 23:48 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 23:52 📻 _Identificación · Los justos_
-- 23:53 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 23:57 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 23:42 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 23:45 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
+- 23:47 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 23:49 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 23:53 📻 _Identificación · Los justos_
+- 23:53 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 23:58 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
 
 ## Martes
 
@@ -572,539 +572,536 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Otoño mendocino_
-- 00:14 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
-- 00:17 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 00:20 📻 _Identificación · Los Andes_
-- 00:20 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 00:24 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 00:27 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 00:31 📻 _Identificación · Un rincón en tu corazón_
-- 00:31 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 00:34 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 00:37 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 00:41 📻 _Identificación · Otoño mendocino_
-- 00:42 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 00:45 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 00:47 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 00:50 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 00:54 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 00:57 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 00:14 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 00:18 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 00:21 📻 _Identificación · Los Andes_
+- 00:21 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 00:24 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 00:28 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 00:32 📻 _Identificación · Un rincón en tu corazón_
+- 00:33 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 00:36 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 00:40 📻 _Identificación · Otoño mendocino_
+- 00:40 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 00:43 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 00:46 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 00:51 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 00:55 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 00:57 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
 
 **Trasnoche**
 
 - 01:01 📻 _Identificación · Los Andes_
-- 01:01 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 01:04 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 01:06 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 01:10 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 01:13 ♪ El espejo · _La chica del retrato_ (3:38)
-- 01:17 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 01:21 📻 _Identificación · Otoño mendocino_
-- 01:21 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 01:25 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 01:29 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 01:32 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 01:35 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 01:38 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 01:40 📻 _Identificación · Los Andes_
-- 01:41 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 01:44 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 01:47 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 01:50 📻 _Identificación · Los justos_
-- 01:51 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 01:55 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 01:59 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 02:02 📻 _Identificación · Otoño mendocino_
-- 02:02 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 02:05 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 02:08 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 02:11 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:14 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 02:18 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 02:20 📻 _Identificación · Los Andes_
-- 02:20 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 02:24 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 02:28 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 02:31 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 02:34 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 02:37 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 02:40 📻 _Identificación · Otoño mendocino_
-- 02:40 𝄞 Motivación 38 · _La Corazonada_ (2:57)
-- 02:43 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 02:46 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 02:49 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 02:51 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 02:54 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 02:59 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 03:02 📻 _Identificación · Los Andes_
-- 03:02 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 03:06 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 03:09 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 03:14 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 03:17 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 03:21 📻 _Identificación · Otoño mendocino_
-- 03:22 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 03:25 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 03:27 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 03:31 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 03:33 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 03:36 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
-- 03:38 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 03:42 📻 _Identificación · Los Andes_
-- 03:42 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 03:46 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 03:49 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 01:01 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 01:04 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 01:07 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 01:10 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 01:13 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 01:17 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 01:19 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 01:22 📻 _Identificación · Otoño mendocino_
+- 01:22 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 01:25 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 01:29 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 01:33 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 01:35 𝄞 Cae la nieve — Luis Fader · _Treinta y tres_ (7:39)
+- 01:43 📻 _Identificación · Los Andes_
+- 01:44 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 01:46 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 01:49 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 01:54 📻 _Identificación · Los justos_
+- 01:55 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 01:58 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 02:00 📻 _Identificación · Otoño mendocino_
+- 02:01 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 02:03 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 02:06 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 02:10 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 02:13 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 02:16 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 02:19 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 02:23 📻 _Identificación · Los Andes_
+- 02:23 ♪ El espejo · _La chica del retrato_ (3:38)
+- 02:27 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 02:30 📻 _Identificación · Un rincón en tu corazón_
+- 02:31 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 02:35 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 02:37 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 02:41 📻 _Identificación · Otoño mendocino_
+- 02:41 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 02:45 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 02:48 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 02:51 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 02:53 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 02:57 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 02:59 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:04 📻 _Identificación · Los Andes_
+- 03:04 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 03:08 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 03:11 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 03:14 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 03:17 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 03:20 📻 _Identificación · Otoño mendocino_
+- 03:21 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 03:24 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 03:27 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 03:30 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 03:34 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 03:37 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+- 03:40 📻 _Identificación · Los Andes_
+- 03:40 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 03:43 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 03:46 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 03:49 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 03:51 📻 _Identificación · Los justos_
-- 03:51 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 03:55 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 03:57 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 04:00 📻 _Identificación · Otoño mendocino_
-- 04:01 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 04:04 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 04:07 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 04:10 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 04:15 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 04:18 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 03:51 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 03:54 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 03:57 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 03:59 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 04:02 📻 _Identificación · Otoño mendocino_
+- 04:02 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 04:07 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 04:12 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 04:16 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 04:18 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
 - 04:21 📻 _Identificación · Los Andes_
-- 04:21 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 04:24 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 04:28 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 04:22 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 04:25 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 04:28 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 04:30 📻 _Identificación · Un rincón en tu corazón_
-- 04:30 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 04:35 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 04:38 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 04:41 📻 _Identificación · Otoño mendocino_
-- 04:42 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 04:46 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 04:50 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 04:53 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 04:55 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 04:58 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 04:31 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 04:33 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 04:36 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 04:39 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 04:42 📻 _Identificación · Otoño mendocino_
+- 04:42 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 04:45 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 04:48 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 04:51 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 04:55 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 04:58 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
 
 **Amanecer**
 
-- 05:01 📻 _Identificación · Los Andes_
-- 05:02 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 05:05 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 05:08 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 05:11 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 05:14 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 05:18 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 05:22 📻 _Identificación · Otoño mendocino_
-- 05:22 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 05:26 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 05:28 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 05:33 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 05:36 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 05:39 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
-- 05:43 📻 _Identificación · Los Andes_
-- 05:43 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 05:46 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 05:49 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 05:52 📻 _Identificación · Los justos_
-- 05:52 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 05:55 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 05:02 📻 _Identificación · Los Andes_
+- 05:02 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 05:06 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 05:08 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 05:12 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 05:16 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 05:20 📻 _Identificación · Otoño mendocino_
+- 05:20 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 05:24 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 05:28 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 05:33 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 05:36 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 05:39 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 05:42 📻 _Identificación · Los Andes_
+- 05:42 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 05:45 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 05:48 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 05:53 📻 _Identificación · Los justos_
+- 05:53 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 05:57 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Otoño mendocino_
-- 06:04 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 06:07 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 06:11 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 06:15 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 06:20 📻 _Identificación · Los Andes_
-- 06:20 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 06:23 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 06:27 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 06:29 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 06:33 📻 _Identificación · Un rincón en tu corazón_
-- 06:34 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 06:37 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 06:04 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 06:08 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 06:10 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 06:13 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 06:16 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 06:19 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 06:22 📻 _Identificación · Los Andes_
+- 06:23 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 06:25 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 06:28 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 06:31 📻 _Identificación · Un rincón en tu corazón_
+- 06:32 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 06:34 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 06:38 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 - 06:41 📻 _Identificación · Otoño mendocino_
-- 06:41 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 06:44 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 06:46 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 06:49 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 06:53 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 06:57 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 06:42 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 06:45 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 06:49 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 06:53 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 06:56 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 06:59 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
 
 **Buen día, Mendoza**
 
-- 07:01 📻 _Identificación · Almas rebeldes_
-- 07:01 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 07:04 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 07:07 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 07:11 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 07:15 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 07:18 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 07:21 📻 _Identificación · Motivación 38_
-- 07:21 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 07:25 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 07:28 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 07:32 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 07:34 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 07:37 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 07:40 📻 _Identificación · Otoño mendocino_
-- 07:40 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 07:44 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 07:48 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 07:52 📻 _Identificación · Los justos_
-- 07:52 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 07:55 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 07:58 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 08:01 📻 _Identificación · Los Andes_
-- 08:02 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 08:05 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 08:09 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 08:12 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 08:15 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 08:19 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:22 📻 _Identificación · Buen despertar_
-- 08:22 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 08:25 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 08:28 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 08:31 📻 _Identificación · Un rincón en tu corazón_
-- 08:31 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 08:34 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 08:37 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 08:42 📻 _Identificación · Noche sin calma_
-- 08:42 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 08:46 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 08:50 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 08:53 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 08:57 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 09:00 📻 _Identificación · Empezar de nuevo_
-- 09:01 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 09:05 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 09:08 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 09:12 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 09:15 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 09:19 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 09:21 📻 _Identificación · Almas rebeldes_
-- 09:22 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 09:25 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 09:28 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 09:32 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 09:36 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 09:39 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 09:43 📻 _Identificación · Motivación 38_
-- 09:43 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 09:47 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 07:03 📻 _Identificación · Motivación 38_
+- 07:03 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 07:06 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 07:09 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 07:12 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 07:15 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 07:20 📻 _Identificación · Otoño mendocino_
+- 07:20 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 07:23 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 07:26 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 07:30 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 07:32 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 07:36 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 07:38 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 07:41 📻 _Identificación · Los Andes_
+- 07:41 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 07:44 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 07:47 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 07:50 📻 _Identificación · Los justos_
+- 07:51 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 07:54 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 07:58 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:02 📻 _Identificación · Buen despertar_
+- 08:02 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 08:05 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 08:08 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 08:11 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 08:15 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 08:19 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 08:22 📻 _Identificación · Noche sin calma_
+- 08:22 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 08:26 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 08:29 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 08:32 📻 _Identificación · Un rincón en tu corazón_
+- 08:33 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 08:37 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 08:40 📻 _Identificación · Empezar de nuevo_
+- 08:41 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 08:44 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 08:47 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 08:50 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 08:54 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 08:57 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 09:00 📻 _Identificación · Almas rebeldes_
+- 09:01 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 09:05 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 09:10 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 09:14 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 09:18 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 09:23 📻 _Identificación · Motivación 38_
+- 09:23 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 09:27 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 09:31 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 09:35 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 09:38 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 09:42 📻 _Identificación · Otoño mendocino_
+- 09:42 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 09:46 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 09:48 𝄞 Pasiones · _La Corazonada_ (2:53)
 - 09:51 📻 _Identificación · Los justos_
-- 09:52 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 09:55 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 09:58 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 09:52 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 09:54 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 09:57 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
 
 **Páginas al aire**
 
-- 10:01 📻 _Identificación · Otoño mendocino_
-- 10:01 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 10:05 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 10:08 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 10:11 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 10:14 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 10:17 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 10:21 📻 _Identificación · Los Andes_
-- 10:22 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 10:25 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 10:28 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 10:00 📻 _Identificación · Los Andes_
+- 10:00 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 10:03 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 10:06 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 10:09 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 10:13 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 10:16 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 10:19 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 10:23 📻 _Identificación · Buen despertar_
+- 10:23 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 10:26 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 10:30 📻 _Identificación · Un rincón en tu corazón_
-- 10:31 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 10:35 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 10:51 📻 _Identificación · Buen despertar_
-- 10:51 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 10:55 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 10:58 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 11:02 📻 _Identificación · Noche sin calma_
-- 11:02 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 11:07 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 11:11 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 11:14 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 11:18 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 11:21 📻 _Identificación · Empezar de nuevo_
-- 11:21 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 11:24 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 11:28 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 11:32 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 11:35 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 11:38 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 11:41 📻 _Identificación · Almas rebeldes_
-- 11:42 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 11:46 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 11:49 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 11:53 📻 _Identificación · Los justos_
-- 11:53 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 11:56 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 12:00 📻 _Identificación · Motivación 38_
-- 12:00 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 12:04 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 12:07 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 12:10 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 12:13 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 12:16 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 12:19 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 12:23 📻 _Identificación · Otoño mendocino_
-- 12:23 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 12:27 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 10:31 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 10:34 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 10:50 📻 _Identificación · Noche sin calma_
+- 10:50 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 10:53 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 10:57 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 11:00 📻 _Identificación · Empezar de nuevo_
+- 11:00 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 11:04 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 11:07 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 11:10 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 11:14 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 11:17 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 11:22 📻 _Identificación · Almas rebeldes_
+- 11:22 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 11:25 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 11:28 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 11:32 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 11:36 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 11:39 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 11:43 📻 _Identificación · Motivación 38_
+- 11:43 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 11:47 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 11:51 📻 _Identificación · Los justos_
+- 11:51 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 11:55 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 11:59 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 12:03 📻 _Identificación · Otoño mendocino_
+- 12:03 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 12:06 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 12:09 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 12:11 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 12:14 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 12:17 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 12:21 📻 _Identificación · Los Andes_
+- 12:21 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 12:24 ♪ El espejo · _La chica del retrato_ (3:38)
+- 12:28 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 12:31 📻 _Identificación · Un rincón en tu corazón_
-- 12:31 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 12:34 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 12:37 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 12:40 📻 _Identificación · Los Andes_
-- 12:40 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 12:43 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 12:48 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 12:53 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 12:55 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 12:58 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 12:31 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 12:35 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 12:39 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 12:42 📻 _Identificación · Buen despertar_
+- 12:43 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 12:46 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 12:50 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 12:54 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 12:57 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 12:59 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
 
 **Mediodía**
 
-- 13:02 📻 _Identificación · Buen despertar_
-- 13:02 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 13:04 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 13:07 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 13:11 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 13:15 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 13:18 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 13:21 📻 _Identificación · Noche sin calma_
-- 13:21 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 13:25 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 13:28 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 13:32 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 13:35 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 13:40 📻 _Identificación · Empezar de nuevo_
-- 13:40 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 13:43 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 13:46 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 13:50 📻 _Identificación · Los justos_
-- 13:50 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 13:54 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 13:58 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 13:03 📻 _Identificación · Noche sin calma_
+- 13:03 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 13:07 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 13:10 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 13:14 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 13:17 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 13:22 📻 _Identificación · Empezar de nuevo_
+- 13:22 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 13:27 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:30 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 13:33 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 13:37 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 13:41 📻 _Identificación · Almas rebeldes_
+- 13:41 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 13:44 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 13:48 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 13:52 📻 _Identificación · Los justos_
+- 13:52 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 13:56 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 13:58 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
 
 **La tarde a todo ritmo**
 
-- 14:01 📻 _Identificación · Almas rebeldes_
-- 14:02 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 14:05 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 14:07 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 14:10 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 14:13 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 14:16 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 14:19 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 14:23 📻 _Identificación · Motivación 38_
-- 14:23 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 14:26 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 14:29 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 14:32 📻 _Identificación · Un rincón en tu corazón_
-- 14:33 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 14:54 📻 _Identificación · Otoño mendocino_
-- 14:54 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 14:57 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 14:59 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 15:03 📻 _Identificación · Los Andes_
-- 15:03 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 15:06 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 15:09 ♪ Kralica · _La hora salvaje_ (2:42)
-- 15:12 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 15:15 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
-- 15:18 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 15:21 📻 _Identificación · Buen despertar_
-- 15:21 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 15:24 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 15:28 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 15:30 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 15:32 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 15:36 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 15:40 📻 _Identificación · Noche sin calma_
-- 15:40 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 15:43 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 15:45 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 15:48 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 15:52 📻 _Identificación · Los justos_
-- 15:52 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 15:55 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 15:59 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 16:02 📻 _Identificación · Empezar de nuevo_
-- 16:02 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:04 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 16:08 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:11 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 16:14 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:17 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 16:20 📻 _Identificación · Almas rebeldes_
-- 16:21 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:24 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 16:28 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 16:32 📻 _Identificación · Un rincón en tu corazón_
-- 16:32 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 16:35 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 16:38 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 16:43 📻 _Identificación · Motivación 38_
-- 16:43 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
-- 16:46 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 16:49 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 16:52 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 16:56 ♪ Kralica · _La hora salvaje_ (2:42)
-- 16:59 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 17:01 📻 _Identificación · Otoño mendocino_
-- 17:02 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 17:06 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 17:09 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 17:13 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 17:15 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 17:18 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 17:21 📻 _Identificación · Los Andes_
-- 17:22 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 17:25 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 17:28 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 17:31 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 17:35 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 17:38 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
-- 17:43 📻 _Identificación · Buen despertar_
-- 17:43 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 17:47 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 17:50 📻 _Identificación · Los justos_
-- 17:50 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 17:53 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 17:56 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 17:58 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 14:01 📻 _Identificación · Motivación 38_
+- 14:02 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 14:06 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 14:10 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 14:13 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 14:16 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 14:20 📻 _Identificación · Otoño mendocino_
+- 14:21 ♪ Kralica · _La hora salvaje_ (2:42)
+- 14:23 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 14:27 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 14:30 📻 _Identificación · Un rincón en tu corazón_
+- 14:30 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 14:33 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 14:36 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 14:57 📻 _Identificación · Los Andes_
+- 14:58 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 15:01 📻 _Identificación · Buen despertar_
+- 15:02 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 15:04 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 15:07 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 15:10 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 15:14 𝄞 Camino de hielo · _Amor del norte_ (3:12)
+- 15:17 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 15:21 📻 _Identificación · Noche sin calma_
+- 15:21 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 15:24 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 15:27 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 15:30 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 15:34 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 15:37 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 15:41 📻 _Identificación · Empezar de nuevo_
+- 15:41 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 15:44 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 15:47 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 15:50 📻 _Identificación · Los justos_
+- 15:51 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 15:54 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 15:59 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:01 📻 _Identificación · Almas rebeldes_
+- 16:02 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 16:05 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:08 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 16:11 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:13 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 16:16 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:19 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 16:22 📻 _Identificación · Motivación 38_
+- 16:23 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 16:26 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 16:30 📻 _Identificación · Un rincón en tu corazón_
+- 16:30 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 16:34 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 16:37 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 16:40 📻 _Identificación · Otoño mendocino_
+- 16:41 𝄞 Los justos · _La Corazonada_ (3:24)
+- 16:44 ♪ El espejo · _La chica del retrato_ (3:38)
+- 16:48 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 16:51 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 16:56 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 16:59 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 17:02 📻 _Identificación · Los Andes_
+- 17:02 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 17:06 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 17:08 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 17:11 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 17:13 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 17:17 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 17:19 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 17:22 📻 _Identificación · Buen despertar_
+- 17:22 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 17:25 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 17:29 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 17:33 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 17:36 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 17:38 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 17:41 📻 _Identificación · Noche sin calma_
+- 17:42 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 17:44 ♪ Kralica · _La hora salvaje_ (2:42)
+- 17:47 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 17:51 📻 _Identificación · Los justos_
+- 17:51 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 17:54 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 17:58 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 
 **Noches de amor**
 
-- 18:01 📻 _Identificación · Noche sin calma_
-- 18:01 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 18:04 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 18:09 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 18:11 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 18:16 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 18:20 📻 _Identificación · Empezar de nuevo_
-- 18:20 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 18:23 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 18:27 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 18:30 📻 _Identificación · Un rincón en tu corazón_
-- 18:30 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 18:33 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 18:36 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 18:40 📻 _Identificación · Almas rebeldes_
-- 18:40 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 18:44 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 18:47 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 18:50 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 18:53 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 18:56 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 19:01 📻 _Identificación · Motivación 38_
-- 19:01 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 19:04 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 19:07 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 19:10 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 19:13 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 19:17 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 19:20 📻 _Identificación · Otoño mendocino_
-- 19:21 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 19:25 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 19:28 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 19:31 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 19:35 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 19:38 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 19:42 📻 _Identificación · Los Andes_
-- 19:43 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 19:46 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 19:49 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 19:52 📻 _Identificación · Los justos_
-- 19:52 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 19:57 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 20:00 📻 _Identificación · Buen despertar_
-- 20:01 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 20:04 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 20:07 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 20:10 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:15 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 20:17 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 20:21 📻 _Identificación · Noche sin calma_
-- 20:21 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 20:24 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 20:27 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 20:31 📻 _Identificación · Un rincón en tu corazón_
-- 20:31 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 20:35 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 20:38 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 20:41 📻 _Identificación · Empezar de nuevo_
-- 20:42 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 20:45 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 20:48 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:51 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 20:55 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 20:59 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 18:02 📻 _Identificación · Empezar de nuevo_
+- 18:02 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 18:06 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 18:09 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 18:11 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 18:15 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 18:19 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 18:22 📻 _Identificación · Almas rebeldes_
+- 18:22 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 18:27 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 18:31 📻 _Identificación · Un rincón en tu corazón_
+- 18:32 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 18:34 ♪ El espejo · _La chica del retrato_ (3:38)
+- 18:38 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 18:42 📻 _Identificación · Motivación 38_
+- 18:42 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 18:45 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 18:49 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 18:53 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 18:57 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 19:00 📻 _Identificación · Otoño mendocino_
+- 19:00 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 19:04 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 19:08 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 19:10 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 19:14 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 19:16 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 19:19 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 19:22 📻 _Identificación · Los Andes_
+- 19:22 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 19:27 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 19:30 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 19:32 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 19:36 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 19:40 📻 _Identificación · Buen despertar_
+- 19:40 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 19:44 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 19:47 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 19:49 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 19:51 📻 _Identificación · Los justos_
+- 19:52 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 19:55 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 19:59 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 20:02 📻 _Identificación · Noche sin calma_
+- 20:02 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 20:06 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 20:10 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 20:13 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 20:16 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 20:20 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 20:24 📻 _Identificación · Empezar de nuevo_
+- 20:25 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 20:29 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 20:33 📻 _Identificación · Un rincón en tu corazón_
+- 20:33 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:37 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 20:40 📻 _Identificación · Almas rebeldes_
+- 20:40 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 20:44 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 20:47 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 20:50 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 20:55 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 20:58 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
 
 **La hora internacional**
 
-- 21:01 📻 _Identificación · Almas rebeldes_
-- 21:02 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:05 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:09 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:12 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:16 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:21 📻 _Identificación · Motivación 38_
-- 21:21 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 21:24 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:27 ♪ Kralica · _La hora salvaje_ (2:42)
-- 21:29 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:33 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:01 📻 _Identificación · Motivación 38_
+- 21:01 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:05 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:08 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:11 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:14 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:17 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:21 📻 _Identificación · Otoño mendocino_
+- 21:21 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:25 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 21:28 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:32 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:36 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:39 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:43 📻 _Identificación · Otoño mendocino_
-- 21:43 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:46 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:49 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:52 📻 _Identificación · Los justos_
-- 21:53 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:57 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:38 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:43 📻 _Identificación · Los Andes_
+- 21:43 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:47 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:50 📻 _Identificación · Los justos_
+- 21:51 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:53 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:56 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:59 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
 
 **Hora tranquila**
 
-- 22:01 📻 _Identificación · Los Andes_
-- 22:01 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 22:05 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 22:08 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 22:11 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 22:14 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 22:16 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 22:19 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 22:22 📻 _Identificación · Otoño mendocino_
-- 22:22 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 22:27 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:03 📻 _Identificación · Los Andes_
+- 22:03 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 22:06 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 22:10 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 22:13 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 22:17 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 22:20 📻 _Identificación · Otoño mendocino_
+- 22:21 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 22:24 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 22:27 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
 - 22:30 📻 _Identificación · Un rincón en tu corazón_
-- 22:31 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 22:35 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 22:39 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 22:42 📻 _Identificación · Los Andes_
-- 22:42 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 22:45 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 22:49 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 22:54 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 22:56 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 22:59 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 22:31 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 22:34 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 22:38 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 22:41 📻 _Identificación · Los Andes_
+- 22:41 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 22:43 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:47 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 22:51 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 22:55 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 22:58 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 23:01 📻 _Identificación · Otoño mendocino_
-- 23:02 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 23:06 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 23:10 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 23:12 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 23:15 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 23:19 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 23:22 📻 _Identificación · Los Andes_
-- 23:22 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 23:26 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 23:29 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 23:32 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 23:35 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 23:40 📻 _Identificación · Otoño mendocino_
-- 23:40 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 23:43 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 23:46 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 23:50 📻 _Identificación · Los justos_
-- 23:51 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 23:54 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 23:57 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 23:01 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 23:04 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 23:07 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 23:11 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 23:14 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 23:17 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 23:21 📻 _Identificación · Los Andes_
+- 23:22 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 23:25 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 23:28 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 23:31 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 23:35 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 23:38 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 23:41 📻 _Identificación · Otoño mendocino_
+- 23:42 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 23:44 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 23:48 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 23:51 📻 _Identificación · Los justos_
+- 23:52 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 23:54 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 23:57 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 
 ## Miércoles
 
@@ -1116,535 +1113,539 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Los Andes_
-- 00:14 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 00:17 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 00:14 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 00:18 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
 - 00:21 📻 _Identificación · Otoño mendocino_
 - 00:22 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 00:24 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 00:27 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 00:30 📻 _Identificación · Un rincón en tu corazón_
-- 00:31 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 00:34 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 00:38 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 00:40 📻 _Identificación · Los Andes_
-- 00:41 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 00:44 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 00:48 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 00:51 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 00:54 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 00:57 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 00:24 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 00:28 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 00:31 📻 _Identificación · Un rincón en tu corazón_
+- 00:32 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 00:35 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 00:38 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 00:41 📻 _Identificación · Los Andes_
+- 00:41 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 00:43 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 00:46 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 00:50 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 00:52 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 00:56 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
 
 **Trasnoche**
 
 - 01:00 📻 _Identificación · Otoño mendocino_
-- 01:00 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 01:04 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 01:08 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 01:10 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:14 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 01:16 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 01:19 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 01:22 📻 _Identificación · Los Andes_
-- 01:22 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 01:26 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 01:30 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 01:33 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 01:36 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 01:40 📻 _Identificación · Otoño mendocino_
-- 01:41 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 01:44 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 01:49 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 01:52 📻 _Identificación · Los justos_
-- 01:52 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 01:56 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:59 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 02:02 📻 _Identificación · Los Andes_
-- 02:02 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 02:07 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 02:11 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 02:14 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 02:16 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 02:18 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 02:22 📻 _Identificación · Otoño mendocino_
-- 02:23 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 02:26 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 02:29 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 02:31 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
-- 02:34 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 02:36 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 02:39 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:42 📻 _Identificación · Los Andes_
-- 02:43 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 02:46 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 02:50 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 02:53 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 02:56 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 02:59 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 03:03 📻 _Identificación · Otoño mendocino_
-- 03:03 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 03:07 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 03:10 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 03:13 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 03:16 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 03:19 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 03:22 📻 _Identificación · Los Andes_
-- 03:22 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 03:25 ♪ El espejo · _La chica del retrato_ (3:38)
-- 03:29 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 03:31 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 03:34 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 03:39 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 03:41 📻 _Identificación · Otoño mendocino_
-- 03:42 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 03:45 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 03:49 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 03:53 📻 _Identificación · Los justos_
-- 03:53 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 03:56 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 03:59 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 04:03 📻 _Identificación · Los Andes_
-- 04:04 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 04:08 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 04:11 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 04:14 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 04:17 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 04:19 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 04:22 📻 _Identificación · Otoño mendocino_
-- 04:23 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 04:25 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 04:29 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 04:33 📻 _Identificación · Un rincón en tu corazón_
-- 04:34 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 04:37 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 04:40 📻 _Identificación · Los Andes_
-- 04:41 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 04:43 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 04:47 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 04:51 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 04:54 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 04:57 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 01:00 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 01:03 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
+- 01:08 𝄞 Caída — Luis Fader · _Treinta y tres_ (3:52)
+- 01:12 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 01:15 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 01:18 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 01:20 📻 _Identificación · Los Andes_
+- 01:21 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 01:24 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 01:29 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 01:31 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 01:34 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 01:36 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 01:41 📻 _Identificación · Otoño mendocino_
+- 01:41 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 01:44 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 01:47 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 01:51 📻 _Identificación · Los justos_
+- 01:51 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 01:55 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 01:58 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 02:01 📻 _Identificación · Los Andes_
+- 02:01 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 02:05 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 02:07 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 02:10 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 02:14 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 02:17 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 02:21 📻 _Identificación · Otoño mendocino_
+- 02:21 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 02:24 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 02:27 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 02:30 📻 _Identificación · Un rincón en tu corazón_
+- 02:31 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 02:35 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 02:38 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 02:41 📻 _Identificación · Los Andes_
+- 02:42 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 02:45 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 02:50 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 02:53 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 02:55 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 02:58 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 03:01 📻 _Identificación · Otoño mendocino_
+- 03:01 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 03:05 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 03:08 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 03:11 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 03:14 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
+- 03:19 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:23 📻 _Identificación · Los Andes_
+- 03:24 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 03:27 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 03:30 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 03:34 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 03:37 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 03:40 📻 _Identificación · Otoño mendocino_
+- 03:40 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 03:44 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 03:47 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 03:50 📻 _Identificación · Los justos_
+- 03:51 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 03:53 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 03:56 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 03:59 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 04:02 📻 _Identificación · Los Andes_
+- 04:02 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 04:05 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 04:08 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+- 04:11 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 04:14 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 04:17 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 04:21 📻 _Identificación · Otoño mendocino_
+- 04:22 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 04:25 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 04:28 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 04:30 📻 _Identificación · Un rincón en tu corazón_
+- 04:31 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 04:35 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 04:38 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 04:41 📻 _Identificación · Los Andes_
+- 04:41 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 04:44 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 04:47 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 04:50 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 04:54 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 04:57 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
 
 **Amanecer**
 
 - 05:01 📻 _Identificación · Otoño mendocino_
-- 05:01 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 05:04 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 05:08 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 05:11 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 05:15 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 05:18 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 05:22 📻 _Identificación · Los Andes_
-- 05:22 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 05:25 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 05:27 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 05:31 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 05:35 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 05:40 📻 _Identificación · Otoño mendocino_
-- 05:40 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 05:42 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 05:44 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 05:47 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 05:50 📻 _Identificación · Los justos_
-- 05:51 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 05:55 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 05:02 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 05:05 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 05:09 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 05:13 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 05:16 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 05:20 📻 _Identificación · Los Andes_
+- 05:20 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 05:24 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 05:27 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 05:31 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 05:34 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 05:38 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 05:41 📻 _Identificación · Otoño mendocino_
+- 05:41 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 05:44 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 05:48 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 05:52 📻 _Identificación · Los justos_
+- 05:53 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 05:56 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Los Andes_
-- 06:04 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 06:08 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 06:11 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 06:15 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 06:18 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 06:22 📻 _Identificación · Otoño mendocino_
-- 06:22 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 06:25 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 06:28 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 06:32 📻 _Identificación · Un rincón en tu corazón_
-- 06:32 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 06:35 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 06:38 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 06:04 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 06:08 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 06:11 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 06:14 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 06:17 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 06:21 📻 _Identificación · Otoño mendocino_
+- 06:21 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 06:24 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 06:27 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 06:30 📻 _Identificación · Un rincón en tu corazón_
+- 06:31 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 06:34 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 06:37 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 06:39 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 06:42 📻 _Identificación · Los Andes_
-- 06:42 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 06:46 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 06:49 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 06:53 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 06:56 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 06:59 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 06:43 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 06:46 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 06:50 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 06:53 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 06:57 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 
 **Buen día, Mendoza**
 
-- 07:02 📻 _Identificación · Los Andes_
-- 07:02 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 07:06 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 07:10 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 07:13 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 07:18 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 07:21 📻 _Identificación · Buen despertar_
-- 07:21 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 07:23 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 07:27 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 07:30 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 07:34 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 07:38 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 07:41 📻 _Identificación · Noche sin calma_
-- 07:42 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 07:45 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 07:49 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 07:00 📻 _Identificación · Buen despertar_
+- 07:00 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 07:03 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 07:07 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 07:10 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 07:13 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 07:16 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 07:19 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 07:22 📻 _Identificación · Noche sin calma_
+- 07:22 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 07:26 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 07:29 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 07:33 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 07:37 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 07:40 📻 _Identificación · Empezar de nuevo_
+- 07:41 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 07:45 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 07:47 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
 - 07:52 📻 _Identificación · Los justos_
-- 07:52 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 07:57 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 08:00 📻 _Identificación · Empezar de nuevo_
-- 08:00 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 08:04 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 08:08 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 08:12 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 08:15 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 08:19 𝄞 Camino de hielo · _Amor del norte_ (3:12)
-- 08:23 📻 _Identificación · Almas rebeldes_
-- 08:23 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 08:26 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 08:30 📻 _Identificación · Un rincón en tu corazón_
-- 08:31 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 08:34 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 08:38 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 08:41 📻 _Identificación · Motivación 38_
-- 08:42 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 08:45 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 08:49 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 08:53 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 08:56 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 09:00 📻 _Identificación · Otoño mendocino_
-- 09:00 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 09:04 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 09:07 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 09:10 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 09:14 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 09:17 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 09:20 📻 _Identificación · Los Andes_
-- 09:20 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 09:24 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 09:28 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 09:31 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 09:35 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 09:38 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 09:42 📻 _Identificación · Buen despertar_
-- 09:42 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 09:45 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 09:49 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 09:52 📻 _Identificación · Los justos_
-- 09:52 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 09:55 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 09:58 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 07:53 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 07:55 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 07:59 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 08:02 📻 _Identificación · Almas rebeldes_
+- 08:02 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 08:07 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 08:11 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 08:15 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 08:19 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 08:22 📻 _Identificación · Motivación 38_
+- 08:23 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 08:25 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 08:28 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 08:32 📻 _Identificación · Un rincón en tu corazón_
+- 08:32 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 08:35 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 08:38 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 08:41 📻 _Identificación · Otoño mendocino_
+- 08:41 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 08:45 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 08:48 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 08:51 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 08:54 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 08:57 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 09:01 📻 _Identificación · Los Andes_
+- 09:02 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 09:05 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 09:09 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 09:12 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 09:15 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 09:18 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 09:20 📻 _Identificación · Buen despertar_
+- 09:21 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 09:24 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 09:27 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 09:31 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 09:33 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 09:37 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 09:40 📻 _Identificación · Noche sin calma_
+- 09:40 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 09:44 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 09:48 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 09:51 📻 _Identificación · Los justos_
+- 09:52 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 09:55 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 09:58 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 
 **Páginas al aire**
 
-- 10:02 📻 _Identificación · Noche sin calma_
-- 10:03 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 10:06 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 10:09 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 10:13 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 10:16 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 10:20 📻 _Identificación · Empezar de nuevo_
-- 10:20 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 10:25 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 10:28 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 10:33 📻 _Identificación · Un rincón en tu corazón_
-- 10:33 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 10:37 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 10:40 📻 _Identificación · Almas rebeldes_
-- 10:41 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 11:02 📻 _Identificación · Motivación 38_
-- 11:02 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 11:06 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 11:09 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 11:11 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
-- 11:14 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 11:18 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 11:21 📻 _Identificación · Otoño mendocino_
-- 11:22 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 11:25 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 11:29 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 11:32 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 11:36 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 11:38 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 11:40 📻 _Identificación · Los Andes_
-- 11:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 11:43 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 11:46 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 11:49 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 10:02 📻 _Identificación · Empezar de nuevo_
+- 10:02 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 10:05 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 10:08 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 10:10 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 10:14 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 10:18 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 10:22 📻 _Identificación · Almas rebeldes_
+- 10:22 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 10:26 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 10:29 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 10:32 📻 _Identificación · Un rincón en tu corazón_
+- 10:33 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 10:36 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 10:57 📻 _Identificación · Motivación 38_
+- 10:57 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 11:00 📻 _Identificación · Otoño mendocino_
+- 11:00 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 11:04 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 11:07 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 11:10 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 11:15 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 11:18 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 11:23 📻 _Identificación · Los Andes_
+- 11:23 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 11:27 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 11:29 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 11:32 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 11:36 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 11:39 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 11:43 📻 _Identificación · Buen despertar_
+- 11:43 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 11:47 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 11:49 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
 - 11:52 📻 _Identificación · Los justos_
-- 11:52 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 11:56 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 12:00 📻 _Identificación · Buen despertar_
-- 12:00 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 12:03 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 12:06 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 12:11 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 12:14 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 12:17 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 12:21 📻 _Identificación · Noche sin calma_
-- 12:21 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 12:24 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 12:27 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 12:31 📻 _Identificación · Un rincón en tu corazón_
-- 12:32 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 12:35 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 12:39 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 12:43 📻 _Identificación · Empezar de nuevo_
-- 12:43 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 12:46 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 12:50 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 12:54 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 12:58 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 11:52 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 11:56 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 12:00 📻 _Identificación · Noche sin calma_
+- 12:00 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 12:03 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 12:07 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 12:10 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 12:13 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 12:17 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 12:21 📻 _Identificación · Empezar de nuevo_
+- 12:21 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 12:25 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 12:28 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 12:30 📻 _Identificación · Un rincón en tu corazón_
+- 12:31 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 12:34 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 12:38 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 12:41 📻 _Identificación · Almas rebeldes_
+- 12:42 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 12:44 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 12:48 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 12:53 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 12:56 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 12:59 ♪ Kralica · _La hora salvaje_ (2:42)
 
 **Mediodía**
 
-- 13:02 📻 _Identificación · Almas rebeldes_
-- 13:02 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 13:05 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 13:08 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 13:12 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 13:14 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 13:19 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 13:22 📻 _Identificación · Motivación 38_
-- 13:23 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 13:26 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 13:29 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 13:32 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 13:35 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 13:38 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 13:42 📻 _Identificación · Otoño mendocino_
-- 13:43 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 13:46 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 13:49 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 13:53 📻 _Identificación · Los justos_
-- 13:53 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 13:56 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 13:59 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 13:02 📻 _Identificación · Motivación 38_
+- 13:03 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 13:06 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 13:10 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 13:13 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 13:16 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 13:20 📻 _Identificación · Otoño mendocino_
+- 13:21 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 13:23 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 13:26 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 13:30 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 13:33 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 13:36 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 13:38 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:42 📻 _Identificación · Los Andes_
+- 13:42 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 13:45 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 13:47 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 13:49 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 13:52 📻 _Identificación · Los justos_
+- 13:53 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 13:57 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
 
 **La tarde a todo ritmo**
 
-- 14:02 📻 _Identificación · Los Andes_
-- 14:02 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 14:05 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 14:09 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 14:12 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 14:16 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 14:19 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 14:23 📻 _Identificación · Buen despertar_
-- 14:24 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 14:27 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 14:30 📻 _Identificación · Un rincón en tu corazón_
-- 14:30 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 14:33 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 14:35 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 14:51 📻 _Identificación · Noche sin calma_
-- 14:51 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 14:56 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 14:58 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 15:01 📻 _Identificación · Empezar de nuevo_
-- 15:01 ♪ El espejo · _La chica del retrato_ (3:38)
-- 15:05 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 15:07 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 15:10 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 15:12 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 15:16 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 15:20 📻 _Identificación · Almas rebeldes_
-- 15:21 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 15:24 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 15:27 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 15:31 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 15:33 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 15:38 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 15:41 📻 _Identificación · Motivación 38_
-- 15:42 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 14:00 📻 _Identificación · Buen despertar_
+- 14:01 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 14:04 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 14:06 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
+- 14:09 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 14:12 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 14:14 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 14:18 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 14:21 📻 _Identificación · Noche sin calma_
+- 14:21 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 14:25 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 14:28 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:32 📻 _Identificación · Un rincón en tu corazón_
+- 14:32 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 14:49 📻 _Identificación · Empezar de nuevo_
+- 14:49 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 14:51 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 14:54 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 14:57 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 15:00 📻 _Identificación · Almas rebeldes_
+- 15:00 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 15:03 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 15:08 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 15:11 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 15:15 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 15:18 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 15:21 📻 _Identificación · Motivación 38_
+- 15:21 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 15:24 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 15:27 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 15:29 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 15:33 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:37 𝄞 Cae la nieve — Luis Fader · _Treinta y tres_ (7:39)
 - 15:45 𝄞 La clase de español: «Un día normal de Natalia» · _La clase de español_ (7:08)
-- 15:52 📻 _Identificación · Los justos_
-- 15:52 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 15:55 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 15:58 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 16:02 📻 _Identificación · Otoño mendocino_
-- 16:03 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:06 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 16:10 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:12 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 16:15 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:18 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 16:22 📻 _Identificación · Los Andes_
-- 16:23 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:25 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 16:28 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 15:52 📻 _Identificación · Otoño mendocino_
+- 15:52 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 15:56 📻 _Identificación · Los justos_
+- 15:57 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 15:59 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:03 📻 _Identificación · Los Andes_
+- 16:03 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 16:06 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:09 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 16:12 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:15 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 16:19 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:21 📻 _Identificación · Buen despertar_
+- 16:22 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 16:25 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 16:28 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
 - 16:32 📻 _Identificación · Un rincón en tu corazón_
-- 16:33 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 16:36 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 16:41 📻 _Identificación · Buen despertar_
-- 16:41 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 16:45 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 16:49 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 16:53 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 16:55 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 16:59 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 17:03 📻 _Identificación · Noche sin calma_
-- 17:04 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 17:06 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 17:09 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 17:12 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 17:15 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 17:18 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 17:21 📻 _Identificación · Empezar de nuevo_
-- 17:22 ♪ Kralica · _La hora salvaje_ (2:42)
-- 17:25 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 17:27 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 17:30 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 17:33 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 17:35 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 16:33 𝄞 Los justos · _La Corazonada_ (3:24)
+- 16:36 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 16:40 📻 _Identificación · Noche sin calma_
+- 16:40 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 16:44 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 16:48 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 16:52 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 16:55 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 16:58 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 17:00 📻 _Identificación · Empezar de nuevo_
+- 17:01 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 17:05 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 17:08 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 17:11 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 17:14 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 17:18 ♪ Kralica · _La hora salvaje_ (2:42)
+- 17:20 📻 _Identificación · Almas rebeldes_
+- 17:21 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 17:23 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 17:27 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 17:29 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 17:32 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 17:35 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
 - 17:38 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 17:40 📻 _Identificación · Almas rebeldes_
-- 17:41 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 17:43 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 17:48 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 17:41 📻 _Identificación · Motivación 38_
+- 17:41 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 17:45 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 17:47 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
 - 17:51 📻 _Identificación · Los justos_
-- 17:51 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 17:55 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 17:51 ♪ El espejo · _La chica del retrato_ (3:38)
+- 17:55 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 17:58 𝄞 Motivación 38 · _La Corazonada_ (2:57)
 
 **Noches de amor**
 
-- 18:00 📻 _Identificación · Motivación 38_
-- 18:00 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 18:04 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 18:01 📻 _Identificación · Otoño mendocino_
+- 18:01 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 18:05 ♪ Divlji čas · _La hora salvaje_ (2:28)
 - 18:07 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
 - 18:10 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 18:14 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 18:18 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 18:20 📻 _Identificación · Otoño mendocino_
-- 18:21 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 18:24 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 18:27 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 18:31 📻 _Identificación · Un rincón en tu corazón_
-- 18:31 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 18:34 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 18:37 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 18:41 📻 _Identificación · Los Andes_
-- 18:41 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 18:44 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 18:47 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 18:50 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 18:53 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 18:57 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 19:01 📻 _Identificación · Buen despertar_
-- 19:01 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 19:04 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 19:08 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 19:10 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 19:14 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 19:18 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 19:21 📻 _Identificación · Noche sin calma_
-- 19:22 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 19:24 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 19:28 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 19:31 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 19:35 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 19:40 📻 _Identificación · Empezar de nuevo_
-- 19:40 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 19:44 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 19:46 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 19:49 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 19:52 📻 _Identificación · Los justos_
-- 19:52 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 19:55 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 19:59 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 20:02 📻 _Identificación · Almas rebeldes_
-- 20:03 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:07 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 20:11 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 20:14 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 20:18 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 20:21 📻 _Identificación · Motivación 38_
-- 20:22 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 20:25 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 20:28 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 20:31 📻 _Identificación · Un rincón en tu corazón_
-- 20:32 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 20:35 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 20:38 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 20:41 📻 _Identificación · Otoño mendocino_
-- 20:41 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 20:44 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:47 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 20:51 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 20:54 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 20:57 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 18:15 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 18:18 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 18:21 📻 _Identificación · Los Andes_
+- 18:22 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 18:25 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 18:28 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 18:32 📻 _Identificación · Un rincón en tu corazón_
+- 18:32 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 18:36 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 18:39 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 18:43 📻 _Identificación · Buen despertar_
+- 18:43 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 18:46 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 18:49 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 18:53 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 18:56 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 18:59 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 19:03 📻 _Identificación · Noche sin calma_
+- 19:04 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 19:09 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 19:12 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 19:15 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 19:19 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 19:23 📻 _Identificación · Empezar de nuevo_
+- 19:23 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 19:26 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 19:31 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 19:34 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 19:38 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 19:41 📻 _Identificación · Almas rebeldes_
+- 19:41 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 19:44 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 19:47 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 19:50 📻 _Identificación · Los justos_
+- 19:50 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 19:53 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 19:56 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 19:59 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 20:02 📻 _Identificación · Motivación 38_
+- 20:02 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 20:05 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 20:10 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 20:13 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 20:16 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:19 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 20:23 📻 _Identificación · Otoño mendocino_
+- 20:23 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 20:26 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 20:30 📻 _Identificación · Un rincón en tu corazón_
+- 20:30 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 20:34 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 20:37 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 20:39 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 20:42 📻 _Identificación · Los Andes_
+- 20:42 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 20:46 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 20:49 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 20:53 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 20:56 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 20:59 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
 
 **La hora internacional**
 
-- 21:00 📻 _Identificación · Los Andes_
-- 21:00 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:05 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:08 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:11 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:14 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:18 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:21 📻 _Identificación · Buen despertar_
-- 21:22 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:25 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:29 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:02 📻 _Identificación · Buen despertar_
+- 21:02 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:07 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:10 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:13 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:16 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:19 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:22 📻 _Identificación · Noche sin calma_
+- 21:23 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:26 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:30 ♪ Are You Available? · _A Man from the Future_ (3:33)
 - 21:33 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:37 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:41 📻 _Identificación · Noche sin calma_
-- 21:41 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:38 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:42 📻 _Identificación · Empezar de nuevo_
+- 21:42 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
 - 21:45 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:47 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:51 📻 _Identificación · Los justos_
-- 21:51 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:54 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:56 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:48 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:52 📻 _Identificación · Los justos_
+- 21:52 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:55 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:57 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 
 **Hora tranquila**
 
-- 22:00 📻 _Identificación · Otoño mendocino_
-- 22:00 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 22:03 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 22:06 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 22:10 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 22:13 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 22:16 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 22:20 📻 _Identificación · Los Andes_
-- 22:21 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 22:23 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 22:25 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 22:29 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 22:01 📻 _Identificación · Otoño mendocino_
+- 22:01 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 22:05 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 22:08 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 22:13 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 22:15 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 22:18 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 22:21 📻 _Identificación · Los Andes_
+- 22:21 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 22:25 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 22:27 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
 - 22:31 📻 _Identificación · Un rincón en tu corazón_
-- 22:32 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 22:35 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 22:38 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 22:41 📻 _Identificación · Otoño mendocino_
-- 22:41 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 22:45 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 22:48 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 22:51 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 22:55 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 22:59 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 22:32 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 22:34 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 22:38 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 22:40 📻 _Identificación · Otoño mendocino_
+- 22:40 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 22:43 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 22:47 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 22:51 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 22:54 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 22:57 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
 - 23:01 📻 _Identificación · Los Andes_
-- 23:02 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 23:05 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 23:08 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 23:13 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 23:15 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 23:19 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 23:22 📻 _Identificación · Otoño mendocino_
-- 23:23 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 23:26 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 23:30 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 23:35 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 23:37 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 23:41 📻 _Identificación · Los Andes_
-- 23:41 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 23:44 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 23:47 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 23:50 📻 _Identificación · Los justos_
-- 23:51 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 23:54 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 23:57 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 23:01 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 23:04 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 23:08 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 23:11 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 23:15 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 23:17 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 23:21 📻 _Identificación · Otoño mendocino_
+- 23:22 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 23:26 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 23:30 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 23:33 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 23:36 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 23:39 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 23:42 📻 _Identificación · Los Andes_
+- 23:43 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 23:46 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 23:49 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 23:52 📻 _Identificación · Los justos_
+- 23:53 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 23:56 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 23:58 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 
 ## Jueves
 
@@ -1657,534 +1658,533 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Otoño mendocino_
 - 00:14 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 00:17 ♪ El espejo · _La chica del retrato_ (3:38)
+- 00:17 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
 - 00:21 📻 _Identificación · Los Andes_
 - 00:21 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 00:24 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 00:26 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 00:29 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 00:32 📻 _Identificación · Un rincón en tu corazón_
-- 00:33 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 00:37 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 00:40 📻 _Identificación · Otoño mendocino_
-- 00:41 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 00:44 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 00:48 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 00:53 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 00:56 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 00:59 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 00:24 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 00:27 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 00:30 📻 _Identificación · Un rincón en tu corazón_
+- 00:30 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 00:34 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 00:38 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 00:42 📻 _Identificación · Otoño mendocino_
+- 00:42 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 00:45 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 00:49 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 00:52 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 00:54 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 00:57 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
 
 **Trasnoche**
 
-- 01:03 📻 _Identificación · Los Andes_
-- 01:03 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 01:06 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:09 𝄞 Camino de hielo · _Amor del norte_ (3:12)
-- 01:12 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 01:16 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 01:20 📻 _Identificación · Otoño mendocino_
-- 01:20 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 01:23 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 01:26 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 01:30 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 01:33 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 01:36 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 01:41 📻 _Identificación · Los Andes_
-- 01:41 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 01:45 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 01:47 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 01:01 📻 _Identificación · Los Andes_
+- 01:01 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 01:04 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 01:07 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 01:09 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 01:12 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 01:17 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
+- 01:19 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 01:22 📻 _Identificación · Otoño mendocino_
+- 01:22 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 01:26 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 01:29 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 01:32 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
+- 01:37 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 01:40 📻 _Identificación · Los Andes_
+- 01:40 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 01:45 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
+- 01:48 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 01:51 📻 _Identificación · Los justos_
-- 01:51 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 01:54 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 01:59 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 01:51 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 01:55 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 01:58 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
 - 02:02 📻 _Identificación · Otoño mendocino_
-- 02:02 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 02:05 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 02:08 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 02:11 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 02:13 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 02:16 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 02:20 📻 _Identificación · Los Andes_
-- 02:21 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 02:23 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 02:26 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 02:29 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 02:32 📻 _Identificación · Un rincón en tu corazón_
-- 02:33 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 02:36 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 02:39 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
-- 02:42 📻 _Identificación · Otoño mendocino_
-- 02:43 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
-- 02:46 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 02:48 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 02:51 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 02:54 ♪ El espejo · _La chica del retrato_ (3:38)
-- 02:58 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 03:02 📻 _Identificación · Los Andes_
-- 03:02 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 03:05 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 03:09 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 03:12 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 03:15 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 03:18 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 02:02 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 02:05 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 02:08 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 02:11 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 02:14 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 02:18 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 02:21 📻 _Identificación · Los Andes_
+- 02:21 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 02:24 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 02:28 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 02:31 📻 _Identificación · Un rincón en tu corazón_
+- 02:31 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 02:35 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 02:37 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 02:40 📻 _Identificación · Otoño mendocino_
+- 02:41 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 02:43 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 02:46 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 02:49 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 02:51 ♪ El espejo · _La chica del retrato_ (3:38)
+- 02:55 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 02:58 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 03:01 📻 _Identificación · Los Andes_
+- 03:01 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 03:05 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 03:09 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 03:12 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 03:15 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 03:18 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
 - 03:20 📻 _Identificación · Otoño mendocino_
-- 03:21 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 03:23 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 03:20 𝄞 Noche profunda · _Ondas de amor_ (4:25)
 - 03:25 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 03:29 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 03:32 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 03:34 𝄞 Camino de hielo · _Amor del norte_ (3:12)
-- 03:38 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 03:41 📻 _Identificación · Los Andes_
-- 03:41 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 03:44 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 03:47 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 03:50 📻 _Identificación · Los justos_
-- 03:50 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:28 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 03:31 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 03:34 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 03:37 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:42 📻 _Identificación · Los Andes_
+- 03:42 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 03:45 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 03:49 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 03:52 📻 _Identificación · Los justos_
+- 03:53 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 03:55 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 03:57 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
 - 04:00 📻 _Identificación · Otoño mendocino_
-- 04:00 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
-- 04:03 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 04:07 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 04:10 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 04:14 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 04:17 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 04:19 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 04:22 📻 _Identificación · Los Andes_
-- 04:23 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 04:26 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 04:29 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 04:32 📻 _Identificación · Un rincón en tu corazón_
-- 04:33 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 04:35 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 04:38 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 04:41 📻 _Identificación · Otoño mendocino_
-- 04:41 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 04:01 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 04:04 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 04:08 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 04:11 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 04:14 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 04:17 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 04:20 📻 _Identificación · Los Andes_
+- 04:21 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 04:23 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 04:26 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 04:29 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 04:33 📻 _Identificación · Un rincón en tu corazón_
+- 04:34 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 04:36 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 04:40 📻 _Identificación · Otoño mendocino_
+- 04:40 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 04:44 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
 - 04:46 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
 - 04:50 𝄞 Paz · _El misterio de los Fader_ (4:04)
 - 04:54 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 04:57 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 04:58 𝄞 La isla del norte · _Amor del norte_ (2:34)
 
 **Amanecer**
 
-- 05:01 📻 _Identificación · Los Andes_
-- 05:01 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 05:04 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 05:00 📻 _Identificación · Los Andes_
+- 05:01 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 05:05 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
 - 05:08 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 05:11 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 05:14 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
-- 05:18 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 05:22 📻 _Identificación · Otoño mendocino_
-- 05:22 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 05:25 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
-- 05:29 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 05:33 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 05:35 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 05:38 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 05:42 📻 _Identificación · Los Andes_
-- 05:42 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 05:45 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 05:48 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 05:51 📻 _Identificación · Los justos_
-- 05:51 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 05:55 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 05:12 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 05:15 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 05:19 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 05:23 📻 _Identificación · Otoño mendocino_
+- 05:24 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 05:27 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 05:31 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 05:34 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 05:37 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 05:40 📻 _Identificación · Los Andes_
+- 05:41 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 05:44 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 05:48 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 05:50 📻 _Identificación · Los justos_
+- 05:51 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 05:54 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 05:57 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Otoño mendocino_
-- 06:04 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 06:08 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 06:12 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 06:15 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 06:19 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 06:04 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 06:09 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 06:11 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 06:15 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 06:19 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
 - 06:22 📻 _Identificación · Los Andes_
-- 06:22 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 06:25 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 06:28 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 06:30 📻 _Identificación · Un rincón en tu corazón_
-- 06:31 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 06:35 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 06:38 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 06:23 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 06:25 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 06:29 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 06:31 📻 _Identificación · Un rincón en tu corazón_
+- 06:32 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 06:35 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+- 06:37 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 - 06:41 📻 _Identificación · Otoño mendocino_
-- 06:42 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 06:45 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 06:50 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 06:53 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 06:57 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 06:41 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 06:44 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 06:47 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 06:50 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 06:53 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 06:57 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
 
 **Buen día, Mendoza**
 
-- 07:00 📻 _Identificación · Empezar de nuevo_
-- 07:01 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 07:04 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 07:09 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 07:11 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 07:14 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 07:18 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 07:21 📻 _Identificación · Almas rebeldes_
-- 07:22 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 07:26 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 07:30 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 07:34 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 07:37 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 07:42 📻 _Identificación · Motivación 38_
-- 07:42 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 07:45 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 07:49 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 07:52 📻 _Identificación · Los justos_
-- 07:52 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 07:55 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 07:58 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 08:02 📻 _Identificación · Otoño mendocino_
-- 08:02 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 08:05 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 08:08 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:11 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 08:15 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 08:17 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 08:21 📻 _Identificación · Los Andes_
-- 08:21 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 08:24 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 08:27 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 07:01 📻 _Identificación · Almas rebeldes_
+- 07:01 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 07:04 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 07:07 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 07:10 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 07:14 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 07:18 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 07:21 📻 _Identificación · Motivación 38_
+- 07:22 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 07:25 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 07:29 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 07:33 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 07:36 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 07:39 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 07:42 📻 _Identificación · Otoño mendocino_
+- 07:42 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 07:46 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 07:49 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 07:53 📻 _Identificación · Los justos_
+- 07:53 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 07:57 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 08:01 📻 _Identificación · Los Andes_
+- 08:02 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 08:05 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 08:08 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 08:11 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 08:15 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 08:18 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 08:22 📻 _Identificación · Buen despertar_
+- 08:22 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 08:25 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 08:28 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
 - 08:31 📻 _Identificación · Un rincón en tu corazón_
-- 08:32 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 08:36 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 08:38 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 08:42 📻 _Identificación · Buen despertar_
-- 08:42 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 08:46 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 08:48 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 08:51 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 08:55 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 08:59 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 09:03 📻 _Identificación · Noche sin calma_
-- 09:03 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 09:06 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 09:09 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 09:14 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 09:17 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 09:20 📻 _Identificación · Empezar de nuevo_
-- 09:21 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 09:26 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 09:28 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 09:32 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 09:34 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 09:38 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 09:41 📻 _Identificación · Almas rebeldes_
-- 09:42 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 09:45 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 09:48 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 08:31 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 08:35 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 08:37 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:41 📻 _Identificación · Noche sin calma_
+- 08:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 08:44 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 08:47 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 08:50 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 08:53 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 08:56 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 09:00 📻 _Identificación · Empezar de nuevo_
+- 09:00 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 09:03 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 09:05 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 09:09 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 09:13 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 09:16 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 09:21 📻 _Identificación · Almas rebeldes_
+- 09:22 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 09:25 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 09:29 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 09:32 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 09:36 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 09:39 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 09:43 📻 _Identificación · Motivación 38_
+- 09:43 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 09:47 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 09:52 📻 _Identificación · Los justos_
-- 09:52 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 09:56 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 09:59 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 09:52 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 09:56 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 09:59 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 
 **Páginas al aire**
 
-- 10:02 📻 _Identificación · Motivación 38_
-- 10:02 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 10:05 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 10:08 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 10:12 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 10:17 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 10:20 📻 _Identificación · Otoño mendocino_
-- 10:20 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 10:24 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 10:29 ♪ Kralica · _La hora salvaje_ (2:42)
-- 10:32 📻 _Identificación · Un rincón en tu corazón_
-- 10:32 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 10:35 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 10:38 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 10:54 📻 _Identificación · Los Andes_
-- 10:55 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 10:57 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 11:00 📻 _Identificación · Buen despertar_
-- 11:00 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 11:03 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 11:07 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 11:10 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 11:13 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 11:16 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 11:21 📻 _Identificación · Noche sin calma_
-- 11:21 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 11:25 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 11:28 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 11:31 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 11:35 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 11:38 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 11:40 📻 _Identificación · Empezar de nuevo_
-- 11:41 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 11:44 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 11:47 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 10:03 📻 _Identificación · Otoño mendocino_
+- 10:03 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 10:06 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 10:09 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 10:13 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 10:16 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 10:20 📻 _Identificación · Los Andes_
+- 10:20 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 10:23 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 10:26 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 10:30 📻 _Identificación · Un rincón en tu corazón_
+- 10:31 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 10:34 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 10:37 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 10:54 📻 _Identificación · Buen despertar_
+- 10:54 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 10:56 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 10:59 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 11:04 📻 _Identificación · Noche sin calma_
+- 11:04 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 11:08 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 11:11 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 11:15 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 11:18 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 11:21 📻 _Identificación · Empezar de nuevo_
+- 11:21 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 11:24 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 11:28 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 11:32 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 11:35 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 11:39 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 11:43 📻 _Identificación · Almas rebeldes_
+- 11:44 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 11:47 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
 - 11:50 📻 _Identificación · Los justos_
-- 11:51 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 11:54 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 11:56 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 11:59 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 12:03 📻 _Identificación · Almas rebeldes_
-- 12:03 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 12:08 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 12:10 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 12:14 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 12:17 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 12:20 📻 _Identificación · Motivación 38_
-- 12:20 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 12:25 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 12:28 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 12:31 📻 _Identificación · Un rincón en tu corazón_
-- 12:31 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 12:34 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 12:38 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 12:41 📻 _Identificación · Otoño mendocino_
-- 12:41 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 12:44 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 12:47 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 12:49 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 12:52 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 12:55 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 12:59 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 11:50 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 11:54 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 11:57 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 12:01 📻 _Identificación · Motivación 38_
+- 12:01 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 12:04 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 12:08 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 12:11 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 12:14 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 12:18 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 12:23 📻 _Identificación · Otoño mendocino_
+- 12:23 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 12:27 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 12:30 📻 _Identificación · Un rincón en tu corazón_
+- 12:31 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 12:34 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 12:37 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 12:41 📻 _Identificación · Los Andes_
+- 12:41 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 12:45 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 12:48 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 12:50 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 12:53 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 12:56 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 
 **Mediodía**
 
-- 13:02 📻 _Identificación · Los Andes_
-- 13:03 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 13:06 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 13:10 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 13:14 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 13:18 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 13:21 📻 _Identificación · Buen despertar_
-- 13:22 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 13:25 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 13:29 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 13:32 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 13:35 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 13:38 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 13:42 📻 _Identificación · Noche sin calma_
-- 13:42 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 13:44 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 13:48 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 13:52 📻 _Identificación · Los justos_
-- 13:52 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 13:56 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 13:58 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 13:00 📻 _Identificación · Buen despertar_
+- 13:00 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 13:03 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 13:07 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 13:10 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 13:15 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 13:19 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 13:22 📻 _Identificación · Noche sin calma_
+- 13:23 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 13:26 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 13:29 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 13:32 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 13:35 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 13:39 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 13:42 📻 _Identificación · Empezar de nuevo_
+- 13:43 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 13:46 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 13:50 📻 _Identificación · Los justos_
+- 13:50 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 13:53 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 13:57 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 
 **La tarde a todo ritmo**
 
-- 14:01 📻 _Identificación · Empezar de nuevo_
-- 14:01 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 14:04 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 14:07 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 14:10 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 14:13 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 14:16 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 14:19 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 14:21 📻 _Identificación · Almas rebeldes_
-- 14:22 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 14:26 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 14:29 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 14:32 📻 _Identificación · Un rincón en tu corazón_
-- 14:32 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 14:53 📻 _Identificación · Motivación 38_
-- 14:54 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 14:57 𝄞 Motivación 38 · _La Corazonada_ (2:57)
-- 15:00 📻 _Identificación · Otoño mendocino_
-- 15:00 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 15:02 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 15:05 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 15:08 ♪ Kralica · _La hora salvaje_ (2:42)
-- 15:11 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 15:15 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 15:18 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 15:21 📻 _Identificación · Los Andes_
-- 15:21 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 15:25 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 15:29 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 15:33 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 15:37 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 15:40 📻 _Identificación · Buen despertar_
-- 15:41 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 15:45 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 15:49 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 15:51 📻 _Identificación · Los justos_
-- 15:52 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 15:55 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 15:58 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 16:01 📻 _Identificación · Noche sin calma_
-- 16:01 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:04 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 16:06 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:09 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 16:12 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:15 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 16:17 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:21 📻 _Identificación · Empezar de nuevo_
-- 16:21 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 16:24 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 16:27 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 16:31 📻 _Identificación · Un rincón en tu corazón_
-- 16:32 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 14:01 📻 _Identificación · Almas rebeldes_
+- 14:02 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 14:05 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 14:08 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 14:11 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 14:15 ♪ Kralica · _La hora salvaje_ (2:42)
+- 14:18 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 14:21 📻 _Identificación · Motivación 38_
+- 14:21 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 14:25 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 14:27 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 14:31 📻 _Identificación · Un rincón en tu corazón_
+- 14:31 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 14:35 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 14:56 📻 _Identificación · Otoño mendocino_
+- 14:56 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 14:59 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 15:02 📻 _Identificación · Los Andes_
+- 15:02 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 15:05 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 15:08 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 15:12 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 15:16 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 15:18 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 15:21 📻 _Identificación · Buen despertar_
+- 15:22 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 15:25 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 15:28 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 15:31 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 15:34 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:38 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 15:41 📻 _Identificación · Noche sin calma_
+- 15:41 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 15:44 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 15:47 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 15:52 📻 _Identificación · Los justos_
+- 15:52 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 15:56 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 15:59 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:02 📻 _Identificación · Empezar de nuevo_
+- 16:02 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 16:05 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:08 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 16:11 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:13 ♪ Kralica · _La hora salvaje_ (2:42)
+- 16:16 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:20 📻 _Identificación · Almas rebeldes_
+- 16:20 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 16:24 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 16:27 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 16:30 📻 _Identificación · Un rincón en tu corazón_
+- 16:31 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 - 16:35 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 16:38 ♪ Kralica · _La hora salvaje_ (2:42)
-- 16:41 📻 _Identificación · Almas rebeldes_
-- 16:41 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 16:45 ♪ El espejo · _La chica del retrato_ (3:38)
-- 16:48 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 16:52 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 16:55 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 16:58 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 17:00 📻 _Identificación · Motivación 38_
-- 17:01 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 17:03 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 17:06 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 17:11 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 17:14 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 17:18 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 17:22 📻 _Identificación · Otoño mendocino_
-- 17:23 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 17:26 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 17:29 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 17:32 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 17:36 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 17:38 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 17:41 📻 _Identificación · Los Andes_
-- 17:42 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 16:38 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 16:41 📻 _Identificación · Motivación 38_
+- 16:42 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 16:45 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 16:48 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 16:51 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
+- 16:54 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 16:57 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 17:00 📻 _Identificación · Otoño mendocino_
+- 17:01 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 17:04 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 17:07 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 17:09 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 17:12 ♪ El espejo · _La chica del retrato_ (3:38)
+- 17:16 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 17:20 📻 _Identificación · Los Andes_
+- 17:20 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 17:24 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 17:27 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 17:30 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 17:34 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 17:37 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 17:39 𝄞 Los justos · _La Corazonada_ (3:24)
+- 17:42 📻 _Identificación · Buen despertar_
+- 17:43 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 17:45 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 17:48 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
-- 17:52 📻 _Identificación · Los justos_
-- 17:53 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 17:57 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 17:49 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 17:53 📻 _Identificación · Los justos_
+- 17:53 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 17:57 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
 
 **Noches de amor**
 
-- 18:00 📻 _Identificación · Buen despertar_
-- 18:01 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 18:05 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 18:09 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 18:12 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 18:15 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 18:18 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 18:20 📻 _Identificación · Noche sin calma_
-- 18:21 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 18:24 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 18:28 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 18:01 📻 _Identificación · Noche sin calma_
+- 18:02 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 18:06 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 18:11 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 18:14 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 18:17 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 18:20 📻 _Identificación · Empezar de nuevo_
+- 18:20 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 18:24 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 18:27 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
 - 18:31 📻 _Identificación · Un rincón en tu corazón_
-- 18:32 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 18:35 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 18:39 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 18:42 📻 _Identificación · Empezar de nuevo_
-- 18:43 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 18:46 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 18:49 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 18:52 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 18:57 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 19:00 📻 _Identificación · Almas rebeldes_
-- 19:00 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 19:03 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 19:06 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 19:09 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 19:14 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 19:17 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 19:21 📻 _Identificación · Motivación 38_
-- 19:21 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 19:24 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 19:27 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 19:31 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 19:34 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 19:37 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 19:40 📻 _Identificación · Otoño mendocino_
-- 19:41 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 19:45 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 19:49 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 18:31 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 18:34 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 18:37 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 18:40 📻 _Identificación · Almas rebeldes_
+- 18:41 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 18:43 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 18:46 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 18:50 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 18:53 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 18:57 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 18:59 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 19:03 📻 _Identificación · Motivación 38_
+- 19:03 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 19:08 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 19:11 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 19:13 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 19:17 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 19:21 📻 _Identificación · Otoño mendocino_
+- 19:21 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 19:25 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 19:28 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 19:32 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 19:35 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 19:39 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 19:42 📻 _Identificación · Los Andes_
+- 19:42 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 19:45 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 19:49 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
 - 19:52 📻 _Identificación · Los justos_
-- 19:53 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 19:55 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 19:58 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 20:01 📻 _Identificación · Los Andes_
-- 20:01 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 20:03 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 20:07 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 20:11 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 20:14 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 20:16 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:20 📻 _Identificación · Buen despertar_
-- 20:20 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 20:24 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 20:27 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:32 📻 _Identificación · Un rincón en tu corazón_
-- 20:33 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 20:36 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 20:40 📻 _Identificación · Noche sin calma_
-- 20:40 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 20:43 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 20:48 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 20:51 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 20:55 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 20:58 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 19:53 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 19:56 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 19:59 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 20:02 📻 _Identificación · Buen despertar_
+- 20:02 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 20:07 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 20:11 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 20:15 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 20:19 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 20:22 📻 _Identificación · Noche sin calma_
+- 20:22 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 20:25 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 20:28 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 20:31 📻 _Identificación · Un rincón en tu corazón_
+- 20:32 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 20:35 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 20:38 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 20:41 📻 _Identificación · Empezar de nuevo_
+- 20:42 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 20:45 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 20:48 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 20:53 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 20:56 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 20:59 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 
 **La hora internacional**
 
-- 21:02 📻 _Identificación · Empezar de nuevo_
-- 21:02 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:05 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:07 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:11 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 21:14 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:17 ♪ Kralica · _La hora salvaje_ (2:42)
-- 21:20 📻 _Identificación · Almas rebeldes_
-- 21:20 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:23 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:27 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:31 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:34 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:38 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:41 📻 _Identificación · Motivación 38_
-- 21:42 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:44 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:48 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:52 📻 _Identificación · Los justos_
-- 21:53 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:55 ♪ Kralica · _La hora salvaje_ (2:42)
-- 21:58 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:02 📻 _Identificación · Almas rebeldes_
+- 21:03 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:06 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:10 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:12 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:16 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:19 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:21 📻 _Identificación · Motivación 38_
+- 21:22 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:26 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:28 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:33 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:37 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:40 📻 _Identificación · Otoño mendocino_
+- 21:41 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 21:44 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:46 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:50 📻 _Identificación · Los justos_
+- 21:50 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:53 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:56 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 
 **Hora tranquila**
 
-- 22:02 📻 _Identificación · Los Andes_
-- 22:02 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 22:05 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 22:09 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 22:12 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 22:15 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 22:19 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 22:00 📻 _Identificación · Los Andes_
+- 22:00 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 22:04 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 22:07 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 22:10 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 22:14 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 22:17 ♪ Olvidar · _Ondas de amor_ (3:51)
 - 22:21 📻 _Identificación · Otoño mendocino_
-- 22:22 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 22:25 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 22:29 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 22:21 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 22:24 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 22:28 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
 - 22:32 📻 _Identificación · Un rincón en tu corazón_
-- 22:32 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 22:37 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 22:42 📻 _Identificación · Los Andes_
-- 22:42 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 22:46 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 22:50 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 22:54 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 22:58 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 23:00 📻 _Identificación · Otoño mendocino_
-- 23:01 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 23:04 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 23:07 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 23:10 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 23:14 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 23:17 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 23:19 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 23:22 📻 _Identificación · Los Andes_
-- 23:23 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 23:25 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 23:29 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 23:33 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 23:36 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 23:39 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 23:42 📻 _Identificación · Otoño mendocino_
-- 23:43 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 23:47 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 22:32 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:36 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 22:39 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 22:43 📻 _Identificación · Los Andes_
+- 22:43 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 22:46 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 22:49 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 22:53 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 22:56 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 22:59 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 23:02 📻 _Identificación · Otoño mendocino_
+- 23:02 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 23:06 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 23:09 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 23:12 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 23:15 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 23:18 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 23:21 📻 _Identificación · Los Andes_
+- 23:22 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 23:24 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 23:27 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 23:31 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 23:34 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 23:38 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 23:41 📻 _Identificación · Otoño mendocino_
+- 23:41 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 23:44 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 23:48 ♪ Moja tajna · _La hora salvaje_ (2:40)
 - 23:50 📻 _Identificación · Los justos_
 - 23:51 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 23:54 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
@@ -2201,536 +2201,539 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Los Andes_
 - 00:14 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 00:18 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 00:20 📻 _Identificación · Otoño mendocino_
-- 00:21 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 00:24 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 00:27 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 00:30 📻 _Identificación · Un rincón en tu corazón_
-- 00:30 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 00:33 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 00:37 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 00:40 📻 _Identificación · Los Andes_
-- 00:40 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 00:45 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 00:49 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 00:18 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 00:22 📻 _Identificación · Otoño mendocino_
+- 00:23 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 00:26 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 00:29 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 00:32 📻 _Identificación · Un rincón en tu corazón_
+- 00:32 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 00:35 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 00:38 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 00:42 📻 _Identificación · Los Andes_
+- 00:42 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 00:46 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 00:48 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
 - 00:52 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 00:56 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 00:56 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
 
 **Trasnoche**
 
 - 01:00 📻 _Identificación · Otoño mendocino_
 - 01:00 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 01:04 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 01:07 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 01:10 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 01:13 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 01:16 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 01:19 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:22 📻 _Identificación · Los Andes_
+- 01:04 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 01:08 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 01:12 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 01:15 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 01:18 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 01:20 📻 _Identificación · Los Andes_
+- 01:21 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
 - 01:23 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 01:25 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 01:25 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 01:28 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
 - 01:31 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:34 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 01:36 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 01:34 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 01:37 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
 - 01:40 📻 _Identificación · Otoño mendocino_
-- 01:40 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 01:40 𝄞 La ciudad acechada · _La voz_ (3:28)
 - 01:43 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 01:46 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 01:49 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 01:46 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 01:49 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
 - 01:52 📻 _Identificación · Los justos_
-- 01:53 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 01:56 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 01:52 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 01:55 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
 - 02:00 📻 _Identificación · Los Andes_
-- 02:01 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 02:04 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 02:07 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 02:10 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 02:13 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 02:16 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 02:19 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 02:00 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 02:03 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 02:06 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 02:08 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 02:11 𝄞 Caída — Luis Fader · _Treinta y tres_ (3:52)
+- 02:15 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 02:18 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
 - 02:22 📻 _Identificación · Otoño mendocino_
-- 02:23 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 02:25 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 02:28 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 02:22 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 02:24 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 02:28 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
 - 02:31 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 02:34 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 02:37 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 02:32 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 02:35 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 02:38 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
 - 02:40 📻 _Identificación · Los Andes_
-- 02:41 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 02:44 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 02:41 𝄞 Los justos · _La Corazonada_ (3:24)
+- 02:44 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 02:47 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 02:52 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 02:55 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 02:58 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 03:01 📻 _Identificación · Otoño mendocino_
-- 03:02 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 03:05 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 03:09 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 03:13 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 03:16 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 03:19 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 03:24 📻 _Identificación · Los Andes_
-- 03:25 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 03:28 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 03:30 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 03:33 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 03:38 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 03:41 📻 _Identificación · Otoño mendocino_
-- 03:41 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 03:45 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 03:48 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 03:50 📻 _Identificación · Los justos_
-- 03:51 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 03:53 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 03:56 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 03:58 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 02:51 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 02:54 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 02:57 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 02:59 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 03:03 📻 _Identificación · Otoño mendocino_
+- 03:04 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 03:08 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 03:11 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 03:15 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 03:18 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
+- 03:22 📻 _Identificación · Los Andes_
+- 03:23 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 03:26 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 03:29 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 03:32 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 03:35 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
+- 03:38 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 03:42 📻 _Identificación · Otoño mendocino_
+- 03:42 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 03:45 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 03:48 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 03:51 📻 _Identificación · Los justos_
+- 03:51 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 03:55 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 03:58 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
 - 04:01 📻 _Identificación · Los Andes_
 - 04:01 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 04:06 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 04:08 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 04:10 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 04:06 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 04:09 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 04:11 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 04:14 𝄞 Paz · _El misterio de los Fader_ (4:04)
 - 04:18 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
 - 04:21 📻 _Identificación · Otoño mendocino_
-- 04:22 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 04:25 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 04:28 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 04:31 📻 _Identificación · Un rincón en tu corazón_
-- 04:32 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 04:34 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 04:37 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 04:40 📻 _Identificación · Los Andes_
-- 04:40 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 04:44 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 04:48 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 04:51 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 04:54 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 04:57 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 04:22 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 04:25 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 04:27 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 04:30 📻 _Identificación · Un rincón en tu corazón_
+- 04:31 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 04:34 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 04:36 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 04:39 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 04:41 📻 _Identificación · Los Andes_
+- 04:42 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 04:44 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 04:47 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 04:50 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 04:53 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 04:56 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
 
 **Amanecer**
 
 - 05:00 📻 _Identificación · Otoño mendocino_
-- 05:00 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 05:03 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 05:07 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 05:10 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 05:13 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 05:18 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 05:21 📻 _Identificación · Los Andes_
-- 05:21 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 05:26 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 05:29 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 05:32 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 05:35 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 05:39 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 05:42 📻 _Identificación · Otoño mendocino_
-- 05:43 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 05:47 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 05:51 📻 _Identificación · Los justos_
-- 05:52 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 05:54 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 05:00 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 05:04 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 05:08 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 05:10 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 05:15 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 05:18 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 05:22 📻 _Identificación · Los Andes_
+- 05:22 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 05:26 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 05:29 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 05:32 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 05:36 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 05:38 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 05:41 📻 _Identificación · Otoño mendocino_
+- 05:41 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 05:45 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
+- 05:47 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 05:50 📻 _Identificación · Los justos_
+- 05:51 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 05:53 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 05:57 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Los Andes_
-- 06:04 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 06:08 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 06:12 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 06:15 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 06:18 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 06:22 📻 _Identificación · Otoño mendocino_
-- 06:22 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 06:25 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 06:29 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 06:32 📻 _Identificación · Un rincón en tu corazón_
-- 06:32 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 06:35 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 06:38 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 06:41 📻 _Identificación · Los Andes_
-- 06:42 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 06:45 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 06:49 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 06:53 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 06:57 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 06:04 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 06:08 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 06:13 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 06:17 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 06:21 📻 _Identificación · Otoño mendocino_
+- 06:21 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 06:24 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 06:27 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 06:30 📻 _Identificación · Un rincón en tu corazón_
+- 06:31 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 06:34 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 06:38 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 06:42 📻 _Identificación · Los Andes_
+- 06:42 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 06:45 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 06:48 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 06:50 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 06:53 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 06:57 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
 
 **Buen día, Mendoza**
 
-- 07:01 📻 _Identificación · Otoño mendocino_
-- 07:01 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 07:04 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 07:07 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 07:11 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 07:15 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 07:19 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 07:22 📻 _Identificación · Los Andes_
-- 07:22 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 07:26 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 07:28 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 07:31 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 07:35 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 07:38 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 07:42 📻 _Identificación · Buen despertar_
-- 07:43 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 07:46 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 07:51 📻 _Identificación · Los justos_
-- 07:51 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 07:54 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 07:58 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 08:02 📻 _Identificación · Noche sin calma_
-- 08:02 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 08:05 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 08:09 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 08:12 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 08:16 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 08:19 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 08:22 📻 _Identificación · Empezar de nuevo_
-- 08:22 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 08:25 ♪ Kralica · _La hora salvaje_ (2:42)
-- 08:28 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 08:32 📻 _Identificación · Un rincón en tu corazón_
-- 08:32 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 08:36 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 08:40 📻 _Identificación · Almas rebeldes_
-- 08:40 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 08:43 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 08:45 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 08:48 ♪ El espejo · _La chica del retrato_ (3:38)
-- 08:52 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 08:57 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 09:00 📻 _Identificación · Motivación 38_
-- 09:00 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 09:05 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 09:08 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 09:11 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 09:15 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 09:18 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 09:21 📻 _Identificación · Otoño mendocino_
-- 09:22 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 09:24 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 09:28 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 09:31 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 09:35 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 09:38 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 09:42 📻 _Identificación · Los Andes_
-- 09:42 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 09:45 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 09:49 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 09:52 📻 _Identificación · Los justos_
-- 09:53 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 09:56 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 09:58 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 07:00 📻 _Identificación · Los Andes_
+- 07:01 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 07:04 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 07:06 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 07:11 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 07:14 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 07:18 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 07:23 📻 _Identificación · Buen despertar_
+- 07:23 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 07:26 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 07:29 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 07:34 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 07:38 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 07:42 📻 _Identificación · Noche sin calma_
+- 07:42 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 07:45 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 07:49 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 07:54 📻 _Identificación · Los justos_
+- 07:54 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 07:57 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 08:01 📻 _Identificación · Empezar de nuevo_
+- 08:01 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 08:04 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 08:08 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 08:11 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 08:14 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 08:18 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 08:22 📻 _Identificación · Almas rebeldes_
+- 08:22 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 08:25 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 08:28 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 08:31 📻 _Identificación · Un rincón en tu corazón_
+- 08:31 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 08:35 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 08:38 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 08:41 📻 _Identificación · Motivación 38_
+- 08:42 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 08:45 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 08:48 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 08:51 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 08:53 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 08:56 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 09:00 📻 _Identificación · Otoño mendocino_
+- 09:00 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 09:03 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 09:06 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 09:09 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 09:13 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 09:17 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 09:21 📻 _Identificación · Los Andes_
+- 09:21 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 09:25 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 09:27 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 09:30 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 09:33 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 09:36 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 09:41 📻 _Identificación · Buen despertar_
+- 09:41 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 09:44 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 09:47 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 09:51 📻 _Identificación · Los justos_
+- 09:51 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 09:55 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 09:58 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 
 **Páginas al aire**
 
-- 10:01 📻 _Identificación · Buen despertar_
-- 10:01 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 10:06 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 10:09 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 10:13 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 10:17 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 10:20 📻 _Identificación · Noche sin calma_
-- 10:21 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 10:24 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 10:28 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 10:32 📻 _Identificación · Un rincón en tu corazón_
-- 10:33 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 10:37 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 10:40 📻 _Identificación · Empezar de nuevo_
-- 10:40 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 11:01 📻 _Identificación · Almas rebeldes_
-- 11:01 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 11:05 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 11:08 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 11:13 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 11:16 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 11:19 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 11:22 📻 _Identificación · Motivación 38_
-- 11:22 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 11:25 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 11:29 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 11:33 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 11:37 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 11:41 📻 _Identificación · Otoño mendocino_
-- 11:42 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 11:45 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 11:48 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 10:03 📻 _Identificación · Noche sin calma_
+- 10:03 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 10:07 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 10:12 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 10:16 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 10:20 📻 _Identificación · Empezar de nuevo_
+- 10:20 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 10:24 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 10:27 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 10:30 📻 _Identificación · Un rincón en tu corazón_
+- 10:30 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 10:33 ♪ El espejo · _La chica del retrato_ (3:38)
+- 10:37 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 10:41 📻 _Identificación · Almas rebeldes_
+- 10:41 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 11:02 📻 _Identificación · Motivación 38_
+- 11:02 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 11:05 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 11:09 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 11:12 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 11:16 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 11:19 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 11:22 📻 _Identificación · Otoño mendocino_
+- 11:22 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 11:26 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 11:29 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 11:31 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 11:34 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 11:37 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 11:42 📻 _Identificación · Los Andes_
+- 11:42 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 11:45 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 11:48 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 - 11:51 📻 _Identificación · Los justos_
-- 11:51 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 11:55 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 11:52 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 11:55 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 11:58 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 12:00 📻 _Identificación · Los Andes_
-- 12:01 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 12:04 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 12:07 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 12:11 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 12:14 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 12:17 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 12:20 📻 _Identificación · Buen despertar_
-- 12:20 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 12:24 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 12:27 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 12:30 📻 _Identificación · Un rincón en tu corazón_
-- 12:31 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 12:34 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 12:36 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 12:39 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 12:42 📻 _Identificación · Noche sin calma_
-- 12:42 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 12:46 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 12:50 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 12:54 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 12:57 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 12:00 📻 _Identificación · Buen despertar_
+- 12:01 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 12:05 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 12:08 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 12:11 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 12:14 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 12:18 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 12:22 📻 _Identificación · Noche sin calma_
+- 12:22 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 12:25 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 12:29 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 12:32 📻 _Identificación · Un rincón en tu corazón_
+- 12:32 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 12:36 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 12:39 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 12:42 📻 _Identificación · Empezar de nuevo_
+- 12:42 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 12:46 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 12:50 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 12:52 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 12:55 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 12:59 ♪ Kralica · _La hora salvaje_ (2:42)
 
 **Mediodía**
 
-- 13:01 📻 _Identificación · Empezar de nuevo_
-- 13:01 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 13:05 𝄞 Los justos · _La Corazonada_ (3:24)
-- 13:09 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 13:11 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 13:15 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 13:18 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 13:22 📻 _Identificación · Almas rebeldes_
-- 13:22 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 13:26 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 13:29 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 13:34 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 13:37 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 13:40 📻 _Identificación · Motivación 38_
-- 13:41 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 13:44 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 13:48 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 13:52 📻 _Identificación · Los justos_
-- 13:52 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 13:55 𝄞 Camino de hielo · _Amor del norte_ (3:12)
-- 13:59 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 13:02 📻 _Identificación · Almas rebeldes_
+- 13:03 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 13:05 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 13:10 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 13:12 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 13:16 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 13:20 📻 _Identificación · Motivación 38_
+- 13:20 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 13:23 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 13:27 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 13:30 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 13:32 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:36 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 13:39 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 13:43 📻 _Identificación · Otoño mendocino_
+- 13:43 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 13:47 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 13:50 📻 _Identificación · Los justos_
+- 13:51 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 13:54 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 13:58 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
 
 **La tarde a todo ritmo**
 
-- 14:02 📻 _Identificación · Otoño mendocino_
-- 14:02 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 14:04 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
-- 14:07 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 14:10 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 14:13 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 14:16 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 14:20 📻 _Identificación · Los Andes_
-- 14:21 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 14:23 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 14:26 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 14:29 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 14:33 📻 _Identificación · Un rincón en tu corazón_
-- 14:33 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 14:50 📻 _Identificación · Buen despertar_
-- 14:50 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 14:54 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 14:58 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 15:02 📻 _Identificación · Noche sin calma_
-- 15:02 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 15:05 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 15:09 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 15:12 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 15:14 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 15:17 ♪ Kralica · _La hora salvaje_ (2:42)
-- 15:19 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 15:23 📻 _Identificación · Empezar de nuevo_
-- 15:23 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 15:27 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 15:30 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 15:33 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 15:36 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 15:38 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 15:42 📻 _Identificación · Almas rebeldes_
-- 15:42 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 15:47 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 14:00 📻 _Identificación · Los Andes_
+- 14:00 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 14:03 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 14:07 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 14:10 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 14:13 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 14:16 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 14:21 📻 _Identificación · Buen despertar_
+- 14:21 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:25 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 14:27 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 14:31 📻 _Identificación · Un rincón en tu corazón_
+- 14:31 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 14:34 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 14:50 📻 _Identificación · Noche sin calma_
+- 14:51 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 14:54 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 14:57 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 15:01 📻 _Identificación · Empezar de nuevo_
+- 15:01 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 15:06 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
+- 15:09 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 15:12 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 15:15 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 15:19 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 15:21 📻 _Identificación · Almas rebeldes_
+- 15:21 ♪ El espejo · _La chica del retrato_ (3:38)
+- 15:25 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 15:28 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 15:31 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 15:34 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 15:38 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
+- 15:41 📻 _Identificación · Motivación 38_
+- 15:41 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 15:44 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 15:46 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
 - 15:50 📻 _Identificación · Los justos_
-- 15:50 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 15:54 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 15:58 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 16:00 📻 _Identificación · Motivación 38_
-- 16:01 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:04 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 16:08 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:10 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 16:13 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:17 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 16:20 📻 _Identificación · Otoño mendocino_
-- 16:20 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:23 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 16:26 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 15:50 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 15:53 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 15:56 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 15:59 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:02 📻 _Identificación · Otoño mendocino_
+- 16:03 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 16:06 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:08 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 16:11 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:14 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 16:17 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:19 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 16:23 📻 _Identificación · Los Andes_
+- 16:23 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 16:26 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
 - 16:30 📻 _Identificación · Un rincón en tu corazón_
-- 16:31 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 16:34 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 16:37 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 16:40 📻 _Identificación · Los Andes_
-- 16:41 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 16:44 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 16:48 𝄞 Los justos · _La Corazonada_ (3:24)
-- 16:51 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 16:53 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 16:57 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 17:01 📻 _Identificación · Buen despertar_
-- 17:01 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 17:04 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 17:07 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 17:11 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 17:14 ♪ Kralica · _La hora salvaje_ (2:42)
-- 17:16 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 17:21 📻 _Identificación · Noche sin calma_
-- 17:21 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 17:25 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 17:28 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 17:32 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 17:35 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 17:38 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 17:42 📻 _Identificación · Empezar de nuevo_
-- 17:42 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 17:45 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 17:49 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 17:52 📻 _Identificación · Los justos_
-- 17:53 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 17:56 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 17:58 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 16:30 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 16:34 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 16:36 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 16:40 📻 _Identificación · Buen despertar_
+- 16:40 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 16:45 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 16:49 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 16:54 ♪ Kralica · _La hora salvaje_ (2:42)
+- 16:56 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 16:59 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 17:03 📻 _Identificación · Noche sin calma_
+- 17:03 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 17:07 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 17:11 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 17:14 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 17:17 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 17:21 📻 _Identificación · Empezar de nuevo_
+- 17:21 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 17:24 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 17:27 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 17:31 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+- 17:33 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 17:36 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 17:39 ♪ El espejo · _La chica del retrato_ (3:38)
+- 17:43 📻 _Identificación · Almas rebeldes_
+- 17:43 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 17:46 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 17:49 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 17:54 📻 _Identificación · Los justos_
+- 17:54 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 17:56 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 
 **Noches de amor**
 
-- 18:01 📻 _Identificación · Almas rebeldes_
-- 18:02 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 18:05 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 18:09 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 18:12 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 18:15 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 18:19 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 18:22 📻 _Identificación · Motivación 38_
-- 18:22 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 18:25 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 18:28 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 18:32 📻 _Identificación · Un rincón en tu corazón_
-- 18:32 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 18:35 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 18:38 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 18:41 📻 _Identificación · Otoño mendocino_
-- 18:42 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 18:44 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 18:48 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 18:51 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 18:54 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 18:58 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 19:02 📻 _Identificación · Los Andes_
-- 19:03 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 19:06 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 19:09 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 19:12 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 19:16 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 19:19 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 19:22 📻 _Identificación · Buen despertar_
-- 19:22 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 19:25 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 19:28 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 19:32 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 19:35 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 19:39 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 19:42 📻 _Identificación · Noche sin calma_
-- 19:42 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 19:46 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 19:49 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 18:00 📻 _Identificación · Motivación 38_
+- 18:00 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 18:03 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 18:06 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 18:09 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 18:11 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 18:15 𝄞 Camino de hielo · _Amor del norte_ (3:12)
+- 18:18 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 18:21 📻 _Identificación · Otoño mendocino_
+- 18:21 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 18:24 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 18:29 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 18:33 📻 _Identificación · Un rincón en tu corazón_
+- 18:34 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 18:37 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 18:41 📻 _Identificación · Los Andes_
+- 18:41 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 18:44 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 18:47 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 18:50 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 18:54 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 18:57 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 18:59 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 19:02 📻 _Identificación · Buen despertar_
+- 19:02 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 19:06 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 19:10 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 19:14 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 19:18 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 19:22 📻 _Identificación · Noche sin calma_
+- 19:22 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 19:26 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 19:30 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 19:35 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 19:38 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 19:42 📻 _Identificación · Empezar de nuevo_
+- 19:42 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 19:46 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 19:48 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 19:52 📻 _Identificación · Los justos_
-- 19:53 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 19:56 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 20:00 📻 _Identificación · Empezar de nuevo_
-- 20:01 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 20:05 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 20:07 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 20:10 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 20:13 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 20:16 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 20:20 📻 _Identificación · Almas rebeldes_
-- 20:20 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 20:23 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 20:26 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 20:30 📻 _Identificación · Un rincón en tu corazón_
-- 20:30 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 20:33 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 20:36 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 20:41 📻 _Identificación · Motivación 38_
-- 20:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 20:44 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 20:46 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 20:50 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
-- 20:53 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 20:58 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 19:52 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 19:56 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 20:00 📻 _Identificación · Almas rebeldes_
+- 20:00 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 20:03 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 20:05 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 20:08 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 20:12 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 20:15 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 20:18 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 20:21 📻 _Identificación · Motivación 38_
+- 20:21 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 20:25 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 20:28 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 20:32 📻 _Identificación · Un rincón en tu corazón_
+- 20:32 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 20:36 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 20:38 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 20:42 📻 _Identificación · Otoño mendocino_
+- 20:42 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 20:46 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 20:49 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 20:54 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:57 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
 
 **La hora internacional**
 
-- 21:01 📻 _Identificación · Otoño mendocino_
-- 21:01 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:04 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:08 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 21:11 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:15 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:20 📻 _Identificación · Los Andes_
-- 21:20 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:24 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:27 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:31 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:34 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:37 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:40 📻 _Identificación · Buen despertar_
-- 21:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:43 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:47 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 21:51 📻 _Identificación · Los justos_
-- 21:52 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:54 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:58 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:01 📻 _Identificación · Los Andes_
+- 21:02 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:05 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:09 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:12 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 21:15 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:19 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:22 📻 _Identificación · Buen despertar_
+- 21:22 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:25 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:29 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:32 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:35 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:37 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:42 📻 _Identificación · Noche sin calma_
+- 21:42 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:46 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:49 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:53 📻 _Identificación · Los justos_
+- 21:53 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:57 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 
 **Hora tranquila**
 
-- 22:02 📻 _Identificación · Otoño mendocino_
-- 22:02 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 22:04 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 22:07 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 22:10 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 22:14 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 22:16 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 22:20 📻 _Identificación · Los Andes_
-- 22:20 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 22:23 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 22:26 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 22:29 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 22:33 📻 _Identificación · Un rincón en tu corazón_
-- 22:34 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 22:37 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 22:39 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 22:42 📻 _Identificación · Otoño mendocino_
-- 22:43 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 22:46 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 22:49 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 22:52 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 22:56 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 23:00 📻 _Identificación · Los Andes_
-- 23:00 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 23:03 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 23:08 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 23:12 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 23:15 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 23:18 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 22:01 📻 _Identificación · Otoño mendocino_
+- 22:01 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 22:04 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 22:07 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 22:11 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 22:14 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 22:18 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 22:21 📻 _Identificación · Los Andes_
+- 22:21 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 22:24 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 22:28 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 22:30 📻 _Identificación · Un rincón en tu corazón_
+- 22:30 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 22:33 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 22:38 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 22:40 📻 _Identificación · Otoño mendocino_
+- 22:41 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 22:44 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 22:47 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 22:49 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 22:53 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 22:56 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
+- 22:59 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 23:03 📻 _Identificación · Los Andes_
+- 23:04 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 23:07 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 23:11 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 23:14 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 23:18 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
 - 23:21 📻 _Identificación · Otoño mendocino_
-- 23:21 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 23:24 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 23:28 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 23:32 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 23:35 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 23:39 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 23:43 📻 _Identificación · Los Andes_
-- 23:44 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 23:46 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 23:50 📻 _Identificación · Los justos_
-- 23:50 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 23:53 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 23:56 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 23:59 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 23:22 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 23:25 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 23:28 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 23:31 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 23:35 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 23:39 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 23:42 📻 _Identificación · Los Andes_
+- 23:42 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 23:46 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 23:49 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 23:53 📻 _Identificación · Los justos_
+- 23:53 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 23:56 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 23:59 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 
 ## Sábado
 
@@ -2742,538 +2745,534 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Otoño mendocino_
-- 00:14 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 00:16 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 00:14 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 00:17 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
 - 00:21 📻 _Identificación · Los Andes_
-- 00:21 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 00:24 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 00:28 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 00:31 📻 _Identificación · Un rincón en tu corazón_
-- 00:31 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 00:35 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 00:38 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 00:41 📻 _Identificación · Otoño mendocino_
-- 00:41 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 00:45 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 00:49 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 00:53 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 00:56 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 00:59 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 00:22 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 00:25 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 00:28 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 00:33 📻 _Identificación · Un rincón en tu corazón_
+- 00:33 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 00:37 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 00:40 📻 _Identificación · Otoño mendocino_
+- 00:40 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 00:43 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 00:45 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 00:48 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 00:52 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 00:55 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 00:59 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
 
 **Trasnoche**
 
 - 01:02 📻 _Identificación · Los Andes_
-- 01:03 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:06 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 01:09 𝄞 Paz · _El misterio de los Fader_ (4:04)
-- 01:13 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 01:16 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 01:03 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 01:06 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 01:09 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 01:13 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 01:17 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 01:20 📻 _Identificación · Otoño mendocino_
-- 01:20 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 01:23 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 01:27 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 01:30 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 01:33 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 01:36 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 01:40 📻 _Identificación · Los Andes_
-- 01:40 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 01:43 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 01:45 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 01:49 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 01:52 📻 _Identificación · Los justos_
-- 01:52 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:56 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 01:58 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 01:20 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 01:25 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 01:28 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 01:32 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 01:34 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 01:39 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 01:42 📻 _Identificación · Los Andes_
+- 01:42 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 01:45 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 01:48 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 01:51 📻 _Identificación · Los justos_
+- 01:51 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 01:54 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 01:57 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 01:59 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
 - 02:02 📻 _Identificación · Otoño mendocino_
-- 02:02 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 02:05 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 02:08 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 02:11 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 02:13 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:16 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 02:19 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 02:03 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
+- 02:06 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 02:08 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 02:11 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 02:14 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 02:17 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 02:19 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
 - 02:22 📻 _Identificación · Los Andes_
-- 02:23 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 02:25 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 02:30 📻 _Identificación · Un rincón en tu corazón_
-- 02:30 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 02:33 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 02:36 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 02:39 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 02:23 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 02:26 𝄞 La isla del norte · _Amor del norte_ (2:34)
+- 02:29 𝄞 La lluvia · _Ondas de amor_ (2:56)
+- 02:32 📻 _Identificación · Un rincón en tu corazón_
+- 02:33 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 02:35 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 02:39 𝄞 Volá · _Corazón de dragón_ (2:39)
 - 02:42 📻 _Identificación · Otoño mendocino_
-- 02:42 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 02:45 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 02:47 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 02:50 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 02:55 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 02:58 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 03:02 📻 _Identificación · Los Andes_
-- 03:03 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 03:06 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 03:09 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 03:13 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 03:16 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 03:18 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 03:21 📻 _Identificación · Otoño mendocino_
-- 03:22 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 03:26 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 03:30 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 03:33 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 03:37 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 03:40 📻 _Identificación · Los Andes_
-- 03:40 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
-- 03:44 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 03:48 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 02:42 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
+- 02:47 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 02:50 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 02:54 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 02:58 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 03:01 📻 _Identificación · Los Andes_
+- 03:01 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 03:04 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 03:08 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 03:10 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 03:14 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 03:17 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 03:20 📻 _Identificación · Otoño mendocino_
+- 03:21 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:25 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 03:29 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 03:33 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 03:36 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 03:39 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 03:42 📻 _Identificación · Los Andes_
+- 03:42 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 03:45 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 03:48 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
 - 03:51 📻 _Identificación · Los justos_
-- 03:51 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 03:54 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 03:56 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 03:59 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 03:51 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 03:56 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 03:59 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
 - 04:02 📻 _Identificación · Otoño mendocino_
-- 04:03 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 04:06 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 04:09 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 04:13 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 04:16 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 04:19 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 04:22 📻 _Identificación · Los Andes_
-- 04:22 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 04:25 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 04:28 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
-- 04:31 📻 _Identificación · Un rincón en tu corazón_
-- 04:31 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 04:35 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 04:37 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 04:40 📻 _Identificación · Otoño mendocino_
-- 04:40 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 04:45 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 04:48 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 04:52 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 04:55 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 04:58 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 04:02 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 04:06 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 04:10 𝄞 Noche profunda · _Ondas de amor_ (4:25)
+- 04:14 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
+- 04:17 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 04:21 📻 _Identificación · Los Andes_
+- 04:22 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 04:26 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 04:29 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 04:32 📻 _Identificación · Un rincón en tu corazón_
+- 04:32 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 04:36 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 04:39 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 04:43 📻 _Identificación · Otoño mendocino_
+- 04:44 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 04:47 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 04:51 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 04:54 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 04:57 ♪ Sudbina moja · _La hora salvaje_ (3:24)
 
 **Amanecer**
 
-- 05:01 📻 _Identificación · Los Andes_
-- 05:02 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 05:06 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 05:09 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 05:13 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 05:16 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 05:00 📻 _Identificación · Los Andes_
+- 05:00 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 05:03 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 05:07 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 05:10 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 05:14 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 05:18 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
 - 05:20 📻 _Identificación · Otoño mendocino_
-- 05:20 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 05:24 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 05:28 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 05:31 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
-- 05:35 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 05:38 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 05:21 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 05:25 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 05:28 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 05:31 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 05:34 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 05:38 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
 - 05:41 📻 _Identificación · Los Andes_
-- 05:41 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 05:44 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 05:47 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 05:50 📻 _Identificación · Los justos_
-- 05:51 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 05:54 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 05:57 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 05:42 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 05:45 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 05:49 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 05:52 📻 _Identificación · Los justos_
+- 05:53 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 05:55 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Otoño mendocino_
-- 06:04 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 06:08 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 06:12 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 06:15 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 06:20 📻 _Identificación · Los Andes_
-- 06:20 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 06:23 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 06:26 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 06:29 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 06:33 📻 _Identificación · Un rincón en tu corazón_
-- 06:34 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 06:36 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 06:04 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 06:08 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 06:11 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 06:16 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 06:19 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 06:23 📻 _Identificación · Los Andes_
+- 06:23 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 06:28 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 06:30 📻 _Identificación · Un rincón en tu corazón_
+- 06:31 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 06:33 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 06:36 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 06:40 📻 _Identificación · Otoño mendocino_
-- 06:40 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 06:43 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 06:47 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 06:50 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 06:53 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 06:40 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 06:44 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 06:49 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 06:52 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
 - 06:55 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
 - 06:59 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 
 **Buen día, Mendoza**
 
-- 07:03 📻 _Identificación · Noche sin calma_
-- 07:03 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 07:06 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 07:10 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 07:13 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 07:17 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 07:20 📻 _Identificación · Empezar de nuevo_
-- 07:21 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 07:24 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 07:26 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 07:31 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 07:35 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 07:38 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 07:41 📻 _Identificación · Almas rebeldes_
-- 07:41 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 07:44 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 07:48 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 07:53 📻 _Identificación · Los justos_
-- 07:54 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 07:57 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 08:02 📻 _Identificación · Motivación 38_
-- 08:02 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 08:06 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 08:10 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 08:14 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 08:17 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 08:21 📻 _Identificación · Otoño mendocino_
-- 08:21 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 08:24 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 08:29 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:31 📻 _Identificación · Un rincón en tu corazón_
-- 08:32 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 08:35 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 08:39 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 08:43 📻 _Identificación · Los Andes_
-- 08:43 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 08:47 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 08:50 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 08:54 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 08:57 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 09:00 📻 _Identificación · Buen despertar_
-- 09:00 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 09:04 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 09:07 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 09:11 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 09:14 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 09:17 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 09:21 📻 _Identificación · Noche sin calma_
-- 09:21 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 09:24 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 09:27 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 09:31 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 09:33 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 09:37 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 09:40 📻 _Identificación · Empezar de nuevo_
-- 09:41 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 09:44 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 09:48 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 09:53 📻 _Identificación · Los justos_
-- 09:53 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 09:58 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 07:02 📻 _Identificación · Empezar de nuevo_
+- 07:03 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 07:06 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 07:09 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 07:13 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 07:17 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 07:20 📻 _Identificación · Almas rebeldes_
+- 07:20 ♪ El espejo · _La chica del retrato_ (3:38)
+- 07:24 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 07:27 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 07:32 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 07:36 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 07:39 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 07:43 📻 _Identificación · Motivación 38_
+- 07:43 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 07:47 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 07:51 📻 _Identificación · Los justos_
+- 07:51 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 07:54 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 07:58 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 08:01 📻 _Identificación · Otoño mendocino_
+- 08:01 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 08:05 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 08:09 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 08:12 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 08:15 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 08:19 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 08:23 📻 _Identificación · Los Andes_
+- 08:23 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 08:27 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 08:30 📻 _Identificación · Un rincón en tu corazón_
+- 08:31 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 08:34 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:38 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 08:42 📻 _Identificación · Buen despertar_
+- 08:42 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 08:45 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 08:49 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 08:52 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 08:55 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 08:59 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 09:02 📻 _Identificación · Noche sin calma_
+- 09:02 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 09:05 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 09:08 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 09:12 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 09:15 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 09:18 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 09:20 📻 _Identificación · Empezar de nuevo_
+- 09:21 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 09:23 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 09:27 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 09:30 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 09:34 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 09:36 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 09:40 📻 _Identificación · Almas rebeldes_
+- 09:40 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 09:44 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 09:47 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 09:51 📻 _Identificación · Los justos_
+- 09:51 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 09:56 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 09:59 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
 
 **Páginas al aire**
 
-- 10:01 📻 _Identificación · Almas rebeldes_
-- 10:01 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 10:05 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 10:09 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 10:11 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 10:15 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 10:19 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 10:23 📻 _Identificación · Motivación 38_
-- 10:23 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 10:26 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 10:29 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 10:32 📻 _Identificación · Un rincón en tu corazón_
-- 10:32 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 10:35 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 10:51 📻 _Identificación · Otoño mendocino_
-- 10:52 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 10:56 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 11:00 📻 _Identificación · Los Andes_
-- 11:00 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 11:03 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 11:07 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 11:10 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 11:13 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 11:17 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 11:19 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 11:23 📻 _Identificación · Buen despertar_
-- 11:24 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 11:27 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 11:30 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 11:32 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 11:35 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 11:38 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 11:42 📻 _Identificación · Noche sin calma_
-- 11:42 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 11:45 ♪ Kralica · _La hora salvaje_ (2:42)
-- 11:48 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 11:52 📻 _Identificación · Los justos_
-- 11:53 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 11:55 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 11:58 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 12:01 📻 _Identificación · Empezar de nuevo_
-- 12:01 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 12:05 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 12:09 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 12:12 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 12:15 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 12:19 𝄞 Motivación 38 · _La Corazonada_ (2:57)
-- 12:22 📻 _Identificación · Almas rebeldes_
-- 12:22 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 12:27 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 12:30 📻 _Identificación · Un rincón en tu corazón_
-- 12:30 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 12:33 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 12:38 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 12:42 📻 _Identificación · Motivación 38_
-- 12:42 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 12:45 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 12:48 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 12:52 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 12:55 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 12:58 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 10:03 📻 _Identificación · Motivación 38_
+- 10:03 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 10:06 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 10:10 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 10:14 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 10:17 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 10:19 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 10:22 📻 _Identificación · Otoño mendocino_
+- 10:23 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 10:26 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 10:30 📻 _Identificación · Un rincón en tu corazón_
+- 10:31 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 10:35 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 10:38 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 10:55 📻 _Identificación · Los Andes_
+- 10:55 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 10:58 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 11:02 📻 _Identificación · Buen despertar_
+- 11:02 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 11:06 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 11:09 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 11:12 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 11:15 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 11:18 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 11:20 📻 _Identificación · Noche sin calma_
+- 11:21 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 11:24 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 11:27 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 11:30 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 11:33 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 11:37 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 11:40 📻 _Identificación · Empezar de nuevo_
+- 11:40 ♪ Kralica · _La hora salvaje_ (2:42)
+- 11:43 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 11:47 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 11:50 📻 _Identificación · Los justos_
+- 11:51 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 11:53 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 11:56 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 12:00 📻 _Identificación · Almas rebeldes_
+- 12:01 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 12:04 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 12:08 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 12:11 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 12:15 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 12:19 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 12:24 📻 _Identificación · Motivación 38_
+- 12:24 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 12:28 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 12:31 📻 _Identificación · Un rincón en tu corazón_
+- 12:32 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 12:36 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 12:40 📻 _Identificación · Otoño mendocino_
+- 12:40 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 12:44 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 12:47 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 12:51 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 12:53 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 12:56 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
 
 **Mediodía**
 
-- 13:02 📻 _Identificación · Otoño mendocino_
-- 13:02 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 13:05 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 13:09 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 13:13 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 13:16 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 13:20 📻 _Identificación · Los Andes_
-- 13:20 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 13:23 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 13:26 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 13:29 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 13:32 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 13:36 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 13:40 📻 _Identificación · Buen despertar_
-- 13:40 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 13:44 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 13:48 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 13:52 📻 _Identificación · Los justos_
-- 13:52 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 13:56 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 13:59 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 13:00 📻 _Identificación · Los Andes_
+- 13:00 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 13:03 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 13:06 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 13:10 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 13:13 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 13:16 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
+- 13:18 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 13:21 📻 _Identificación · Buen despertar_
+- 13:21 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:24 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 13:28 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+- 13:31 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 13:35 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 13:38 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 13:42 📻 _Identificación · Noche sin calma_
+- 13:42 𝄞 Motivación 38 · _La Corazonada_ (2:57)
+- 13:45 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 13:49 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 13:51 📻 _Identificación · Los justos_
+- 13:52 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 13:55 ♪ Kralica · _La hora salvaje_ (2:42)
+- 13:57 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
 
 **La tarde a todo ritmo**
 
-- 14:02 📻 _Identificación · Noche sin calma_
-- 14:02 ♪ Kralica · _La hora salvaje_ (2:42)
-- 14:05 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 14:07 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 14:10 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 14:13 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 14:17 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 14:21 📻 _Identificación · Empezar de nuevo_
-- 14:21 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 14:26 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 14:29 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 14:00 📻 _Identificación · Empezar de nuevo_
+- 14:01 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 14:03 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 14:06 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 14:11 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 14:14 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 14:19 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 14:22 📻 _Identificación · Almas rebeldes_
+- 14:22 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 14:25 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:29 ♪ Sudbina moja · _La hora salvaje_ (3:24)
 - 14:32 📻 _Identificación · Un rincón en tu corazón_
-- 14:33 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 14:36 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 14:57 📻 _Identificación · Almas rebeldes_
-- 14:57 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 15:01 📻 _Identificación · Motivación 38_
-- 15:01 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 15:03 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 15:06 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 15:10 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 15:13 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 15:16 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 15:20 📻 _Identificación · Otoño mendocino_
-- 15:20 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 15:25 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 15:28 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 15:30 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 15:34 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 15:37 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 15:40 📻 _Identificación · Los Andes_
-- 15:41 ♪ El espejo · _La chica del retrato_ (3:38)
-- 15:44 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 15:48 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 14:33 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 14:35 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 14:56 📻 _Identificación · Motivación 38_
+- 14:56 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 14:59 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 15:03 📻 _Identificación · Otoño mendocino_
+- 15:03 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:07 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 15:09 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 15:12 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 15:17 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 15:20 📻 _Identificación · Los Andes_
+- 15:21 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 15:23 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 15:27 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 15:30 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 15:33 ♪ El espejo · _La chica del retrato_ (3:38)
+- 15:37 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 15:40 📻 _Identificación · Buen despertar_
+- 15:40 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 15:45 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 15:49 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 15:52 📻 _Identificación · Los justos_
-- 15:52 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 15:55 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 15:59 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:01 📻 _Identificación · Buen despertar_
-- 16:02 ♪ Kralica · _La hora salvaje_ (2:42)
-- 16:05 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
-- 16:08 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 16:12 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:15 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 16:18 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:21 📻 _Identificación · Noche sin calma_
-- 16:21 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 16:26 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 16:29 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 16:32 📻 _Identificación · Un rincón en tu corazón_
-- 16:33 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
-- 16:35 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 16:39 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 16:42 📻 _Identificación · Empezar de nuevo_
-- 16:42 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 16:45 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 16:48 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 16:51 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 16:54 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 16:57 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 17:00 📻 _Identificación · Almas rebeldes_
-- 17:01 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 17:04 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 17:07 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 17:11 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 17:15 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 17:17 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 17:21 📻 _Identificación · Motivación 38_
-- 17:21 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 17:24 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 17:26 ♪ El espejo · _La chica del retrato_ (3:38)
-- 17:30 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 17:33 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 17:36 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 17:39 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 17:42 📻 _Identificación · Otoño mendocino_
-- 17:42 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 17:46 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 17:49 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 17:52 📻 _Identificación · Los justos_
-- 17:53 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 17:57 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 15:53 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 15:55 ♪ Kralica · _La hora salvaje_ (2:42)
+- 15:58 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 16:02 📻 _Identificación · Noche sin calma_
+- 16:02 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:05 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 16:07 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:11 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 16:15 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:17 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 16:20 📻 _Identificación · Empezar de nuevo_
+- 16:20 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:23 𝄞 Camino de hielo · _Amor del norte_ (3:12)
+- 16:27 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 16:31 📻 _Identificación · Un rincón en tu corazón_
+- 16:31 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 16:35 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 16:37 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 16:40 📻 _Identificación · Almas rebeldes_
+- 16:41 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 16:44 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 16:47 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 16:50 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 16:54 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 16:58 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 17:01 📻 _Identificación · Motivación 38_
+- 17:01 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 17:05 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 17:09 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 17:12 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 17:15 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 17:18 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 17:21 📻 _Identificación · Otoño mendocino_
+- 17:21 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 17:24 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 17:28 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 17:30 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 17:34 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 17:37 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 17:40 📻 _Identificación · Los Andes_
+- 17:41 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 17:43 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 17:47 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 17:50 📻 _Identificación · Los justos_
+- 17:50 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 17:53 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 17:56 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 17:59 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
 
 **Noches de amor**
 
-- 18:00 📻 _Identificación · Los Andes_
-- 18:00 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 18:03 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 18:06 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 18:09 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 18:12 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 18:14 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 18:18 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 18:21 📻 _Identificación · Buen despertar_
-- 18:21 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 18:26 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 18:02 📻 _Identificación · Buen despertar_
+- 18:03 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 18:06 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 18:08 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 18:11 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 18:15 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 18:19 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 18:23 📻 _Identificación · Noche sin calma_
+- 18:23 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 18:26 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 18:30 📻 _Identificación · Un rincón en tu corazón_
-- 18:30 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 18:34 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 18:38 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 18:40 📻 _Identificación · Noche sin calma_
-- 18:41 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 18:44 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 18:47 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 18:51 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 18:54 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 18:57 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 19:00 📻 _Identificación · Empezar de nuevo_
-- 19:00 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 19:04 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 19:07 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 19:11 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 19:14 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 19:18 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 19:21 📻 _Identificación · Almas rebeldes_
-- 19:22 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 19:25 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 19:27 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 19:31 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 19:33 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 19:38 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 19:41 📻 _Identificación · Motivación 38_
-- 19:42 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 19:46 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 19:49 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 19:53 📻 _Identificación · Los justos_
-- 19:54 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 19:58 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 20:01 📻 _Identificación · Otoño mendocino_
-- 20:01 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 20:05 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 20:10 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 20:12 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 20:16 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:19 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 20:23 📻 _Identificación · Los Andes_
-- 20:23 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 20:26 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 20:30 📻 _Identificación · Un rincón en tu corazón_
-- 20:30 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 20:34 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 20:36 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 20:40 📻 _Identificación · Buen despertar_
-- 20:40 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 20:43 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 20:47 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 20:50 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 20:53 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:58 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 18:31 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 18:33 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 18:36 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 18:40 📻 _Identificación · Empezar de nuevo_
+- 18:40 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 18:43 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 18:47 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 18:49 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 18:53 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 18:57 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 19:01 📻 _Identificación · Almas rebeldes_
+- 19:01 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 19:05 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 19:08 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 19:11 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 19:15 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 19:18 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 19:20 📻 _Identificación · Motivación 38_
+- 19:21 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 19:24 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 19:27 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 19:30 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 19:34 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 19:37 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 19:40 📻 _Identificación · Otoño mendocino_
+- 19:40 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 19:44 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 19:48 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 19:51 📻 _Identificación · Los justos_
+- 19:51 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 19:55 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 19:59 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 20:03 📻 _Identificación · Los Andes_
+- 20:03 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 20:07 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 20:11 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 20:14 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 20:17 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 20:20 📻 _Identificación · Buen despertar_
+- 20:21 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 20:25 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 20:28 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 20:32 📻 _Identificación · Un rincón en tu corazón_
+- 20:32 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 20:36 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 20:39 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 20:42 📻 _Identificación · Noche sin calma_
+- 20:42 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 20:45 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 20:49 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 20:51 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 20:54 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 20:57 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
 
 **La hora internacional**
 
-- 21:01 📻 _Identificación · Noche sin calma_
-- 21:01 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:05 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:09 ♪ Kralica · _La hora salvaje_ (2:42)
-- 21:11 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:15 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:17 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:21 📻 _Identificación · Empezar de nuevo_
-- 21:21 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:24 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:27 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:31 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:33 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:37 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 21:40 📻 _Identificación · Almas rebeldes_
-- 21:41 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 21:43 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:47 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:50 📻 _Identificación · Los justos_
-- 21:51 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:54 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:58 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:02 📻 _Identificación · Empezar de nuevo_
+- 21:02 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:05 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:09 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:12 ♪ Kralica · _La hora salvaje_ (2:42)
+- 21:15 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:19 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:22 📻 _Identificación · Almas rebeldes_
+- 21:22 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 21:25 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:29 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:32 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:35 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 21:39 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:42 📻 _Identificación · Motivación 38_
+- 21:43 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 21:47 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:51 📻 _Identificación · Los justos_
+- 21:51 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:55 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:57 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 
 **Hora tranquila**
 
 - 22:01 📻 _Identificación · Los Andes_
-- 22:01 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 22:06 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 22:08 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 22:10 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 22:14 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
-- 22:17 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 22:21 📻 _Identificación · Otoño mendocino_
-- 22:21 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 22:25 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 22:28 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 22:01 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 22:04 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 22:07 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 22:12 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 22:15 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 22:18 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 22:20 📻 _Identificación · Otoño mendocino_
+- 22:21 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 22:24 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
+- 22:28 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 22:31 📻 _Identificación · Un rincón en tu corazón_
-- 22:31 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 22:35 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 22:37 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 22:41 📻 _Identificación · Los Andes_
-- 22:41 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 22:45 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 22:48 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 22:51 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 22:54 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 22:57 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 22:59 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 23:03 📻 _Identificación · Otoño mendocino_
-- 23:03 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 23:06 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 23:10 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 23:14 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 23:16 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 23:19 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 23:22 📻 _Identificación · Los Andes_
-- 23:22 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 23:25 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 23:28 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 23:31 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 23:35 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 23:38 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 23:41 📻 _Identificación · Otoño mendocino_
-- 23:42 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 23:45 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 23:47 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 23:50 📻 _Identificación · Los justos_
-- 23:51 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 23:54 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 23:57 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 22:32 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 22:35 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 22:38 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 22:42 📻 _Identificación · Los Andes_
+- 22:42 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 22:45 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 22:49 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 22:52 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:55 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 23:00 📻 _Identificación · Otoño mendocino_
+- 23:00 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 23:02 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 23:06 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 23:09 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 23:12 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 23:16 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 23:20 📻 _Identificación · Los Andes_
+- 23:20 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 23:23 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 23:26 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 23:29 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 23:34 𝄞 Pasiones · _La Corazonada_ (2:53)
+- 23:37 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 23:39 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 23:44 📻 _Identificación · Otoño mendocino_
+- 23:44 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 23:48 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 23:52 📻 _Identificación · Los justos_
+- 23:52 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 23:56 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 23:58 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
 
 ## Domingo
 
@@ -3286,537 +3285,538 @@ Fonoteca de la estación: 187 temas (111 canciones, 76 instrumentales), 10 h 5 m
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Otoño mendocino_
 - 00:14 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 00:17 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 00:19 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 00:22 📻 _Identificación · Los Andes_
-- 00:22 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
-- 00:25 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 00:28 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 00:32 📻 _Identificación · Un rincón en tu corazón_
-- 00:32 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 00:35 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 00:38 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 00:41 📻 _Identificación · Otoño mendocino_
-- 00:42 𝄞 Paz · _El misterio de los Fader_ (4:04)
+- 00:17 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 00:21 📻 _Identificación · Los Andes_
+- 00:21 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 00:25 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 00:27 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 00:30 📻 _Identificación · Un rincón en tu corazón_
+- 00:31 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 00:34 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 00:38 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 00:40 📻 _Identificación · Otoño mendocino_
+- 00:41 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 00:44 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 00:46 ♪ Olvidar · _Ondas de amor_ (3:51)
 - 00:50 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
-- 00:53 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 00:56 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 00:59 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 00:54 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 00:57 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 
 **Trasnoche**
 
-- 01:03 📻 _Identificación · Los Andes_
-- 01:04 𝄞 Caricias · _Ondas de amor_ (3:39)
-- 01:07 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 01:12 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 01:14 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 01:17 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 01:00 📻 _Identificación · Los Andes_
+- 01:00 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 01:03 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 01:07 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 01:11 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 01:14 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 01:18 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
 - 01:21 📻 _Identificación · Otoño mendocino_
-- 01:21 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 01:24 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 01:27 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 01:30 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 01:32 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 01:35 𝄞 Espejismos · _El mundo pintado_ (2:58)
-- 01:38 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 01:22 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 01:25 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 01:27 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 01:30 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 01:34 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 01:36 𝄞 La mujer que espera · _Amor del norte_ (4:20)
 - 01:40 📻 _Identificación · Los Andes_
-- 01:40 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 01:43 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 01:46 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 01:49 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 01:41 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 01:44 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 01:47 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
 - 01:52 📻 _Identificación · Los justos_
-- 01:52 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 01:55 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:58 𝄞 La lluvia · _Ondas de amor_ (2:56)
-- 02:01 📻 _Identificación · Otoño mendocino_
-- 02:02 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 02:05 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 02:08 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 02:11 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 02:14 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 02:18 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 02:21 📻 _Identificación · Los Andes_
-- 02:22 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 02:24 𝄞 La isla del norte · _Amor del norte_ (2:34)
-- 02:27 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 02:30 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 𝄞 La estatua llora · _Amor del norte_ (2:29)
-- 02:33 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 02:37 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
-- 02:40 📻 _Identificación · Otoño mendocino_
-- 02:40 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 02:44 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 02:47 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
-- 02:51 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
-- 02:55 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:58 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 03:00 📻 _Identificación · Los Andes_
-- 03:01 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 03:03 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
-- 03:07 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 03:10 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 03:15 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 03:17 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 03:20 📻 _Identificación · Otoño mendocino_
-- 03:20 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
-- 03:23 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
-- 03:26 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 03:28 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 03:31 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 03:35 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 03:38 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
-- 03:42 📻 _Identificación · Los Andes_
-- 03:42 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
-- 03:45 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 03:49 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 03:53 📻 _Identificación · Los justos_
-- 03:53 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 03:56 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 04:01 📻 _Identificación · Otoño mendocino_
-- 04:01 𝄞 En el desierto · _La Corazonada_ (3:07)
-- 04:04 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 04:08 𝄞 Los justos · _La Corazonada_ (3:24)
-- 04:11 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 04:15 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 04:18 𝄞 La estatua llora · _Amor del norte_ (2:29)
+- 01:52 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 01:56 𝄞 La ciudad acechada · _La voz_ (3:28)
+- 01:59 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 02:02 📻 _Identificación · Otoño mendocino_
+- 02:03 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 02:06 ♪ El espejo · _La chica del retrato_ (3:38)
+- 02:09 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 02:13 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 02:16 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 02:19 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 02:22 📻 _Identificación · Los Andes_
+- 02:22 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 02:25 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 02:28 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
+- 02:31 📻 _Identificación · Un rincón en tu corazón_
+- 02:31 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 02:35 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 02:37 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 02:42 📻 _Identificación · Otoño mendocino_
+- 02:42 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 02:46 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 02:49 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 02:51 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 02:53 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 02:57 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
+- 03:01 📻 _Identificación · Los Andes_
+- 03:02 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 03:04 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
+- 03:07 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 03:09 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 03:12 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
+- 03:15 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 03:17 𝄞 Cae la nieve — Luis Fader · _Treinta y tres_ (7:39)
+- 03:25 📻 _Identificación · Otoño mendocino_
+- 03:26 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
+- 03:29 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 03:33 𝄞 Amor del norte · _Amor del norte_ (3:16)
+- 03:36 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 03:40 📻 _Identificación · Los Andes_
+- 03:41 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 03:44 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 03:47 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 03:51 📻 _Identificación · Los justos_
+- 03:51 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 03:53 𝄞 Caen las hojas · _El misterio de los Fader_ (3:45)
+- 03:57 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
+- 03:59 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 04:03 📻 _Identificación · Otoño mendocino_
+- 04:03 ♪ Olvidar · _Ondas de amor_ (3:51)
+- 04:07 𝄞 En el desierto · _La Corazonada_ (3:07)
+- 04:10 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 04:13 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 04:16 𝄞 La ciudad acechada · _La voz_ (3:28)
 - 04:20 📻 _Identificación · Los Andes_
-- 04:21 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 04:23 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 04:27 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 04:20 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 04:23 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 04:26 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
+- 04:29 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
 - 04:31 📻 _Identificación · Un rincón en tu corazón_
-- 04:32 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
-- 04:34 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 04:37 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 04:40 📻 _Identificación · Otoño mendocino_
-- 04:41 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 04:43 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
-- 04:46 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 04:49 𝄞 Dolor y amor en mí (piano) · _A cuatro manos_ (2:43)
-- 04:52 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 04:55 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 04:58 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
+- 04:32 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
+- 04:35 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 04:37 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 04:42 📻 _Identificación · Otoño mendocino_
+- 04:42 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
+- 04:45 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 04:48 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 04:51 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 04:53 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 04:56 𝄞 Amor sin límites — Luis Fader · _Nuevos temas_ (3:03)
+- 04:59 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
 
 **Amanecer**
 
-- 05:01 📻 _Identificación · Los Andes_
-- 05:02 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 05:04 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 05:08 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 05:12 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 05:15 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 05:17 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 05:21 📻 _Identificación · Otoño mendocino_
-- 05:22 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 05:25 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 05:29 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 05:32 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 05:36 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 05:39 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
-- 05:42 📻 _Identificación · Los Andes_
-- 05:42 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 05:46 𝄞 Volá · _Corazón de dragón_ (2:39)
-- 05:49 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 05:52 📻 _Identificación · Los justos_
-- 05:53 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 05:56 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 05:02 📻 _Identificación · Los Andes_
+- 05:02 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 05:04 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 05:07 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 05:10 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 05:13 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
+- 05:17 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 05:20 📻 _Identificación · Otoño mendocino_
+- 05:20 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 05:24 𝄞 Volveremos · _La Corazonada_ (4:02)
+- 05:28 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 05:32 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 05:36 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 05:39 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 05:43 📻 _Identificación · Los Andes_
+- 05:44 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 05:47 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 05:50 📻 _Identificación · Los justos_
+- 05:50 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
+- 05:54 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 05:57 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
 - 06:00 𝄞 La fuerza del violín — Luis Fader · _Amor en el cosmos_ (4:25)
 - 06:04 📻 _Identificación · Otoño mendocino_
-- 06:04 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 06:07 𝄞 Simples mortales · _La Corazonada_ (2:17)
-- 06:09 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 06:13 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 06:16 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 06:04 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 06:08 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 06:11 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 06:14 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 06:17 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
 - 06:20 📻 _Identificación · Los Andes_
-- 06:20 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 06:24 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 06:27 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 06:20 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 06:23 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 06:27 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
 - 06:30 📻 _Identificación · Un rincón en tu corazón_
-- 06:30 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 06:33 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 06:36 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 06:39 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 06:42 📻 _Identificación · Otoño mendocino_
-- 06:42 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 06:45 𝄞 Volveremos · _La Corazonada_ (4:02)
-- 06:49 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 06:52 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 06:55 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 06:30 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 06:33 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 06:35 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 06:39 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 06:43 📻 _Identificación · Otoño mendocino_
+- 06:44 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
+- 06:47 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 06:52 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
+- 06:56 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 06:59 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
 
 **Buen día, Mendoza**
 
-- 07:00 📻 _Identificación · Otoño mendocino_
-- 07:00 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 07:04 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 07:07 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 07:11 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 07:14 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 07:17 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 07:02 📻 _Identificación · Otoño mendocino_
+- 07:03 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 07:06 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 07:09 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 07:13 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 07:15 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 07:19 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
 - 07:22 📻 _Identificación · Los Andes_
-- 07:22 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 07:25 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 07:30 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 07:34 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 07:38 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
-- 07:41 📻 _Identificación · Buen despertar_
-- 07:41 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 07:45 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 07:47 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 07:51 📻 _Identificación · Los justos_
-- 07:51 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 07:54 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 07:58 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 08:01 📻 _Identificación · Noche sin calma_
-- 08:01 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 08:05 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 08:08 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 08:11 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 08:15 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 08:18 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 08:23 📻 _Identificación · Empezar de nuevo_
-- 08:23 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 08:27 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 07:23 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 07:26 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 07:28 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 07:32 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 07:35 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 07:38 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
+- 07:42 📻 _Identificación · Buen despertar_
+- 07:43 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
+- 07:47 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 07:50 📻 _Identificación · Los justos_
+- 07:51 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 07:55 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
+- 07:59 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 08:02 📻 _Identificación · Noche sin calma_
+- 08:02 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 08:06 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 08:09 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 08:13 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 08:17 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 08:20 📻 _Identificación · Empezar de nuevo_
+- 08:21 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 08:23 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 08:27 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 08:31 📻 _Identificación · Un rincón en tu corazón_
-- 08:32 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 08:35 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 08:39 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 08:42 📻 _Identificación · Almas rebeldes_
-- 08:42 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 08:46 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 08:49 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 08:52 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 08:55 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 08:58 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
-- 09:02 📻 _Identificación · Motivación 38_
-- 09:02 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 09:05 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 09:08 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 09:11 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
-- 09:15 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 09:19 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 09:23 📻 _Identificación · Otoño mendocino_
-- 09:23 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 09:26 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 09:31 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 09:34 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 09:38 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 08:31 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 08:36 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:40 📻 _Identificación · Almas rebeldes_
+- 08:40 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 08:43 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 08:46 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 08:50 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 08:54 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 08:57 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
+- 09:00 📻 _Identificación · Motivación 38_
+- 09:01 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 09:04 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
+- 09:07 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 09:11 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 09:13 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 09:17 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 09:20 📻 _Identificación · Otoño mendocino_
+- 09:20 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 09:23 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 09:27 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 09:31 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 09:34 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 09:38 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 09:41 📻 _Identificación · Los Andes_
-- 09:42 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 09:45 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 09:49 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
+- 09:42 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 09:45 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 09:48 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 09:52 📻 _Identificación · Los justos_
-- 09:53 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 09:56 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 09:59 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 09:52 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 09:55 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 09:58 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
 
 **Páginas al aire**
 
-- 10:03 📻 _Identificación · Buen despertar_
-- 10:03 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 10:07 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 10:10 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 10:13 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 10:16 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 10:18 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 10:01 📻 _Identificación · Buen despertar_
+- 10:02 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 10:05 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 10:08 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 10:12 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 10:15 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 10:19 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 10:22 📻 _Identificación · Noche sin calma_
-- 10:23 ♪ El espejo · _La chica del retrato_ (3:38)
-- 10:27 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 10:30 📻 _Identificación · Un rincón en tu corazón_
-- 10:30 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 10:35 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 10:38 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
-- 10:54 📻 _Identificación · Empezar de nuevo_
-- 10:54 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 10:57 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 11:01 📻 _Identificación · Almas rebeldes_
-- 11:02 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 11:05 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 11:08 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 11:12 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 11:16 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 11:19 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 11:22 📻 _Identificación · Motivación 38_
-- 11:23 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
-- 11:26 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 11:29 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 11:31 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 11:35 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 11:38 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 11:42 📻 _Identificación · Otoño mendocino_
-- 11:43 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 11:45 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 11:49 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 11:52 📻 _Identificación · Los justos_
-- 11:53 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 11:57 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 12:00 📻 _Identificación · Los Andes_
-- 12:00 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 12:04 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 12:07 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 12:09 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 12:13 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 12:16 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 12:19 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
-- 12:23 📻 _Identificación · Buen despertar_
-- 12:23 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 12:27 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 10:23 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 10:25 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
+- 10:29 ♪ Kralica · _La hora salvaje_ (2:42)
+- 10:32 📻 _Identificación · Un rincón en tu corazón_
+- 10:32 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 10:35 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
+- 10:51 📻 _Identificación · Empezar de nuevo_
+- 10:52 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 10:56 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 11:00 📻 _Identificación · Almas rebeldes_
+- 11:01 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 11:05 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 11:08 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 11:11 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 11:14 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 11:18 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 11:21 📻 _Identificación · Motivación 38_
+- 11:21 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
+- 11:26 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 11:30 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 11:33 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 11:36 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 11:39 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 11:43 📻 _Identificación · Otoño mendocino_
+- 11:43 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 11:46 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 11:50 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 11:54 📻 _Identificación · Los justos_
+- 11:54 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 11:57 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 12:01 📻 _Identificación · Los Andes_
+- 12:01 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 12:04 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 12:08 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 12:11 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
+- 12:14 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 12:17 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 12:20 📻 _Identificación · Buen despertar_
+- 12:20 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 12:24 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
+- 12:28 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
 - 12:32 📻 _Identificación · Un rincón en tu corazón_
-- 12:32 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 12:35 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 12:39 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 12:42 📻 _Identificación · Noche sin calma_
-- 12:43 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 12:46 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 12:49 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 12:52 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 12:56 ♪ Mañana va a llover — Proyecto R · _Nuevos temas_ (3:34)
-- 12:59 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 12:32 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 12:36 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 12:38 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 12:41 📻 _Identificación · Noche sin calma_
+- 12:41 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 12:44 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 12:49 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 12:53 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 12:57 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 
 **Mediodía**
 
-- 13:03 📻 _Identificación · Empezar de nuevo_
-- 13:04 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
-- 13:07 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 13:10 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 13:14 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
-- 13:17 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 13:20 📻 _Identificación · Almas rebeldes_
-- 13:20 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 13:24 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 13:27 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 13:31 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 13:34 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
-- 13:38 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 13:41 📻 _Identificación · Motivación 38_
-- 13:41 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 13:44 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 13:47 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 13:49 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 13:52 📻 _Identificación · Los justos_
-- 13:53 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
-- 13:57 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 13:01 📻 _Identificación · Empezar de nuevo_
+- 13:01 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 13:05 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 13:08 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 13:12 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 13:15 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
+- 13:18 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 13:21 📻 _Identificación · Almas rebeldes_
+- 13:22 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 13:25 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 13:28 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 13:31 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 13:34 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 13:37 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 13:40 📻 _Identificación · Motivación 38_
+- 13:41 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 13:44 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 13:47 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 13:51 📻 _Identificación · Los justos_
+- 13:51 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
+- 13:54 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 13:58 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 
 **La tarde a todo ritmo**
 
-- 14:01 📻 _Identificación · Otoño mendocino_
-- 14:01 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 14:04 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 14:08 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 14:11 ♪ Kralica · _La hora salvaje_ (2:42)
-- 14:13 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 14:17 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 14:21 📻 _Identificación · Los Andes_
-- 14:21 ♪ El espejo · _La chica del retrato_ (3:38)
-- 14:25 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 14:28 ♪ Explorarte · _Nuevos temas_ (2:10)
-- 14:31 📻 _Identificación · Un rincón en tu corazón_
-- 14:31 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 14:35 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
-- 14:56 📻 _Identificación · Buen despertar_
-- 14:56 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 14:59 ♪ Sudbina moja · _La hora salvaje_ (3:24)
-- 15:02 📻 _Identificación · Noche sin calma_
-- 15:02 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 15:07 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 15:11 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 15:14 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 15:17 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
-- 15:20 📻 _Identificación · Empezar de nuevo_
-- 15:20 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 15:24 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 15:28 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
-- 15:30 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 15:33 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 15:35 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
-- 15:39 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 15:42 📻 _Identificación · Almas rebeldes_
-- 15:43 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 15:46 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
-- 15:49 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
-- 15:52 📻 _Identificación · Los justos_
-- 15:52 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 15:56 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 15:59 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:01 📻 _Identificación · Motivación 38_
-- 16:01 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 16:05 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
-- 16:08 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 16:11 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
-- 16:14 𝄞 Los justos · _La Corazonada_ (3:24)
-- 16:17 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 14:02 📻 _Identificación · Otoño mendocino_
+- 14:03 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
+- 14:05 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:09 ♪ Kralica · _La hora salvaje_ (2:42)
+- 14:11 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
+- 14:15 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 14:18 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 14:20 📻 _Identificación · Los Andes_
+- 14:20 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 14:24 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 14:27 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 14:30 📻 _Identificación · Un rincón en tu corazón_
+- 14:30 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
+- 14:34 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
+- 14:55 📻 _Identificación · Buen despertar_
+- 14:55 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 14:58 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 15:01 📻 _Identificación · Noche sin calma_
+- 15:01 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 15:05 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 15:08 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 15:11 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 15:15 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
+- 15:18 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
+- 15:21 📻 _Identificación · Empezar de nuevo_
+- 15:21 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
+- 15:25 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
+- 15:27 𝄞 Volá · _Corazón de dragón_ (2:39)
+- 15:30 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 15:33 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 15:36 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 15:39 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 15:44 📻 _Identificación · Almas rebeldes_
+- 15:44 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:48 ♪ Explorarte · _Nuevos temas_ (2:10)
+- 15:50 📻 _Identificación · Los justos_
+- 15:50 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 15:53 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 15:57 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 16:00 📻 _Identificación · Motivación 38_
+- 16:00 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
+- 16:03 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
+- 16:06 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
+- 16:09 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 16:12 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
+- 16:15 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
+- 16:18 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 16:21 📻 _Identificación · Otoño mendocino_
-- 16:21 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
-- 16:25 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 16:28 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 16:32 📻 _Identificación · Un rincón en tu corazón_
-- 16:32 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 16:35 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 16:38 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
+- 16:22 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
+- 16:25 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
+- 16:27 ♪ Kralica · _La hora salvaje_ (2:42)
+- 16:30 📻 _Identificación · Un rincón en tu corazón_
+- 16:30 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 16:34 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
+- 16:37 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
 - 16:41 📻 _Identificación · Los Andes_
-- 16:42 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 16:45 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 16:47 ♪ Kralica · _La hora salvaje_ (2:42)
-- 16:50 ♪ Canción del retrato · _La chica del retrato_ (4:34)
-- 16:55 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
-- 16:57 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
-- 17:02 📻 _Identificación · Buen despertar_
-- 17:02 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 17:06 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
-- 17:09 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 17:14 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 17:17 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
-- 17:20 📻 _Identificación · Noche sin calma_
-- 17:21 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 17:23 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
-- 17:27 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 17:31 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 17:34 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
-- 17:37 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
-- 17:40 📻 _Identificación · Empezar de nuevo_
-- 17:40 ♪ El espejo · _La chica del retrato_ (3:38)
-- 17:44 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
-- 17:47 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
-- 17:50 📻 _Identificación · Los justos_
-- 17:51 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 17:54 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 17:58 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 16:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 16:44 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
+- 16:47 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 16:51 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
+- 16:54 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
+- 16:57 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 17:00 📻 _Identificación · Buen despertar_
+- 17:00 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 17:04 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
+- 17:08 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
+- 17:11 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
+- 17:15 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
+- 17:19 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 17:24 📻 _Identificación · Noche sin calma_
+- 17:24 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
+- 17:29 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 17:32 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 17:35 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
+- 17:39 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
+- 17:42 📻 _Identificación · Empezar de nuevo_
+- 17:42 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
+- 17:46 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 17:49 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 17:54 📻 _Identificación · Los justos_
+- 17:54 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 17:58 ♪ Explorarte · _Nuevos temas_ (2:10)
 
 **Aroma a tango**
 
-- 18:02 📻 _Identificación · Almas rebeldes_
-- 18:02 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
-- 18:05 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 18:08 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 18:11 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 18:14 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 18:17 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 18:20 📻 _Identificación · Motivación 38_
-- 18:21 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
-- 18:24 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
-- 18:27 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 18:01 📻 _Identificación · Almas rebeldes_
+- 18:01 ♪ Amanecer cruel — Antitango · _Nuevos temas_ (2:34)
+- 18:04 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
+- 18:06 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 18:09 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 18:13 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
+- 18:16 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 18:19 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 18:22 📻 _Identificación · Motivación 38_
+- 18:22 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
+- 18:25 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 18:29 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 18:31 📻 _Identificación · Un rincón en tu corazón_
-- 18:32 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 18:34 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
-- 18:38 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 18:40 📻 _Identificación · Otoño mendocino_
-- 18:41 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 18:45 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 18:48 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
-- 18:51 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
-- 18:54 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 18:58 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 18:32 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 18:35 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
+- 18:39 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
+- 18:42 📻 _Identificación · Otoño mendocino_
+- 18:42 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 18:45 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
+- 18:49 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
+- 18:53 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 18:56 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 18:59 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 
 **Noches de amor**
 
-- 19:01 📻 _Identificación · Los Andes_
-- 19:02 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 19:06 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 19:08 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 19:13 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 19:16 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 19:20 📻 _Identificación · Buen despertar_
-- 19:20 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 19:23 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
-- 19:27 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
-- 19:30 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 19:32 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 19:37 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 19:02 📻 _Identificación · Los Andes_
+- 19:02 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 19:06 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 19:09 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 19:11 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 19:15 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 19:19 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
+- 19:22 📻 _Identificación · Buen despertar_
+- 19:23 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 19:26 𝄞 Susurros vespertinos · _El misterio de los Fader_ (2:53)
+- 19:29 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
+- 19:32 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 19:35 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 19:38 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
 - 19:41 📻 _Identificación · Noche sin calma_
-- 19:41 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
-- 19:43 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 19:46 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 19:49 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
+- 19:41 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
+- 19:45 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 19:48 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 19:52 📻 _Identificación · Los justos_
-- 19:52 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 19:56 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 19:59 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 20:03 📻 _Identificación · Empezar de nuevo_
-- 20:03 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 20:07 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 20:11 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 20:15 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 20:18 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
-- 20:22 📻 _Identificación · Almas rebeldes_
+- 19:52 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
+- 19:56 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 19:59 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 20:02 📻 _Identificación · Empezar de nuevo_
+- 20:02 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 20:06 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 20:09 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 20:14 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:17 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 20:20 📻 _Identificación · Almas rebeldes_
+- 20:20 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
 - 20:22 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
 - 20:26 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 - 20:29 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
 - 20:34 📻 _Identificación · Un rincón en tu corazón_
-- 20:34 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 20:36 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
-- 20:39 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 20:43 📻 _Identificación · Motivación 38_
-- 20:43 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:48 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 20:50 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 20:34 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 20:38 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 20:41 📻 _Identificación · Motivación 38_
+- 20:42 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 20:45 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
+- 20:50 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 20:52 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 - 20:55 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 20:58 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
+- 20:59 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
 
 **La hora internacional**
 
 - 21:02 📻 _Identificación · Otoño mendocino_
-- 21:02 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:04 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:08 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:11 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:14 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:02 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:06 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:10 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:12 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:16 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
 - 21:18 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:20 📻 _Identificación · Los Andes_
+- 21:21 📻 _Identificación · Los Andes_
 - 21:21 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:24 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:25 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 - 21:28 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 21:32 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:35 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:38 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:41 📻 _Identificación · Buen despertar_
-- 21:41 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 21:44 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:48 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:35 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:39 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:42 📻 _Identificación · Buen despertar_
+- 21:43 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:45 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:49 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
 - 21:51 📻 _Identificación · Los justos_
 - 21:52 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 21:55 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
-- 21:58 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:59 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 
 **Hora tranquila**
 
 - 22:02 📻 _Identificación · Los Andes_
-- 22:02 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 22:06 𝄞 Pasiones · _La Corazonada_ (2:53)
-- 22:09 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
-- 22:13 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 22:16 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 22:19 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 22:03 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
+- 22:07 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 22:10 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
+- 22:14 𝄞 La Corazonada — Natalia (violonchelo) · _Horizonte radiante_ (2:32)
+- 22:16 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
 - 22:21 📻 _Identificación · Otoño mendocino_
-- 22:22 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 22:25 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
-- 22:29 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 22:33 📻 _Identificación · Un rincón en tu corazón_
-- 22:34 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 22:37 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 22:40 📻 _Identificación · Los Andes_
-- 22:40 𝄞 Bajo la luna · _Amor del norte_ (3:20)
-- 22:44 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 22:46 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 22:50 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 22:52 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 22:56 ♪ Canción del retrato · _La chica del retrato_ (4:34)
+- 22:21 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 22:26 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 22:30 📻 _Identificación · Un rincón en tu corazón_
+- 22:30 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 22:34 ♪ Canción del amor inexistente — Elisa · _Nuevos temas_ (2:34)
+- 22:37 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
+- 22:41 📻 _Identificación · Los Andes_
+- 22:41 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 22:44 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
+- 22:48 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
+- 22:50 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:54 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 22:57 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
 - 23:00 📻 _Identificación · Otoño mendocino_
-- 23:01 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 23:05 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 23:08 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
-- 23:12 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 23:14 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 23:18 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 23:21 📻 _Identificación · Los Andes_
-- 23:21 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 23:26 𝄞 Día de invierno · _El misterio de los Fader_ (4:40)
-- 23:30 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
-- 23:34 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
-- 23:37 𝄞 Divino encanto · _La Corazonada_ (3:33)
-- 23:41 📻 _Identificación · Otoño mendocino_
-- 23:41 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
-- 23:44 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 23:49 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
-- 23:51 📻 _Identificación · Los justos_
-- 23:52 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 23:54 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 23:57 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
+- 23:00 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 23:04 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 23:07 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 23:10 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 23:13 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 23:16 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 23:19 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
+- 23:22 📻 _Identificación · Los Andes_
+- 23:23 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
+- 23:26 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 23:29 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
+- 23:32 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 23:35 𝄞 Divino encanto · _La Corazonada_ (3:33)
+- 23:39 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 23:42 📻 _Identificación · Otoño mendocino_
+- 23:42 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 23:47 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
+- 23:50 📻 _Identificación · Los justos_
+- 23:50 𝄞 Amor estelar · _Romance estelar_ (2:24)
+- 23:53 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
+- 23:56 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 23:59 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
