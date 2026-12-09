@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "intervyu-robert-fader-ru",
+   "lang": "ru",
+   "series": "Radio Fader",
+   "title": "Интервью с Робертом Фадером",
+   "issue": "Radio Fader · Интервью · 9 декабря 2026",
+   "duration": 554,
+   "desc": "Интервью с писателем Робертом Фадером.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/intervyu-robert-fader-ru.mp3"
+  },
+  {
    "id": "koshki-1-ru",
    "lang": "ru",
    "series": "Radio Fader",
