@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "idei-dlya-zavtraka-1-ru",
+   "lang": "ru",
+   "series": "Идеи для завтрака",
+   "title": "Тост с сыром и авокадо",
+   "issue": "Идеи для завтрака · Выпуск 1 · 9 декабря 2026",
+   "duration": 85,
+   "desc": "Весёлый утренний рецепт: хрустящий тост с сыром и авокадо. А что пить — кофе или чай? Ведущий выбирает чай!",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/idei-dlya-zavtraka-1-ru.mp3"
+  },
+  {
    "id": "muzykalnyj-vtornik-1-ru",
    "lang": "ru",
    "series": "Музыкальный вторник",

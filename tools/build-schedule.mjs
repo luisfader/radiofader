@@ -155,7 +155,7 @@ for (let wd = 0; wd < 7; wd++) {
     return { a, b, spread: !!f.spread, n: q.length, done: 0, q: q.map((_, i) => q[(i + wd) % q.length]), prevFt: false };
   });
   const abToday = AB.filter(b => !b.days || b.days.includes(wd)).map(b => ({ ...b }));
-  const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f }));
+  const fixToday = FIX.filter(f => f.days.includes(wd)).map(f => ({ ...f })).sort((x, y) => x.at - y.at); // ближайший — первым
   // песня с фиксированным временем не звучит в ротации незадолго до своего часа (премьера — значит премьера)
   for (const f of fixToday) if (f.type === "song" && !((lastPlayed.get(f.id) ?? -1e9) > wd * DAY + f.at)) lastPlayed.set(f.id, wd * DAY + f.at);
   for (const f of FIX) if (f.type === "song" && f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, (wd + 1) * DAY + f.at)); // и накануне поздно вечером
