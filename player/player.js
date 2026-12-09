@@ -311,6 +311,12 @@
     // без звука держим экран «в эфире» в такт расписанию
     if (!on) { const L = locate(n); if (!cur || L.i !== cur.i || L.wd !== cur.wd) { cur = L; render(); } }
   }
+  // recuadro de anuncios rotativos debajo de «A continuación» (player/announcements.js)
+  window.RadioFader = { S, get G() { return G; }, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
+  const an = document.createElement("script");
+  an.src = new URL("announcements.js?v=20261209a", here).href;
+  document.head.appendChild(an);
+
   cur = locate(now());
   render();
   tick();
