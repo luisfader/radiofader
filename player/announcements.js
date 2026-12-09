@@ -17,6 +17,8 @@
   // Mismo proyecto de Supabase que luisfadermusica/app.js (clave pública, solo lee el ranking ya contado)
   const RANKING = { url: "https://nvhzkbbjskibqotiwqee.supabase.co", key: "sb_publishable_kn8ScAq4TfpjyNsYh0gUdA_Wgp5LsOo" };
   const SITE = "https://luisfader.github.io/luisfadermusica/";
+  // Luis (9-dic): por ahora sin link a LuisFaderMusica debajo del ranking. Para volver a mostrarlo: true.
+  const LINK_SITE = false;
 
   const TX = {
     es: {
@@ -140,7 +142,7 @@
   function rankingHTML() {
     return `<p class="ad-kicker">${esc(TX.top)} · ${esc(ranking.period)}</p>
       <ol class="ad-top">${ranking.list.map(x => `<li><span class="ad-t">${esc(x.title)}${x.from ? ` <small>${esc(x.from)}</small>` : ""}</span><span class="ad-n">${esc(TX.plays(x.n))}</span></li>`).join("")}</ol>
-      <a class="ad-link" href="${SITE}" target="_blank" rel="noopener">${esc(TX.site)}</a>`;
+      ${LINK_SITE ? `<a class="ad-link" href="${SITE}" target="_blank" rel="noopener">${esc(TX.site)}</a>` : ""}`;
   }
 
   // ── 3) Anuncios escritos a mano (station.json «announcements») ─────────────
