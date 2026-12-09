@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "koshki-1-ru",
+   "lang": "ru",
+   "series": "Radio Fader",
+   "title": "Кошки: наши таинственные спутники",
+   "issue": "Radio Fader · 9 декабря 2026",
+   "duration": 176,
+   "desc": "Как кошки пришли к людям, их характер, породы и тайна мурлыканья. Передача посвящена светлой памяти кота директора нашего радио.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/koshki-1-ru.mp3"
+  },
+  {
    "id": "idei-dlya-zavtraka-1-ru",
    "lang": "ru",
    "series": "Идеи для завтрака",

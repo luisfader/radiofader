@@ -324,7 +324,10 @@ for (let wd = 0; wd < 7; wd++) {
       }
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
-      if (due && t + list[k].duration <= part.b + 300) {
+      // выпуск не перекрывает фиксированное время: ждёт, пока оно пройдёт (и тогда может чуть дольше заходить в следующую часть)
+      const crossesFix = pend && t + list[k]?.duration + GAP > pend.at;
+      if (due && crossesFix) part.deferred = true;
+      if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
         items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
         seenToday.add(p.id);
