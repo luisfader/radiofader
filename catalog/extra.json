@@ -2865,6 +2865,23 @@
    "program": "fixed-time",
    "duration": 170,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/caricias-misteriosas.mp3"
+  },
+  {
+   "id": "ru-new-brillos",
+   "title": "Brillos (Блики)",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Nueva Ilusión",
+   "discNames": {
+    "ru": "Nueva Ilusión"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "program": "fixed-time",
+   "duration": 202,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/brillos.mp3"
   }
  ],
  "blocked": [
