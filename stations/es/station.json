@@ -18,7 +18,7 @@
   "loading": "Sintonizando…",
   "error": "No se pudo cargar el tema, pasamos al siguiente…",
   "volume": "Volumen",
-  "timeNote": "Desde Mendoza, con amor para todo el mundo · hora de Moscú",
+  "timeNote": "Desde Mendoza, con amor para todo el mundo · hora de Vinogrado",
   "weekdays": [
    "Domingo",
    "Lunes",
@@ -417,5 +417,5 @@
    "18:30": "Milonga de domingo"
   }
  },
- "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos); en la página: «Desde Mendoza, con amor para todo el mundo · hora de Moscú». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú."
+ "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú."
 }

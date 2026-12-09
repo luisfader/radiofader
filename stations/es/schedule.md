@@ -1,6 +1,6 @@
 # Radio Fader — programación
 
-La música y las historias de Luis Fader, las 24 horas. Desde Mendoza, con amor para todo el mundo · hora de Moscú.
+La música y las historias de Luis Fader, las 24 horas. Desde Mendoza, con amor para todo el mundo · hora de Vinogrado.
 
 Fonoteca de la estación: 192 temas (111 canciones, 81 instrumentales), 10 h 25 min de música; podcasts: 2.
 
