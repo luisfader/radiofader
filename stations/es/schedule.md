@@ -1117,7 +1117,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 00:10 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 00:13 📻 _Identificación · Los Andes_
 - 00:14 ♪ Luna mentirosa — El Llorón · _Nuevos temas_ (3:10)
-- 00:17 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 00:17 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
 - 00:20 📻 _Identificación · Otoño mendocino_
 - 00:20 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
 - 00:23 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
@@ -1178,7 +1178,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 02:43 📻 _Identificación · Los Andes_
 - 02:43 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 02:46 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
-- 02:48 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 02:48 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
 - 02:52 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
 - 02:55 𝄞 Bajo la luna · _Amor del norte_ (3:20)
 - 02:58 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
@@ -1287,7 +1287,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 07:35 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
 - 07:40 📻 _Identificación · Empezar de nuevo_
 - 07:40 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
-- 07:44 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 07:44 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
 - 07:47 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
 - 07:50 📻 _Identificación · Los justos_
 - 07:51 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
@@ -1310,10 +1310,10 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 08:42 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 - 08:46 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
 - 08:50 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 08:53 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 08:53 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
 - 08:56 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
 - 09:00 📻 _Identificación · Los Andes_
-- 09:00 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 09:00 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
 - 09:03 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
 - 09:06 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
 - 09:10 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
@@ -1333,7 +1333,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 09:50 📻 _Identificación · Los justos_
 - 09:51 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
 - 09:53 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 09:56 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 09:56 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
 - 09:59 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
 
 **Páginas al aire**
@@ -1405,14 +1405,14 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 13:06 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 13:11 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
 - 13:14 𝄞 Buen despertar · _El misterio de los Fader_ (3:28)
-- 13:17 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 13:17 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
 - 13:20 📻 _Identificación · Otoño mendocino_
 - 13:20 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 - 13:24 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 - 13:28 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 13:30 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
 - 13:34 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 13:38 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 13:38 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 13:40 📻 _Identificación · Los Andes_
 - 13:41 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
 - 13:43 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
@@ -1436,7 +1436,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 14:24 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
 - 14:28 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
 - 14:31 📻 _Identificación · Un rincón en tu corazón_
-- 14:32 ♪ Kralica · _La hora salvaje_ (2:42)
+- 14:32 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
 - 14:34 🎙 **Páginas al aire: «Del chaturanga a la inteligencia artificial»** (16:09)
 - 14:51 📻 _Identificación · Empezar de nuevo_
 - 14:51 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
@@ -1495,14 +1495,14 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 17:25 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
 - 17:29 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
 - 17:31 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 17:34 ♪ Sudbina moja · _La hora salvaje_ (3:24)
+- 17:34 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 - 17:38 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
 - 17:41 📻 _Identificación · Motivación 38_
-- 17:41 ♪ Kralica · _La hora salvaje_ (2:42)
+- 17:41 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
 - 17:44 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 - 17:48 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
 - 17:51 📻 _Identificación · Los justos_
-- 17:51 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 17:51 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
 - 17:54 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 - 17:57 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 
@@ -1520,7 +1520,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 18:24 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 18:26 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 18:30 📻 _Identificación · Un rincón en tu corazón_
-- 18:30 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 18:30 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
 - 18:33 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
 - 18:36 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 18:40 📻 _Identificación · Buen despertar_
@@ -1554,8 +1554,8 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 20:00 📻 _Identificación · Motivación 38_
 - 20:00 𝄞 Caricias · _Ondas de amor_ (3:39)
 - 20:04 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
-- 20:09 ♪ Divlji čas · _La hora salvaje_ (2:28)
-- 20:12 ♪ Moja tajna · _La hora salvaje_ (2:40)
+- 20:09 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
+- 20:12 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 20:14 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 20:17 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 - 20:20 📻 _Identificación · Otoño mendocino_
@@ -1570,29 +1570,29 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 20:42 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 - 20:45 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
 - 20:49 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 20:52 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 20:52 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
 - 20:55 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
 - 20:58 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
 
 **La hora internacional**
 
 - 21:03 📻 _Identificación · Buen despertar_
-- 21:03 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 21:03 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
 - 21:06 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:10 ♪ Kralica · _La hora salvaje_ (2:42)
-- 21:13 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:10 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
+- 21:13 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
 - 21:16 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:20 📻 _Identificación · Noche sin calma_
 - 21:20 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 21:24 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
 - 21:29 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:32 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:35 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:38 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:32 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
+- 21:35 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 21:38 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
 - 21:41 📻 _Identificación · Empezar de nuevo_
-- 21:41 ♪ Kralica · _La hora salvaje_ (2:42)
+- 21:41 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
 - 21:44 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:47 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
+- 21:47 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 - 21:51 📻 _Identificación · Los justos_
 - 21:51 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 21:55 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
@@ -1605,7 +1605,7 @@ Fonoteca de la estación: 190 temas (109 canciones, 81 instrumentales), 10 h 19 
 - 22:08 ♪ Lo que no pudo ser · _Ondas de amor_ (3:55)
 - 22:12 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
 - 22:15 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 22:19 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 22:19 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
 - 22:21 📻 _Identificación · Los Andes_
 - 22:22 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
 - 22:25 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
