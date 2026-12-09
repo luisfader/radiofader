@@ -1457,12 +1457,21 @@ Discoteca della stazione: 176 brani (96 canzoni, 80 strumentali), 9 h 41 min di 
 - 18:33 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
 - 18:37 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
 - 18:40 📻 _Sigla · Onde d'amore (tema)_
-- 18:40 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 18:44 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 18:48 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 18:50 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 18:54 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 18:57 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+
+**A tavola con Lucrezia**
+
+- 18:40 𝄞 Benvenuti in cucina (1/5) · _A tavola con Lucrezia_ (1:37)
+- 18:42 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 18:44 𝄞 La storia della carbonara (2/5) · _A tavola con Lucrezia_ (1:19)
+- 18:46 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 18:49 𝄞 Gli ingredienti (3/5) · _A tavola con Lucrezia_ (1:30)
+- 18:50 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 18:54 𝄞 La preparazione (4/5) · _A tavola con Lucrezia_ (2:07)
+- 18:56 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 18:58 𝄞 Il piatto e il saluto (5/5) · _A tavola con Lucrezia_ (1:01)
+
+**Serata d'amore**
+
 - 19:00 𝄞 Lezione 1: Duecento inverni · _Lezione di italiano_ (3:26)
 - 19:03 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
 - 19:06 📻 _Sigla · La profondità dell'amore_
