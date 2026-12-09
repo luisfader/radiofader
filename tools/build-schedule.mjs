@@ -90,7 +90,13 @@ const MAXD = S.rules.maxPerDay || Infinity;
 let dayItems = [], dayScan = 0;
 const dayCnt = new Map();
 const playsToday = id => { while (dayScan < dayItems.length) { const x = dayItems[dayScan++]; if (x.type === "song") dayCnt.set(x.id, (dayCnt.get(x.id) || 0) + 1); } return dayCnt.get(id) || 0; };
-const capOk = t => playsToday(t.id) < MAXD;
+// «вечерние/ночные» песни (по названию: vespertino, noche, notte, вечер, ночь, luna…) не звучат утром
+// (Луис, 2026-12-09: «Susurros vespertinos» в 07:11 — «не должно быть утром»). rules.notMorning {from,to,re} — переопределить
+const NM = { from: "05:00", to: "12:00", re: "vesperti|nocturn|notturn|ночн|вечер|лунн|сумер|закат|crepusc|tramont|atardec|(?:noches?|notte|stanotte|night|nuit|luna|lune|ночь|ночи|ночью|луна|луной|луне|луну|луны|sera|tarde|evening|soir)(?!\\p{L})", ...(S.rules.notMorning || {}) };
+const nmRe = new RegExp("(?<!\\p{L})(" + NM.re + ")", "iu"), nmA = hm(NM.from), nmB = hm(NM.to);
+const isEvening = t => t.voice !== "talk" && nmRe.test(t.title || "");
+let NOW = -1; // секунда суток, для которой сейчас выбирается песня
+const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t));
 // rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
@@ -100,6 +106,7 @@ const recentWorlds = [];
 // вес по настроению: первое настроение части — главное (утро: E, день: F, вечер: A …)
 const moodW = (part, m) => { if (m === "*") return 1; const i = part.moods.indexOf(m); return i < 0 ? 0.3 : [8, 3, 1.5, 1, 1][i]; };
 function chooseSong(part, absT, slot) {
+  NOW = absT % DAY;
   // pattern, например "IIIIS": четыре инструментала, потом песня — по кругу
   if (part.tracks) {
     // передача со своим списком (например, «Olor a tango»)
@@ -238,7 +245,7 @@ for (let wd = 0; wd < 7; wd++) {
           items.push({ t, type: "spot", id: ad.id, part: part.name }); t += ad.duration + GAP;
           if (k === ads.length - 1 && !ab.songsAfterLast) return;
           for (let n = 0; n < (ab.songsBetween || 2); n++) {
-            const abs = wd * DAY + t;
+            const abs = wd * DAY + t; NOW = t;
             let c = ab.songs.filter(x => capOk(x) && (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec);
             if (!c.length) c = ab.songs.filter(capOk);
             if (!c.length) c = ab.songs;
