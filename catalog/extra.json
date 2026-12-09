@@ -2831,6 +2831,23 @@
    "mood": "*",
    "duration": 459,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/idyot-sneg.mp3"
+  },
+  {
+   "id": "ru-new-spasibo-druzya",
+   "title": "Спасибо, друзья!",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "★ ПРЕМЬЕРА! Новая песня",
+   "discNames": {
+    "ru": "★ ПРЕМЬЕРА! Новая песня"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 263,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/spasibo-druzya.mp3"
   }
  ],
  "blocked": [
