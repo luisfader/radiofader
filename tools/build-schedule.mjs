@@ -196,6 +196,33 @@ for (let wd = 0; wd < 7; wd++) {
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
     }
     let afterProg = false;
+    // «Международный час» перед фиксированным: заранее подбираем цепочку песен на «чужих» языках (и позывной, если пора),
+    // которая заканчивается ровно к сроку, — без инструменталов и без ru/es/it (правило Луиса, 2026-12-09)
+    let plan = [];
+    const planIntl = (t0, pend) => {
+      const sep = (part.sepMin ?? 30) * 60;
+      const cand = intlPool.filter(x => !x.days || x.days.includes(wd));
+      const fresh = x => (wd * DAY + t0 - (lastPlayed.get(x.id) ?? -1e9)) >= sep;
+      const order = cand.map(x => ({ x, r: rnd() })).sort((u, v) => (fresh(v.x) - fresh(u.x)) || (u.r - v.r)).map(u => u.x);
+      let best = null, steps = 0;
+      const go = (tt, seq, used, spotDone, stale) => {
+        if (++steps > 200000) return false;
+        const r = pend.at - tt;
+        if (r >= 0 && r < 15) { best = seq; return true; }
+        if (r < 0 || seq.length > 8) return false;
+        if (SP && !spotDone && tt >= nextSpot && seq.length && seq[seq.length - 1].type !== "spot") {
+          const sp = SP.items[dayI % SP.items.length];
+          return go(tt + sp.duration + GAP, [...seq, { type: "spot", p: sp }], used, true, stale);
+        }
+        for (const x of order) {
+          if (used.has(x.id) || (!stale && !(fresh(x) && capOk(x))) || x.duration + GAP > r) continue;
+          if (go(tt + x.duration + GAP, [...seq, { type: "song", p: x }], new Set([...used, x.id]), spotDone, stale)) return true;
+        }
+        return false;
+      };
+      if (!go(t0, [], new Set(), false, false)) { steps = 0; go(t0, [], new Set(), false, true); }
+      return best;
+    };
     while (t < part.b) {
       if (progQ.length && !afterProg) {
         const s = progQ.shift();
@@ -234,6 +261,26 @@ for (let wd = 0; wd < 7; wd++) {
         fx.done = true;
         if (t < fx.at) t = fx.at; // ровно в срок: если чуть раньше — короткая пауза (до ~15 с)
         t = pushFix(items, fx, t, part, wd); since = 0;
+        continue;
+      }
+      if (part.intl && intlPool.length && !plan.length && pend && remPend === rem && rem < 1500 && !pend.planTried) {
+        pend.planTried = true;
+        plan = planIntl(t, pend) || [];
+        if (!plan.length) console.warn(`день ${wd}, «${part.name}»: не удалось подогнать песни к ${Math.floor(pend.at / 3600)}:${String(Math.floor(pend.at % 3600 / 60)).padStart(2, "0")}`);
+      }
+      if (plan.length) {
+        const x = plan.shift();
+        if (x.type === "spot") {
+          dayI++;
+          items.push({ t, type: "spot", id: x.p.id, part: part.name });
+          t += x.p.duration + GAP;
+          nextSpot = (Math.floor(t / (SP.everyMin * 60)) + 1) * SP.everyMin * 60;
+          continue;
+        }
+        lastPlayed.set(x.p.id, wd * DAY + t); plays.set(x.p.id, (plays.get(x.p.id) || 0) + 1);
+        recentWorlds.push(x.p.world); if (recentWorlds.length > 5) recentWorlds.shift();
+        items.push({ t, type: "song", id: x.p.id, part: part.name });
+        t += x.p.duration + GAP; since++; afterProg = false;
         continue;
       }
       // спот начала часа (S.hourSpots): первым после hh:00, между треками
@@ -277,7 +324,10 @@ for (let wd = 0; wd < 7; wd++) {
       }
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
-      if (due && t + list[k].duration <= part.b + 300) {
+      // выпуск не перекрывает фиксированное время: ждёт, пока оно пройдёт (и тогда может чуть дольше заходить в следующую часть)
+      const crossesFix = pend && t + list[k]?.duration + GAP > pend.at;
+      if (due && crossesFix) part.deferred = true;
+      if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
         items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
         seenToday.add(p.id);
@@ -287,7 +337,7 @@ for (let wd = 0; wd < 7; wd++) {
       const abs = wd * DAY + t;
       // после блока передачи — всегда песня (не инструментал)
       let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
-      const ft = ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
+      const ft = !part.intl && ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
       if (ft && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
         const x = ft.q.shift(); ft.prevFt = true; ft.done++;
         lastPlayed.set(x.id, abs); plays.set(x.id, (plays.get(x.id) || 0) + 1);
@@ -297,15 +347,17 @@ for (let wd = 0; wd < 7; wd++) {
       }
       if (ft) ft.prevFt = false;
       if (rem < 480) {
+        // в «Международном часе» подгоняем только песнями на «чужих» языках: без инструменталов и без ru/es/it (правило Луиса)
+        const fitPool = part.intl && intlPool.length ? intlPool.filter(x => !x.days || x.days.includes(wd)) : pool;
         // подгоняем последние песни перед выпуском: одна закрывает зазор, либо оставляет место ещё для одной
         const fresh = x => capOk(x) && (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec / 2;
-        let fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
-        if (!fit.length) fit = pool.filter(x => capOk(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
+        let fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
+        if (!fit.length) fit = fitPool.filter(x => capOk(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
         // перед фиксированным: остаток после песни либо большой (ещё несколько песен), либо закрывается одной песней точно — иначе оно началось бы раньше
-        const closes = r => !(pend && remPend === rem) || r >= 300 || pool.some(y => y.duration + GAP <= r && y.duration + GAP >= r - 15);
-        if (!fit.length) fit = pool.filter(x => fresh(x) && x.duration + GAP <= rem - 120 && closes(rem - x.duration - GAP));
-        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => fresh(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
-        if (!fit.length && pend && remPend === rem) fit = pool.filter(x => capOk(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
+        const closes = r => !(pend && remPend === rem) || r >= 300 || fitPool.some(y => y.duration + GAP <= r && y.duration + GAP >= r - 15);
+        if (!fit.length) fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem - 120 && closes(rem - x.duration - GAP));
+        if (!fit.length && pend && remPend === rem) fit = fitPool.filter(x => fresh(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
+        if (!fit.length && pend && remPend === rem) fit = fitPool.filter(x => capOk(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
         if (fit.length) s = pickWeighted(fit, x => moodW(part, x.mood) * (S.rules.varietyPower ? freshW(x) : 1));
         else if (s.duration + GAP <= rem - 90) { /* выбранная песня тоже подходит */ }
         else if (!(pend && remPend === rem)) break; // до передачи осталось меньше песни: она начнётся чуть раньше
