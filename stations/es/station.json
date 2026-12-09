@@ -86,28 +86,31 @@
     "at": "06:00"
    },
    {
-    "_note": "Luis, 2026-12-09: emisión extra de «La clase de español» hoy miércoles 9 a las 08:20 MSK (además de la de las 15:45). Una tantum: sacarla después.",
+    "_note": "Luis, 2026-12-09: emisión extra de «La clase de español» hoy miércoles 9 a las 08:20 MSK (además de la de las 15:45).  Luis 9-dic: también el jueves 10 (mismos horarios).",
     "id": "es-clase-de-espanol-01",
     "days": [
-     3
+     3,
+     4
     ],
     "at": "08:20",
     "highlight": true
    },
    {
-    "_note": "Luis, 2026-12-09: «La clase de español» con Silvana (para sus alumnos rusos), SOLO hoy miércoles 9 de diciembre a las 15:45 de Moscú. Una tantum: sacarla después de que suene (si no, se repite todos los miércoles).",
+    "_note": "Luis, 2026-12-09: «La clase de español» con Silvana (para sus alumnos rusos), SOLO hoy miércoles 9 de diciembre a las 15:45 de Moscú. Una tantum: sacarla después de que suene (si no, se repite todos los miércoles). Luis 9-dic: también el jueves 10 (mismos horarios).",
     "id": "es-clase-de-espanol-01",
     "days": [
-     3
+     3,
+     4
     ],
     "at": "15:45",
     "highlight": true
    },
    {
-    "_note": "Luis, 2026-12-09: repetición de «La clase de español» hoy miércoles 9 a las 21:03 MSK. Una tantum: sacarla después.",
+    "_note": "Luis, 2026-12-09: repetición de «La clase de español» hoy miércoles 9 a las 21:03 MSK.  Luis 9-dic: también el jueves 10 (mismos horarios).",
     "id": "es-clase-de-espanol-01",
     "days": [
-     3
+     3,
+     4
     ],
     "at": "21:03",
     "highlight": true
