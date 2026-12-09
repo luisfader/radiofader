@@ -1,7 +1,7 @@
 {
  "id": "es",
  "lang": "es",
- "timezone": "America/Argentina/Mendoza",
+ "timezone": "Europe/Moscow",
  "seed": 1810,
  "name": "Radio Fader",
  "tagline": "La música y las historias de Luis Fader, las 24 horas",
@@ -18,7 +18,7 @@
   "loading": "Sintonizando…",
   "error": "No se pudo cargar el tema, pasamos al siguiente…",
   "volume": "Volumen",
-  "timeNote": "Hora de Mendoza",
+  "timeNote": "Desde Mendoza, con amor para todo el mundo · hora de Moscú",
   "weekdays": [
    "Domingo",
    "Lunes",
@@ -83,6 +83,15 @@
      6
     ],
     "at": "06:00"
+   },
+   {
+    "_note": "Luis, 2026-12-09: «La clase de español» con Silvana (para sus alumnos rusos), SOLO hoy miércoles 9 de diciembre a las 15:45 de Moscú. Una tantum: sacarla después de que suene (si no, se repite todos los miércoles).",
+    "id": "es-clase-de-espanol-01",
+    "days": [
+     3
+    ],
+    "at": "15:45",
+    "highlight": true
    }
   ]
  },
@@ -398,5 +407,6 @@
    "18:00": "Bandoneón y arrabal",
    "18:30": "Milonga de domingo"
   }
- }
+ },
+ "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos); en la página: «Desde Mendoza, con amor para todo el mundo · hora de Moscú». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú."
 }

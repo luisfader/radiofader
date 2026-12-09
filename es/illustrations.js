@@ -1,6 +1,6 @@
 import { rotateIllustrations } from "../player/illustrations.js?v=15min";
 
-rotateIllustrations("America/Argentina/Mendoza", [
+rotateIllustrations("Europe/Moscow", [
   { src: "art/anomalia-01.webp", alt: "Julieta descubre una luz violeta entre las rocas." },
   { src: "art/anomalia-02.webp", alt: "Julieta consulta su brújula frente a una quebrada." },
   { src: "art/anomalia-03.webp", alt: "Julieta escribe en su cuaderno junto a una acequia mendocina." },
