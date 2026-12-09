@@ -7268,7 +7268,7 @@
    "artist": "Silvana",
    "series": "La clase de español",
    "issue": "Lección 1 · Un día normal de Natalia: las preposiciones",
-   "desc": "Silvana, profesora de español, explica a los alumnos rusos las preposiciones (en casa, por la mañana, a veces, de… a…) y lee el texto párrafo por párrafo; Irina traduce al ruso. De fondo, «Amor sin límites».",
+   "desc": "Silvana, profesora de español, explica a los alumnos rusos las preposiciones (en casa, por la mañana, a veces, de… a…) y lee el texto párrafo por párrafo; Irina traduce al ruso.",
    "world": "extra-luis-fader-es",
    "worldTitle": "Luis Fader",
    "disc": "La clase de español",
@@ -7276,7 +7276,7 @@
    "voice": "talk",
    "mood": "E",
    "program": "fixed-time",
-   "duration": 428,
+   "duration": 503,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/clase-de-espanol-01.mp3"
   },
   {
