@@ -2741,6 +2741,96 @@
    "program": "fixed-time",
    "duration": 428,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/clase-de-espanol-01.mp3"
+  },
+  {
+   "id": "ru-new-rassvet",
+   "title": "Рассвет",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Тридцать три",
+   "discNames": {
+    "es": "Treinta y tres",
+    "ru": "Тридцать три",
+    "it": "Trentatré"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 139,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/rassvet.mp3"
+  },
+  {
+   "id": "ru-new-nebesnye-slezy",
+   "title": "Небесные слёзы",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Тридцать три",
+   "discNames": {
+    "es": "Treinta y tres",
+    "ru": "Тридцать три",
+    "it": "Trentatré"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 211,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/nebesnye-slezy.mp3"
+  },
+  {
+   "id": "ru-new-padenie",
+   "title": "Падение",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Тридцать три",
+   "discNames": {
+    "es": "Treinta y tres",
+    "ru": "Тридцать три",
+    "it": "Trentatré"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 232,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/padenie.mp3"
+  },
+  {
+   "id": "ru-new-stremlenie",
+   "title": "Стремление",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Тридцать три",
+   "discNames": {
+    "es": "Treinta y tres",
+    "ru": "Тридцать три",
+    "it": "Trentatré"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 199,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/stremlenie.mp3"
+  },
+  {
+   "id": "ru-new-idyot-sneg",
+   "title": "Идёт снег",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Тридцать три",
+   "discNames": {
+    "es": "Treinta y tres",
+    "ru": "Тридцать три",
+    "it": "Trentatré"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 459,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/idyot-sneg.mp3"
   }
  ],
  "blocked": [
