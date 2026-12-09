@@ -68,3 +68,38 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .prog-list.sections time{min-width:7.5em}
 /* выделенные пункты программы (highlight в station.json): золотой жирный */
 .next li.hl,.prog-list li.hl,.next li.hl small,.prog-list li.hl small,.prog-list li.hl .ic{color:#e6b422;font-weight:700}
+/* «Anuncios»: recuadro rotativo debajo de «A continuación» (player/announcements.js) */
+.side-col{display:grid;gap:18px;align-content:start;min-width:0}
+.ads[hidden]{display:none}
+.ad-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.ad-head h3{margin:0}
+.ad-nav{display:flex;align-items:center;gap:6px}
+.ad-nav[hidden]{display:none}
+.ad-nav>button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;padding:0}
+.ad-nav>button:hover{background:rgba(255,255,255,.12)}
+.ad-dots{display:flex;gap:5px}
+.ad-dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer}
+.ad-dots button.on{background:var(--accent);width:18px;border-radius:4px}
+.ad-stage{min-height:190px;position:relative}
+.ad-slide{padding:14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.ad-slide.in{animation:adIn .45s ease}
+@keyframes adIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ad-kicker{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.ad-title{margin:0 0 6px;font-size:21px;line-height:1.25}
+.ad-title.surprise{color:#f2c94c}
+.ad-when{margin:0;font-size:14px;color:var(--muted)}
+.ad-when b{color:var(--accent);font-variant-numeric:tabular-nums;font-size:16px}
+.ad-in{margin-left:4px;padding:1px 8px;border-radius:999px;background:rgba(255,255,255,.07);font-size:12px}
+.ad-live{color:#ff6b6b;font-weight:700}
+.ad-desc{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.ad-top{list-style:none;counter-reset:r;margin:6px 0 8px;padding:0}
+.ad-top li{counter-increment:r;display:flex;align-items:baseline;gap:10px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ad-top li:last-child{border:0}
+.ad-top li::before{content:counter(r);flex:none;width:1.4em;text-align:right;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.ad-top li:first-child::before{content:"★";color:#f2c94c}
+.ad-t{flex:1;min-width:0}
+.ad-t small{display:block;color:var(--muted);font-size:12px}
+.ad-n{flex:none;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ad-link{font-size:13px;text-decoration:none}
+.ad-link:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){.ad-slide.in{animation:none}}
