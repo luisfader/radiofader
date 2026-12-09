@@ -61,8 +61,13 @@
 
   // botón «Cambiar de radio» (player/switcher.js)
   const sw = document.createElement("script");
-  sw.src = new URL("switcher.js?v=20261207c", here).href;
+  sw.src = new URL("switcher.js?v=20261209a", here).href;
   document.head.appendChild(sw);
+
+  // app instalable (manifest.webmanifest + sw.js en la raíz del sitio)
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register(new URL("../sw.js", here).href, { scope: new URL("../", here).href }).catch(() => {});
+  }
 
   const audio = new Audio();
   audio.preload = "auto";
