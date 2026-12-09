@@ -1,0 +1,100 @@
+{
+  "id": "./",
+  "name": "Radio Fader",
+  "short_name": "Radio Fader",
+  "description": "Todas las emisoras de Luis Fader en una app: Radio Fader по-русски, en español, Onda alla Fader, Волны любви y Faderok.",
+  "lang": "es",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d1a",
+  "theme_color": "#0b0d1a",
+  "categories": [
+    "music",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "app/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Radio Fader по-русски",
+      "short_name": "По-русски",
+      "url": "ru/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Radio Fader en español",
+      "short_name": "Español",
+      "url": "es/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Onda alla Fader",
+      "short_name": "Italiano",
+      "url": "it/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Волны любви",
+      "short_name": "Волны любви",
+      "url": "onde/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Faderok",
+      "short_name": "Faderok",
+      "url": "faderok/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

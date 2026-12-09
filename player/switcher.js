@@ -39,6 +39,14 @@
   btn.setAttribute("aria-expanded", "false");
   const list = document.createElement("ul");
   list.hidden = true;
+  // primero, volver al portal con todas las radios
+  const HOME = { ru: "Все радио", es: "Todas las radios", it: "Tutte le radio" };
+  const hli = document.createElement("li");
+  const ha = document.createElement("a");
+  ha.href = new URL("../", here).href;
+  ha.textContent = "🏠 " + (HOME[lang] || HOME.es);
+  hli.appendChild(ha);
+  list.appendChild(hli);
   for (const s of STATIONS) {
     const li = document.createElement("li");
     const a = document.createElement("a");
