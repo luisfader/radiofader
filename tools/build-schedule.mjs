@@ -247,7 +247,8 @@ for (let wd = 0; wd < 7; wd++) {
     let plan = [];
     const planIntl = (t0, pend) => {
       const sep = (part.sepMin ?? 30) * 60;
-      const cand = intlPool.filter(x => !x.days || x.days.includes(wd));
+      const cand0 = intlPool.filter(x => !x.days || x.days.includes(wd)), capped = cand0.filter(capOk);
+      const cand = capped.length >= 6 ? capped : cand0; // лимит в день (rules.maxPerDay), если песен хватает
       const fresh = x => (wd * DAY + t0 - (lastPlayed.get(x.id) ?? -1e9)) >= sep;
       const order = cand.map(x => ({ x, r: rnd() })).sort((u, v) => (fresh(v.x) - fresh(u.x)) || (u.r - v.r)).map(u => u.x);
       let best = null, steps = 0;
@@ -359,7 +360,9 @@ for (let wd = 0; wd < 7; wd++) {
           continue;
         }
       }
-      if (SP && !progQ.length && !afterProg && !prevHour && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
+      // позывной перед фиксированным временем — только если после него остаток всё ещё закрывается песнями
+      const spotKeepsFix = r => { if (!(pend && remPend === r)) return true; const q = r - (S.spots.items[0].duration || 20) - GAP; return q >= 300 || q < 15 || pool.some(y => y.duration + GAP <= q && y.duration + GAP >= q - 15); };
+      if (SP && !progQ.length && !afterProg && !prevHour && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem && spotKeepsFix(rem)) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];
@@ -371,7 +374,9 @@ for (let wd = 0; wd < 7; wd++) {
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
       // выпуск не перекрывает фиксированное время: ждёт, пока оно пройдёт (и тогда может чуть дольше заходить в следующую часть)
-      const crossesFix = pend && t + list[k]?.duration + GAP > pend.at;
+      // и фиксированное время позже конца части тоже (длинный выпуск может до него дотянуться)
+      const nextFix = pend || fixToday.filter(f => !f.done && f.at > t).sort((x, y) => x.at - y.at)[0];
+      const crossesFix = nextFix && t + list[k]?.duration + GAP > nextFix.at;
       if (due && crossesFix) part.deferred = true;
       if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
