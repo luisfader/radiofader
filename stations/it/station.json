@@ -45,7 +45,9 @@
    "what": "Cosa va in onda",
    "h": "h",
    "min": "min"
-  }
+  },
+  "part": "parte",
+  "partOf": "di"
  },
  "music": {
   "_note": "Canzoni: quelle cantate in italiano (mondi in italiano, «Anima italiana» e «Венецианская маска», cantata in italiano). Strumentali: da tutti i mondi; esclusi i 9 di «Волны любви» che in «Onde d'amore» hanno già il titolo italiano. Luis, 2026-12-08: le canzoni cantate NON in italiano (serbo, francese, inglese, turco, spagnolo…) suonano SOLO nell'«L'ora internazionale» (21–22); fuori da lì solo canzoni in italiano (incl. «Венецианская маска», cantata in italiano) e strumentali.",
@@ -184,8 +186,51 @@
     ],
     "at": "23:01:23",
     "highlight": true
+   },
+   {
+    "_note": "Luis, 2026-12-10: «La pioggia nera della rabbia inespressa» solo di notte, ogni giorno alle 01:00 MSK (fuori dalla rotazione di giorno), in quattro parti con musica di sottofondo e una canzone di «Onde d'amore» tra una parte e l'altra.",
+    "id": "la-pioggia-nera-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "01:00",
+    "highlight": true
    }
-  ]
+  ],
+  "split": {
+   "la-pioggia-nera-it": {
+    "_note": "Luis, 2026-12-10: «La pioggia nera della rabbia inespressa» solo di notte, ogni giorno alle 01:00 MSK (fuori dalla rotazione di giorno), in quattro parti con musica di sottofondo e una canzone di «Onde d'amore» tra una parte e l'altra. Sottofondo: «La pioggia», «Penombra misteriosa», «Il tocco della verità», «La pioggia» (~24 dB sotto la voce).",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-pioggia-nera/la-pioggia-nera-it-1.mp3",
+      "duration": 341.0
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-pioggia-nera/la-pioggia-nera-it-2.mp3",
+      "duration": 396.6
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-pioggia-nera/la-pioggia-nera-it-3.mp3",
+      "duration": 354.5
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-pioggia-nera/la-pioggia-nera-it-4.mp3",
+      "duration": 295.7
+     }
+    ],
+    "between": [
+     "onde-1-02-cade-la-pioggia",
+     "onde-1-17-il-quaderno",
+     "onde-1-19-pioggia-segreta"
+    ]
+   }
+  }
  },
  "rules": {
   "songSeparationMin": 90,
@@ -211,7 +256,7 @@
    "from": "01:00",
    "to": "05:00",
    "name": "Notte fonda",
-   "desc": "La notte: quattro strumentali e una canzone, e così fino all'alba.",
+   "desc": "La notte: alle 01:00 «La pioggia nera della rabbia inespressa», un racconto di «Pagine in onda» in quattro parti con le canzoni di «Onde d'amore»; poi quattro strumentali e una canzone, e così fino all'alba.",
    "moods": "MLA",
    "instrumental": 0.8,
    "pattern": "IIIIS",
