@@ -7493,6 +7493,23 @@
    "mood": "E",
    "duration": 200,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/utro.mp3"
+  },
+  {
+   "id": "ru-kulturnoe-puteshestvie-zastavka",
+   "title": "Культурное путешествие — заставка",
+   "artist": "Алисия Гомес",
+   "series": "Культурное путешествие",
+   "issue": "Заставка программы",
+   "desc": "Алисия Гомес представляет программу «Культурное путешествие»: культура, музыка, традиции. Фоном — «Los Andes».",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Культурное путешествие",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 18,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/kulturnoe-puteshestvie-zastavka.mp3"
   }
  ]
 }
