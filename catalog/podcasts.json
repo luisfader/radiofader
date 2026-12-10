@@ -3,6 +3,26 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "notte-di-mistero-01-dante-it",
+   "lang": "it",
+   "series": "Notte di Mistero",
+   "title": "Dante Alighieri",
+   "issue": "Notte di Mistero · Puntata 1 · 10 dicembre 2026",
+   "duration": 79.99,
+   "desc": "Alice racconta Dante Alighieri, il poeta della Divina Commedia.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero-01-dante-it.mp3"
+  },
+  {
+   "id": "notte-di-mistero-02-cerchi-it",
+   "lang": "it",
+   "series": "Notte di Mistero",
+   "title": "I cerchi di Dante",
+   "issue": "Notte di Mistero · Puntata 2 · 10 dicembre 2026",
+   "duration": 159.24,
+   "desc": "Alice ci accompagna nei cerchi dell'Inferno di Dante.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero-02-cerchi-it.mp3"
+  },
+  {
    "id": "kulturnoe-puteshestvie-01-ru",
    "lang": "ru",
    "series": "Культурное путешествие",
