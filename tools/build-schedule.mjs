@@ -63,26 +63,6 @@ const FIX = [
     return [].concat(spot.at).map(at => ({ id: spot.id, at, days: [datedWeekday], p, type: "spot", dated: true }));
   }),
 ].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
-// f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
-// f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
-const GAP0 = S.rules.gapSec ?? 3;
-// f.after: [{type:"song"|"spot", id}] — звучит подряд сразу после фиксированного элемента
-// спот в before/after ищется среди позывных (S.spots) и спотов trackIntros
-const seqItem = b => ({ type: b.type, p: b.type === "spot" ? [...(S.spots?.items || []), ...(S.trackIntros || []).map(i => i.spot)].find(x => x.id === b.id) : music.find(t => t.id === b.id) });
-for (const f of FIX) {
-  if (!f.before && !f.after) continue;
-  const pre = (f.before || []).map(seqItem).filter(b => b.p);
-  const post = (f.after || []).map(seqItem).filter(b => b.p);
-  const preDur = pre.reduce((n, b) => n + b.p.duration + GAP0, 0);
-  const postDur = post.reduce((n, b) => n + GAP0 + b.p.duration, 0);
-  const main = { type: f.type, p: f.p };
-  f.seq = [...pre, main, ...post]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + main.p.duration + postDur };
-}
-const pushFix = (items, fx, t, part, wd) => {
-  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name, hl: !!fx.highlight }); return t + fx.p.duration + GAP0; }
-  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && x.p === fx.real }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
-  return t;
-};
 // S.podcasts.split: длинный выпуск разрезан на части (свои MP3), между частями — песни по списку between
 //   { "<id выпуска>": { "parts": [{ "src": "...", "duration": 255.5 }, …], "between": ["<id трека>", …] } }
 // в эфире: часть 1, песня, часть 2, песня, … — выпуск занимает одно место, как обычно
@@ -97,6 +77,29 @@ const splitEp = p => {
     if (song) seq.push({ type: "song", p: song });
   });
   return { ...p, splitSeq: seq, duration: seq.reduce((a, x) => a + x.p.duration, 0) + (seq.length - 1) * (S.rules.gapSec ?? 3) };
+};
+// f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
+// f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
+const GAP0 = S.rules.gapSec ?? 3;
+// f.after: [{type:"song"|"spot", id}] — звучит подряд сразу после фиксированного элемента
+// спот в before/after ищется среди позывных (S.spots) и спотов trackIntros
+const seqItem = b => ({ type: b.type, p: b.type === "spot" ? [...(S.spots?.items || []), ...(S.trackIntros || []).map(i => i.spot)].find(x => x.id === b.id) : music.find(t => t.id === b.id) });
+for (const f of FIX) {
+  // фиксированный выпуск из podcasts.split: в эфире части с песнями между ними (Луис, 2026-12-10: «La pioggia nera» в 01:00)
+  const split = f.type === "podcast" && SPLIT[f.p.id] ? splitEp(f.p).splitSeq : null;
+  if (!f.before && !f.after && !split) continue;
+  const pre = (f.before || []).map(seqItem).filter(b => b.p);
+  const post = (f.after || []).map(seqItem).filter(b => b.p);
+  const preDur = pre.reduce((n, b) => n + b.p.duration + GAP0, 0);
+  const postDur = post.reduce((n, b) => n + GAP0 + b.p.duration, 0);
+  const main = split || [{ type: f.type, p: f.p }];
+  const mainDur = main.reduce((n, x) => n + x.p.duration, 0) + (main.length - 1) * GAP0;
+  f.seq = [...pre, ...main, ...post]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + mainDur + postDur };
+}
+const pushFix = (items, fx, t, part, wd) => {
+  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name, hl: !!fx.highlight }); return t + fx.p.duration + GAP0; }
+  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && (x.p === fx.real || (x.type === "podcast" && x.p.id.startsWith(fx.real.id + "~"))) }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
+  return t;
 };
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
 const bigMin = S.podcasts.bigEpisodeMin || 600;
@@ -208,6 +211,10 @@ for (let wd = 0; wd < 7; wd++) {
   // песня с фиксированным временем не звучит в ротации незадолго до своего часа (премьера — значит премьера)
   for (const f of fixToday) if (f.type === "song" && !((lastPlayed.get(f.id) ?? -1e9) > wd * DAY + f.at)) lastPlayed.set(f.id, wd * DAY + f.at);
   for (const f of FIX) if (f.type === "song" && f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, (wd + 1) * DAY + f.at)); // и накануне поздно вечером
+  // песни между частями фиксированного выпуска (podcasts.split) тоже не звучат в ротации незадолго до него
+  const splitSongs = f => f.type === "podcast" && f.real && SPLIT[f.real.id] ? f.seq.filter(x => x.type === "song").map(x => x.p.id) : [];
+  for (const f of fixToday) for (const sid of splitSongs(f)) if (!((lastPlayed.get(sid) ?? -1e9) > wd * DAY + f.at)) lastPlayed.set(sid, wd * DAY + f.at);
+  for (const f of FIX) if (f.days.includes((wd + 1) % 7) && f.at < 3 * 3600) for (const sid of splitSongs(f)) lastPlayed.set(sid, Math.max(lastPlayed.get(sid) ?? -1e9, (wd + 1) * DAY + f.at));
   // дополнительные спо́ты (S.extraSpots): раз в everyMin минут, со сдвигом offsetMin от позывных каждые 20 минут
   const nextXs = XSL.map(x => x.offsetMin * 60);
   // песня после спота начала часа не звучит в ротации незадолго до своего часа
@@ -470,6 +477,7 @@ if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const { p } of FIX.filter(f => f.type === "spot")) if (used.has(p.id)) library[p.id] = { title: p.title, from: S.name, voice: "spot", duration: p.duration, src: p.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+for (const x of FIX.flatMap(f => (f.seq || []).filter(y => y.type === "podcast").map(y => y.p))) if (used.has(x.id)) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
 for (const e of eps) for (const { type, p: x } of e.splitSeq || []) if (used.has(x.id)) library[x.id] = type === "podcast"
   ? { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src }
   : library[x.id] || { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
