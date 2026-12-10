@@ -95,8 +95,14 @@ const playsToday = id => { while (dayScan < dayItems.length) { const x = dayItem
 const NM = { from: "05:00", to: "12:00", re: "vesperti|nocturn|notturn|ночн|вечер|лунн|сумер|закат|crepusc|tramont|atardec|(?:noches?|notte|stanotte|night|nuit|luna|lune|ночь|ночи|ночью|луна|луной|луне|луну|луны|sera|tarde|evening|soir)(?!\\p{L})", ...(S.rules.notMorning || {}) };
 const nmRe = new RegExp("(?<!\\p{L})(" + NM.re + ")", "iu"), nmA = hm(NM.from), nmB = hm(NM.to);
 const isEvening = t => t.voice !== "talk" && nmRe.test(t.title || "");
+// «утренние» песни (по названию: утро, рассвет, madrugada, amanecer, la mañana, alba, mattino…) звучат только утром
+// (Луис, 2026-12-10). «mañana» = «завтра» не считается: только «la/nuestra/esta/cada mañana». Если в названии есть и ночь — решает ночь.
+// rules.morningOnly {from,to,re} — переопределить
+const MO = { from: "05:00", to: "12:00", re: "утр|рассвет|заря|зари|зарёй|madrugad|amanec|despert|alba|aurora|alborada|(?:la|nuestra|esta|cada|una) mañana|buen(?:os)? d[ií]as?|mattin|buongiorno|morning|sunrise|dawn|matin|réveil", ...(S.rules.morningOnly || {}) };
+const moRe = new RegExp("(?<!\\p{L})(" + MO.re + ")", "iu"), moA = hm(MO.from), moB = hm(MO.to);
+const isMorning = t => t.voice !== "talk" && moRe.test(t.title || "") && !nmRe.test(t.title || "");
 let NOW = -1; // секунда суток, для которой сейчас выбирается песня
-const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t));
+const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t)) && !((NOW < moA || NOW >= moB) && isMorning(t));
 // rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);

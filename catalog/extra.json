@@ -2882,6 +2882,78 @@
    "program": "fixed-time",
    "duration": 202,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/brillos.mp3"
+  },
+  {
+   "id": "es-new-madrugada-de-ensueno",
+   "title": "Madrugada de ensueño",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "duration": 216,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/madrugada-de-ensueno.mp3"
+  },
+  {
+   "id": "es-new-besos-secretos",
+   "title": "Besos secretos",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 194,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/besos-secretos.mp3"
+  },
+  {
+   "id": "es-new-la-encantadora",
+   "title": "La encantadora",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 151,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-encantadora.mp3"
+  },
+  {
+   "id": "ru-new-utro",
+   "title": "Утро",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/utro.mp3"
   }
  ],
  "blocked": [
@@ -2896,6 +2968,11 @@
    "id": "dikij-1-04-hladnoca-na-planini",
    "title": "Хладноћа на планини",
    "why": "Луис, 2026-12-09: только в «Международном часе», в другое время не звучит"
+  },
+  {
+   "id": "dikij-1-01-moja-tajna",
+   "title": "Моја тајна",
+   "why": "Луис, 2026-12-10: только в «Международном часе», в другое время не звучит"
   }
  ]
 }
