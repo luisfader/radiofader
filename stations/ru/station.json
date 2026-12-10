@@ -497,10 +497,9 @@
    "podcasts": 0
   }
  ],
- "datedSpots": [
+ "fixedSpots": [
   {
    "id": "spot-ru-20261210-0845",
-   "date": "2026-12-10",
    "at": "08:45",
    "title": "Объявление",
    "duration": 17.92,
