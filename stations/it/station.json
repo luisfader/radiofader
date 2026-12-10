@@ -566,7 +566,40 @@
    "23:10": "Musica dal buio"
   }
  },
+ "datedOverrides": {
+  "2026-12-10": { "endOnTime": true },
+  "2026-12-11": {
+   "songs": [
+    {
+     "id": "it-premiere-i-tuoi-occhi",
+     "at": "00:00",
+     "title": "I tuoi occhi",
+     "artist": "Natalia",
+     "disc": "Nuova canzone",
+     "duration": 191.64,
+     "voice": "song",
+     "src": "https://luisfader.github.io/radiofader/audio/music/it/i-tuoi-occhi.mp3",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "animaitaliana-violoncello-fortezza" }
+     ]
+    }
+   ]
+  }
+ },
  "announcements": [
+  {
+   "from": "2026-12-10",
+   "until": "2026-12-11",
+   "title": "Nuova canzone · I tuoi occhi",
+   "text": "Natalia canta «I tuoi occhi» in prima assoluta su Onda alla Fader. Nella notte tra giovedì 10 e venerdì 11 dicembre, alle 00:00 (ora di Mosca), subito dopo «Notte di mistero». A seguire, «Il violoncello nella fortezza».",
+   "image": {
+    "src": "art/i-tuoi-occhi.jpg",
+    "alt": "Natalia con una maschera veneziana e uno scialle celeste. Sullo sfondo, Roberto accanto a un ponte.",
+    "width": 1122,
+    "height": 1402
+   }
+  },
   {
    "title": "In onda ogni giovedì alle 23:00",
    "text": "In replica ogni venerdì alle 03:00 e alle 23:00. Orari di Mosca.",

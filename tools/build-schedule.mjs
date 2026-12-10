@@ -57,6 +57,7 @@ const fixedSpots = S.fixedSpots || [];
 const FIX = [
   ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
+  ...(dated?.songs || []).map(song => ({ ...song, days: [datedWeekday], p: song, type: "song", dated: true })),
   ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
   ...(dated?.spots || []).flatMap(spot => {
     const p = spot.src ? spot : fixedSpots.find(x => x.id === spot.id);
@@ -252,7 +253,8 @@ for (let wd = 0; wd < 7; wd++) {
   dayPartsByDay[wd] = dayParts;
   for (const [pi, part] of dayParts.entries()) {
     // передача с чередованием начинается ровно в срок: песни перед ней подгоняются, как перед фиксированным выпуском
-    const hard = dayParts[pi + 1] && dayParts[pi + 1].interleave ? part.b : Infinity;
+    const endOnTime = dated?.endOnTime && wd === datedWeekday && part.b === DAY;
+    const hard = endOnTime || dayParts[pi + 1]?.interleave ? part.b : Infinity;
     const list = [];
     for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
     for (let k = 0; k < (part.podcasts || 0) - (part.big || 0) && shortQ.length; k++) list.push(shortQ.shift());
@@ -262,6 +264,11 @@ for (let wd = 0; wd < 7; wd++) {
     let k = 0, since = 0, slot = 0;
     // part.interleave: выпуски передачи чередуются с песнями (блок, песня, блок, песня…); иначе все подряд в начале часа
     const progQ = part.program ? [part.program, ...(part.alsoPrograms || [])].flatMap(pg => progTracks.filter(x => x.program === pg)) : [];
+    const opening = fixToday.find(f => f.dated && !f.done && f.at === part.a && f.at === t);
+    if (opening) {
+      opening.done = true;
+      t = pushFix(items, opening, t, part, wd);
+    }
     if (!part.interleave) for (const s of progQ.splice(0)) {
       items.push({ t, type: "song", id: s.id, part: part.name });
       lastPlayed.set(s.id, wd * DAY + t); t += s.duration + GAP;
