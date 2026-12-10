@@ -82,6 +82,13 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .ad-dots button.on{background:var(--accent);width:18px;border-radius:4px}
 .ad-stage{min-height:190px;position:relative}
 .ad-slide{padding:14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.ad-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
 .ad-slide.in{animation:adIn .45s ease}
 @keyframes adIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .ad-kicker{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}

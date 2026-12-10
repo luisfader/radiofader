@@ -323,7 +323,7 @@
   // recuadro de anuncios rotativos debajo de «A continuación» (player/announcements.js)
   window.RadioFader = { S, get G() { return G; }, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
   const an = document.createElement("script");
-  an.src = new URL("announcements.js?v=20261209b", here).href;
+  an.src = new URL("announcements.js?v=20261210notte", here).href;
   document.head.appendChild(an);
 
   cur = locate(now());

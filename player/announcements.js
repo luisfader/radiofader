@@ -149,7 +149,16 @@
   function propios() {
     const n = now(), hoy = new Intl.DateTimeFormat("en-CA", { timeZone: S.timezone }).format(new Date());
     return (S.announcements || []).filter(a => (!a.from || a.from <= hoy) && (!a.until || a.until >= hoy) && (!a.days || a.days.includes(n.wd)))
-      .map(a => `${a.kicker ? `<p class="ad-kicker">${esc(a.kicker)}</p>` : ""}<h4 class="ad-title">${esc(a.title || "")}</h4>${a.text ? `<p class="ad-desc">${esc(a.text)}</p>` : ""}${a.link ? `<a class="ad-link" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkText || a.link)}</a>` : ""}`);
+      .map(a => {
+        const poster = a.image;
+        return [
+          poster ? `<img class="ad-image" src="${esc(poster.src)}" alt="${esc(poster.alt)}" width="${esc(poster.width)}" height="${esc(poster.height)}" decoding="async">` : "",
+          a.kicker ? `<p class="ad-kicker">${esc(a.kicker)}</p>` : "",
+          `<h4 class="ad-title">${esc(a.title || "")}</h4>`,
+          a.text ? `<p class="ad-desc">${esc(a.text)}</p>` : "",
+          a.link ? `<a class="ad-link" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkText || a.link)}</a>` : "",
+        ].join("");
+      });
   }
 
   // ── El recuadro ────────────────────────────────────────────────────────────

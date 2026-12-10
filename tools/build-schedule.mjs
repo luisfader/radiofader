@@ -97,8 +97,23 @@ for (const f of FIX) {
   f.seq = [...pre, ...main, ...post]; f.at -= preDur; f.real = f.p; f.p = { ...f.p, duration: preDur + mainDur + postDur };
 }
 const pushFix = (items, fx, t, part, wd) => {
-  if (!fx.seq) { items.push({ t, type: fx.type, id: fx.p.id, part: part.name, hl: !!fx.highlight }); return t + fx.p.duration + GAP0; }
-  for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && (x.p === fx.real || (x.type === "podcast" && x.p.id.startsWith(fx.real.id + "~"))) }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
+  if (!fx.seq) {
+    items.push({
+      t, type: fx.type, id: fx.p.id, part: part.name,
+      hl: !!fx.highlight, rerun: fx.type === "podcast" && !!fx.rerun,
+    });
+    return t + fx.p.duration + GAP0;
+  }
+  for (const x of fx.seq) {
+    const podcast = x.type === "podcast";
+    items.push({
+      t, type: x.type, id: x.p.id, part: part.name,
+      hl: !!fx.highlight && (x.p === fx.real || (podcast && x.p.id.startsWith(fx.real.id + "~"))),
+      rerun: podcast && !!fx.rerun,
+    });
+    if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t);
+    t += x.p.duration + GAP0;
+  }
   return t;
 };
 const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
