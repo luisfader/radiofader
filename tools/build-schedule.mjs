@@ -452,6 +452,7 @@ const out = {
 };
 for (const spot of FIX.filter(f => f.type === "spot")) {
   for (const wd of spot.days) {
+    if (dated && wd !== datedWeekday) continue; // в варианте на дату важен только этот день
     if (!days[wd].items.some(item => item.id === spot.id && item.t === spot.at)) {
       throw new Error(`Спот ${spot.id} не запланирован в день ${wd} на ${clock(spot.at)}`);
     }
