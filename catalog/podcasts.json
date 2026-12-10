@@ -3,6 +3,16 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "kulturnoe-puteshestvie-01-ru",
+   "lang": "ru",
+   "series": "Культурное путешествие",
+   "title": "Парагвай, север Аргентины и водопады Игуасу",
+   "issue": "Культурное путешествие · Выпуск 1 · 10 декабря 2026",
+   "duration": 754,
+   "desc": "Алисия Гомес едет в Парагвай: гуарани, терере, арфа и иезуитские миссии; потом — горы семи цветов на севере Аргентины, самба, чакарера и чамаме, и, наконец, водопады Игуасу и легенда о Наипи и Таробе.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/kulturnoe-puteshestvie-01-ru.mp3"
+  },
+  {
    "id": "intervyu-robert-fader-ru",
    "lang": "ru",
    "series": "Radio Fader",
