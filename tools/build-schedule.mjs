@@ -7,10 +7,14 @@
  * Генерация детерминирована (seed в station.json): одинаковые входные данные → одинаковая программа.
  */
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 
 const id = process.argv[2] || "ru";
 const dir = `stations/${id}`;
 const S = JSON.parse(fs.readFileSync(`${dir}/station.json`, "utf8"));
+const date = process.argv[3];
+const datedSpots = S.datedSpots || [];
+const datedWeekday = date ? new Date(date + "T00:00:00Z").getUTCDay() : null;
 const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
 const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
 const DAY = 86400;
@@ -42,7 +46,9 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
 const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
-  ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
+  ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
+  ...datedSpots.filter(f => f.date === date).map(f => ({ ...f, days: [datedWeekday], p: f, type: "spot" })),
+].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
@@ -418,6 +424,7 @@ for (const id of afterHourSong) { const x = music.find(m => m.id === id); if (x 
 for (const x of (S.trackIntros || []).map(i => i.spot)) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
+for (const { p } of FIX.filter(f => f.type === "spot")) if (used.has(p.id)) library[p.id] = { title: p.title, from: S.name, voice: "spot", duration: p.duration, src: p.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
@@ -432,6 +439,30 @@ const out = {
   days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.hl ? [i.t, i.id, i.rerun ? 1 : 0, 1] : i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
   library,
 };
+if (date) {
+  const day = out.days.find(d => d.weekday === datedWeekday);
+  for (const spot of datedSpots.filter(f => f.date === date)) {
+    if (!day.items.some(([t, id]) => id === spot.id && t === hm(spot.at))) {
+      throw new Error(`Спот ${spot.id} не запланирован на ${date} в ${spot.at}`);
+    }
+  }
+  process.stdout.write(JSON.stringify({
+    day,
+    library: Object.fromEntries(day.items.map(([, id]) => [id, library[id]])),
+  }));
+  process.exit(0);
+}
+
+if (datedSpots.length) {
+  out.datedDays = {};
+  for (const dayDate of new Set(datedSpots.map(spot => spot.date))) {
+    const variant = JSON.parse(execFileSync(process.execPath, [process.argv[1], id, dayDate], { encoding: "utf8" }));
+    out.datedDays[dayDate] = variant.day;
+    for (const [id, item] of Object.entries(variant.library)) {
+      if (!library[id]) library[id] = item;
+    }
+  }
+}
 fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");
 
 const W = S.strings.weekdays;

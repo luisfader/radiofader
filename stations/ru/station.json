@@ -497,6 +497,16 @@
    "podcasts": 0
   }
  ],
+ "datedSpots": [
+  {
+   "id": "spot-ru-20261210-0845",
+   "date": "2026-12-10",
+   "at": "08:45",
+   "title": "Объявление",
+   "duration": 17.92,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/podcast-2026-12-10.mp3"
+  }
+ ],
  "spots": {
   "_note": "Позывной каждые 20 минут: ставится между треками сразу после :00, :20 и :40. Ночью — спокойные, днём — все семь по кругу.",
   "everyMin": 20,
