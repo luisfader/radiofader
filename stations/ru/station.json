@@ -498,6 +498,16 @@
    "podcasts": 0
   }
  ],
+ "datedOverrides": {
+  "2026-12-10": {
+   "spots": [
+    { "id": "spot-ru-20261210-0845", "at": "09:02" }
+   ],
+   "podcasts": [
+    { "id": "kulturnoe-puteshestvie-01-ru", "at": "09:00", "moveTo": "09:02:42" }
+   ]
+  }
+ },
  "fixedSpots": [
   {
    "id": "spot-ru-20261210-0845",

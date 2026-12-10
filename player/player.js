@@ -30,26 +30,30 @@
   $("#vol").setAttribute("aria-label", T.volume);
 
   // время станции: день недели и секунды от полуночи в её часовом поясе
-  const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: S.timezone, weekday: "short", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+  const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: S.timezone, weekday: "short", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
   const WD = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
   function now() {
     const p = Object.fromEntries(fmt.formatToParts(new Date()).map(x => [x.type, x.value]));
-    return { wd: WD[p.weekday], s: +p.hour * 3600 + +p.minute * 60 + +p.second + (Date.now() % 1000) / 1000 };
+    return { wd: WD[p.weekday], date: `${p.year}-${p.month}-${p.day}`, s: +p.hour * 3600 + +p.minute * 60 + +p.second + (Date.now() % 1000) / 1000 };
   }
 
-  const dayItems = wd => G.days.find(d => d.weekday === wd).items;
+  const dayOf = (wd, date) => {
+    const dated = G.datedDays?.[date];
+    return dated?.weekday === wd ? dated : G.days.find(d => d.weekday === wd);
+  };
+  const dayItems = (wd, date = now().date) => dayOf(wd, date).items;
   const lib = id => G.library[id];
   // у дня может быть своя сетка (передачи только по воскресеньям и т. п.)
-  const partsOf = wd => (G.days.find(d => d.weekday === wd) || {}).dayparts || G.dayparts;
+  const partsOf = (wd, date = now().date) => dayOf(wd, date)?.dayparts || G.dayparts;
   const partAt = (s, wd) => { const P = partsOf(wd); return P.find(p => s >= hms(p.from) && s < hms(p.to)) || P[0]; };
   function hms(x) { const [h, m] = x.split(":").map(Number); return h * 3600 + m * 60; }
 
   // что звучит в момент n: индекс в программе дня и смещение внутри трека
   function locate(n) {
-    const items = dayItems(n.wd);
+    const items = dayItems(n.wd, n.date);
     let lo = 0, hi = items.length - 1;
     while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (items[mid][0] <= n.s) lo = mid; else hi = mid - 1; }
-    return { wd: n.wd, i: lo, item: items[lo], offset: n.s - items[lo][0] };
+    return { wd: n.wd, date: n.date, i: lo, item: items[lo], offset: n.s - items[lo][0] };
   }
 
   // счётчик слушателей в эфире (player/listeners.js)
@@ -89,7 +93,7 @@
   // hasta que empiece lo siguiente de la programación.
   const TAP = { es: "Tocá ▶ para escuchar", it: "Tocca ▶ per ascoltare", ru: "Нажмите ▶, чтобы слушать" };
   let watchdog = null, fails = 0, failedKey = null;
-  const keyOf = L => L.wd + ":" + L.i + ":" + L.item[1];
+  const keyOf = L => L.date + ":" + L.i + ":" + L.item[1];
   function guard() {
     clearTimeout(watchdog);
     watchdog = setTimeout(() => { if (on && audio.src !== SILENCE) fail(); }, 15000);
@@ -105,7 +109,7 @@
     setTimeout(() => { if (on && failedKey === k) filler(); }, fails > 2 ? 5000 : 500); // sin red: no martillar el servidor
   }
   function filler() {
-    const items = dayItems(cur.wd), nx = items[cur.i + 1];
+    const items = dayItems(cur.wd, cur.date), nx = items[cur.i + 1];
     const ms = Math.max(1000, ((nx ? nx[0] : DAY) - now().s) * 1000);
     clearTimeout(retry);
     retry = setTimeout(() => tune(true), ms); // a la hora del próximo ítem volvemos a la programación
@@ -158,7 +162,7 @@
     // este tema ya falló dos veces: seguimos con relleno hasta el siguiente
     if (on && fails >= 2 && failedKey === keyOf(L)) { cur = L; render(); filler(); return; }
     if (L.offset > x.duration - 1) { // пауза между треками (или трек короче каталога): ждём следующий
-      const items = dayItems(L.wd), nx = items[L.i + 1];
+      const items = dayItems(L.wd, L.date), nx = items[L.i + 1];
       hold(Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000));
       return;
     }
@@ -169,7 +173,7 @@
     const seek = () => {
       const off = now().s - L.item[0];
       // el archivo real es más corto que lo que dice el catálogo: no lo repetimos en bucle, esperamos al siguiente
-      if (audio.duration && off >= audio.duration - 0.5) { const nx = dayItems(L.wd)[L.i + 1]; hold(Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000)); return; }
+      if (audio.duration && off >= audio.duration - 0.5) { const nx = dayItems(L.wd, L.date)[L.i + 1]; hold(Math.max(300, ((nx ? nx[0] : DAY) - now().s) * 1000)); return; }
       if (off > (auto ? 12 : 1.5) && off < x.duration) audio.currentTime = off;
     };
     audio.addEventListener("loadedmetadata", seek, { once: true });
@@ -177,7 +181,7 @@
     if (on) guard();
     // заранее подгружаем следующий трек, чтобы он начался без задержки
     // (recién cuando el actual ya suena, para no robarle ancho de banda en conexiones lentas)
-    const items = dayItems(L.wd), nx = items[L.i + 1];
+    const items = dayItems(L.wd, L.date), nx = items[L.i + 1];
     nextSrc = nx ? lib(nx[1]).src : null;
     render();
   }
@@ -234,7 +238,7 @@
     $("#desc").textContent = isPod ? (x.desc || "") : "";
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: x.title, artist: isPod ? x.from : (x.artist || x.from), album: S.name });
 
-    const items = dayItems(L.wd), nowS = now().s;
+    const items = dayItems(L.wd, L.date), nowS = now().s;
     $("#next").innerHTML = items.slice(L.i + 1, L.i + 7).map(([t, id, rr, hl]) => {
       const y = lib(id), p = !y.voice;
       if (hidden(y, t, nowS)) return `<li class="surprise"><time>${clock(t)}</time> ${esc(SURPRISE())}</li>`;
@@ -243,7 +247,7 @@
 
     // Grilla del día: cada programa se abre y muestra lo que va a sonar, en orden.
     const box = $("#today .prog-items ol"), keep = box ? box.scrollTop : 0;
-    $("#today").innerHTML = `<caption>${esc(T.weekdays[L.wd])}<small class="hint">${esc(T.programHint || HINT[S.lang] || HINT.ru)}</small></caption>` + partsOf(L.wd).map(p => {
+    $("#today").innerHTML = `<caption>${esc(T.weekdays[L.wd])}<small class="hint">${esc(T.programHint || HINT[S.lang] || HINT.ru)}</small></caption>` + partsOf(L.wd, L.date).map(p => {
       const open = p.from === openPart;
       const row = `<tr class="prog${p === part ? " cur" : ""}${open ? " open" : ""}" data-from="${p.from}" tabindex="0" role="button" aria-expanded="${open}"><td>${p.from}–${p.to}</td><td><b>${esc(p.name)}</b> <span class="chev" aria-hidden="true">▾</span><br><small>${esc(p.desc)}</small></td></tr>`;
       return open ? row + `<tr class="prog-items"><td colspan="2">${contents(L, p, nowS)}</td></tr>` : row;
@@ -278,7 +282,7 @@
   }
   function contents(L, p, nowS) {
     if (S.sections && S.sections[p.name]) return sectionsOf(p, nowS);
-    const a = hms(p.from), b = hms(p.to), items = dayItems(L.wd);
+    const a = hms(p.from), b = hms(p.to), items = dayItems(L.wd, L.date);
     const li = items.map(([t, id, rr, hl], i) => {
       if (t < a || t >= b) return "";
       const y = lib(id), cls = i === L.i ? "cur" : t < L.item[0] ? "past" : "";
