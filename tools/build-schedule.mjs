@@ -47,7 +47,8 @@ const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.i
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
 // f.after: [{type:"song"|"spot", id}] — звучит подряд сразу после фиксированного элемента
-const seqItem = b => ({ type: b.type, p: b.type === "spot" ? (S.spots?.items || []).find(x => x.id === b.id) : music.find(t => t.id === b.id) });
+// спот в before/after ищется среди позывных (S.spots) и спотов trackIntros
+const seqItem = b => ({ type: b.type, p: b.type === "spot" ? [...(S.spots?.items || []), ...(S.trackIntros || []).map(i => i.spot)].find(x => x.id === b.id) : music.find(t => t.id === b.id) });
 for (const f of FIX) {
   if (!f.before && !f.after) continue;
   const pre = (f.before || []).map(seqItem).filter(b => b.p);
