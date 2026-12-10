@@ -7,14 +7,18 @@
  * Генерация детерминирована (seed в station.json): одинаковые входные данные → одинаковая программа.
  */
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 
 const id = process.argv[2] || "ru";
 const dir = `stations/${id}`;
 const S = JSON.parse(fs.readFileSync(`${dir}/station.json`, "utf8"));
+const date = process.argv[3];
+const dated = S.datedOverrides?.[date];
+const datedWeekday = dated ? new Date(date + "T00:00:00Z").getUTCDay() : null;
 const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
 const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
 const DAY = 86400;
-const hm = s => { const [h, m] = s.split(":").map(Number); return h * 3600 + m * 60; };
+const hm = s => { const [h, m, sec = 0] = s.split(":").map(Number); return h * 3600 + m * 60 + sec; };
 const clock = t => { t = Math.round(t) % DAY; return String(Math.floor(t / 3600)).padStart(2, "0") + ":" + String(Math.floor(t / 60) % 60).padStart(2, "0"); };
 const mmss = d => Math.floor(d / 60) + ":" + String(Math.round(d) % 60).padStart(2, "0");
 
@@ -41,8 +45,24 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
 if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
-const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
-  ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" }))].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
+const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
+  const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
+  if (!change) return [f];
+  return [
+    { ...f, days: f.days.filter(wd => wd !== datedWeekday) },
+    { ...f, days: [datedWeekday], at: change.moveTo },
+  ];
+});
+const fixedSpots = S.fixedSpots || [];
+const FIX = [
+  ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
+  ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
+  ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
+  ...(dated?.spots || []).flatMap(spot => {
+    const p = spot.src ? spot : fixedSpots.find(x => x.id === spot.id);
+    return [].concat(spot.at).map(at => ({ id: spot.id, at, days: [datedWeekday], p, type: "spot", dated: true }));
+  }),
+].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
@@ -63,7 +83,22 @@ const pushFix = (items, fx, t, part, wd) => {
   for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && x.p === fx.real }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
   return t;
 };
-const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
+// S.podcasts.split: длинный выпуск разрезан на части (свои MP3), между частями — песни по списку between
+//   { "<id выпуска>": { "parts": [{ "src": "...", "duration": 255.5 }, …], "between": ["<id трека>", …] } }
+// в эфире: часть 1, песня, часть 2, песня, … — выпуск занимает одно место, как обычно
+const SPLIT = S.podcasts.split || {};
+const splitEp = p => {
+  const sp = SPLIT[p.id]; if (!sp) return p;
+  const n = sp.parts.length, seq = [];
+  sp.parts.forEach((pt, k) => {
+    seq.push({ type: "podcast", p: { ...p, id: `${p.id}~${k + 1}`, title: `${p.title} · ${S.strings.part || "часть"} ${k + 1} ${S.strings.partOf || "из"} ${n}`, duration: pt.duration, src: pt.src } });
+    const sid = sp.between[k % sp.between.length], song = k < n - 1 && music.find(t => t.id === sid);
+    if (k < n - 1 && !song) throw new Error(`split ${p.id}: нет трека ${sid}`);
+    if (song) seq.push({ type: "song", p: song });
+  });
+  return { ...p, splitSeq: seq, duration: seq.reduce((a, x) => a + x.p.duration, 0) + (seq.length - 1) * (S.rules.gapSec ?? 3) };
+};
+const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
 const shortEps = eps.filter(p => p.duration < bigMin);
@@ -215,7 +250,8 @@ for (let wd = 0; wd < 7; wd++) {
     let plan = [];
     const planIntl = (t0, pend) => {
       const sep = (part.sepMin ?? 30) * 60;
-      const cand = intlPool.filter(x => !x.days || x.days.includes(wd));
+      const cand0 = intlPool.filter(x => !x.days || x.days.includes(wd)), capped = cand0.filter(capOk);
+      const cand = capped.length >= 6 ? capped : cand0; // лимит в день (rules.maxPerDay), если песен хватает
       const fresh = x => (wd * DAY + t0 - (lastPlayed.get(x.id) ?? -1e9)) >= sep;
       const order = cand.map(x => ({ x, r: rnd() })).sort((u, v) => (fresh(v.x) - fresh(u.x)) || (u.r - v.r)).map(u => u.x);
       let best = null, steps = 0;
@@ -267,7 +303,7 @@ for (let wd = 0; wd < 7; wd++) {
         continue;
       }
       // фиксированный выпуск начинается ровно в срок: перед ним ставим только то, что успевает закончиться
-      const pend = fixToday.find(f => !f.done && f.at > t && f.at <= part.b);
+      const pend = fixToday.find(f => !f.done && f.at > t && (f.at <= part.b || f.dated));
       const remPend = pend ? pend.at - t : Infinity;
       const rem = Math.min(remPend, hard - t);
       const fx = fixToday.find(f => !f.done && t >= f.at) || (pend && remPend < 15 ? pend : null);
@@ -327,7 +363,9 @@ for (let wd = 0; wd < 7; wd++) {
           continue;
         }
       }
-      if (SP && !progQ.length && !afterProg && !prevHour && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem) { // позывной станции каждые N минут, между треками
+      // позывной перед фиксированным временем — только если после него остаток всё ещё закрывается песнями
+      const spotKeepsFix = r => { if (!(pend && remPend === r)) return true; const q = r - (S.spots.items[0].duration || 20) - GAP; return q >= 300 || q < 15 || pool.some(y => y.duration + GAP <= q && y.duration + GAP >= q - 15); };
+      if (SP && !progQ.length && !afterProg && !prevHour && t >= nextSpot && (S.spots.items[0].duration || 20) + GAP <= rem && spotKeepsFix(rem)) { // позывной станции каждые N минут, между треками
         const night = part.instrumental >= (S.spots.calmFrom ?? 0.6);
         const set = night ? calmSpots : SP.items;
         const sp = set[(night ? calmI++ : dayI++) % set.length];
@@ -339,13 +377,25 @@ for (let wd = 0; wd < 7; wd++) {
       const target = list.length ? part.a + len * (k + 0.5) / list.length : Infinity;
       const due = k < list.length && since >= minSongs && (t >= target - 120 || since >= maxSongs + 3);
       // выпуск не перекрывает фиксированное время: ждёт, пока оно пройдёт (и тогда может чуть дольше заходить в следующую часть)
-      const crossesFix = pend && t + list[k]?.duration + GAP > pend.at;
+      // и фиксированное время позже конца части тоже (длинный выпуск может до него дотянуться)
+      const nextFix = pend || fixToday.filter(f => !f.done && f.at > t).sort((x, y) => x.at - y.at)[0];
+      const crossesFix = nextFix && t + list[k]?.duration + GAP > nextFix.at;
       if (due && crossesFix) part.deferred = true;
       if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
-        items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
+        if (p.splitSeq) {
+          const rr = seenToday.has(p.id);
+          for (const x of p.splitSeq) {
+            items.push({ t, type: x.type, id: x.p.id, part: part.name, rerun: x.type === "podcast" && rr });
+            if (x.type === "song") { lastPlayed.set(x.p.id, wd * DAY + t); plays.set(x.p.id, (plays.get(x.p.id) || 0) + 1); }
+            t += x.p.duration + GAP;
+          }
+        } else {
+          items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
+          t += p.duration + GAP;
+        }
         seenToday.add(p.id);
-        t += p.duration + GAP; since = 0;
+        since = 0;
         continue;
       }
       const abs = wd * DAY + t;
@@ -418,7 +468,11 @@ for (const id of afterHourSong) { const x = music.find(m => m.id === id); if (x 
 for (const x of (S.trackIntros || []).map(i => i.spot)) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
+for (const { p } of FIX.filter(f => f.type === "spot")) if (used.has(p.id)) library[p.id] = { title: p.title, from: S.name, voice: "spot", duration: p.duration, src: p.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+for (const e of eps) for (const { type, p: x } of e.splitSeq || []) if (used.has(x.id)) library[x.id] = type === "podcast"
+  ? { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src }
+  : library[x.id] || { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
 const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};
@@ -432,6 +486,35 @@ const out = {
   days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.hl ? [i.t, i.id, i.rerun ? 1 : 0, 1] : i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
   library,
 };
+for (const spot of FIX.filter(f => f.type === "spot")) {
+  for (const wd of spot.days) {
+    if (dated && wd !== datedWeekday) continue; // в варианте на дату важен только этот день
+    if (!days[wd].items.some(item => item.id === spot.id && item.t === spot.at)) {
+      throw new Error(`Спот ${spot.id} не запланирован в день ${wd} на ${clock(spot.at)}`);
+    }
+  }
+}
+
+if (dated) {
+  const day = out.days[datedWeekday];
+  process.stdout.write(JSON.stringify({
+    day,
+    library: Object.fromEntries(day.items.map(([, id]) => [id, library[id]])),
+  }));
+  process.exit(0);
+}
+
+if (S.datedOverrides) {
+  out.datedDays = {};
+  for (const dayDate of Object.keys(S.datedOverrides)) {
+    const variant = JSON.parse(execFileSync(process.execPath, [process.argv[1], id, dayDate], { encoding: "utf8" }));
+    out.datedDays[dayDate] = variant.day;
+    for (const [id, item] of Object.entries(variant.library)) {
+      if (!library[id]) library[id] = item;
+    }
+  }
+}
+
 fs.writeFileSync(`${dir}/schedule.json`, JSON.stringify(out) + "\n");
 
 const W = S.strings.weekdays;
