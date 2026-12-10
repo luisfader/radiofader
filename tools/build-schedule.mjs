@@ -7,14 +7,18 @@
  * Генерация детерминирована (seed в station.json): одинаковые входные данные → одинаковая программа.
  */
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 
 const id = process.argv[2] || "ru";
 const dir = `stations/${id}`;
 const S = JSON.parse(fs.readFileSync(`${dir}/station.json`, "utf8"));
+const date = process.argv[3];
+const dated = S.datedOverrides?.[date];
+const datedWeekday = dated ? new Date(date + "T00:00:00Z").getUTCDay() : null;
 const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
 const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
 const DAY = 86400;
-const hm = s => { const [h, m] = s.split(":").map(Number); return h * 3600 + m * 60; };
+const hm = s => { const [h, m, sec = 0] = s.split(":").map(Number); return h * 3600 + m * 60 + sec; };
 const clock = t => { t = Math.round(t) % DAY; return String(Math.floor(t / 3600)).padStart(2, "0") + ":" + String(Math.floor(t / 60) % 60).padStart(2, "0"); };
 const mmss = d => Math.floor(d / 60) + ":" + String(Math.round(d) % 60).padStart(2, "0");
 
@@ -41,9 +45,20 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
 if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
-const FIX = [...(S.podcasts.fixed || []).map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
+const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
+  const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
+  if (!change) return [f];
+  return [
+    { ...f, days: f.days.filter(wd => wd !== datedWeekday) },
+    { ...f, days: [datedWeekday], at: change.moveTo },
+  ];
+});
+const fixedSpots = S.fixedSpots || [];
+const FIX = [
+  ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
-  ...(S.fixedSpots || []).map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
+  ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
+  ...(dated?.spots || []).map(f => ({ ...f, days: [datedWeekday], p: fixedSpots.find(x => x.id === f.id), type: "spot", dated: true })),
 ].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
@@ -269,7 +284,7 @@ for (let wd = 0; wd < 7; wd++) {
         continue;
       }
       // фиксированный выпуск начинается ровно в срок: перед ним ставим только то, что успевает закончиться
-      const pend = fixToday.find(f => !f.done && f.at > t && f.at <= part.b);
+      const pend = fixToday.find(f => !f.done && f.at > t && (f.at <= part.b || f.dated));
       const remPend = pend ? pend.at - t : Infinity;
       const rem = Math.min(remPend, hard - t);
       const fx = fixToday.find(f => !f.done && t >= f.at) || (pend && remPend < 15 ? pend : null);
@@ -439,6 +454,26 @@ for (const spot of FIX.filter(f => f.type === "spot")) {
   for (const wd of spot.days) {
     if (!days[wd].items.some(item => item.id === spot.id && item.t === spot.at)) {
       throw new Error(`Спот ${spot.id} не запланирован в день ${wd} на ${clock(spot.at)}`);
+    }
+  }
+}
+
+if (dated) {
+  const day = out.days[datedWeekday];
+  process.stdout.write(JSON.stringify({
+    day,
+    library: Object.fromEntries(day.items.map(([, id]) => [id, library[id]])),
+  }));
+  process.exit(0);
+}
+
+if (S.datedOverrides) {
+  out.datedDays = {};
+  for (const dayDate of Object.keys(S.datedOverrides)) {
+    const variant = JSON.parse(execFileSync(process.execPath, [process.argv[1], id, dayDate], { encoding: "utf8" }));
+    out.datedDays[dayDate] = variant.day;
+    for (const [id, item] of Object.entries(variant.library)) {
+      if (!library[id]) library[id] = item;
     }
   }
 }
