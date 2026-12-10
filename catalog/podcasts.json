@@ -33,6 +33,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/kulturnoe-puteshestvie-01-ru.mp3"
   },
   {
+   "id": "goryachij-efir-01-ru",
+   "lang": "ru",
+   "series": "Горячий эфир",
+   "title": "Дебаты: Синея против Северного Города",
+   "issue": "Горячий эфир · Выпуск 1 · 11 декабря 2026",
+   "duration": 308.87,
+   "desc": "Юмористические «политические» дебаты. Ведущий Мариано Торре, в студии — мэр Синеи Альфредо Гранде и мэр Северного Города Мартино Ферреро. Санкции, ходячие деревья, северные бухгалтеры во сне… и очень дорогая студийная мебель.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/goryachij-efir-01-ru.mp3"
+  },
+  {
    "id": "intervyu-robert-fader-ru",
    "lang": "ru",
    "series": "Radio Fader",
