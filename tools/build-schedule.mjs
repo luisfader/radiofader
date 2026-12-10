@@ -58,7 +58,10 @@ const FIX = [
   ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
   ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
   ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
-  ...(dated?.spots || []).map(f => ({ ...f, days: [datedWeekday], p: fixedSpots.find(x => x.id === f.id), type: "spot", dated: true })),
+  ...(dated?.spots || []).flatMap(spot => {
+    const p = spot.src ? spot : fixedSpots.find(x => x.id === spot.id);
+    return [].concat(spot.at).map(at => ({ id: spot.id, at, days: [datedWeekday], p, type: "spot", dated: true }));
+  }),
 ].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // f.highlight: true — в программе на сайте выделяется золотым жирным (4-й элемент пункта = 1)
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
