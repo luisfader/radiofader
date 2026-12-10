@@ -151,6 +151,20 @@
      2
     ],
     "at": "23:00"
+   },
+   {
+    "_note": "Luis, 2026-12-10: lezione di italiano ogni sera dal 10 al 18 dicembre (venerdì) incluso. Togliere sabato 19.",
+    "id": "it-lezione-italiano-02",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "22:30"
    }
   ],
   "includeTracks": [

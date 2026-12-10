@@ -7265,6 +7265,23 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/lezione-italiano-01.mp3"
   },
   {
+   "id": "it-lezione-italiano-02",
+   "title": "Lezione di italiano",
+   "artist": "Luis Fader",
+   "series": "Урок итальянского",
+   "issue": "Lezione di italiano",
+   "desc": "Урок итальянского для русскоязычных слушателей: объяснения по-русски, примеры по-итальянски.",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Урок итальянского",
+   "worldLang": "it",
+   "voice": "talk",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/lezione-italiano-02.mp3"
+  },
+  {
    "id": "es-clase-de-espanol-01",
    "title": "La clase de español: «Un día normal de Natalia»",
    "artist": "Silvana",
