@@ -165,7 +165,27 @@
   ],
   "bigEpisodeMin": 600,
   "repeatShort": true,
-  "exclude": []
+  "exclude": [],
+  "fixed": [
+   {
+    "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
+    "id": "notte-di-mistero-01-dante-it",
+    "days": [
+     4
+    ],
+    "at": "23:00",
+    "highlight": true
+   },
+   {
+    "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
+    "id": "notte-di-mistero-02-cerchi-it",
+    "days": [
+     4
+    ],
+    "at": "23:01:23",
+    "highlight": true
+   }
+  ]
  },
  "rules": {
   "songSeparationMin": 90,
@@ -353,6 +373,19 @@
    "podcasts": 0,
    "program": "a-tavola-con-lucrezia",
    "interleave": true
+  },
+  {
+   "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
+   "days": [
+    4
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Notte di Mistero",
+   "desc": "Ogni giovedì alle 23:00 Alice ci porta nei misteri della letteratura: questa settimana Dante Alighieri e i cerchi dell'Inferno. Poi musica misteriosa fino a mezzanotte.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
   }
  ],
  "sections": {
@@ -406,6 +439,10 @@
   "A tavola con Lucrezia": {
    "18:00": "In cucina con Lucrezia",
    "18:30": "Il segreto della ricetta"
+  },
+  "Notte di Mistero": {
+   "23:00": "Le storie di Alice",
+   "23:10": "Musica dal buio"
   }
  },
  "_tzNote": "Luis, 2026-12-08: la stazione usa l'ora di Mosca (i suoi studenti sono russi); sulla pagina «In onda da Venezia · ora di Mosca». La griglia (dayparts, fixed) è in ora di Mosca."
