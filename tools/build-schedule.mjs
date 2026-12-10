@@ -80,7 +80,22 @@ const pushFix = (items, fx, t, part, wd) => {
   for (const x of fx.seq) { items.push({ t, type: x.type, id: x.p.id, part: part.name, hl: !!fx.highlight && x.p === fx.real }); if (x.type === "song") lastPlayed.set(x.p.id, wd * DAY + t); t += x.p.duration + GAP0; }
   return t;
 };
-const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id));
+// S.podcasts.split: длинный выпуск разрезан на части (свои MP3), между частями — песни по списку between
+//   { "<id выпуска>": { "parts": [{ "src": "...", "duration": 255.5 }, …], "between": ["<id трека>", …] } }
+// в эфире: часть 1, песня, часть 2, песня, … — выпуск занимает одно место, как обычно
+const SPLIT = S.podcasts.split || {};
+const splitEp = p => {
+  const sp = SPLIT[p.id]; if (!sp) return p;
+  const n = sp.parts.length, seq = [];
+  sp.parts.forEach((pt, k) => {
+    seq.push({ type: "podcast", p: { ...p, id: `${p.id}~${k + 1}`, title: `${p.title} · ${S.strings.part || "часть"} ${k + 1} ${S.strings.partOf || "из"} ${n}`, duration: pt.duration, src: pt.src } });
+    const sid = sp.between[k % sp.between.length], song = k < n - 1 && music.find(t => t.id === sid);
+    if (k < n - 1 && !song) throw new Error(`split ${p.id}: нет трека ${sid}`);
+    if (song) seq.push({ type: "song", p: song });
+  });
+  return { ...p, splitSeq: seq, duration: seq.reduce((a, x) => a + x.p.duration, 0) + (seq.length - 1) * (S.rules.gapSec ?? 3) };
+};
+const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
 const shortEps = eps.filter(p => p.duration < bigMin);
@@ -360,9 +375,19 @@ for (let wd = 0; wd < 7; wd++) {
       if (due && crossesFix) part.deferred = true;
       if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
-        items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
+        if (p.splitSeq) {
+          const rr = seenToday.has(p.id);
+          for (const x of p.splitSeq) {
+            items.push({ t, type: x.type, id: x.p.id, part: part.name, rerun: x.type === "podcast" && rr });
+            if (x.type === "song") { lastPlayed.set(x.p.id, wd * DAY + t); plays.set(x.p.id, (plays.get(x.p.id) || 0) + 1); }
+            t += x.p.duration + GAP;
+          }
+        } else {
+          items.push({ t, type: "podcast", id: p.id, part: part.name, rerun: seenToday.has(p.id) });
+          t += p.duration + GAP;
+        }
         seenToday.add(p.id);
-        t += p.duration + GAP; since = 0;
+        since = 0;
         continue;
       }
       const abs = wd * DAY + t;
@@ -437,6 +462,9 @@ if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const { p } of FIX.filter(f => f.type === "spot")) if (used.has(p.id)) library[p.id] = { title: p.title, from: S.name, voice: "spot", duration: p.duration, src: p.src };
 for (const p of [...eps, ...FIX.filter(f => f.type === "podcast").map(f => f.real || f.p)]) if (used.has(p.id)) library[p.id] = { title: p.title, from: p.series, issue: p.issue, desc: p.desc, duration: p.duration, src: p.src };
+for (const e of eps) for (const { type, p: x } of e.splitSeq || []) if (used.has(x.id)) library[x.id] = type === "podcast"
+  ? { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src }
+  : library[x.id] || { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
 const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};

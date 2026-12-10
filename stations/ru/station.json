@@ -283,6 +283,39 @@
   ],
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
+  "split": {
+   "serdce-drakona-ru": {
+    "_note": "Луис, 2026-12-10: выпуск (19:30) разрезан по музыкальным перебивкам на 5 частей (каждая новая часть начинается с перебивки); между частями — музыка из «Сердца дракона».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/serdce-drakona/serdce-drakona-ru-1.mp3",
+      "duration": 255.5
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/serdce-drakona/serdce-drakona-ru-2.mp3",
+      "duration": 168.1
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/serdce-drakona/serdce-drakona-ru-3.mp3",
+      "duration": 313.1
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/serdce-drakona/serdce-drakona-ru-4.mp3",
+      "duration": 219.7
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/serdce-drakona/serdce-drakona-ru-5.mp3",
+      "duration": 214.0
+     }
+    ],
+    "between": [
+     "drakon-1-02-leti",
+     "drakon-1-03-ognennyj-poceluj",
+     "drakon-1-04-lyubov-drakona",
+     "drakon-1-01-serdce-drakona"
+    ]
+   }
+  },
   "fixed": [
    {
     "id": "anomalnyj-chas-ru",
