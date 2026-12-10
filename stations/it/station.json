@@ -337,6 +337,22 @@
    }
   ]
  },
+ "extraSpots": [
+  {
+   "_note": "Spot di Natalia Veneziana (Luis, 2026-12-10): la sua voce su «Maschera di Venezia» (strumentale) come sottofondo, -18 dB sotto la voce, con breve intro e coda. Solo su Onda alla Fader. Ogni 2 ore, verso hh:10 delle ore pari (ora di Mosca), tra le sigle di :00 e :20; il generatore non lo mette mai attaccato a un'altra sigla.",
+   "everyMin": 120,
+   "offsetMin": 10,
+   "items": [
+    {
+     "id": "spot-it-9-natalia-maschera-di-venezia",
+     "music": "Maschera di Venezia",
+     "mood": "calm",
+     "duration": 47.54,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-9-natalia-maschera-di-venezia.mp3"
+    }
+   ]
+  }
+ ],
  "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone.",
  "specials": [
   {
