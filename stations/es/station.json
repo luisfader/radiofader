@@ -55,7 +55,8 @@
   ],
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
-   "onde"
+   "onde",
+   "tango-dominio-publico"
   ],
   "excludeTracks": [
    "ondas-1-snova-osen",
