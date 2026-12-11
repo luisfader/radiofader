@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-radio-theme="tanguero">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio Tango</title>
+<meta name="description" content="Radio Tango: donde el ser es como una milonga. Todos los tangos de Luis Fader y Antitango, las 24 horas, con programación fija.">
+<link rel="stylesheet" href="../player/style.css">
+<link rel="stylesheet" href="../ru/studio.css">
+<link rel="stylesheet" href="../es/themes.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#1b1117">
+<link rel="icon" type="image/png" sizes="32x32" href="../app/favicon-32.png">
+<link rel="apple-touch-icon" href="../app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Radio Fader">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body class="radio-studio" data-station="../stations/tango/">
+<main class="wrap">
+  <header class="station-header">
+    <div>
+      <div class="logo"><span class="dot"></span><h1 id="name">Radio Tango</h1></div>
+      <p id="tagline"></p>
+    </div>
+  </header>
+
+  <div class="studio-layout">
+    <img class="studio-art" src="../es/art/folclore-01.webp" width="768" height="512"
+         alt="Luis presenta un tango al micrófono, con un bandoneón a su lado."
+         fetchpriority="high">
+    <section class="onair">
+      <div class="live"><span class="pulse"></span> <span>En vivo</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <h2 id="program"></h2>
+      <p id="programDesc" class="muted"></p>
+      <div class="now">
+        <div id="kind" class="kind"></div>
+        <div id="title" class="title"></div>
+        <div id="from" class="muted"></div>
+        <p id="desc" class="desc"></p>
+        <div class="progress"><div id="bar"></div></div>
+        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+      </div>
+      <div class="controls">
+        <button id="play" class="play">▶ Escuchar</button>
+        <input id="vol" type="range" min="0" max="1" step="0.01">
+      </div>
+    </section>
+  </div>
+
+  <div class="schedule-layout">
+    <section>
+      <h3 id="nextH">A continuación</h3>
+      <ol id="next" class="next"></ol>
+    </section>
+
+    <section>
+      <h3 id="todayH">La programación de hoy</h3>
+      <table id="today" class="grid"></table>
+    </section>
+  </div>
+</main>
+<script src="../player/player.js?v=20261209app"></script>
+</body>
+</html>

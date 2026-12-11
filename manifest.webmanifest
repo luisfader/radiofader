@@ -95,6 +95,17 @@
           "sizes": "192x192"
         }
       ]
+    },
+    {
+      "name": "Radio Tango",
+      "short_name": "Tango",
+      "url": "tango/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

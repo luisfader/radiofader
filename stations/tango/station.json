@@ -1,0 +1,156 @@
+{
+ "id": "tango",
+ "lang": "es",
+ "timezone": "Europe/Moscow",
+ "seed": 1917,
+ "name": "Radio Tango",
+ "tagline": "Donde el ser es como una milonga",
+ "strings": {
+  "listen": "Escuchar",
+  "pause": "Pausa",
+  "live": "En vivo",
+  "now": "Está sonando",
+  "next": "A continuación",
+  "today": "La programación de hoy",
+  "podcast": "Podcast",
+  "song": "Canción",
+  "instrumental": "Instrumental",
+  "loading": "Afinando el bandoneón…",
+  "error": "No se pudo cargar el tema, pasamos al siguiente…",
+  "volume": "Volumen",
+  "timeNote": "Desde Mendoza · hora de Vinogrado",
+  "weekdays": [
+   "Domingo",
+   "Lunes",
+   "Martes",
+   "Miércoles",
+   "Jueves",
+   "Viernes",
+   "Sábado"
+  ],
+  "from": "de",
+  "rerun": "repetición",
+  "md": {
+   "title": "programación",
+   "library": "Fonoteca de la estación",
+   "tracks": "temas",
+   "songs": "canciones",
+   "instrumentals": "instrumentales",
+   "music": "de música",
+   "podcasts": "podcasts",
+   "grid": "Grilla",
+   "time": "Hora",
+   "show": "Programa",
+   "what": "Qué suena",
+   "h": "h",
+   "min": "min"
+  },
+  "spot": "Identificación"
+ },
+ "music": {
+  "_note": "Luis, 2026-12-11: Radio Tango, solo tango. Va todo el tango ya subido: lo de Antitango (incluido el disco «Milonga del fin del mundo»), «Estrellas de julio» y «El tango de la confusión» (la misma lista que «Aroma a tango» de Radio Fader en español). Tango nuevo: sumar su id en includeTracks y correr node tools/build-schedule.mjs tango.",
+  "worldLangs": [],
+  "includeWorlds": [],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "homeLangs": [
+   "es",
+   "it",
+   "ru"
+  ],
+  "intlAllDay": false,
+  "includeTracks": [
+   "es-new-ingrata-y-traicionera",
+   "es-new-el-malon",
+   "es-new-canto-al-encanto",
+   "es-new-un-rinconcito-en-tu-corazon",
+   "es-new-dame-tu-fantasia",
+   "es-new-amanecer-cruel",
+   "es-new-despertame-por-la-noche",
+   "es-new-una-noche-con-vos",
+   "es-new-la-tragedia-de-amarte",
+   "es-new-el-tren-fantasma-y-alicia",
+   "es-new-la-mujer-de-mi-vida",
+   "es-new-tu-recuerdo-en-la-manana",
+   "es-new-sos-mi-felicidad",
+   "es-new-de-donde-saliste",
+   "es-new-prisionero-de-tu-alma",
+   "es-new-te-amo-una-vez-mas",
+   "es-new-estrellas-de-julio",
+   "corazonada-3-15-el-tango-de-la-confusion",
+   "es-new-mi-locura-te-invento",
+   "es-new-dos-minutos",
+   "corazonada-3-10-tu-amor-es-de-mentira",
+   "corazonada-3-11-naufrago-de-tu-amor",
+   "corazonada-3-12-dos-minutos-de-destino",
+   "corazonada-3-13-mujer-intrigadora",
+   "corazonada-3-14-aquella-vez"
+  ],
+  "fixed": []
+ },
+ "podcasts": {
+  "langs": [],
+  "bigEpisodeMin": 600,
+  "repeatShort": true,
+  "exclude": []
+ },
+ "rules": {
+  "songSeparationMin": 60,
+  "maxSameWorldInRow": 99,
+  "songsBetweenPodcasts": [
+   4,
+   7
+  ],
+  "gapSec": 3
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "06:00",
+   "name": "Milonga de trasnoche",
+   "desc": "La noche: tangos lentos, misterio y lágrimas de arrabal.",
+   "moods": "LMA",
+   "instrumental": 0,
+   "podcasts": 0
+  },
+  {
+   "from": "06:00",
+   "to": "12:00",
+   "name": "Mate y bandoneón",
+   "desc": "La mañana: tangos de amor para arrancar el día.",
+   "moods": "AF",
+   "instrumental": 0,
+   "podcasts": 0
+  },
+  {
+   "from": "12:00",
+   "to": "18:00",
+   "name": "Tarde de arrabal",
+   "desc": "La tarde: los tangos con más garra y los más misteriosos.",
+   "moods": "FMA",
+   "instrumental": 0,
+   "podcasts": 0
+  },
+  {
+   "from": "18:00",
+   "to": "22:00",
+   "name": "Abrazo milonguero",
+   "desc": "La tardecita y la noche: los tangos más románticos, de abrazo cerrado.",
+   "moods": "AL",
+   "instrumental": 0,
+   "podcasts": 0
+  },
+  {
+   "from": "22:00",
+   "to": "24:00",
+   "name": "La última tanda",
+   "desc": "Antes de dormir: tangos tristes y nostálgicos para cerrar la milonga.",
+   "moods": "LAM",
+   "instrumental": 0,
+   "podcasts": 0
+  }
+ ],
+ "timeNote": "Desde Mendoza · hora de Vinogrado"
+}

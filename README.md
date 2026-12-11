@@ -11,6 +11,8 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 
 - **Faderok**: `faderok/` · hora de Moscú · interfaz en ruso · solo rock: todas las canciones de Luis con estilo rock o subgénero (ню-метал, rock-balada, épico…), en cualquier idioma, con títulos originales; elegidas por análisis de género del audio (musicnn) + estilos de Suno. Para sumar una canción: su id en `music.includeTracks` de `stations/faderok/station.json`
 
+- **Radio Tango**: `tango/` · hora de Moscú («hora de Vinogrado») · interfaz en castellano · «Donde el ser es como una milonga» · solo tango: todo lo de Antitango (incluido «Milonga del fin del mundo»), «Estrellas de julio» y «El tango de la confusión»; sin podcasts ni spots. Para sumar un tango: su id en `music.includeTracks` de `stations/tango/station.json` y `node tools/build-schedule.mjs tango`
+
 ## App instalable
 
 La portada (`index.html`) ofrece **«Descargar la app»**: el sitio es una app web instalable (PWA) que abre en el portal con todas las radios.

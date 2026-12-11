@@ -8,6 +8,7 @@
     { id: "it", path: "../it/", name: "Onda alla Fader", note: "in italiano" },
     { id: "onde", path: "../onde/", name: "Волны любви", note: "музыка романа" },
     { id: "faderok", path: "../faderok/", name: "Faderok", note: "только рок" },
+    { id: "tango", path: "../tango/", name: "Radio Tango", note: "solo tango" },
   ];
   const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);
