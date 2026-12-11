@@ -447,7 +447,7 @@ for (let wd = 0; wd < 7; wd++) {
         let fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15);
         if (!fit.length) fit = fitPool.filter(x => capOk(x) && x.duration + GAP <= rem && x.duration + GAP >= rem - 15); // точно в срок важнее свежести
         // перед фиксированным: остаток после песни либо большой (ещё несколько песен), либо закрывается одной песней точно — иначе оно началось бы раньше
-        const closes = r => !(pend && remPend === rem) || r >= 300 || fitPool.some(y => y.duration + GAP <= r && y.duration + GAP >= r - 15);
+        const closes = r => !(pend && remPend === rem) || r >= 300 || fitPool.some(y => capOk(y) && y.duration + GAP <= r && y.duration + GAP >= r - 15);
         if (!fit.length) fit = fitPool.filter(x => fresh(x) && x.duration + GAP <= rem - 120 && closes(rem - x.duration - GAP));
         if (!fit.length && pend && remPend === rem) fit = fitPool.filter(x => fresh(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
         if (!fit.length && pend && remPend === rem) fit = fitPool.filter(x => capOk(x) && x.duration + GAP < rem - 15 && closes(rem - x.duration - GAP));
