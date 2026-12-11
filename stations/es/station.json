@@ -435,5 +435,15 @@
    "18:30": "Milonga de domingo"
   }
  },
- "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú."
+ "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú.",
+ "announcements": [
+  {
+   "_note": "Luis, 2026-12-11: anuncio del tema nuevo «La cumbia de combate». Se muestra hasta el 18-dic inclusive.",
+   "kicker": "Tema nuevo",
+   "title": "«La cumbia de combate» — Los Salvajes de Las Heras",
+   "text": "Ya suena en Radio Fader la cumbia nueva de Los Salvajes de Las Heras: acá la única arma es el paso de baile y el único combate es en la pista. ¡Subí el volumen y a bailar!",
+   "from": "2026-12-11",
+   "until": "2026-12-18"
+  }
+ ]
 }

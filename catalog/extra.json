@@ -2988,6 +2988,25 @@
    "program": "fixed-time",
    "duration": 18,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/kulturnoe-puteshestvie-zastavka.mp3"
+  },
+  {
+   "id": "es-new-la-cumbia-de-combate",
+   "title": "La cumbia de combate",
+   "artist": "Los Salvajes de Las Heras",
+   "world": "extra-los-salvajes-de-las-heras",
+   "worldTitle": "Los Salvajes de Las Heras",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 185,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-cumbia-de-combate.mp3",
+   "style": "cumbia"
   }
  ],
  "blocked": [

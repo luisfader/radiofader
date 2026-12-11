@@ -269,9 +269,11 @@
    "es-new-lucecita",
    "es-new-madrugada-de-ensueno",
    "es-new-besos-secretos",
-   "es-new-la-encantadora"
+   "es-new-la-encantadora",
+   "es-new-la-cumbia-de-combate"
   ],
-  "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it."
+  "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it.",
+  "_noteNew20261211": "Луис, 2026-12-11: «La cumbia de combate» (Los Salvajes de Las Heras) звучит на ru и es."
  },
  "podcasts": {
   "langs": [
@@ -984,6 +986,14 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Луис, 2026-12-11: анонс новой песни «La cumbia de combate». Показывается до 18.12 включительно.",
+   "kicker": "Новая песня",
+   "title": "«La cumbia de combate» — Los Salvajes de Las Heras",
+   "text": "Новая кумбия из Лас-Эраса уже в эфире Radio Fader. Здесь единственное оружие — танец, а единственная битва — на танцполе. Слушайте и танцуйте!",
+   "from": "2026-12-11",
+   "until": "2026-12-18"
+  },
   {
    "_note": "Луис, 2026-12-11: баннер «Слушайте новую музыку на радио Волны любви» — новые песни «Львы на холмах» и «За что я люблю тебя» (Паутина разочарования). Показывается до 17.12 включительно.",
    "kicker": "Новая музыка",
