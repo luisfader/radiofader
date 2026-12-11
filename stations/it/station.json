@@ -58,7 +58,7 @@
    "maska"
   ],
   "instrumentalsFromAllWorlds": true,
-  "excludeWorlds": [],
+  "excludeWorlds": ["tango-dominio-publico"],
   "excludeTracks": [
    "volny-2-07-prikosnovenie-istiny",
    "volny-2-01-verdegrad",

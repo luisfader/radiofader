@@ -7582,6 +7582,390 @@
    "duration": 185,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/la-cumbia-de-combate.mp3",
    "style": "cumbia"
+  },
+  {
+   "id": "tango-dp-bartolo",
+   "title": "Bartolo",
+   "artist": "Diego Munilla",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1905 (reed. 1911)",
+   "discNames": {
+    "es": "Guardia Vieja · 1905 (reed. 1911) · dominio público",
+    "ru": "Гуардия Вьеха · 1905 (reed. 1911)"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "duration": 126,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Bartolo-DMunilla-1905.ogg/Bartolo-DMunilla-1905.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Anónimo (c. 1880)",
+    "recorded": "1905 (reed. 1911)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bartolo-DMunilla-1905.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-el-criollo-falsificado",
+   "title": "El criollo falsificado",
+   "artist": "Alfredo y Flora Gobbi",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1906",
+   "discNames": {
+    "es": "Guardia Vieja · 1906 · dominio público",
+    "ru": "Гуардия Вьеха · 1906"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "duration": 198,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/72/Gobbi_Alfredo_y_Flora_-_El_criollo_falsificado_%281906%29.ogg/Gobbi_Alfredo_y_Flora_-_El_criollo_falsificado_%281906%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1906",
+    "source": "https://commons.wikimedia.org/wiki/File:Gobbi_Alfredo_y_Flora_-_El_criollo_falsificado_%281906%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-el-choclo-banda",
+   "title": "El choclo",
+   "artist": "Banda Municipal de Buenos Aires",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1907",
+   "discNames": {
+    "es": "Guardia Vieja · 1907 · dominio público",
+    "ru": "Гуардия Вьеха · 1907"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 154,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/El_Choclo-Villoldo.ogg/El_Choclo-Villoldo.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1907",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Choclo-Villoldo.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-el-choclo-villoldo",
+   "title": "El choclo",
+   "artist": "Ángel Villoldo",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1907",
+   "discNames": {
+    "es": "Guardia Vieja · 1907 · dominio público",
+    "ru": "Гуардия Вьеха · 1907"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 195,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Villoldo-El_Choclo_%281907%29.ogg/Villoldo-El_Choclo_%281907%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1907",
+    "source": "https://commons.wikimedia.org/wiki/File:Villoldo-El_Choclo_%281907%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-la-morocha",
+   "title": "La morocha",
+   "artist": "Lola Membrives",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1909",
+   "discNames": {
+    "es": "Guardia Vieja · 1909 · dominio público",
+    "ru": "Гуардия Вьеха · 1909"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 188,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Villoldo-Saborido-Membrives-La_Morocha_%281909%29.ogg/Villoldo-Saborido-Membrives-La_Morocha_%281909%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Enrique Saborido (1877–1941) y Ángel Villoldo (1861–1919)",
+    "recorded": "1909",
+    "source": "https://commons.wikimedia.org/wiki/File:Villoldo-Saborido-Membrives-La_Morocha_%281909%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-el-pechador",
+   "title": "El pechador",
+   "artist": "Linda Thelma",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1909",
+   "discNames": {
+    "es": "Guardia Vieja · 1909 · dominio público",
+    "ru": "Гуардия Вьеха · 1909"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 167,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Pechador-Linda_Thelma_%281909%29.ogg/Pechador-Linda_Thelma_%281909%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1909",
+    "source": "https://commons.wikimedia.org/wiki/File:Pechador-Linda_Thelma_%281909%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-los-mamertos",
+   "title": "Los mamertos",
+   "artist": "Ángel Villoldo",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1910",
+   "discNames": {
+    "es": "Guardia Vieja · 1910 · dominio público",
+    "ru": "Гуардия Вьеха · 1910"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "duration": 189,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Villoldo-Los_Mamertos_%281910%29.ogg/Villoldo-Los_Mamertos_%281910%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919) y Enrique Saborido (1877–1941)",
+    "recorded": "1910",
+    "source": "https://commons.wikimedia.org/wiki/File:Villoldo-Los_Mamertos_%281910%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-don-juan",
+   "title": "Don Juan",
+   "artist": "Orquesta Típica Criolla de Vicente Greco",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1910",
+   "discNames": {
+    "es": "Guardia Vieja · 1910 · dominio público",
+    "ru": "Гуардия Вьеха · 1910"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 209,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Vicente_Greco%26OrqT%C3%ADpica-Don_Juan_%281910%29.ogg/Vicente_Greco%26OrqT%C3%ADpica-Don_Juan_%281910%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ernesto Ponzio (1885–1934)",
+    "recorded": "1910",
+    "source": "https://commons.wikimedia.org/wiki/File:Vicente_Greco%26OrqT%C3%ADpica-Don_Juan_%281910%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-la-gaucha-manuela",
+   "title": "La gaucha Manuela",
+   "artist": "Cuarteto de Juan Maglio «Pacho»",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1912",
+   "discNames": {
+    "es": "Guardia Vieja · 1912 · dominio público",
+    "ru": "Гуардия Вьеха · 1912"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 207,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/JuanMaglio_Pacho-LaGauchaManuela-%281912%29.ogg/JuanMaglio_Pacho-LaGauchaManuela-%281912%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Juan Maglio (1880–1934)",
+    "recorded": "1912",
+    "source": "https://commons.wikimedia.org/wiki/File:JuanMaglio_Pacho-LaGauchaManuela-%281912%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-la-sonambula",
+   "title": "La sonámbula",
+   "artist": "Juan Maglio «Pacho»",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1912",
+   "discNames": {
+    "es": "Guardia Vieja · 1912 · dominio público",
+    "ru": "Гуардия Вьеха · 1912"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "M",
+   "duration": 187,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Juan_Maglio_Pacho_-_La_son%C3%A1mbula.ogg/Juan_Maglio_Pacho_-_La_son%C3%A1mbula.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Juan Maglio (1880–1934); según Commons, Pascual Cardarópoli (m. 1929)",
+    "recorded": "1912",
+    "source": "https://commons.wikimedia.org/wiki/File:Juan_Maglio_Pacho_-_La_son%C3%A1mbula.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-el-entrerriano",
+   "title": "El entrerriano",
+   "artist": "Quinteto Criollo Tano Genaro",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1913",
+   "discNames": {
+    "es": "Guardia Vieja · 1913 · dominio público",
+    "ru": "Гуардия Вьеха · 1913"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 187,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/ElEnterriano-TanoGenaro%281913%29.ogg/ElEnterriano-TanoGenaro%281913%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Rosendo Mendizábal (1868–1913)",
+    "recorded": "1913",
+    "source": "https://commons.wikimedia.org/wiki/File:ElEnterriano-TanoGenaro%281913%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-mi-noche-triste",
+   "title": "Mi noche triste",
+   "artist": "Carlos Gardel",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1917",
+   "discNames": {
+    "es": "Guardia Vieja · 1917 · dominio público",
+    "ru": "Гуардия Вьеха · 1917"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 186,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/05/CarlosGardel-MiNocheTriste%281917%29.ogg/CarlosGardel-MiNocheTriste%281917%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Samuel Castriota (1885–1932) y Pascual Contursi (1888–1932)",
+    "recorded": "1917",
+    "source": "https://commons.wikimedia.org/wiki/File:CarlosGardel-MiNocheTriste%281917%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-adios-buenos-aires",
+   "title": "Adiós Buenos Aires",
+   "artist": "Eduardo Arolas y su orquesta",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1917",
+   "discNames": {
+    "es": "Guardia Vieja · 1917 · dominio público",
+    "ru": "Гуардия Вьеха · 1917"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "L",
+   "duration": 184,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/Arolas-AdiosBsAs-%281917%29.ogg/Arolas-AdiosBsAs-%281917%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Eduardo Arolas (1892–1924)",
+    "recorded": "1917",
+    "source": "https://commons.wikimedia.org/wiki/File:Arolas-AdiosBsAs-%281917%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-flor-de-fango",
+   "title": "Flor de fango",
+   "artist": "Carlos Gardel",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1918",
+   "discNames": {
+    "es": "Guardia Vieja · 1918 · dominio público",
+    "ru": "Гуардия Вьеха · 1918"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 171,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Carlos_Gardel_-_Flor_de_fango_%281918%29.ogg/Carlos_Gardel_-_Flor_de_fango_%281918%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Augusto Gentile (1891–1932) y Pascual Contursi (1888–1932)",
+    "recorded": "1918",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel_-_Flor_de_fango_%281918%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-loca",
+   "title": "Loca",
+   "artist": "Carlos Gardel",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1922",
+   "discNames": {
+    "es": "Guardia Vieja · 1922 · dominio público",
+    "ru": "Гуардия Вьеха · 1922"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "duration": 188,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/Carlos_Gardel_-Loca_%281922%29.ogg/Carlos_Gardel_-Loca_%281922%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Manuel Jovés (1886–1927) y Antonio Martínez Viérgol (1872–1935)",
+    "recorded": "1922",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel_-Loca_%281922%29.ogg"
+   }
+  },
+  {
+   "id": "tango-dp-desdichas",
+   "title": "Desdichas",
+   "artist": "Carlos Gardel",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1923",
+   "discNames": {
+    "es": "Guardia Vieja · 1923 · dominio público",
+    "ru": "Гуардия Вьеха · 1923"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 125,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Carlos_Gardel-Desdichas_%281923%29.ogg/Carlos_Gardel-Desdichas_%281923%29.ogg.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Augusto Gentile (1891–1932) y Pascual Contursi (1888–1932)",
+    "recorded": "1923",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel-Desdichas_%281923%29.ogg"
+   }
   }
  ]
 }

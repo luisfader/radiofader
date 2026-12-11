@@ -50,7 +50,9 @@
  "music": {
   "_note": "Luis, 2026-12-11: Radio Tango, solo tango. Va todo el tango ya subido: lo de Antitango (incluido el disco «Milonga del fin del mundo»), «Estrellas de julio» y «El tango de la confusión» (la misma lista que «Aroma a tango» de Radio Fader en español). Tango nuevo: sumar su id en includeTracks y correr node tools/build-schedule.mjs tango.",
   "worldLangs": [],
-  "includeWorlds": [],
+  "includeWorlds": [
+   "tango-dominio-publico"
+  ],
   "instrumentalsFromAllWorlds": false,
   "excludeWorlds": [],
   "excludeTracks": [],
@@ -88,7 +90,8 @@
    "corazonada-3-13-mujer-intrigadora",
    "corazonada-3-14-aquella-vez"
   ],
-  "fixed": []
+  "fixed": [],
+  "_noteDominioPublico": "Luis, 2026-12-11: se suman tangos de la Guardia Vieja (1905–1923) en dominio público, de Wikimedia Commons (world tango-dominio-publico en catalog/extra.json). Fuentes y licencias: stations/tango/CREDITOS.md. Las demás radios excluyen ese mundo."
  },
  "podcasts": {
   "langs": [],
@@ -112,7 +115,7 @@
    "name": "Milonga de trasnoche",
    "desc": "La noche: tangos lentos, misterio y lágrimas de arrabal.",
    "moods": "LMA",
-   "instrumental": 0,
+   "instrumental": 0.15,
    "podcasts": 0
   },
   {
@@ -121,7 +124,7 @@
    "name": "Mate y bandoneón",
    "desc": "La mañana: tangos de amor para arrancar el día.",
    "moods": "AF",
-   "instrumental": 0,
+   "instrumental": 0.15,
    "podcasts": 0
   },
   {
@@ -130,7 +133,7 @@
    "name": "Tarde de arrabal",
    "desc": "La tarde: los tangos con más garra y los más misteriosos.",
    "moods": "FMA",
-   "instrumental": 0,
+   "instrumental": 0.15,
    "podcasts": 0
   },
   {
@@ -139,7 +142,7 @@
    "name": "Abrazo milonguero",
    "desc": "La tardecita y la noche: los tangos más románticos, de abrazo cerrado.",
    "moods": "AL",
-   "instrumental": 0,
+   "instrumental": 0.15,
    "podcasts": 0
   },
   {
@@ -148,7 +151,7 @@
    "name": "La última tanda",
    "desc": "Antes de dormir: tangos tristes y nostálgicos para cerrar la milonga.",
    "moods": "LAM",
-   "instrumental": 0,
+   "instrumental": 0.15,
    "podcasts": 0
   }
  ],

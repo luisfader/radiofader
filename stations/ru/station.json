@@ -40,7 +40,8 @@
   ],
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
-   "onde"
+   "onde",
+   "tango-dominio-publico"
   ],
   "excludeTracks": [
    "es-new-ataque-de-nieve",
