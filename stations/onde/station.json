@@ -202,20 +202,23 @@
      "src": "https://luisfader.github.io/radiofader/audio/spots/onde/spot-onde-2-natalya.mp3"
     }
    ]
+  }
+ ],
+ "fixedSpots": [
+  {
+   "_note": "Луис, 2026-12-11: новый спот («Доброе утро, дорогие друзья... Вы слушаете «Волны любви». Радио для романтиков... и любителей тайн.») только утром, каждые 3 часа: ровно в 06:10 и 09:10 МСК, каждый день (в передаче «Доброе утро, Синея»).",
+   "id": "spot-onde-3-dobroe-utro",
+   "at": "06:10",
+   "title": "Доброе утро",
+   "duration": 22.99,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/onde/spot-onde-3-dobroe-utro.mp3"
   },
   {
-   "_note": "Луис, 2026-12-11: новый спот («Доброе утро, дорогие друзья... Вы слушаете «Волны любви». Радио для романтиков... и любителей тайн.») каждые 3 часа: в первую паузу между треками после 02:05, 05:05, 08:05, 11:05, 14:05, 17:05, 20:05, 23:05 МСК, каждый день — посередине между спотами Натальи (hh:35). Не вплотную к позывному.",
-   "everyMin": 180,
-   "offsetMin": 125,
-   "items": [
-    {
-     "id": "spot-onde-3-dobroe-utro",
-     "music": "Доброе утро",
-     "mood": "calm",
-     "duration": 22.99,
-     "src": "https://luisfader.github.io/radiofader/audio/spots/onde/spot-onde-3-dobroe-utro.mp3"
-    }
-   ]
+   "id": "spot-onde-3-dobroe-utro",
+   "at": "09:10",
+   "title": "Доброе утро",
+   "duration": 22.99,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/onde/spot-onde-3-dobroe-utro.mp3"
   }
  ],
  "dayparts": [
