@@ -120,7 +120,9 @@
     ],
     "at": "21:03",
     "highlight": true
-   }
+   },
+   {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "07:30", "highlight": true},
+   {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
    "ru-new-utro"
@@ -442,6 +444,14 @@
  },
  "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú.",
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-12: anuncio del estreno de «Mañana de invierno» (todas las mañanas a las 07:30 y 10:30 MSK). Se muestra del 13 al 19-dic inclusive.",
+   "kicker": "Estreno · todas las mañanas",
+   "title": "«Mañana de invierno» — Luis Fader",
+   "text": "Afuera nieva, adentro hay penumbra rosa y nadie tiene apuro. El tema nuevo de Luis Fader se estrena este domingo 13 de diciembre: sonará todas las mañanas a las 07:30 y a las 10:30 (hora de Vinogrado).",
+   "from": "2026-12-13",
+   "until": "2026-12-19"
+  },
   {
    "_note": "Luis, 2026-12-12: anuncio de «La clase de español» de hoy sábado 12 a las 21:30 MSK (datedOverrides). Solo hoy.",
    "kicker": "Hoy · 21:30",

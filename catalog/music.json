@@ -8202,6 +8202,24 @@
     "recorded": "1923",
     "source": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel-Desdichas_%281923%29.ogg"
    }
+  },
+  {
+   "id": "es-new-manana-de-invierno",
+   "title": "Mañana de invierno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-es",
+   "worldTitle": "Luis Fader",
+   "disc": "★ ¡ESTRENO! Nuevo tema",
+   "discNames": {
+    "ru": "★ ПРЕМЬЕРА! Новая песня",
+    "es": "★ ¡ESTRENO! Nuevo tema"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "program": "fixed-time",
+   "duration": 182,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-de-invierno.mp3"
   }
  ]
 }
