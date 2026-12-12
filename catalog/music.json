@@ -4577,6 +4577,242 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/zhenshchina-iz-lepestkov/01-zhenshchina-iz-lepestkov.mp3"
   },
   {
+   "id": "duhi-1-01-duhi-gor",
+   "title": "Духи гор",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/01-duhi-gor.mp3"
+  },
+  {
+   "id": "duhi-1-02-rozovoe-nebo",
+   "title": "Розовое небо",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 137,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/02-rozovoe-nebo.mp3"
+  },
+  {
+   "id": "duhi-1-03-vinogradniki",
+   "title": "Виноградники",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 131,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/03-vinogradniki.mp3"
+  },
+  {
+   "id": "duhi-1-04-acequias",
+   "title": "Acequias",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 165,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/04-acequias.mp3"
+  },
+  {
+   "id": "duhi-1-05-v-gorah",
+   "title": "В горах",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 162,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/05-v-gorah.mp3"
+  },
+  {
+   "id": "duhi-1-06-krasivoe-probuzhdenie",
+   "title": "Красивое пробуждение",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 188,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/06-krasivoe-probuzhdenie.mp3"
+  },
+  {
+   "id": "duhi-1-07-kralica",
+   "title": "Кралица",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 174,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/07-kralica.mp3"
+  },
+  {
+   "id": "duhi-1-08-la-reina",
+   "title": "La reina",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 195,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/08-la-reina.mp3"
+  },
+  {
+   "id": "duhi-1-09-vetar-i-ljubav",
+   "title": "Ветар и љубав",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 202,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/09-vetar-i-ljubav.mp3"
+  },
+  {
+   "id": "duhi-1-10-shta-je-ljubav",
+   "title": "Шта је љубав",
+   "artist": "Наташа",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 172,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/10-shta-je-ljubav.mp3"
+  },
+  {
+   "id": "duhi-1-11-duelo-de-amor",
+   "title": "Duelo de amor",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 217,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/11-duelo-de-amor.mp3"
+  },
+  {
+   "id": "duhi-1-12-la-cumbia-de-combate",
+   "title": "La cumbia de combate",
+   "artist": "Los Salvajes de Las Heras",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 185,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/12-la-cumbia-de-combate.mp3"
+  },
+  {
+   "id": "duhi-1-13-furia-en-los-andes",
+   "title": "Furia en Los Andes",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "-",
+   "duration": 165,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/13-furia-en-los-andes.mp3"
+  },
+  {
    "id": "es-new-fuegos-artificiales",
    "title": "Fuegos artificiales",
    "artist": "Elisa",
