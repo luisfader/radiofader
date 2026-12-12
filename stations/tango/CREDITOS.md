@@ -1,6 +1,6 @@
 # Radio Tango — créditos de los tangos de dominio público
 
-Grabaciones de la Guardia Vieja (1905–1923) que suenan en Radio Tango. Todas están marcadas como **dominio público** en Wikimedia Commons y cumplen las dos condiciones:
+Grabaciones de la Guardia Vieja (1905–1923) que suenan en Radio Tango, solo dentro del programa «La Guardia Vieja» (todos los días, 09:00–10:00 y 22:00–23:00, hora de Moscú). Todas están marcadas como **dominio público** en Wikimedia Commons y cumplen las dos condiciones:
 
 - **Composición libre**: todos los autores murieron hace más de 70 años (el último, en 1941), así que la obra es de dominio público en Argentina, la Unión Europea, Rusia y casi todo el mundo; además se publicaron antes de 1931 (dominio público en EE. UU.).
 - **Grabación libre**: grabadas entre 1905 y 1923. En EE. UU. las grabaciones publicadas antes de 1926 ya son de dominio público (Music Modernization Act); en Argentina y en la UE la protección del fonograma dura 70 años desde su publicación, y la de los intérpretes también venció.

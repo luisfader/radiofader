@@ -175,7 +175,7 @@ function chooseSong(part, absT, slot) {
     let c = own.filter(t => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= 3600);
     if (!c.length) c = own.filter(capOk);
     if (!c.length) c = own;
-    if (c.length) return pickWeighted(c, t => 1 / (1 + 0.3 * (plays.get(t.id) || 0)));
+    if (c.length) return pickWeighted(c, t => 1 / (1 + 0.3 * (plays.get(t.id) || 0)) / (part.freshToday ? Math.pow(1 + 2 * playsToday(t.id), 2) : 1)); // part.freshToday: lo que menos sonó hoy, primero («La Guardia Vieja», Luis, 2026-12-12)
   }
   if (part.intl && intlPool.length) {
     // свой разнос повторов внутри часа (песен мало, повторы допустимы)
