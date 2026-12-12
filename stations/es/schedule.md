@@ -2720,6 +2720,8 @@ Fonoteca de la estación: 193 temas (113 canciones, 80 instrumentales), 10 h 29 
 
 ## Sábado
 
+> **Solo hoy, sábado 12 de diciembre de 2026:** a las 21:30 suena «La clase de español: Un día normal de Natalia» (8:23), con «Almas rebeldes» justo antes. Ese día el resto de la tarde se corre ~1,5 min (salen «Come with me to the future, baby!» y la repetición de «Tu es mon étoile»).
+
 **Nostalgia**
 
 - 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
