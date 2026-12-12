@@ -439,6 +439,14 @@
  "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú.",
  "announcements": [
   {
+   "_note": "Luis, 2026-12-12: anuncio de «La clase de español» de hoy sábado 12 a las 21:30 MSK (datedOverrides). Solo hoy.",
+   "kicker": "Hoy · 21:30",
+   "title": "La clase de español: «Un día normal de Natalia»",
+   "text": "Hoy a las 21:30 (hora de Vinogrado), Silvana explica las preposiciones (en casa, por la mañana, a veces, de… a…) y lee el texto párrafo por párrafo; Irina traduce al ruso. ¡No te la pierdas!",
+   "from": "2026-12-12",
+   "until": "2026-12-12"
+  },
+  {
    "_note": "Luis, 2026-12-11: anuncio del tema nuevo «La cumbia de combate». Se muestra hasta el 18-dic inclusive.",
    "kicker": "Tema nuevo",
    "title": "«La cumbia de combate» — Los Salvajes de Las Heras",
