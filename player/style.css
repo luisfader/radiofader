@@ -110,3 +110,12 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .ad-link{font-size:13px;text-decoration:none}
 .ad-link:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.ad-slide.in{animation:none}}
+
+/* Afiches de los programas con episodios hablados. */
+.program-posters{margin-top:24px}
+.program-posters h3{margin:0 0 14px}
+.poster-gallery{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.poster-gallery a{display:block;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.03)}
+.poster-gallery a:hover,.poster-gallery a:focus-visible{border-color:var(--accent2)}
+.poster-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111520}
+.poster-gallery span{display:block;padding:9px 12px;color:var(--muted);font-size:13px}
