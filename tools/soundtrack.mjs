@@ -14,42 +14,61 @@ export function buildSoundtrack(station, tracks, date) {
   const start = seconds(config.from), end = seconds(config.to), length = end - start;
   const cost = track => Math.ceil(track.duration + config.gapSec);
   const playable = tracks.filter(track => track.duration > 0 && !track.program && !track.intlOnly);
+  const albumsInOrder = station.soundtrackAlbums || config.albums;
+  const albumTracks = albumsInOrder.map(key => {
+    const album = playable.filter(track => track.id.startsWith(key + "-"));
+    if (!album.length) throw new Error(`Missing soundtrack album ${key}`);
+    return album;
+  });
+  const supplements = station.soundtrackAlbums
+    ? albumTracks.flat().filter(track => !station.music.excludeTracks?.includes(track.id))
+    : playable;
   const used = new Map();
 
-  function episode(album, reverse) {
+  // Find a close fit using complete tracks, favoring music from the same world.
+  function fit(candidates, limit, score = () => 0) {
+    const options = Array(limit + 1).fill(null);
+    options[0] = { score: 0, tracks: [] };
+    for (const track of candidates) {
+      const duration = cost(track);
+      const weight = score(track);
+      for (let time = limit; time >= duration; time--) {
+        const previous = options[time - duration];
+        if (previous && (!options[time] || previous.score + weight > options[time].score)) {
+          options[time] = { score: previous.score + weight, tracks: [...previous.tracks, track] };
+        }
+      }
+    }
+    const finish = options.findLastIndex(Boolean);
+    const nearby = options.slice(Math.max(0, finish - 5), finish + 1);
+    return nearby.reduce((a, b) => b && (!a || b.score >= a.score) ? b : a, null).tracks;
+  }
+
+  function episode(album, reverse, preferred = new Set()) {
     const ordered = reverse ? [...album].reverse() : album;
-    const selected = [];
     let left = length;
-    for (const track of ordered) {
-      if (cost(track) > left) continue;
-      selected.push(track);
-      left -= cost(track);
+    let selected;
+    if (station.soundtrackAlbums && ordered.reduce((total, track) => total + cost(track), 0) > length) {
+      selected = fit(ordered, length, track => Number(preferred.has(track.id)));
+      left -= selected.reduce((total, track) => total + cost(track), 0);
+    } else {
+      selected = ordered.filter(track => {
+        if (cost(track) > left) return false;
+        left -= cost(track);
+        return true;
+      });
     }
     if (reverse) selected.reverse();
 
     const inAlbum = new Set(album.map(track => track.id));
     const world = album[0].world;
     const moods = new Set(album.map(track => track.mood));
-    const additions = playable.filter(track => !inAlbum.has(track.id) &&
-      (track.world === world || (track.voice === "instrumental" && moods.has(track.mood))));
-    // Find a close fit using complete tracks, favoring music from the same world.
-    const options = Array(left + 1).fill(null);
-    options[0] = { score: 0, tracks: [] };
-    for (const track of additions) {
-      const duration = cost(track);
-      const score = track.world === world ? duration : 0;
-      for (let time = left; time >= duration; time--) {
-        const previous = options[time - duration];
-        if (previous && (!options[time] || previous.score + score > options[time].score)) {
-          options[time] = { score: previous.score + score, tracks: [...previous.tracks, track] };
-        }
-      }
-    }
-    const finish = options.findLastIndex(Boolean);
-    const nearby = options.slice(Math.max(0, finish - 5), finish + 1);
-    const best = nearby.reduce((a, b) => b && (!a || b.score >= a.score) ? b : a, null);
+    const additions = supplements.filter(track => !inAlbum.has(track.id) &&
+      (station.soundtrackAlbums || track.world === world || (track.voice === "instrumental" && moods.has(track.mood))));
+    const filler = fit(additions, left, track => track.world === world ? cost(track) :
+      station.soundtrackAlbums && track.voice === "instrumental" && moods.has(track.mood) ? 1 : 0);
     let time = start;
-    return [...selected, ...best.tracks].map(track => {
+    return [...selected, ...filler].map(track => {
       used.set(track.id, track);
       const item = [time, track.id];
       time += track.duration + config.gapSec;
@@ -57,12 +76,11 @@ export function buildSoundtrack(station, tracks, date) {
     });
   }
 
-  const albums = config.albums.map(key => {
-    const album = playable.filter(track => track.id.startsWith(key + "-"));
-    if (!album.length) throw new Error(`Missing soundtrack album ${key}`);
+  const albums = albumTracks.map(album => {
     const main = episode(album, false);
-    const alternate = album.reduce((total, track) => total + cost(track), 0) > length
-      ? episode(album, true) : null;
+    const aired = new Set(main.map(([, id]) => id));
+    const omitted = new Set(album.filter(track => !aired.has(track.id)).map(track => track.id));
+    const alternate = omitted.size ? episode(album, true, omitted) : null;
     const title = album[0].discNames?.[station.lang] || album[0].disc;
     return { title, items: main, ...(alternate && { alternate }) };
   });
