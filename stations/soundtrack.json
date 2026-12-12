@@ -1,0 +1,14 @@
+{
+ "startDate": "2026-12-14",
+ "from": "19:00",
+ "to": "20:00",
+ "name": "Саундтрек!",
+ "gapSec": 3,
+ "albums": [
+  "predchuvstvie-1", "misterio-1", "volny-1", "maschera-1", "horizonte-1", "corazonada-2", "severnaya-1",
+  "volny-2", "ondas-1", "maska-1", "momento-1", "drakon-1", "corazonada-3", "dikij-1",
+  "onde-1", "volny-3", "retrato-1", "zvezdy-1", "maska-2", "silenzio-1", "severnaya-2",
+  "volny-4", "corazonada-1", "piramidy-1", "future-1", "volny-5", "golos-1", "rezonans-1",
+  "volny-6", "lepestki-1"
+ ]
+}

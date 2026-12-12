@@ -7,6 +7,7 @@
  * Генерация детерминирована (seed в station.json): одинаковые входные данные → одинаковая программа.
  */
 import fs from "node:fs";
+import { buildSoundtrack } from "./soundtrack.mjs";
 import { execFileSync } from "node:child_process";
 
 const id = process.argv[2] || "ru";
@@ -18,6 +19,7 @@ const datedWeekday = dated ? new Date(date + "T00:00:00Z").getUTCDay() : null;
 const music = JSON.parse(fs.readFileSync("catalog/music.json", "utf8")).tracks;
 const pods = JSON.parse(fs.readFileSync("catalog/podcasts.json", "utf8")).episodes;
 const DAY = 86400;
+const soundtrack = buildSoundtrack(S, music, date);
 const hm = s => { const [h, m, sec = 0] = s.split(":").map(Number); return h * 3600 + m * 60 + sec; };
 const clock = t => { t = Math.round(t) % DAY; return String(Math.floor(t / 3600)).padStart(2, "0") + ":" + String(Math.floor(t / 60) % 60).padStart(2, "0"); };
 const mmss = d => Math.floor(d / 60) + ":" + String(Math.round(d) % 60).padStart(2, "0");
@@ -47,7 +49,7 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
 const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
   const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
-  if (!change) return [f];
+  if (!change) return [soundtrack && f.soundtrackAt ? { ...f, at: f.soundtrackAt } : f];
   return [
     { ...f, days: f.days.filter(wd => wd !== datedWeekday) },
     { ...f, days: [datedWeekday], at: change.moveTo },
@@ -133,7 +135,7 @@ const SP = S.spots && S.spots.items && S.spots.items.length ? S.spots : null;
 const calmSpots = SP ? (SP.items.filter(x => x.mood === "calm").length ? SP.items.filter(x => x.mood === "calm") : SP.items) : [];
 let calmI = 0, dayI = 0;
 // рекламные блоки (S.adBlocks): в заданное время — реклама, N песен, реклама, N песен… (каждая реклама раз в день)
-const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm(b.at), songs: music.filter(t => t.voice === "song" && (b.songWorlds || []).includes(t.world)) }));
+const AB = (S.adBlocks || []).map(b => ({ ...b, at: hm((soundtrack && b.soundtrackAt) || b.at), songs: music.filter(t => t.voice === "song" && (b.songWorlds || []).includes(t.world)) }));
 // S.extraSpots: один набор или список наборов, у каждого свой everyMin/offsetMin и своя очередь
 const XSL = [].concat(S.extraSpots || []).filter(x => x.items && x.items.length).map(x => ({ ...x, i: 0 }));
 // S.hourSpots: спот в начале каждого часа (между треками сразу после hh:00); позывной этого часа звучит после следующей песни/выпуска
@@ -237,7 +239,9 @@ for (let wd = 0; wd < 7; wd++) {
   if (HS) for (const f of HS.after || []) if (!f.days || f.days.includes(wd)) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, wd * DAY + f.hour * 3600));
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
   let dayParts = parts;
-  for (const sp of (S.specials || []).filter(x => x.days.includes(wd))) {
+  const specials = (S.specials || []).filter(x => x.days.includes(wd));
+  if (soundtrack) specials.push(soundtrack.part);
+  for (const sp of specials) {
     const a = hm(sp.from), b = hm(sp.to), out = [];
     for (const p of dayParts) {
       if (p.b <= a || p.a >= b) { out.push(p); continue; }
@@ -254,7 +258,14 @@ for (let wd = 0; wd < 7; wd++) {
   for (const [pi, part] of dayParts.entries()) {
     // передача с чередованием начинается ровно в срок: песни перед ней подгоняются, как перед фиксированным выпуском
     const endOnTime = dated?.endOnTime && wd === datedWeekday && part.b === DAY;
-    const hard = endOnTime || dayParts[pi + 1]?.interleave ? part.b : Infinity;
+    const beforeSoundtrack = dayParts[pi + 1]?.soundtrack;
+    const hard = endOnTime || dayParts[pi + 1]?.interleave || beforeSoundtrack ? part.b : Infinity;
+    if (part.soundtrack) {
+      if (t > part.a + 0.001) throw new Error(`An item overlaps Саундтрек! on weekday ${wd}: ${JSON.stringify(items.at(-1))}`);
+      for (const [t, id] of soundtrack.cycle.albums[0].items) items.push({ t, id, type: "song", part: part.name });
+      t = part.b;
+      continue;
+    }
     const list = [];
     for (let k = 0; k < (part.big || 0) && bigQ.length; k++) list.push(bigQ.shift());
     for (let k = 0; k < (part.podcasts || 0) - (part.big || 0) && shortQ.length; k++) list.push(shortQ.shift());
@@ -410,7 +421,8 @@ for (let wd = 0; wd < 7; wd++) {
       const nextFix = pend || fixToday.filter(f => !f.done && f.at > t).sort((x, y) => x.at - y.at)[0];
       const crossesFix = nextFix && t + list[k]?.duration + GAP > nextFix.at;
       if (due && crossesFix) part.deferred = true;
-      if (due && !crossesFix && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
+      const podcastEnd = t + (list[k]?.duration ?? 0) + GAP;
+      if (due && !crossesFix && (!beforeSoundtrack || podcastEnd <= hard) && t + list[k].duration <= part.b + (part.deferred ? 1200 : 300)) {
         const p = list[k++];
         if (p.splitSeq) {
           const rr = seenToday.has(p.id);
@@ -431,7 +443,7 @@ for (let wd = 0; wd < 7; wd++) {
       // после блока передачи — всегда песня (не инструментал)
       let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
       const ft = !part.intl && ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
-      if (ft && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
+      if (ft && (!beforeSoundtrack || ft.q[0].duration + GAP <= rem) && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
         const x = ft.q.shift(); ft.prevFt = true; ft.done++;
         lastPlayed.set(x.id, abs); plays.set(x.id, (plays.get(x.id) || 0) + 1);
         items.push({ t, type: "song", id: x.id, part: part.name });
@@ -487,6 +499,12 @@ for (const w of (S.music.swaps || [])) {
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
 const used = new Set(days.flatMap(d => d.items.map(i => i.id)));
 const library = {};
+if (soundtrack) {
+  for (const x of soundtrack.tracks) library[x.id] = {
+    title: x.title, artist: x.artist, from: x.discNames?.[S.lang] || x.disc,
+    voice: x.voice, duration: x.duration, src: x.src,
+  };
+}
 for (const x of [...pool, ...intlPool, ...FIX.filter(f => f.type === "song").map(f => f.real || f.p), ...FIX.flatMap(f => (f.seq || []).filter(x => x.type === "song").map(x => x.p)), ...progTracks, ...music.filter(t => (S.specials || []).some(sp => (sp.tracks || []).includes(t.id)))]) if (used.has(x.id)) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 // речь в передачах (voice "talk") показывается как выпуск, а не как песня
 for (const x of progTracks) if (x.voice === "talk" && library[x.id]) library[x.id] = { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src };
@@ -515,6 +533,7 @@ const out = {
   dayparts: parts.map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })),
   days: days.map(d => ({ weekday: d.weekday, ...(dayPartsByDay[d.weekday] !== parts ? { dayparts: dayPartsByDay[d.weekday].map(p => ({ from: p.from, to: p.to, name: p.name, desc: p.desc })) } : {}), items: d.items.map(i => i.hl ? [i.t, i.id, i.rerun ? 1 : 0, 1] : i.rerun ? [i.t, i.id, 1] : [i.t, i.id]) })),
   library,
+  ...(soundtrack && { soundtrack: soundtrack.cycle }),
 };
 for (const spot of FIX.filter(f => f.type === "spot")) {
   for (const wd of spot.days) {
@@ -536,8 +555,12 @@ if (dated) {
 
 if (S.datedOverrides) {
   out.datedDays = {};
+  const previous = soundtrack && fs.existsSync(`${dir}/schedule.json`)
+    ? JSON.parse(fs.readFileSync(`${dir}/schedule.json`, "utf8")) : null;
   for (const dayDate of Object.keys(S.datedOverrides)) {
-    const variant = JSON.parse(execFileSync(process.execPath, [process.argv[1], id, dayDate], { encoding: "utf8" }));
+    const historical = soundtrack && dayDate < soundtrack.cycle.startDate && previous?.datedDays?.[dayDate];
+    const variant = historical ? { day: historical, library: previous.library }
+      : JSON.parse(execFileSync(process.execPath, [process.argv[1], id, dayDate], { encoding: "utf8" }));
     out.datedDays[dayDate] = variant.day;
     for (const [id, item] of Object.entries(variant.library)) {
       if (!library[id]) library[id] = item;
@@ -560,6 +583,10 @@ for (const d of [1, 2, 3, 4, 5, 6, 0].map(i => days[i])) {
   let cur = "";
   for (const i of d.items) {
     if (i.part !== cur) { cur = i.part; md += `\n**${cur}**\n\n`; }
+    if (soundtrack && i.part === soundtrack.part.name) {
+      if (i.t === soundtrack.cycle.start) md += `- ${soundtrack.part.from}–${soundtrack.part.to} · ${soundtrack.part.desc}\n`;
+      continue;
+    }
     const x = library[i.id];
     if (i.type === "spot") { md += `- ${clock(i.t)} 📻 _${x.from}_\n`; continue; }
     md += i.type === "podcast"

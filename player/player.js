@@ -37,9 +37,25 @@
     return { wd: WD[p.weekday], date: `${p.year}-${p.month}-${p.day}`, s: +p.hour * 3600 + +p.minute * 60 + +p.second + (Date.now() % 1000) / 1000 };
   }
 
+  let soundtrackCache;
   const dayOf = (wd, date) => {
     const dated = G.datedDays?.[date];
-    return dated?.weekday === wd ? dated : G.days.find(d => d.weekday === wd);
+    const day = dated?.weekday === wd ? dated : G.days.find(d => d.weekday === wd);
+    const cycle = G.soundtrack;
+    if (!cycle || !date || date < cycle.startDate) return day;
+    if (soundtrackCache?.schedule === G && soundtrackCache.date === date) return soundtrackCache.day;
+
+    const elapsed = Math.round((Date.parse(date) - Date.parse(cycle.startDate)) / (DAY * 1000));
+    const album = cycle.albums[elapsed % cycle.albums.length];
+    const alternate = Math.floor(elapsed / cycle.albums.length) % 2;
+    const items = alternate && album.alternate ? album.alternate : album.items;
+    const result = {
+      ...day,
+      dayparts: (day.dayparts || G.dayparts).map(p => p.name === cycle.name ? { ...p, desc: album.title } : p),
+      items: [...day.items.filter(([t]) => t < cycle.start), ...items, ...day.items.filter(([t]) => t >= cycle.end)],
+    };
+    soundtrackCache = { schedule: G, date, day: result };
+    return result;
   };
   const dayItems = (wd, date = now().date) => dayOf(wd, date).items;
   const lib = id => G.library[id];

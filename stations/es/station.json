@@ -3,6 +3,8 @@
  "lang": "es",
  "timezone": "Europe/Moscow",
  "seed": 1810,
+ "datedOverrides": { "2026-12-13": {} },
+ "soundtrack": "Cada día, la banda sonora de una novela.",
  "name": "Radio Fader",
  "tagline": "La música y las historias de Luis Fader, las 24 horas",
  "strings": {
