@@ -50,9 +50,7 @@
  "music": {
   "_note": "Luis, 2026-12-11: Radio Tango, solo tango. Va todo el tango ya subido: lo de Antitango (incluido el disco «Milonga del fin del mundo»), «Estrellas de julio» y «El tango de la confusión» (la misma lista que «Aroma a tango» de Radio Fader en español). Tango nuevo: sumar su id en includeTracks y correr node tools/build-schedule.mjs tango.",
   "worldLangs": [],
-  "includeWorlds": [
-   "tango-dominio-publico"
-  ],
+  "includeWorlds": [],
   "instrumentalsFromAllWorlds": false,
   "excludeWorlds": [],
   "excludeTracks": [],
@@ -90,8 +88,7 @@
    "corazonada-3-13-mujer-intrigadora",
    "corazonada-3-14-aquella-vez"
   ],
-  "fixed": [],
-  "_noteDominioPublico": "Luis, 2026-12-11: se suman tangos de la Guardia Vieja (1905–1923) en dominio público, de Wikimedia Commons (world tango-dominio-publico en catalog/extra.json). Fuentes y licencias: stations/tango/CREDITOS.md. Las demás radios excluyen ese mundo."
+  "fixed": []
  },
  "podcasts": {
   "langs": [],
@@ -115,7 +112,7 @@
    "name": "Milonga de trasnoche",
    "desc": "La noche: tangos lentos, misterio y lágrimas de arrabal.",
    "moods": "LMA",
-   "instrumental": 0.15,
+   "instrumental": 0,
    "podcasts": 0
   },
   {
@@ -124,7 +121,7 @@
    "name": "Mate y bandoneón",
    "desc": "La mañana: tangos de amor para arrancar el día.",
    "moods": "AF",
-   "instrumental": 0.15,
+   "instrumental": 0,
    "podcasts": 0
   },
   {
@@ -133,7 +130,7 @@
    "name": "Tarde de arrabal",
    "desc": "La tarde: los tangos con más garra y los más misteriosos.",
    "moods": "FMA",
-   "instrumental": 0.15,
+   "instrumental": 0,
    "podcasts": 0
   },
   {
@@ -142,7 +139,7 @@
    "name": "Abrazo milonguero",
    "desc": "La tardecita y la noche: los tangos más románticos, de abrazo cerrado.",
    "moods": "AL",
-   "instrumental": 0.15,
+   "instrumental": 0,
    "podcasts": 0
   },
   {
@@ -151,9 +148,86 @@
    "name": "La última tanda",
    "desc": "Antes de dormir: tangos tristes y nostálgicos para cerrar la milonga.",
    "moods": "LAM",
-   "instrumental": 0.15,
+   "instrumental": 0,
    "podcasts": 0
   }
  ],
- "timeNote": "Desde Mendoza · hora de Vinogrado"
+ "timeNote": "Desde Mendoza · hora de Vinogrado",
+ "_noteGuardiaVieja": "Luis, 2026-12-12: los 16 tangos de dominio público (1905–1923, catalog/extra.json, world tango-dominio-publico) suenan SOLO en el programa «La Guardia Vieja», todos los días 09:00–10:00 y 22:00–23:00 (hora de Moscú); fuera de rotación. Fuentes: stations/tango/CREDITOS.md. Para cambiar días: specials[].days (0 = domingo).",
+ "specials": [
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "La Guardia Vieja",
+   "freshToday": true,
+   "moods": "FLAEM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "tango-dp-bartolo",
+    "tango-dp-el-criollo-falsificado",
+    "tango-dp-el-choclo-banda",
+    "tango-dp-el-choclo-villoldo",
+    "tango-dp-la-morocha",
+    "tango-dp-el-pechador",
+    "tango-dp-los-mamertos",
+    "tango-dp-don-juan",
+    "tango-dp-la-gaucha-manuela",
+    "tango-dp-la-sonambula",
+    "tango-dp-el-entrerriano",
+    "tango-dp-mi-noche-triste",
+    "tango-dp-adios-buenos-aires",
+    "tango-dp-flor-de-fango",
+    "tango-dp-loca",
+    "tango-dp-desdichas"
+   ],
+   "from": "09:00",
+   "to": "10:00",
+   "desc": "Una hora con los tangos de antes: Villoldo, Arolas, Greco, Maglio y el primer Gardel, grabados entre 1905 y 1923."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "La Guardia Vieja",
+   "freshToday": true,
+   "moods": "FLAEM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "tango-dp-bartolo",
+    "tango-dp-el-criollo-falsificado",
+    "tango-dp-el-choclo-banda",
+    "tango-dp-el-choclo-villoldo",
+    "tango-dp-la-morocha",
+    "tango-dp-el-pechador",
+    "tango-dp-los-mamertos",
+    "tango-dp-don-juan",
+    "tango-dp-la-gaucha-manuela",
+    "tango-dp-la-sonambula",
+    "tango-dp-el-entrerriano",
+    "tango-dp-mi-noche-triste",
+    "tango-dp-adios-buenos-aires",
+    "tango-dp-flor-de-fango",
+    "tango-dp-loca",
+    "tango-dp-desdichas"
+   ],
+   "from": "22:00",
+   "to": "23:00",
+   "desc": "La repetición de la noche: los tangos de la Guardia Vieja, de 1905 a 1923."
+  }
+ ]
 }
