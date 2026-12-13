@@ -3178,6 +3178,23 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/utro.mp3"
   },
   {
+   "id": "ru-literaturnyj-ponedelnik-zastavka",
+   "title": "Литературный понедельник — заставка",
+   "artist": "Радио Фадер",
+   "series": "Литературный понедельник",
+   "issue": "Заставка программы",
+   "desc": "Заставка программы «Литературный понедельник»: разбор самых важных произведений и писателей человечества. Фоном — «Небесные слёзы».",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Литературный понедельник",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 22,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/literaturnyj-ponedelnik-zastavka.mp3"
+  },
+  {
    "id": "ru-kulturnoe-puteshestvie-zastavka",
    "title": "Культурное путешествие — заставка",
    "artist": "Алисия Гомес",
