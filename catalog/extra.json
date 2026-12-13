@@ -3650,8 +3650,26 @@
    "voice": "song",
    "mood": "L",
    "style": "tango",
-   "duration": 184,
+   "duration": 185,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/il-mondo-senza-te.mp3"
+  },
+  {
+   "id": "it-new-il-castigo",
+   "title": "Il castigo",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "L",
+   "duration": 244,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-castigo.mp3"
   }
  ],
  "blocked": [

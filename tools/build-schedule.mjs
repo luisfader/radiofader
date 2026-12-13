@@ -158,8 +158,14 @@ const isEvening = t => t.voice !== "talk" && nmRe.test(t.title || "");
 const MO = { from: "05:00", to: "12:00", re: "утр|рассвет|заря|зари|зарёй|madrugad|amanec|despert|alba|aurora|alborada|(?:la|nuestra|esta|cada|una) mañana|buen(?:os)? d[ií]as?|mattin|buongiorno|morning|sunrise|dawn|matin|réveil", ...(S.rules.morningOnly || {}) };
 const moRe = new RegExp("(?<!\\p{L})(" + MO.re + ")", "iu"), moA = hm(MO.from), moB = hm(MO.to);
 const isMorning = t => t.voice !== "talk" && moRe.test(t.title || "") && !nmRe.test(t.title || "");
+// rules.eveningOnly {from,to,re}: песни, которые звучат только вечером (по умолчанию 18:00–24:00, re пустой — правило выключено)
+// (Луис, 2026-12-13: «Il castigo» — «пусть звучит вечером»)
+const EO = { from: "18:00", to: "24:00", re: "", ...(S.rules.eveningOnly || {}) };
+const eoRe = EO.re ? new RegExp("(?<!\\p{L})(" + EO.re + ")", "iu") : null, eoA = hm(EO.from), eoB = hm(EO.to);
+const inEvening = s => eoA <= eoB ? (s >= eoA && s < eoB) : (s >= eoA || s < eoB);
+const isEveningOnly = t => !!eoRe && t.voice !== "talk" && eoRe.test(t.title || "");
 let NOW = -1; // секунда суток, для которой сейчас выбирается песня
-const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t)) && !((NOW < moA || NOW >= moB) && isMorning(t));
+const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t)) && !((NOW < moA || NOW >= moB) && isMorning(t)) && !(isEveningOnly(t) && !inEvening(NOW));
 // rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
