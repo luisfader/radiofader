@@ -55,6 +55,8 @@ const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
     { ...f, days: [datedWeekday], at: change.moveTo },
   ];
 });
+// datedOverrides[дата].podcastsAdd: [{id, at, highlight}] — выпуск только в этот день (Луис, 2026-12-13: премьера подкаста о «Сияющем горизонте»)
+for (const x of dated?.podcastsAdd || []) fixedPodcasts.push({ ...x, days: [datedWeekday], dated: true });
 const fixedSpots = S.fixedSpots || [];
 const FIX = [
   ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
