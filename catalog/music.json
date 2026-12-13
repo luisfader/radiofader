@@ -8425,6 +8425,25 @@
    "program": "fixed-time",
    "duration": 182,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-de-invierno.mp3"
+  },
+  {
+   "id": "es-new-amanecer-de-invierno",
+   "title": "Amanecer de invierno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 311,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-de-invierno.mp3"
   }
  ]
 }
