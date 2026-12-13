@@ -273,11 +273,34 @@
   ],
   "bigEpisodeMin": 600,
   "exclude": [
-   "ot-portovyh-bordelej-ru"
+   "ot-portovyh-bordelej-ru",
+   "borhes-internet-ru"
   ],
+  "_noteExclude20261213": "Луис, 2026-12-13: выпуск 1 «Литературного понедельника» (Борхес) заменён выпуском 2 и в ротацию не идёт.",
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "malenkij-princ-ru": {
+    "_note": "Луис, 2026-12-13: «Механика человеческой души в «Маленьком принце»» — 3 части (разрез в 4:46 и 9:19), между ними инструментальная музыка Луиса Фадера: «Eterno» и «Abrazos nocturnos II».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/malenkij-princ/malenkij-princ-ru-1.mp3",
+      "duration": 286.98
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/malenkij-princ/malenkij-princ-ru-2.mp3",
+      "duration": 273.53
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/malenkij-princ/malenkij-princ-ru-3.mp3",
+      "duration": 217.23
+     }
+    ],
+    "between": [
+     "es-new-eterno",
+     "es-new-abrazos-nocturnos-ii"
+    ]
+   },
    "tajna-chyornyh-piramid-ru": {
     "_note": "Луис, 2026-12-13: «Тайна чёрных пирамид в романе «Координаты любви»» — 4 части (разрез по паузам), между ними инструментальная музыка: «В пустыне», «Таинственный полумрак», «Крепость в полумраке».",
     "parts": [
@@ -354,8 +377,8 @@
     "highlight": true
    },
    {
-    "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес.",
-    "id": "borhes-internet-ru",
+    "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес (7.12), выпуск 2 — «Маленький принц» (с 14.12). Для нового выпуска поменять id здесь и в split.",
+    "id": "malenkij-princ-ru",
     "days": [
      1
     ],
