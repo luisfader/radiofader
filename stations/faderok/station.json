@@ -66,18 +66,14 @@
    "it-new-il-tuo-nome-magico-ii",
    "drakon-1-05-iscelennoe-serdce",
    "corazonada-2-05-rutas",
-   "it-new-il-sorriso-proibito",
    "it-new-pizza-al-salmone",
    "horizonte-1-16-polozhim-klyuchi",
-   "maschera-1-10-duecento-anni",
    "horizonte-1-17-o-chyom-my-mechtaem",
    "horizonte-1-19-ona-ne-dyshit",
-   "es-new-te-espero",
    "predchuvstvie-1-strasti-version-de-combate",
    "misterio-1-12-noche-sin-calma",
    "predchuvstvie-1-11-empezar-de-nuevo",
    "it-new-il-mistero-del-nostro-amore",
-   "momento-1-01-tre-fermate-dopo",
    "corazonada-2-10-imperfeccion",
    "corazonada-2-01-la-lucha-de-a-dos",
    "volny-4-08-begi",
@@ -90,7 +86,6 @@
    "predchuvstvie-1-07b-romanticheskij-haos-oksana",
    "horizonte-1-13-gryaznye-gryozy",
    "horizonte-1-08-tvoya-zadnica",
-   "maska-2-15-il-mistero-piu-grande",
    "it-new-non-piangere",
    "it-new-contro-il-muro",
    "tr-new-sen-benim-kalemsin",
@@ -103,6 +98,26 @@
    {
     "id": "corazonada-3-13-mujer-intrigadora",
     "why": "Luis, 2026-12-07: «Mujer intrigadora» no es rock"
+   },
+   {
+    "id": "es-new-te-espero",
+    "why": "Luis, 2026-12-13: «Te espero» no es rock"
+   },
+   {
+    "id": "momento-1-01-tre-fermate-dopo",
+    "why": "Luis, 2026-12-13: «Tre fermate dopo» no es rock"
+   },
+   {
+    "id": "maschera-1-10-duecento-anni",
+    "why": "Luis, 2026-12-13: «Duecento anni» no es rock"
+   },
+   {
+    "id": "maska-2-15-il-mistero-piu-grande",
+    "why": "Luis, 2026-12-13: «Il mistero più grande» no es rock"
+   },
+   {
+    "id": "it-new-il-sorriso-proibito",
+    "why": "Luis, 2026-12-13: «Il sorriso proibito» no es rock"
    }
   ]
  },
