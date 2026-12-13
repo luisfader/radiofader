@@ -3633,6 +3633,25 @@
    "style": "tango",
    "duration": 311,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-de-invierno.mp3"
+  },
+  {
+   "id": "it-new-il-mondo-senza-te",
+   "title": "Il mondo senza te",
+   "artist": "Antitango",
+   "world": "extra-antitango-it",
+   "worldTitle": "Antitango",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "ru": "Новые песни",
+    "es": "Nuevos temas"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "L",
+   "style": "tango",
+   "duration": 184,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-mondo-senza-te.mp3"
   }
  ],
  "blocked": [
