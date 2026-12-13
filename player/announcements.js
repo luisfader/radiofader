@@ -6,6 +6,8 @@
  *   3) anuncios escritos a mano en station.json «announcements»:
  *      [{ "title": "…", "text": "…", "from": "2026-12-09", "until": "2026-12-15", "days": [3] }]
  *      (from/until y days son opcionales; days = días de la semana de la radio, 0 = domingo).
+ *      Con "onAir": ["id-del-spot", …] el anuncio sale solo mientras suena ese spot (la publicidad
+ *      de una novela, por ejemplo), y mientras suena queda fijo: el recuadro no rota.
  */
 (function () {
   const RF = window.RadioFader;
@@ -148,16 +150,19 @@
   // ── 3) Anuncios escritos a mano (station.json «announcements») ─────────────
   function propios() {
     const n = now(), hoy = new Intl.DateTimeFormat("en-CA", { timeZone: S.timezone }).format(new Date());
+    const track = window.RadioFaderTrack;
     return (S.announcements || []).filter(a => (!a.from || a.from <= hoy) && (!a.until || a.until >= hoy) && (!a.days || a.days.includes(n.wd)))
+      .filter(a => !a.onAir || a.onAir.includes(track))
       .map(a => {
         const poster = a.image;
-        return [
+        const html = [
           poster ? `<img class="ad-image" src="${esc(poster.src)}" alt="${esc(poster.alt)}" width="${esc(poster.width)}" height="${esc(poster.height)}" decoding="async">` : "",
           a.kicker ? `<p class="ad-kicker">${esc(a.kicker)}</p>` : "",
           `<h4 class="ad-title">${esc(a.title || "")}</h4>`,
           a.text ? `<p class="ad-desc">${esc(a.text)}</p>` : "",
           a.link ? `<a class="ad-link" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkText || a.link)}</a>` : "",
         ].join("");
+        return { html, live: !!a.onAir };
       });
   }
 
@@ -177,7 +182,17 @@
   let slides = [], idx = 0, timer = null, paused = false, lastKey = "";
   function build() {
     const ev = eventos().map(e => ({ key: e.key + (e.in <= 0 ? "L" : ""), html: eventoHTML(e) }));
-    const own = propios().map((h, i) => ({ key: "a" + i, html: h }));
+    const mine = propios(), live = mine.filter(a => a.live);
+    // está sonando el spot de un anuncio «onAir»: ese anuncio queda solo y fijo mientras dure
+    if (live.length) {
+      const cur = slides[idx] && slides[idx].key;
+      slides = live.map((a, i) => ({ key: "live" + i, html: a.html }));
+      sec.hidden = false;
+      idx = Math.max(0, slides.findIndex(s => s.key === cur));
+      show(cur !== slides[idx].key);
+      return;
+    }
+    const own = mine.map((a, i) => ({ key: "a" + i, html: a.html }));
     const rk = ranking ? [{ key: "rank", html: rankingHTML() }] : [];
     // intercalado: lo que viene, el ranking, los anuncios propios… así nunca hay dos rankings seguidos
     const out = [];
@@ -211,6 +226,9 @@
   sec.addEventListener("mouseleave", () => { paused = false; });
   sec.addEventListener("focusin", () => { paused = true; });
   sec.addEventListener("focusout", () => { paused = false; });
+
+  // cambia lo que suena (player.js): un spot con anuncio «onAir» lo muestra al instante
+  document.addEventListener("radiofader:track", () => build());
 
   build();
   restart();
