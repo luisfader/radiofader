@@ -140,6 +140,17 @@
   "exclude": []
  },
  "rules": {
+  "trackRules": [
+   {
+    "_note": "Luis, 2026-12-13: versión nueva de «El tango de la confusión» (no reemplaza la original): solo por la tarde (13–20 MSK), una vez por día y al menos 3 h lejos de la original.",
+    "ids": ["es-new-el-tango-de-la-confusion-diciembre-2026"],
+    "from": "13:00",
+    "to": "20:00",
+    "maxPerDay": 1,
+    "farFrom": ["corazonada-3-15-el-tango-de-la-confusion"],
+    "farMin": 180
+   }
+  ],
   "songSeparationMin": 90,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [

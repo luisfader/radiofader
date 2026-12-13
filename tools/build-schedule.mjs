@@ -165,7 +165,24 @@ const eoRe = EO.re ? new RegExp("(?<!\\p{L})(" + EO.re + ")", "iu") : null, eoA 
 const inEvening = s => eoA <= eoB ? (s >= eoA && s < eoB) : (s >= eoA || s < eoB);
 const isEveningOnly = t => !!eoRe && t.voice !== "talk" && eoRe.test(t.title || "");
 let NOW = -1; // секунда суток, для которой сейчас выбирается песня
-const capOk = t => playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t)) && !((NOW < moA || NOW >= moB) && isMorning(t)) && !(isEveningOnly(t) && !inEvening(NOW));
+let ABS = -1; // абсолютная секунда недели, для которой сейчас выбирается песня
+// rules.trackRules [{ids, from, to, maxPerDay, farFrom, farMin}]: правила для отдельных песен по id —
+// окно времени (from–to), максимум раз в сутки, selfMin — минут между своими повторами и «подальше от» других песен (farMin минут в обе стороны).
+// (Луис, 2026-12-13: новая версия «El tango de la confusión» — только днём и подальше от оригинала)
+const TRULES = (S.rules.trackRules || []).map(r => ({ ...r, a: r.from ? hm(r.from) : null, b: r.to ? hm(r.to) : null, far: (r.farMin || 0) * 60 }));
+const inWin = (s, a, b) => a <= b ? (s >= a && s < b) : (s >= a || s < b);
+const farOk = (ids, far) => ids.every(o => Math.abs(ABS - (lastPlayed.get(o) ?? -1e9)) >= far);
+const trOk = t => TRULES.every(r => {
+  if (r.ids.includes(t.id)) {
+    if (r.a != null && !inWin(NOW, r.a, r.b)) return false;
+    if (r.maxPerDay != null && playsToday(t.id) >= r.maxPerDay) return false;
+    if (r.selfMin && ABS - (lastPlayed.get(t.id) ?? -1e9) < r.selfMin * 60) return false;
+    if (r.farFrom && !farOk(r.farFrom, r.far)) return false;
+  }
+  if (r.farFrom && r.farFrom.includes(t.id) && !farOk(r.ids, r.far)) return false;
+  return true;
+});
+const capOk = t => trOk(t) && playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < nmB && isEvening(t)) && !((NOW < moA || NOW >= moB) && isMorning(t)) && !(isEveningOnly(t) && !inEvening(NOW));
 // rules.varietyPower: чем больше, тем сильнее редко звучавшие песни вытесняют частые (по неделе)
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
@@ -175,7 +192,7 @@ const recentWorlds = [];
 // вес по настроению: первое настроение части — главное (утро: E, день: F, вечер: A …)
 const moodW = (part, m) => { if (m === "*") return 1; const i = part.moods.indexOf(m); return i < 0 ? 0.3 : [8, 3, 1.5, 1, 1][i]; };
 function chooseSong(part, absT, slot) {
-  NOW = absT % DAY;
+  NOW = absT % DAY; ABS = absT;
   // pattern, например "IIIIS": четыре инструментала, потом песня — по кругу
   if (part.tracks) {
     // передача со своим списком (например, «Olor a tango»)
@@ -204,6 +221,7 @@ function chooseSong(part, absT, slot) {
   if (!c.length) c = pool.filter(t => ok(t, sepSec));
   if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
   if (!c.length) c = pool.filter(capOk);
+  if (!c.length) c = pool.filter(trOk);
   if (!c.length) c = pool;
   return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
 }
@@ -334,7 +352,7 @@ for (let wd = 0; wd < 7; wd++) {
           items.push({ t, type: "spot", id: ad.id, part: part.name }); t += ad.duration + GAP;
           if (k === ads.length - 1 && !ab.songsAfterLast) return;
           for (let n = 0; n < (ab.songsBetween || 2); n++) {
-            const abs = wd * DAY + t; NOW = t;
+            const abs = wd * DAY + t; NOW = t; ABS = abs;
             let c = ab.songs.filter(x => capOk(x) && (abs - (lastPlayed.get(x.id) ?? -1e9)) >= sepSec);
             if (!c.length) c = ab.songs.filter(capOk);
             if (!c.length) c = ab.songs;

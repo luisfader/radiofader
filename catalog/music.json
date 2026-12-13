@@ -8553,6 +8553,25 @@
    "mood": "*",
    "duration": 191,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/dare-passione.mp3"
+  },
+  {
+   "id": "es-new-el-tango-de-la-confusion-diciembre-2026",
+   "title": "El tango de la confusión (diciembre 2026)",
+   "artist": "Radio Tango",
+   "world": "extra-radio-tango",
+   "worldTitle": "Radio Tango",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "style": "tango",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tango-de-la-confusion-diciembre-2026.mp3"
   }
  ]
 }

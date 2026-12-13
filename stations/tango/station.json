@@ -88,7 +88,8 @@
    "corazonada-3-13-mujer-intrigadora",
    "corazonada-3-14-aquella-vez",
    "es-new-amanecer-de-invierno",
-   "it-new-il-mondo-senza-te"
+   "it-new-il-mondo-senza-te",
+   "es-new-el-tango-de-la-confusion-diciembre-2026"
   ],
   "fixed": []
  },
@@ -105,7 +106,23 @@
    4,
    7
   ],
-  "gapSec": 3
+  "gapSec": 3,
+  "trackRules": [
+   {
+    "_note": "Luis, 2026-12-13: versión nueva de «El tango de la confusión» (no reemplaza la original): solo por la tarde (13–20 MSK), hasta 2 veces por día (separadas 3 h) y lo más lejos posible de la original (acá la original suena casi cada hora, así que 25 min es lo máximo que entra).",
+    "ids": [
+     "es-new-el-tango-de-la-confusion-diciembre-2026"
+    ],
+    "from": "13:00",
+    "to": "20:00",
+    "maxPerDay": 2,
+    "selfMin": 180,
+    "farFrom": [
+     "corazonada-3-15-el-tango-de-la-confusion"
+    ],
+    "farMin": 25
+   }
+  ]
  },
  "dayparts": [
   {
