@@ -62,6 +62,7 @@
   ],
   "intlAllDay": true,
   "fixed": [
+   {"_note": "Луис, 2026-12-13: «Tiernos sentimientos» (Luis Fader y Natalia de Arte) — только ночью, каждый день ровно в 02:00 МСК.", "id": "es-new-tiernos-sentimientos", "days": [0, 1, 2, 3, 4, 5, 6], "at": "02:00"},
    {"_note": "Луис, 2026-12-13: новый альбом в «Ностальгии» (9 треков, ~25 мин, по порядку), через день с пн 14.12: пн, ср, пт, вс в 00:30 МСК (вторая половина передачи). Пока так; недельная сетка не даёт ровно каждые 48 ч (вс→вт).", "id": "nostalgia-album-ecos", "days": [1, 3, 5, 0], "at": "00:30", "highlight": true, "after": [{"type": "song", "id": "nostalgia-album-enero-de-2022"}, {"type": "song", "id": "nostalgia-album-lagrimas-de-princesa"}, {"type": "song", "id": "nostalgia-album-natalia"}, {"type": "song", "id": "nostalgia-album-prekrasnaya-zhenshchina"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-i"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-ii"}, {"type": "song", "id": "nostalgia-album-sonrisitas"}, {"type": "song", "id": "nostalgia-album-tu-esencia"}]},
    {
     "_note": "Луис, 2026-12-06: «Космический снегопад» каждый день ровно в 01:00 МСК (и только тогда).",

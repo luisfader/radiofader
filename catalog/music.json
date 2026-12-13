@@ -8680,6 +8680,24 @@
    "mood": "A",
    "duration": 209,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/ryadom-s-toboj.mp3"
+  },
+  {
+   "id": "es-new-tiernos-sentimientos",
+   "title": "Tiernos sentimientos",
+   "artist": "Luis Fader y Natalia de Arte",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 217,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tiernos-sentimientos.mp3"
   }
  ]
 }

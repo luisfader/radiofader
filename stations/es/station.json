@@ -69,7 +69,8 @@
    "es-new-ataque-de-nieve",
    "tr-new-sen-benim-kalemsin",
    "es-new-demostracion-empirica",
-   "ru-new-padenie"
+   "ru-new-padenie",
+   "es-new-tiernos-sentimientos"
   ],
   "minDuration": 90,
   "homeLangs": [
@@ -79,6 +80,7 @@
   ],
   "intlAllDay": true,
   "fixed": [
+   {"_note": "Luis, 2026-12-13: «Tiernos sentimientos» (Luis Fader y Natalia de Arte) solo de noche, todos los días a las 02:00 MSK.", "id": "es-new-tiernos-sentimientos", "days": [0, 1, 2, 3, 4, 5, 6], "at": "02:00"},
    {"_note": "Luis, 2026-12-13: álbum nuevo en «Nostalgia» (9 temas, ~25 min, en orden), cada dos días desde el lunes 14-dic: lunes, miércoles, viernes y domingo a las 00:30 MSK (segunda media hora del programa). Por ahora; la semana fija no puede repetir exacto cada 48 h (dom→mar).", "id": "nostalgia-album-ecos", "days": [1, 3, 5, 0], "at": "00:30", "highlight": true, "after": [{"type": "song", "id": "nostalgia-album-enero-de-2022"}, {"type": "song", "id": "nostalgia-album-lagrimas-de-princesa"}, {"type": "song", "id": "nostalgia-album-natalia"}, {"type": "song", "id": "nostalgia-album-prekrasnaya-zhenshchina"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-i"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-ii"}, {"type": "song", "id": "nostalgia-album-sonrisitas"}, {"type": "song", "id": "nostalgia-album-tu-esencia"}]},
    {
     "_note": "Луис, 2026-12-07: «Сила скрипки» каждый день ровно в 06:00 (и только тогда), на всех четырёх радио.",
