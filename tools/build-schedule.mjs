@@ -562,7 +562,9 @@ const out = {
 for (const spot of FIX.filter(f => f.type === "spot")) {
   for (const wd of spot.days) {
     if (dated && wd !== datedWeekday) continue; // в варианте на дату важен только этот день
-    if (!days[wd].items.some(item => item.id === spot.id && item.t === spot.at)) {
+    // spot.approx: N — достаточно попасть в ±N минут от времени (Луис, 2026-12-13: воскресный спот, «равномерно по дню», точная минута не важна)
+    const tol = spot.approx ? spot.approx * 60 : 0;
+    if (!days[wd].items.some(item => item.id === spot.id && Math.abs(item.t - spot.at) <= tol)) {
       throw new Error(`Спот ${spot.id} не запланирован в день ${wd} на ${clock(spot.at)}`);
     }
   }

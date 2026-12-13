@@ -685,7 +685,7 @@
    ]
   },
   "2026-12-13": {
-   "_note": "Луис, 2026-12-12: подкаст «Как африканский ритм превратился в финское танго» (finskoe-tango-ru) — только вс 13.12 в 13:00 МСК. Вставлен вручную в schedule.json → datedDays[\"2026-12-13\"] (день сохраняется при перегенерации); в каталог не добавлен, чтобы не попал в ротацию. Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно. В этот сохранённый день реклама вставлена вручную в schedule.json вместо позывных в 11:52 и 21:42 (по длине помещается, остальной эфир не сдвигается).",
+   "_note": "Луис, 2026-12-12: подкаст «Как африканский ритм превратился в финское танго» (finskoe-tango-ru) — только вс 13.12 в 13:00 МСК. Вставлен вручную в schedule.json → datedDays[\"2026-12-13\"] (день сохраняется при перегенерации); в каталог не добавлен, чтобы не попал в ротацию. Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно. В этот сохранённый день реклама вставлена вручную в schedule.json вместо позывных в 11:52 и 21:42 (по длине помещается, остальной эфир не сдвигается). Луис, 2026-12-13: воскресный спот (spot-ru-domingo) — сегодня 6 раз до конца дня, вручную вместо позывных в 14:30, 16:22, 18:24, 20:21, 22:07 и 23:41.",
    "spots": [
     {
      "id": "spot-ru-pokhititel-serdec",
@@ -734,6 +734,61 @@
    "title": "Объявление",
    "duration": 17.92,
    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/podcast-2026-12-10.mp3"
+    },
+  {
+   "_note": "Луис, 2026-12-13: воскресный спот (файл «Hoy es domingo») — только по воскресеньям, 6 раз в день, равномерно по дню.",
+   "id": "spot-ru-domingo",
+   "at": "09:30",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "id": "spot-ru-domingo",
+   "at": "12:15",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "id": "spot-ru-domingo",
+   "at": "14:45",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "id": "spot-ru-domingo",
+   "at": "17:15",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "id": "spot-ru-domingo",
+   "at": "20:30",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "id": "spot-ru-domingo",
+   "at": "22:45",
+   "days": [0],
+   "approx": 10,
+   "title": "Воскресный спот",
+   "duration": 19.67,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
   }
  ],
  "spots": {
