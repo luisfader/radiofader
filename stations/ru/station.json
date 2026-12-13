@@ -514,6 +514,12 @@
     "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],
     "from": "20:00",
     "to": "05:00"
+   },
+   {
+    "_note": "Луис, 2026-12-13: «Я вижу тебя во сне» («Машина снов») — только ночью, после 23:00 MSK (23:00–05:00).",
+    "ids": ["mashina-1-01-ya-vizhu-tebya-vo-sne"],
+    "from": "23:00",
+    "to": "05:00"
    }
   ],
   "eveningOnly": {
