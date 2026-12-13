@@ -122,38 +122,6 @@
     "at": "07:15"
    },
    {
-    "_note": "Луис, 2026-12-09: премьера «Спасибо, друзья!» сегодня (среда) четыре раза — 09:40, 13:30, 16:30, 23:10 МСК, разово — убрать после эфира.",
-    "id": "ru-new-spasibo-druzya",
-    "days": [
-     3
-    ],
-    "at": "09:40"
-   },
-   {
-    "_note": "Луис, 2026-12-09: премьера «Спасибо, друзья!» сегодня (среда) четыре раза — 09:40, 13:30, 16:30, 23:10 МСК, разово — убрать после эфира.",
-    "id": "ru-new-spasibo-druzya",
-    "days": [
-     3
-    ],
-    "at": "13:30"
-   },
-   {
-    "_note": "Луис, 2026-12-09: премьера «Спасибо, друзья!» сегодня (среда) четыре раза — 09:40, 13:30, 16:30, 23:10 МСК, разово — убрать после эфира.",
-    "id": "ru-new-spasibo-druzya",
-    "days": [
-     3
-    ],
-    "at": "16:30"
-   },
-   {
-    "_note": "Луис, 2026-12-09: премьера «Спасибо, друзья!» сегодня (среда) четыре раза — 09:40, 13:30, 16:30, 23:10 МСК, разово — убрать после эфира.",
-    "id": "ru-new-spasibo-druzya",
-    "days": [
-     3
-    ],
-    "at": "23:10"
-   },
-   {
     "_note": "Луис, 2026-12-09: «Caricias misteriosas» дважды в день — между 20 и 21 и ночью (20:40 и 03:30 МСК), только тогда.",
     "id": "ru-new-caricias-misteriosas",
     "days": [
@@ -304,6 +272,32 @@
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "tajna-chyornyh-piramid-ru": {
+    "_note": "Луис, 2026-12-13: «Тайна чёрных пирамид в романе «Координаты любви»» — 4 части (разрез по паузам), между ними инструментальная музыка: «В пустыне», «Таинственный полумрак», «Крепость в полумраке».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/tajna-chyornyh-piramid/tajna-chyornyh-piramid-ru-1.mp3",
+      "duration": 216.24
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/tajna-chyornyh-piramid/tajna-chyornyh-piramid-ru-2.mp3",
+      "duration": 146.55
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/tajna-chyornyh-piramid/tajna-chyornyh-piramid-ru-3.mp3",
+      "duration": 214.83
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/tajna-chyornyh-piramid/tajna-chyornyh-piramid-ru-4.mp3",
+      "duration": 148.0
+     }
+    ],
+    "between": [
+     "predchuvstvie-1-01-v-pustyne",
+     "volny-2-04-tainstvennyj-polumrak",
+     "volny-2-03-krepost-v-polumrake"
+    ]
+   },
    "serdce-drakona-ru": {
     "_note": "Луис, 2026-12-10: выпуск (19:30) разрезан по музыкальным перебивкам на 5 частей (каждая новая часть начинается с перебивки); между частями — музыка из «Сердца дракона».",
     "parts": [
@@ -421,6 +415,25 @@
      5
     ],
     "at": "14:00",
+    "highlight": true
+   },
+   {
+    "_note": "Луис, 2026-12-13: «Таинственная ночь» (русская версия «Notte di Mistero» / «Noche misteriosa») — по средам и пятницам в 23:00 МСК, по воскресеньям в 22:00 (в 23:00 воскресенья — «Романтический вечер»). Выпуск разрезан на 4 части по паузам, между частями — инструментальная музыка; потом таинственная музыка до конца часа.",
+    "id": "tajna-chyornyh-piramid-ru",
+    "days": [
+     3,
+     5
+    ],
+    "at": "23:00",
+    "highlight": true
+   },
+   {
+    "_note": "Луис, 2026-12-13: «Таинственная ночь» (русская версия «Notte di Mistero» / «Noche misteriosa») — по средам и пятницам в 23:00 МСК, по воскресеньям в 22:00 (в 23:00 воскресенья — «Романтический вечер»). Выпуск разрезан на 4 части по паузам, между частями — инструментальная музыка; потом таинственная музыка до конца часа.",
+    "id": "tajna-chyornyh-piramid-ru",
+    "days": [
+     0
+    ],
+    "at": "22:00",
     "highlight": true
    },
    {
@@ -589,6 +602,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -604,6 +618,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -619,6 +634,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -634,6 +650,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -649,6 +666,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -664,6 +682,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -679,6 +698,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -694,6 +714,7 @@
       "21:40"
      ],
      "title": "Реклама · «Похититель сердец»",
+     "approx": 2,
      "duration": 21.19,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-pokhititel-serdec-musica.mp3"
     }
@@ -921,6 +942,32 @@
   }
  ],
  "specials": [
+  {
+   "_note": "Луис, 2026-12-13: «Таинственная ночь» (русская версия «Notte di Mistero» / «Noche misteriosa») — по средам и пятницам в 23:00 МСК, по воскресеньям в 22:00 (в 23:00 воскресенья — «Романтический вечер»). Выпуск разрезан на 4 части по паузам, между частями — инструментальная музыка; потом таинственная музыка до конца часа.",
+   "days": [
+    3,
+    5
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Таинственная ночь",
+   "desc": "По средам и пятницам в 23:00 (по воскресеньям в 22:00) — тайны, загадки и легенды, а между рассказами инструментальная музыка. Сейчас: тайна чёрных пирамид в романе «Координаты любви». Потом таинственная музыка до конца часа.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0
+   ],
+   "from": "22:00",
+   "to": "23:00",
+   "name": "Таинственная ночь",
+   "desc": "Воскресенье, 22:00 — тайны, загадки и легенды с инструментальной музыкой между рассказами. Сейчас: тайна чёрных пирамид в романе «Координаты любви». Потом таинственная музыка, а в 23:00 — «Романтический вечер».",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
   {
    "_note": "Воскресенье 23:00–24:00 (Луис, 2026-12-06). В начале — выпуски с program=romanticheskij-vecher (extra.json), дальше романтические песни.",
    "days": [
@@ -1166,6 +1213,12 @@
   "Тихий час": {
    "22:00": "Тёплый плед",
    "23:00": "Колыбельная для взрослых"
+  },
+  "Таинственная ночь": {
+   "22:00": "Тайны и легенды",
+   "22:10": "Музыка из темноты",
+   "23:00": "Тайны и легенды",
+   "23:10": "Музыка из темноты"
   },
   "Романтический вечер": {
    "23:00": "Истории о любви",

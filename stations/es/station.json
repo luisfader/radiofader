@@ -17,6 +17,8 @@
   "podcast": "Podcast",
   "song": "Canción",
   "instrumental": "Instrumental",
+  "part": "parte",
+  "partOf": "de",
   "loading": "Sintonizando…",
   "error": "No se pudo cargar el tema, pasamos al siguiente…",
   "volume": "Volumen",
@@ -137,7 +139,48 @@
   ],
   "bigEpisodeMin": 600,
   "repeatShort": true,
-  "exclude": []
+  "exclude": [],
+  "fixed": [
+   {
+    "_note": "Luis, 2026-12-13: «Noche misteriosa» (versión en castellano de «Notte di Mistero») — domingos, miércoles y viernes a las 23:00 MSK. El episodio va en 4 partes cortadas en pausas, con música instrumental entre partes; después música misteriosa hasta medianoche.",
+    "id": "mitos-eslavos-taiga-es",
+    "days": [
+     0,
+     3,
+     5
+    ],
+    "at": "23:00",
+    "highlight": true
+   }
+  ],
+  "split": {
+   "mitos-eslavos-taiga-es": {
+    "_note": "Luis, 2026-12-13: «Mitos eslavos en la taiga siberiana» — 4 partes (cortes en pausas), entre partes música instrumental de «Северная любовь»: «Северный остров», «Ледяные объятия», «Мелодия-призрак».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-eslavos-taiga/mitos-eslavos-taiga-es-1.mp3",
+      "duration": 173.74
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-eslavos-taiga/mitos-eslavos-taiga-es-2.mp3",
+      "duration": 147.02
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-eslavos-taiga/mitos-eslavos-taiga-es-3.mp3",
+      "duration": 149.16
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-eslavos-taiga/mitos-eslavos-taiga-es-4.mp3",
+      "duration": 197.93
+     }
+    ],
+    "between": [
+     "severnaya-1-04",
+     "severnaya-1-07",
+     "severnaya-1-08"
+    ]
+   }
+  }
  },
  "rules": {
   "trackRules": [
@@ -323,6 +366,21 @@
  "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción.",
  "specials": [
   {
+   "_note": "Luis, 2026-12-13: «Noche misteriosa» (versión en castellano de «Notte di Mistero») — domingos, miércoles y viernes a las 23:00 MSK. El episodio va en 4 partes cortadas en pausas, con música instrumental entre partes; después música misteriosa hasta medianoche.",
+   "days": [
+    0,
+    3,
+    5
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Noche misteriosa",
+   "desc": "Domingos, miércoles y viernes a las 23:00: misterios, mitos y leyendas, con música instrumental entre relato y relato. Esta vez: mitos eslavos en la taiga siberiana. Después, música misteriosa hasta la medianoche.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
    "_note": "Domingos 18–19: la hora del tango (Luis, 2026-12-06). Va todo lo de Antitango y lo que suene a tango (electrotango incluido): sumar los ids acá.",
    "days": [
     0
@@ -448,6 +506,10 @@
   "Hora tranquila": {
    "22:00": "Manta y té",
    "23:00": "Canciones de cuna para grandes"
+  },
+  "Noche misteriosa": {
+   "23:00": "Mitos y leyendas",
+   "23:10": "Música en la oscuridad"
   },
   "Aroma a tango": {
    "18:00": "Bandoneón y arrabal",
