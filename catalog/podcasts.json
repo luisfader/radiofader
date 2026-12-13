@@ -447,6 +447,26 @@
    "desc": "Chiara ci porta a Sinea, sotto la pioggia della discordia: un piccolo caffè, un disegno, una volpe che parla, le onde di luce turchese e rosa e il viaggio verso Verdegrado. Senza svelare il finale.",
    "credit": "Voce generata con ElevenLabs · elevenlabs.io",
    "src": "https://luisfader.github.io/podcasts/podcasts/onde-d-amore-it.mp3"
+  },
+  {
+   "id": "tajna-chyornyh-piramid-ru",
+   "lang": "ru",
+   "series": "Таинственная ночь",
+   "title": "Тайна чёрных пирамид в романе «Координаты любви»",
+   "issue": "Таинственная ночь · Выпуск 1 · 13 декабря 2026",
+   "duration": 725.37,
+   "desc": "Тайна чёрных пирамид в романе «Координаты любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/tajna-chyornyh-piramid/tajna-chyornyh-piramid-ru-1.mp3"
+  },
+  {
+   "id": "mitos-eslavos-taiga-es",
+   "lang": "es",
+   "series": "Noche misteriosa",
+   "title": "Mitos eslavos en la taiga siberiana",
+   "issue": "Noche misteriosa · Episodio 1 · 13 de diciembre de 2026",
+   "duration": 667.85,
+   "desc": "Mitos eslavos en la taiga siberiana.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-eslavos-taiga/mitos-eslavos-taiga-es-1.mp3"
   }
  ]
 }

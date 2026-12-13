@@ -63,7 +63,7 @@ const FIX = [
   ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
   ...(dated?.spots || []).flatMap(spot => {
     const p = spot.src ? spot : fixedSpots.find(x => x.id === spot.id);
-    return [].concat(spot.at).map(at => ({ id: spot.id, at, days: [datedWeekday], p, type: "spot", dated: true }));
+    return [].concat(spot.at).map(at => ({ id: spot.id, at, days: [datedWeekday], p, type: "spot", dated: true, ...(spot.approx && { approx: spot.approx }) }));
   }),
 ].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // S.podcasts.split: длинный выпуск разрезан на части (свои MP3), между частями — песни по списку between
