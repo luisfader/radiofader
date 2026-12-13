@@ -7994,7 +7994,7 @@
    "artist": "Радио Фадер",
    "series": "Литературный понедельник",
    "issue": "Заставка программы",
-   "desc": "Заставка программы «Литературный понедельник»: разбор самых важных произведений и писателей человечества.",
+   "desc": "Заставка программы «Литературный понедельник»: разбор самых важных произведений и писателей человечества. Фоном — «Небесные слёзы».",
    "world": "extra-luis-fader-ru",
    "worldTitle": "Luis Fader",
    "disc": "Литературный понедельник",
@@ -8002,7 +8002,7 @@
    "voice": "talk",
    "mood": "E",
    "program": "fixed-time",
-   "duration": 18,
+   "duration": 22,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/literaturnyj-ponedelnik-zastavka.mp3"
   },
   {
