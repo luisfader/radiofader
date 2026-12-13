@@ -91,7 +91,8 @@
    "tr-new-sen-benim-kalemsin",
    "predchuvstvie-1-10-motivacion-38",
    "ru-new-my-vdvoyom",
-   "ru-new-padenie"
+   "ru-new-padenie",
+   "es-new-destruyesuenos"
   ],
   "fixed": [],
   "_removed": [
@@ -195,6 +196,24 @@
    "from": "03:00",
    "to": "04:00",
    "program": "faderok-notturno"
+  }
+ ],
+ "announcements": [
+  {
+   "_note": "Луис, 2026-12-13: премьера «Destruyesueños» (Proyecto R). Только сегодня.",
+   "kicker": "Премьера · сегодня 19:00",
+   "title": "«Destruyesueños» — Proyecto R",
+   "text": "Самая тяжёлая песня Proyecto R: хрустальные башни, безликие руки и крик «Проснись!». Премьера сегодня в 19:00 по Москве, повтор в 21:03 на Faderok.",
+   "from": "2026-12-13",
+   "until": "2026-12-13"
+  },
+  {
+   "_note": "Луис, 2026-12-13: новая песня в ротации Faderok. Показывать до 27-dic.",
+   "kicker": "Новая песня",
+   "title": "«Destruyesueños» — Proyecto R",
+   "text": "Новая песня Proyecto R — «Разрушитель снов» — теперь в эфире Faderok: тяжёлый рок на испанском, гроулинг и индастриал. Делайте громче!",
+   "from": "2026-12-14",
+   "until": "2026-12-27"
   }
  ]
 }
