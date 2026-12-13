@@ -8535,6 +8535,24 @@
    "mood": "*",
    "duration": 232,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/il-nome-che-non-diro-mai.mp3"
+  },
+  {
+   "id": "it-new-dare-passione",
+   "title": "Dare passione",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 191,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/dare-passione.mp3"
   }
  ]
 }
