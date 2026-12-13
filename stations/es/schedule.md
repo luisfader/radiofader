@@ -196,7 +196,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:21 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
 - 07:24 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
 - 07:27 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 07:37 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 - 07:40 📻 _Identificación · Buen despertar_
@@ -262,7 +262,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:20 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 - 10:24 ♪ Духи гор · _Дикий час: Духи гор_ (3:24)
 - 10:27 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
 - 10:37 ♪ Kralica · _La hora salvaje_ (2:42)
@@ -720,7 +720,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:23 📻 _Identificación · Los Andes_
 - 07:23 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 - 07:27 𝄞 Amor estelar · _Romance estelar_ (2:24)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
 - 07:36 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
 - 07:39 ♪ Ветар и љубав · _Дикий час: Духи гор_ (3:22)
@@ -787,7 +787,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:22 📻 _Identificación · Noche sin calma_
 - 10:22 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
 - 10:26 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 10:37 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
@@ -1252,7 +1252,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:23 📻 _Identificación · Los Andes_
 - 07:23 𝄞 Amor del norte · _Amor del norte_ (3:16)
 - 07:26 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
 - 07:36 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
 - 07:38 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
@@ -1317,7 +1317,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:21 ♪ В горах · _Дикий час: Духи гор_ (2:42)
 - 10:24 𝄞 Corazón sanado · _Corazón de dragón_ (3:19)
 - 10:27 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
 - 10:36 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
@@ -1776,7 +1776,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:20 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
 - 07:23 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 07:27 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
 - 07:36 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 07:39 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
@@ -1842,7 +1842,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:22 📻 _Identificación · Noche sin calma_
 - 10:22 𝄞 Empezar de nuevo · _La Corazonada_ (3:54)
 - 10:26 𝄞 Los justos · _La Corazonada_ (3:24)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
 - 10:37 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
@@ -2304,7 +2304,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:23 📻 _Identificación · Los Andes_
 - 07:23 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 07:27 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Are You Available? · _A Man from the Future_ (3:33)
 - 07:36 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
 - 07:41 📻 _Identificación · Buen despertar_
@@ -2369,7 +2369,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:22 📻 _Identificación · Noche sin calma_
 - 10:23 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
 - 10:26 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Humanidad · _Proyecto R: Nuestra Utopía_ (4:20)
 - 10:38 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
@@ -2830,7 +2830,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:21 📻 _Identificación · Los Andes_
 - 07:21 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
 - 07:25 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
 - 07:36 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 - 07:40 📻 _Identificación · Buen despertar_
@@ -2896,7 +2896,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:20 ♪ Kralica · _Дикий час: Духи гор_ (2:54)
 - 10:23 𝄞 La ciudad acechada · _La voz_ (3:28)
 - 10:27 ♪ La aurora — Proyecto R · _Nuevos temas_ (2:41)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Mañana — Luis Fader · _Nuevos temas_ (3:20)
 - 10:37 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
@@ -3358,7 +3358,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 07:21 📻 _Identificación · Los Andes_
 - 07:21 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
 - 07:25 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 07:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 07:35 ♪ Besos secretos — Luis Fader · _Nuevos temas_ (3:14)
 - 07:38 ♪ Juego peligroso — Luis Fader · _Nuevos temas_ (2:21)
@@ -3425,7 +3425,7 @@ Fonoteca de la estación: 206 temas (126 canciones, 80 instrumentales), 11 h 9 m
 - 10:22 📻 _Identificación · Noche sin calma_
 - 10:22 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
 - 10:25 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 10:30 ♪ Mañana de invierno — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:02)
+- 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
 - 10:36 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
