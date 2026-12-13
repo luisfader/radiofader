@@ -276,7 +276,8 @@
    "es-new-madrugada-de-ensueno",
    "es-new-besos-secretos",
    "es-new-la-encantadora",
-   "es-new-amanecer-de-invierno"
+   "es-new-amanecer-de-invierno",
+   "it-new-il-mondo-senza-te"
   ],
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it.",
   "_noteNew20261211": "Луис, 2026-12-11: «La cumbia de combate» (Los Salvajes de Las Heras) звучит на ru и es.",
@@ -446,6 +447,10 @@
   ]
  },
  "rules": {
+  "morningOnly": {
+   "_note": "Луис, 2026-12-13: «Il mondo senza te» — только утром (05–12 MSK). Остальное — стандартное правило из build-schedule.",
+   "re": "утр|рассвет|заря|зари|зарёй|madrugad|amanec|despert|alba|aurora|alborada|(?:la|nuestra|esta|cada|una) mañana|buen(?:os)? d[ií]as?|mattin|buongiorno|morning|sunrise|dawn|matin|réveil|il mondo senza te"
+  },
   "songSeparationMin": 90,
   "maxPerDay": 3,
   "varietyPower": 2,
