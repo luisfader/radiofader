@@ -253,7 +253,12 @@
    "es-new-te-espero",
    "momento-1-01-tre-fermate-dopo",
    "maschera-1-10-duecento-anni",
-   "it-new-il-sorriso-proibito"
+   "it-new-il-sorriso-proibito",
+   "es-new-abrazos-nocturnos-ii",
+   "es-new-las-manos-y-las-cartas",
+   "es-new-la-provocadora",
+   "es-new-locos-de-amor",
+   "es-new-palpitos"
   ],
   "_noteNew20261213c": "Луис, 2026-12-13: «Te espero», «Tre fermate dopo», «Duecento anni», «Il mistero più grande», «Il sorriso proibito» — не рок, убраны с Faderok; здесь звучат только вечером (eveningOnly).",
   "_noteNew20261213b": "Луис, 2026-12-13: «Dove sei, amore mio?» — только на Onda alla Fader (убрана отсюда). «Prigioniera del Deserto» — только вечером (eveningOnly). «Il nome che non dirò mai» и «Dare passione» — на ru, it и «Волны любви».",
@@ -470,6 +475,14 @@
   ]
  },
  "rules": {
+  "trackRules": [
+   {
+    "_note": "Luis, 2026-12-13: canciones nuevas de Luis Fader solo de noche (20:00–05:00 MSK) en ru, es e it.",
+    "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],
+    "from": "20:00",
+    "to": "05:00"
+   }
+  ],
   "eveningOnly": {
    "_note": "Луис, 2026-12-13: «Il castigo» и «Prigioniera del Deserto» — только вечером (18–24 MSK). Также (13.12) «Te espero», «Tre fermate dopo», «Duecento anni», «Il mistero più grande», «Il sorriso proibito» (точные названия, ^…$).",
    "re": "il castigo|prigioniera del deserto|^te espero$|^tre fermate dopo$|^duecento anni$|^il mistero più grande$|^il sorriso proibito$"

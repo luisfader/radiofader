@@ -8572,6 +8572,114 @@
    "style": "tango",
    "duration": 208,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tango-de-la-confusion-diciembre-2026.mp3"
+  },
+  {
+   "id": "es-new-abrazos-nocturnos-ii",
+   "title": "Abrazos nocturnos II",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 187,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/abrazos-nocturnos-ii.mp3"
+  },
+  {
+   "id": "es-new-las-manos-y-las-cartas",
+   "title": "Las manos y las cartas",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "duration": 193,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/las-manos-y-las-cartas.mp3"
+  },
+  {
+   "id": "es-new-la-provocadora",
+   "title": "La provocadora",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 157,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-provocadora.mp3"
+  },
+  {
+   "id": "es-new-locos-de-amor",
+   "title": "Locos de amor",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 167,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/locos-de-amor.mp3"
+  },
+  {
+   "id": "es-new-palpitos",
+   "title": "Pálpitos",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 162,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/palpitos.mp3"
+  },
+  {
+   "id": "ru-new-ryadom-s-toboj",
+   "title": "Рядом с тобой",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 209,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/ryadom-s-toboj.mp3"
   }
  ]
 }

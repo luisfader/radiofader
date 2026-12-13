@@ -171,7 +171,13 @@
    "es-new-madrugada-de-ensueno",
    "es-new-besos-secretos",
    "es-new-la-encantadora",
-   "ru-new-utro"
+   "ru-new-utro",
+   "es-new-abrazos-nocturnos-ii",
+   "es-new-las-manos-y-las-cartas",
+   "es-new-la-provocadora",
+   "es-new-locos-de-amor",
+   "es-new-palpitos",
+   "ru-new-ryadom-s-toboj"
   ],
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it."
  },
@@ -283,6 +289,14 @@
   }
  },
  "rules": {
+  "trackRules": [
+   {
+    "_note": "Luis, 2026-12-13: canciones nuevas de Luis Fader solo de noche (20:00–05:00 MSK) en ru, es e it.",
+    "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],
+    "from": "20:00",
+    "to": "05:00"
+   }
+  ],
   "songSeparationMin": 90,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [

@@ -128,7 +128,8 @@
    {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
-   "ru-new-utro"
+   "ru-new-utro",
+   "ru-new-ryadom-s-toboj"
   ],
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it."
  },
@@ -184,6 +185,12 @@
  },
  "rules": {
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-13: canciones nuevas de Luis Fader solo de noche (20:00–05:00 MSK) en ru, es e it.",
+    "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],
+    "from": "20:00",
+    "to": "05:00"
+   },
    {
     "_note": "Luis, 2026-12-13: versión nueva de «El tango de la confusión» (no reemplaza la original): solo por la tarde (13–20 MSK), una vez por día y al menos 3 h lejos de la original.",
     "ids": ["es-new-el-tango-de-la-confusion-diciembre-2026"],
