@@ -279,8 +279,10 @@
    "es-new-amanecer-de-invierno",
    "it-new-il-mondo-senza-te",
    "it-new-il-castigo",
-   "it-new-dove-sei-amore-mio"
+   "it-new-prigioniera-del-deserto",
+   "it-new-il-nome-che-non-diro-mai"
   ],
+  "_noteNew20261213b": "Луис, 2026-12-13: «Dove sei, amore mio?» — только на Onda alla Fader (убрана отсюда). «Prigioniera del Deserto» — только вечером (eveningOnly). «Il nome che non dirò mai» — на ru, it и «Волны любви».",
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it.",
   "_noteNew20261211": "Луис, 2026-12-11: «La cumbia de combate» (Los Salvajes de Las Heras) звучит на ru и es.",
   "_noteNew20261213": "Луис, 2026-12-13: танго «Amanecer de invierno» звучит на ru, es и Radio Tango (только утром, по правилу «amanecer»)."
@@ -450,8 +452,8 @@
  },
  "rules": {
   "eveningOnly": {
-   "_note": "Луис, 2026-12-13: «Il castigo» — только вечером (18–24 MSK).",
-   "re": "il castigo"
+   "_note": "Луис, 2026-12-13: «Il castigo» и «Prigioniera del Deserto» — только вечером (18–24 MSK).",
+   "re": "il castigo|prigioniera del deserto"
   },
   "morningOnly": {
    "_note": "Луис, 2026-12-13: «Il mondo senza te» — только утром (05–12 MSK). Остальное — стандартное правило из build-schedule.",
