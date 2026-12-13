@@ -1770,6 +1770,177 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/horizonte.mp3"
   },
   {
+   "id": "nostalgia-album-ecos",
+   "title": "Ecos",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 169,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-ecos.mp3"
+  },
+  {
+   "id": "nostalgia-album-enero-de-2022",
+   "title": "Enero de 2022",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 132,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-enero-de-2022.mp3"
+  },
+  {
+   "id": "nostalgia-album-lagrimas-de-princesa",
+   "title": "Lágrimas de princesa",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 187,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-lagrimas-de-princesa.mp3"
+  },
+  {
+   "id": "nostalgia-album-natalia",
+   "title": "Natalia",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 195,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-natalia.mp3"
+  },
+  {
+   "id": "nostalgia-album-prekrasnaya-zhenshchina",
+   "title": "Прекрасная женщина",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 181,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-prekrasnaya-zhenshchina.mp3"
+  },
+  {
+   "id": "nostalgia-album-protivostoyanie-i",
+   "title": "Противостояние I",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 148,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-protivostoyanie-i.mp3"
+  },
+  {
+   "id": "nostalgia-album-protivostoyanie-ii",
+   "title": "Противостояние II",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 133,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-protivostoyanie-ii.mp3"
+  },
+  {
+   "id": "nostalgia-album-sonrisitas",
+   "title": "Sonrisitas",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 165,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-sonrisitas.mp3"
+  },
+  {
+   "id": "nostalgia-album-tu-esencia",
+   "title": "Tu esencia",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nostalgia",
+   "discNames": {
+    "es": "Nostalgia",
+    "ru": "Ностальгия",
+    "it": "Nostalgia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "nostalgia-album",
+   "duration": 183,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-tu-esencia.mp3"
+  },
+  {
    "id": "es-new-corazon-de-invierno",
    "title": "Corazón de invierno",
    "artist": "Luis Fader",
