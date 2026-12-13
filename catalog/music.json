@@ -8499,6 +8499,42 @@
    "mood": "A",
    "duration": 163,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/dove-sei-amore-mio.mp3"
+  },
+  {
+   "id": "it-new-prigioniera-del-deserto",
+   "title": "Prigioniera del Deserto",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 192,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/prigioniera-del-deserto.mp3"
+  },
+  {
+   "id": "it-new-il-nome-che-non-diro-mai",
+   "title": "Il nome che non dirò mai",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 232,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-nome-che-non-diro-mai.mp3"
   }
  ]
 }
