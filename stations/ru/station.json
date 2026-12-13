@@ -301,6 +301,32 @@
      "es-new-abrazos-nocturnos-ii"
     ]
    },
+   "kak-zhivoj-golos-oksany-ru": {
+    "_note": "Луис, 2026-12-13: подкаст о романе «Сияющий горизонт» («Как живой голос Оксаны сломал алгоритм») — 4 части (разрез по паузам: 4:10, 9:03, 11:56), между ними песни из романа: «Прощай, плохая зима», «Предчувствие», «Дождь любви».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-1.mp3",
+      "duration": 249.86
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-2.mp3",
+      "duration": 293.09
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-3.mp3",
+      "duration": 172.93
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-4.mp3",
+      "duration": 335.83
+     }
+    ],
+    "between": [
+     "horizonte-1-06-proshchaj-plohaya-zima",
+     "horizonte-1-12-predchuvstvie",
+     "horizonte-1-02-dozhd-lyubvi"
+    ]
+   },
    "tajna-chyornyh-piramid-ru": {
     "_note": "Луис, 2026-12-13: «Тайна чёрных пирамид в романе «Координаты любви»» — 4 части (разрез по паузам), между ними инструментальная музыка: «В пустыне», «Таинственный полумрак», «Крепость в полумраке».",
     "parts": [
@@ -360,6 +386,17 @@
    }
   },
   "fixed": [
+   {
+    "_note": "Луис, 2026-12-13: подкаст о «Сияющем горизонте» — вт, чт, сб в 00:30 МСК (в «Ностальгии»; по пн, ср, пт, вс в 00:30 — альбом «Ностальгии»). Премьера — ночь с вс 13 на пн 14.12 в 01:04 (после «Космического снегопада»), см. datedOverrides 2026-12-14.",
+    "id": "kak-zhivoj-golos-oksany-ru",
+    "days": [
+     2,
+     4,
+     6
+    ],
+    "at": "00:30",
+    "highlight": true
+   },
    {
     "id": "anomalnyj-chas-ru",
     "days": [
@@ -645,6 +682,14 @@
  ],
  "datedOverrides": {
   "2026-12-14": {
+   "podcastsAdd": [
+    {
+     "_note": "Луис, 2026-12-13: премьера подкаста о «Сияющем горизонте» — сегодня ночью, около 00:30 МСК; в 00:30 понедельника уже стоит премьера альбома «Ностальгии», поэтому сразу после «Космического снегопада» (01:04), до «Brillos» в 01:30.",
+     "id": "kak-zhivoj-golos-oksany-ru",
+     "at": "01:04:31",
+     "highlight": true
+    }
+   ],
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
    "spots": [
     {
