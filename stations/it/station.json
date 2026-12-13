@@ -589,6 +589,18 @@
  },
  "announcements": [
   {
+   "from": "2026-12-13",
+   "until": "2026-12-13",
+   "title": "Oggi alle 18:00 · Ladro di cuori",
+   "text": "Puntata speciale su «Ladro di cuori» di Roberto Fader, il romanzo per chi studia l'italiano. Giulia presenta il libro e racconta come aiuta a imparare la lingua; poi «Cuore di ladro» di Laura e l'analisi del romanzo con i nostri relatori. Domenica 13 dicembre alle 18:00, ora di Mosca. A seguire, «A tavola con Lucrezia».",
+   "image": {
+    "src": "art/ladro-di-cuori.jpg",
+    "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
+    "width": 1024,
+    "height": 1447
+   }
+  },
+  {
    "from": "2026-12-10",
    "until": "2026-12-11",
    "title": "Nuova canzone · I tuoi occhi",
