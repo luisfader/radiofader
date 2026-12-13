@@ -477,6 +477,16 @@
    "duration": 610.3,
    "desc": "Учительница Кейт читает вместе с учениками первую главу романа «A Man from the Future» (Москва, 3024 год): слова главы, Present Simple и вопросы к тексту. Материалы урока в PDF — в «Анонсах».",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/english-on-radio-fader-02-ru.mp3"
+  },
+  {
+   "id": "malenkij-princ-ru",
+   "lang": "ru",
+   "series": "Литературный понедельник",
+   "title": "Механика человеческой души в «Маленьком принце»",
+   "issue": "Литературный понедельник · Выпуск 2 · 14 декабря 2026",
+   "duration": 777.74,
+   "desc": "Второй выпуск «Литературного понедельника»: механика человеческой души в «Маленьком принце» Антуана де Сент-Экзюпери.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/malenkij-princ/malenkij-princ-ru-1.mp3"
   }
  ]
 }
