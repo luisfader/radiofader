@@ -8481,6 +8481,24 @@
    "mood": "L",
    "duration": 244,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/il-castigo.mp3"
+  },
+  {
+   "id": "it-new-dove-sei-amore-mio",
+   "title": "Dove sei, amore mio?",
+   "artist": "La donna in rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La donna in rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 163,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/dove-sei-amore-mio.mp3"
   }
  ]
 }
