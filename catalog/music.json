@@ -4577,6 +4577,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/zhenshchina-iz-lepestkov/01-zhenshchina-iz-lepestkov.mp3"
   },
   {
+   "id": "mashina-1-01-ya-vizhu-tebya-vo-sne",
+   "title": "Я вижу тебя во сне",
+   "world": "mashina",
+   "worldTitle": "Машина снов",
+   "disc": "Машина снов",
+   "discNames": {
+    "es": "Машина снов",
+    "ru": "Машина снов",
+    "en": "Машина снов",
+    "it": "Машина снов"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 198,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mashina-snov/01-ya-vizhu-tebya-vo-sne.mp3"
+  },
+  {
    "id": "duhi-1-01-duhi-gor",
    "title": "Духи гор",
    "world": "duhi",
