@@ -37,6 +37,9 @@ const P = ctx.window.PORTAL;
 const music = [];
 const seen = new Set();
 for (const w of P.worlds) {
+  // Альбомы радиостанций («radio»: "ru" | "es" | "it") собраны из треков, которые уже есть
+  // в catalog/extra.json. В каталог их не берём, иначе у этих треков сменятся id и мир.
+  if (w.radio) continue;
   w.discs.forEach((disc, di) => {
     (disc.tracks || []).forEach((t, i) => {
       if (!t.src || seen.has(t.src)) return;
