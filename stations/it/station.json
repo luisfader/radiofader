@@ -60,7 +60,6 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico"],
   "excludeTracks": [
-   "it-new-vinceremo-tutti-per-uno",
    "maschera-1-i-tuoi-occhi",
    "ru-new-begi-so-mnoj",
    "es-new-insistente",
@@ -298,6 +297,7 @@
   }
  },
  "rules": {
+  "dailyTracks": ["it-new-vinceremo-tutti-per-uno"],
   "trackRules": [
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
