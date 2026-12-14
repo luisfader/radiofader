@@ -50,8 +50,6 @@
    "ru-new-pobeg-v-nebo",
    "ru-new-lyubov-v-nebe",
    "es-new-incomprension-de-amor",
-   "es-new-la-cumbia-de-combate",
-   "es-new-ataque-de-nieve",
    "horizonte-1-08-tvoya-zadnica",
    "ru-new-my-vdvoyom",
    "severnaya-1-05",
@@ -59,6 +57,9 @@
   ],
   "_noteExclude": "Луис, 2026-12-08: «Ядерный взрыв» (Таракан) и «Мы вдвоём» — только на Faderok, не на Radio Fader.",
   "minDuration": 90,
+  "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
+  "allowShort": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
+  "rotateProgramTracks": ["ru-new-spasibo-druzya"],
   "_note": "onde: итальянские названия тех же инструменталов, что уже есть в «Волнах любви» fr: песни на французском тоже звучат на русской станции (решение Луиса). tr: песни на турецком звучат на обеих станциях (решение Луиса).",
   "homeLangs": [
    "es",
@@ -246,6 +247,8 @@
    {"_note": "Луис, 2026-12-12: премьера «Mañana de invierno» — каждое утро дважды, в 07:30 и 10:30 МСК, только тогда (на Radio Fader и Radio Fader en español).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
+   "es-new-la-cumbia-de-combate",
+   "es-new-ataque-de-nieve",
    "es-new-lucecita",
    "es-new-madrugada-de-ensueno",
    "es-new-besos-secretos",
@@ -579,6 +582,7 @@
   ]
  },
  "rules": {
+  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
   "trackRules": [
    {
     "_note": "Luis, 2026-12-14: «Danza del amor» (instrumental) suena en la hora instrumental; en esta radio no hay una hora instrumental aparte, así que va en la trasnoche (01:00–05:00 MSK, cuatro instrumentales y una canción).",

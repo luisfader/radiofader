@@ -34,7 +34,8 @@ const M = S.music;
 // треки передач (track.program): звучат только в своей передаче (daypart.program), в начале часа
 const progTracks = music.filter(t => t.program);
 // music.allowShort: id треков, которым можно быть короче minDuration (Луис, 2026-12-14: «Tristeza y alegría», 1:07)
-const pool = music.filter(t => !t.program &&
+// music.rotateProgramTracks: id треков передач (track.program), которые всё же звучат в общей ротации (Луис, 2026-12-15: «Спасибо, друзья!»)
+const pool = music.filter(t => (!t.program || (M.rotateProgramTracks || []).includes(t.id)) &&
   (t.duration >= (M.minDuration || 0) || (M.allowShort || []).includes(t.id)) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
@@ -191,6 +192,8 @@ const capOk = t => trOk(t) && playsToday(t.id) < MAXD && !(NOW >= nmA && NOW < n
 const VP = S.rules.varietyPower || 1;
 const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0), VP);
 const plays = new Map();
+// rules.dailyTracks: id песен, которые должны прозвучать хотя бы раз в сутки — пока сегодня не звучали, их вес ×40 (Луис, 2026-12-15: «ponelas en rotación, al menos una vez al día»)
+const DAILY = new Set(S.rules.dailyTracks || []);
 const recentWorlds = [];
 
 // вес по настроению: первое настроение части — главное (утро: E, день: F, вечер: A …)
@@ -230,7 +233,7 @@ function chooseSong(part, absT, slot) {
   if (!c.length) c = P.filter(capOk);
   if (!c.length) c = P.filter(trOk);
   if (!c.length) c = P;
-  return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
+  return pickWeighted(c, t => moodW(part, t.mood) * freshW(t) * (DAILY.has(t.id) && !playsToday(t.id) ? 40 : 1));
 }
 
 const days = [];

@@ -69,15 +69,14 @@
    "ru-new-pobeg-v-nebo",
    "ru-new-lyubov-v-nebe",
    "es-new-incomprension-de-amor",
-   "es-new-la-cumbia-de-combate",
    "ondas-1-snova-osen",
-   "es-new-ataque-de-nieve",
    "tr-new-sen-benim-kalemsin",
-   "es-new-demostracion-empirica",
    "ru-new-padenie",
    "es-new-tiernos-sentimientos"
   ],
   "minDuration": 90,
+  "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
+  "allowShort": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
   "homeLangs": [
    "es",
    "it",
@@ -191,6 +190,7 @@
   }
  },
  "rules": {
+  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "es-new-demostracion-empirica", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
   "trackRules": [
    {
     "_note": "Luis, 2026-12-14: «Amor doloroso» — a la mañana y a la noche: una vez hacia las 09:00 y otra hacia las 22:00 MSK; nunca de tarde (ventana 22:00–10:00, hasta 2 por día).",

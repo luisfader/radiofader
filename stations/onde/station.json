@@ -60,6 +60,8 @@
    "ru-new-padenie"
   ],
   "minDuration": 90,
+  "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
+  "rotateProgramTracks": ["ru-new-spasibo-druzya"],
   "homeLangs": [
    "es",
    "it",
