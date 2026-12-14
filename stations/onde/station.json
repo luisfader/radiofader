@@ -66,7 +66,11 @@
    "ru"
   ],
   "intlAllDay": false,
+  "allowShort": [
+   "es-new-tristeza-y-alegria"
+  ],
   "includeTracks": [
+   "es-new-tristeza-y-alegria",
    "es-new-danza-del-amor",
    "es-new-amor-sin-limites",
    "es-new-te-amare",
@@ -137,9 +141,10 @@
  "rules": {
   "trackRules": [
    {
-    "_note": "Луис, 2026-12-14: «Danza del amor» («Танец любви» звучит только в «Часе инструментала» (23:00–24:00 МСК).",
+    "_note": "Луис, 2026-12-14: «Danza del amor» («Танец любви») и «Tristeza y alegría» («Грусть и радость», 1:07) звучат только в «Часе инструментала» (23:00–24:00 МСК).",
     "ids": [
-     "es-new-danza-del-amor"
+     "es-new-danza-del-amor",
+     "es-new-tristeza-y-alegria"
     ],
     "from": "23:00",
     "to": "24:00"
