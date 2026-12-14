@@ -8824,6 +8824,24 @@
    "mood": "*",
    "duration": 124,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/incomprension-de-amor.mp3"
+  },
+  {
+   "id": "es-new-castillo-color-turquesa",
+   "title": "Castillo color turquesa",
+   "artist": "Marisa",
+   "world": "extra-marisa",
+   "worldTitle": "Marisa",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 182,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/castillo-color-turquesa.mp3"
   }
  ]
 }
