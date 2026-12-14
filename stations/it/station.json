@@ -60,6 +60,8 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico"],
   "excludeTracks": [
+   "ru-new-begi-so-mnoj",
+   "es-new-insistente",
    "volny-2-07-prikosnovenie-istiny",
    "volny-2-01-verdegrad",
    "volny-1-05-volny-lyubvi",
@@ -291,6 +293,14 @@
  },
  "rules": {
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-14: «Danza del amor» (instrumental) suena en la hora instrumental; en esta radio no hay una hora instrumental aparte, así que va en la trasnoche (01:00–05:00 MSK, cuatro instrumentales y una canción).",
+    "ids": [
+     "es-new-danza-del-amor"
+    ],
+    "from": "01:00",
+    "to": "05:00"
+   },
    {
     "_note": "Luis, 2026-12-13: canciones nuevas de Luis Fader solo de noche (20:00–05:00 MSK) en ru, es e it.",
     "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],

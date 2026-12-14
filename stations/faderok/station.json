@@ -47,6 +47,8 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "ru-new-begi-so-mnoj",
+   "es-new-insistente",
    "es-new-lamento-de-un-dragon-olvidado",
    "horizonte-1-03-zavtra-budet-dozhd",
    "es-new-la-aurora",
@@ -128,6 +130,17 @@
   "exclude": []
  },
  "rules": {
+  "trackRules": [
+   {
+    "_note": "Луис, 2026-12-14: «Беги со мной» и «Insistente» звучат только в «Часе инструментала» (23:00–24:00 МСК).",
+    "ids": [
+     "ru-new-begi-so-mnoj",
+     "es-new-insistente"
+    ],
+    "from": "23:00",
+    "to": "24:00"
+   }
+  ],
   "songSeparationMin": 100,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [
@@ -195,6 +208,28 @@
    "from": "03:00",
    "to": "04:00",
    "program": "faderok-notturno"
+  }
+ ],
+ "specials": [
+  {
+   "_note": "Луис, 2026-12-14: «Час инструментала» каждый день 23:00–24:00 МСК — в одно и то же время на «Волнах любви» и на Faderok. Только инструменталы.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Час инструментала",
+   "desc": "Каждый вечер в 23:00 — час рок-инструменталов. В то же время, что и на «Волнах любви».",
+   "moods": "FML",
+   "instrumental": 1,
+   "onlyInstrumental": true,
+   "podcasts": 0
   }
  ]
 }

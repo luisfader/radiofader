@@ -67,6 +67,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "es-new-danza-del-amor",
    "es-new-amor-sin-limites",
    "es-new-te-amare",
    "ru-new-spasibo-druzya",
@@ -134,6 +135,16 @@
   "exclude": []
  },
  "rules": {
+  "trackRules": [
+   {
+    "_note": "Луис, 2026-12-14: «Danza del amor» («Танец любви» звучит только в «Часе инструментала» (23:00–24:00 МСК).",
+    "ids": [
+     "es-new-danza-del-amor"
+    ],
+    "from": "23:00",
+    "to": "24:00"
+   }
+  ],
   "songSeparationMin": 180,
   "maxSameWorldInRow": 99,
   "songsBetweenPodcasts": [
@@ -257,6 +268,18 @@
    "instrumental": 0.2,
    "podcasts": 0,
    "program": "dramaticheskij-chas"
+  },
+  {
+   "_note": "Луис, 2026-12-14: «Час инструментала» каждый день 23:00–24:00 МСК — в одно и то же время на «Волнах любви» и на Faderok. Только инструменталы.",
+   "days": [0, 1, 2, 3, 4, 5, 6],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Час инструментала",
+   "desc": "Каждый вечер в 23:00 — час инструментальной музыки «Волн любви».",
+   "moods": "AML",
+   "instrumental": 1,
+   "onlyInstrumental": true,
+   "podcasts": 0
   }
  ],
  "sections": {
