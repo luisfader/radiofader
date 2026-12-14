@@ -8860,6 +8860,24 @@
    "mood": "*",
    "duration": 197,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/non-capisco-niente.mp3"
+  },
+  {
+   "id": "it-new-sogni-di-stella",
+   "title": "Sogni di stella",
+   "artist": "Marina",
+   "world": "extra-marina",
+   "worldTitle": "Marina",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 169,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/sogni-di-stella.mp3"
   }
  ]
 }
