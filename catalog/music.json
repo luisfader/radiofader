@@ -8896,6 +8896,24 @@
    "mood": "*",
    "duration": 67,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/tristeza-y-alegria.mp3"
+  },
+  {
+   "id": "es-new-amor-doloroso",
+   "title": "Amor doloroso",
+   "artist": "Sofía",
+   "world": "extra-sofia",
+   "worldTitle": "Sofía",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "*",
+   "duration": 148,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amor-doloroso.mp3"
   }
  ]
 }
