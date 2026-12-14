@@ -1,27 +1,9 @@
 import("../player/illustrations.js?v=15min").then(({ rotateIllustrations }) => {
-  rotateIllustrations("Europe/Rome", [
-    { src: "art/venezia-01.webp", alt: "Natalia veneziana sul balcone di un palazzo, con la maschera d’argento e Rialto sullo sfondo." },
-    { src: "art/venezia-02.webp", alt: "Alessio e Laura studiano una vecchia mappa veneziana durante la cena." },
-    { src: "art/venezia-03.webp", alt: "Luca e Natalia veneziana conversano accanto a un ponte al crepuscolo." },
-    { src: "art/venezia-04.webp", alt: "Alessio e Laura attraversano un canale in gondola all’alba." },
-    { src: "art/citta-01.webp", alt: "Franco e Chiara camminano sotto lo stesso ombrello in una strada bagnata dalla pioggia." },
-    { src: "art/citta-02.webp", alt: "Chiara trova un biglietto tra le pagine di un libro." },
-    { src: "art/citta-03.webp", alt: "Franco aspetta il tram in una strada silenziosa all’alba." },
-    { src: "art/citta-04.webp", alt: "Carlotta ascolta in una sala di lettura, con il suo libro rosso accanto." },
-    { src: "art/onde-01.webp", alt: "Natalia di Onde d’amore posa vicino alla finestra, con la volpe accanto." },
-    { src: "art/onde-02.webp", alt: "Natalia suona il pianoforte in un caffè d’inizio Novecento." },
-    { src: "art/onde-03.webp", alt: "Natalia scrive una lettera d’amore alla luce di una lampada." },
-    { src: "art/onde-04.webp", alt: "Natalia passeggia tra le rose al tramonto con la sua volpe." },
-    { src: "art/presentimento-01.webp", alt: "Natalia suona il violoncello nel cortile della fortezza turchese." },
-    { src: "art/presentimento-02.webp", alt: "Natalia attraversa il cortile abitato di Nostra Utopia." },
-    { src: "art/presentimento-03.webp", alt: "Natalia osserva l’aurora dalle mura della fortezza." },
-    { src: "art/presentimento-04.webp", alt: "Natalia prova al violoncello accanto alla finestra ad arco." },
-    { src: "art/mistero-01.webp", alt: "Alicia tiene una lanterna mentre il treno emerge dalla nebbia." },
-    { src: "art/mistero-02.webp", alt: "Alicia osserva il suo orologio da tasca in una carrozza del treno." },
-    { src: "art/mistero-03.webp", alt: "Irina studia la macchina dei sogni nel suo laboratorio." },
-    { src: "art/mistero-04.webp", alt: "Irina rilegge gli appunti mentre frammenti di un sogno si riflettono alla finestra." },
-    { src: "art/laguna-01.webp", alt: "Natalia veneziana solleva la maschera in un cortile illuminato dalle lanterne." },
-    { src: "art/laguna-02.webp", alt: "Laura e Luca guardano il canale da un approdo veneziano." },
-    { src: "art/laguna-03.webp", alt: "Carlotta legge dal suo libro rosso al microfono, davanti alla laguna." },
-  ]);
+  const posters = Array.from(document.querySelectorAll(".poster-gallery img"));
+  // La primera locandina ya es la imagen principal que incorpora el rotador.
+  const scenes = posters.slice(1).map(poster => ({
+    src: poster.getAttribute("src"),
+    alt: poster.alt,
+  }));
+  rotateIllustrations("Europe/Rome", scenes, { minutes: 15 });
 });
