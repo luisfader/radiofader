@@ -8806,6 +8806,24 @@
    "mood": "*",
    "duration": 205,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/lyubov-v-nebe.mp3"
+  },
+  {
+   "id": "es-new-incomprension-de-amor",
+   "title": "Incomprensión de amor",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 124,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/incomprension-de-amor.mp3"
   }
  ]
 }
