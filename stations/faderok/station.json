@@ -47,6 +47,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "es-new-incomprension-de-amor",
    "ru-new-lyubov-v-nebe",
    "ru-new-pobeg-v-nebo",
    "ru-new-begi-so-mnoj",
@@ -134,12 +135,13 @@
  "rules": {
   "trackRules": [
    {
-    "_note": "Луис, 2026-12-14: «Беги со мной», «Insistente», «Побег в небо» (Escape al cielo) и «Любовь в небе» (Amor en el cielo) звучат только в «Часе инструментала» (23:00–24:00 МСК).",
+    "_note": "Луис, 2026-12-14: «Беги со мной», «Insistente», «Побег в небо» (Escape al cielo), «Любовь в небе» (Amor en el cielo) и «Incomprensión de amor» звучат только в «Часе инструментала» (23:00–24:00 МСК).",
     "ids": [
      "ru-new-begi-so-mnoj",
      "es-new-insistente",
      "ru-new-pobeg-v-nebo",
-     "ru-new-lyubov-v-nebe"
+     "ru-new-lyubov-v-nebe",
+     "es-new-incomprension-de-amor"
     ],
     "from": "23:00",
     "to": "24:00"
