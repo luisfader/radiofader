@@ -26,6 +26,7 @@ La portada (`index.html`) ofrece **«Descargar la app»**: el sitio es una app w
 
 1. **Catálogo** (`catalog/`): se arma solo, a partir de lo que ya existe:
    - `catalog/music.json` ← `luisfadermusica/data.js` (246 pistas: título, duración, ánimo, voz/instrumental, URL).
+     Los mundos de `data.js` marcados con `"radio"` (los álbumes «Radio Fader: в эфире», «Radio Fader: al aire» y «Onda alla Fader: in onda» del portal) no entran: sus pistas ya están en `catalog/extra.json`.
    - `catalog/podcasts.json` ← la constante `PODCASTS` de `litmir/index.html` (20 episodios; 18 en ruso).
    - Los MP3 **no se copian**: se reproducen desde los sitios donde ya están (`luisfader.github.io/...`).
 2. **Estación** (`stations/<idioma>/station.json`): nombre, textos de la interfaz, zona horaria, qué música entra y la grilla del día (franjas, ánimos, cuánto instrumental, cuántos podcasts).
