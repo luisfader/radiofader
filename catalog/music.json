@@ -8770,6 +8770,42 @@
    "mood": "*",
    "duration": 206,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/insistente.mp3"
+  },
+  {
+   "id": "ru-new-pobeg-v-nebo",
+   "title": "Побег в небо",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 128,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/pobeg-v-nebo.mp3"
+  },
+  {
+   "id": "ru-new-lyubov-v-nebe",
+   "title": "Любовь в небе",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 205,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/lyubov-v-nebe.mp3"
   }
  ]
 }
