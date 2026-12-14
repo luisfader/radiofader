@@ -33,8 +33,9 @@ const pickWeighted = (arr, w) => { const ws = arr.map(w); const sum = ws.reduce(
 const M = S.music;
 // треки передач (track.program): звучат только в своей передаче (daypart.program), в начале часа
 const progTracks = music.filter(t => t.program);
+// music.allowShort: id треков, которым можно быть короче minDuration (Луис, 2026-12-14: «Tristeza y alegría», 1:07)
 const pool = music.filter(t => !t.program &&
-  t.duration >= (M.minDuration || 0) &&
+  (t.duration >= (M.minDuration || 0) || (M.allowShort || []).includes(t.id)) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
   (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.includeTracks || []).includes(t.id) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));

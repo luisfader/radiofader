@@ -8878,6 +8878,24 @@
    "mood": "*",
    "duration": 169,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/sogni-di-stella.mp3"
+  },
+  {
+   "id": "es-new-tristeza-y-alegria",
+   "title": "Tristeza y alegría",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 67,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tristeza-y-alegria.mp3"
   }
  ]
 }
