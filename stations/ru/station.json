@@ -280,9 +280,10 @@
   "exclude": [
    "ot-portovyh-bordelej-ru",
    "borhes-internet-ru",
+   "la-squadra-invincibile-01-ru",
    "la-squadra-invincibile-02-ru"
   ],
-  "_noteExcludeSquadra": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — только разово, вт 15.12, в ротацию не идёт.",
+  "_noteExcludeSquadra": "Луис, 2026-12-14: подкасты 1 и 2 о «La squadra invincibile» — только разово, вт 15.12, в ротацию не идут.",
   "_noteExclude20261213": "Луис, 2026-12-13: выпуск 1 «Литературного понедельника» (Борхес) заменён выпуском 2 и в ротацию не идёт.",
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
@@ -762,9 +763,21 @@
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
    "podcastsAdd": [
     {
-     "_note": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — разово, вт 15.12 днём, сразу после Софии и «Статуя плачет» (16:47), до «Вечера любви» в 18:00.",
-     "id": "la-squadra-invincibile-02-ru",
+     "_note": "Луис, 2026-12-14: подкаст 1 о «La squadra invincibile» — разово, вт 15.12 днём, сразу после Софии и «Статуя плачет» (16:47); потом песня «Ti ricordi?» и подкаст 2.",
+     "id": "la-squadra-invincibile-01-ru",
      "at": "16:47:32",
+     "highlight": true,
+     "after": [
+      {
+       "type": "song",
+       "id": "maska-2-10-ti-ricordi"
+      }
+     ]
+    },
+    {
+     "_note": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — сразу после подкаста 1 и «Ti ricordi?», до «Вечера любви» в 18:00.",
+     "id": "la-squadra-invincibile-02-ru",
+     "at": "16:59:59",
      "highlight": true
     }
    ],
