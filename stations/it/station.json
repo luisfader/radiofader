@@ -60,6 +60,7 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico"],
   "excludeTracks": [
+   "maschera-1-i-tuoi-occhi",
    "ru-new-begi-so-mnoj",
    "es-new-insistente",
    "ru-new-pobeg-v-nebo",
@@ -171,7 +172,8 @@
      6
     ],
     "at": "22:30"
-   }
+   },
+   {"_note": "Luis, 2026-12-14: «I tuoi occhi» (Maschera di Venezia, canta Natalia) quattro volte a settimana e solo allora: lunedì, mercoledì, venerdì e domenica alle 20:00 MSK («Serata d'amore»).", "id": "maschera-1-i-tuoi-occhi", "days": [1, 3, 5, 0], "at": "20:00"}
   ],
   "includeTracks": [
    "es-new-madrugada-de-ensueno",
