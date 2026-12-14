@@ -401,9 +401,16 @@ for (let wd = 0; wd < 7; wd++) {
       }
       // спот начала часа (S.hourSpots): первым после hh:00, между треками
       if (HS && !progQ.length && !afterProg && t >= nextHour) {
-        const x = HS.items[HS.i % HS.items.length];
-        if (x.duration + GAP <= rem) {
-          HS.i++;
+        // item.hours: [часы] — спот звучит только в эти часы; у каждой группы спотов своя очередь
+        // (Луис, 2026-12-14: «Постановление номер один» — раз в два часа, в остальные часы — новогодний спот про кафе и рестораны)
+        const hh = Math.floor(t / 3600) % 24;
+        const hc = HS.items.filter(y => !y.hours || y.hours.includes(hh));
+        const hk = hc.map(y => y.id).join("|");
+        HS.q ??= {};
+        const x = hc.length ? hc[(HS.q[hk] || 0) % hc.length] : null;
+        if (!x) nextHour = (Math.floor(t / 3600) + 1) * 3600;
+        else if (x.duration + GAP <= rem) {
+          HS.q[hk] = (HS.q[hk] || 0) + 1;
           items.push({ t, type: "spot", id: x.id, part: part.name, hour: true });
           t += x.duration + GAP;
           // hourSpots.after: [{hour, id}] — в этот час сразу после спота звучит эта песня (позывной — уже после неё)
