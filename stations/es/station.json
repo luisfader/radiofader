@@ -193,6 +193,15 @@
  "rules": {
   "trackRules": [
    {
+    "_note": "Luis, 2026-12-14: «Amor doloroso» — a la mañana y a la noche: una vez hacia las 09:00 y otra hacia las 22:00 MSK; nunca de tarde (ventana 22:00–10:00, hasta 2 por día).",
+    "ids": [
+     "es-new-amor-doloroso"
+    ],
+    "from": "22:00",
+    "to": "10:00",
+    "maxPerDay": 2
+   },
+   {
     "_note": "Luis, 2026-12-14: «Danza del amor» (instrumental) suena en la hora instrumental; en esta radio no hay una hora instrumental aparte, así que va en la trasnoche (01:00–05:00 MSK, cuatro instrumentales y una canción).",
     "ids": [
      "es-new-danza-del-amor"
@@ -444,6 +453,22 @@
   }
  ],
  "featured": [
+  {
+   "_note": "Luis, 2026-12-14: «Amor doloroso» por la mañana (hacia las 09:00 MSK).",
+   "from": "09:00",
+   "to": "10:00",
+   "tracks": [
+    "es-new-amor-doloroso"
+   ]
+  },
+  {
+   "_note": "Luis, 2026-12-14: «Amor doloroso» por la noche (hacia las 22:00 MSK).",
+   "from": "22:00",
+   "to": "23:00",
+   "tracks": [
+    "es-new-amor-doloroso"
+   ]
+  },
   {
    "_note": "Natalia de Arte (Luis, 2026-12-06): todos los días de 16:00 a 16:30 de Mendoza (22:00–22:30 de Moscú), intercaladas con otras canciones, nunca seguidas. Solo suenan en esa media hora.",
    "from": "16:00",
