@@ -279,8 +279,11 @@
   "bigEpisodeMin": 600,
   "exclude": [
    "ot-portovyh-bordelej-ru",
-   "borhes-internet-ru"
+   "borhes-internet-ru",
+   "la-squadra-invincibile-01-ru",
+   "la-squadra-invincibile-02-ru"
   ],
+  "_noteExcludeSquadra": "Луис, 2026-12-14: подкасты 1 и 2 о «La squadra invincibile» — только разово, вт 15.12, в ротацию не идут.",
   "_noteExclude20261213": "Луис, 2026-12-13: выпуск 1 «Литературного понедельника» (Борхес) заменён выпуском 2 и в ротацию не идёт.",
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
@@ -304,6 +307,32 @@
     "between": [
      "es-new-eterno",
      "es-new-abrazos-nocturnos-ii"
+    ]
+   },
+   "la-squadra-invincibile-02-ru": {
+    "_note": "Луис, 2026-12-14: подкаст 2 о романе «La squadra invincibile» (учим итальянский) — 4 части (разрез по паузам: 3:49, 8:37, 12:44), между ними итальянские песни: «Le donne di fuoco», «Più veloce del vento», «Dare passione».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-02-ru-1.mp3",
+      "duration": 228.99
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-02-ru-2.mp3",
+      "duration": 288.5
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-02-ru-3.mp3",
+      "duration": 246.57
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-02-ru-4.mp3",
+      "duration": 258.3
+     }
+    ],
+    "between": [
+     "maska-1-07-le-donne-di-fuoco",
+     "maska-2-12-piu-veloce-del-vento",
+     "it-new-dare-passione"
     ]
    },
    "kak-zhivoj-golos-oksany-ru": {
@@ -732,6 +761,32 @@
   },
   "2026-12-15": {
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
+   "podcastsAdd": [
+    {
+     "_note": "Луис, 2026-12-14: подкаст 1 о «La squadra invincibile» — разово, вт 15.12 днём, сразу после Софии и «Статуя плачет» (16:47); потом песня «Ti ricordi?» и подкаст 2.",
+     "id": "la-squadra-invincibile-01-ru",
+     "at": "16:47:32",
+     "highlight": true,
+     "after": [
+      {
+       "type": "song",
+       "id": "maska-2-10-ti-ricordi"
+      }
+     ]
+    },
+    {
+     "_note": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — сразу после подкаста 1 и «Ti ricordi?»; программу закрывает песня из романа «Vinceremo (Tutti per uno)». До «Вечера любви» в 18:00.",
+     "id": "la-squadra-invincibile-02-ru",
+     "at": "16:59:59",
+     "highlight": true,
+     "after": [
+      {
+       "type": "song",
+       "id": "it-new-vinceremo-tutti-per-uno"
+      }
+     ]
+    }
+   ],
    "spots": [
     {
      "id": "spot-ru-pokhititel-serdec",

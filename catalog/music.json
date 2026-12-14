@@ -8932,6 +8932,24 @@
    "mood": "*",
    "duration": 148,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/amor-doloroso.mp3"
+  },
+  {
+   "id": "it-new-vinceremo-tutti-per-uno",
+   "title": "Vinceremo (Tutti per uno)",
+   "artist": "Luis Fader",
+   "world": "extra-la-squadra-invincibile",
+   "worldTitle": "La squadra invincibile",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 246,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/vinceremo-tutti-per-uno.mp3"
   }
  ]
 }

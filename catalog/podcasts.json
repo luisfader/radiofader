@@ -3,6 +3,28 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "la-squadra-invincibile-01-ru",
+   "lang": "ru",
+   "series": "La squadra invincibile",
+   "title": "La squadra invincibile · подкаст 1",
+   "issue": "Подкаст о романе «La squadra invincibile» · 15 декабря 2026",
+   "novel": "la-squadra-invincibile",
+   "duration": 517.9,
+   "desc": "Подкаст для тех, кто учит итальянский: роман Роберта Фадера «La squadra invincibile» («Непобедимая команда»).",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-01-ru.mp3"
+  },
+  {
+   "id": "la-squadra-invincibile-02-ru",
+   "lang": "ru",
+   "series": "La squadra invincibile",
+   "title": "La squadra invincibile · подкаст 2",
+   "issue": "Подкаст о романе «La squadra invincibile» · 15 декабря 2026",
+   "novel": "la-squadra-invincibile",
+   "duration": 1022.36,
+   "desc": "Подкаст для тех, кто учит итальянский: роман Роберта Фадера «La squadra invincibile» («Непобедимая команда»).",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/la-squadra-invincibile/la-squadra-invincibile-02-ru-1.mp3"
+  },
+  {
    "id": "notte-di-mistero-01-dante-it",
    "lang": "it",
    "series": "Notte di Mistero",
