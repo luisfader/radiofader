@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "spie-e-calcetto-it",
+   "lang": "it",
+   "series": "La squadra invincibile",
+   "title": "Spie e calcetto ne «La squadra invincibile»",
+   "issue": "Podcast sul romanzo «La squadra invincibile» · 15 dicembre 2026",
+   "novel": "la-squadra-invincibile",
+   "duration": 622.87,
+   "desc": "Podcast sul romanzo di Roberto Fader «La squadra invincibile», per chi studia l'italiano.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-squadra-invincibile/spie-e-calcetto-it-1.mp3"
+  },
+  {
    "id": "la-squadra-invincibile-01-ru",
    "lang": "ru",
    "series": "La squadra invincibile",
