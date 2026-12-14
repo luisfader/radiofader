@@ -297,6 +297,15 @@
  "rules": {
   "trackRules": [
    {
+    "_note": "Luis, 2026-12-14: «Non capisco niente» (Progetto R) — una volta al giorno, tutti i giorni, la mattina (07:00–10:00 MSK, «Buongiorno, Sinea»).",
+    "ids": [
+     "it-new-non-capisco-niente"
+    ],
+    "from": "07:00",
+    "to": "10:00",
+    "maxPerDay": 1
+   },
+   {
     "_note": "Luis, 2026-12-14: «Danza del amor» (instrumental) suena en la hora instrumental; en esta radio no hay una hora instrumental aparte, así que va en la trasnoche (01:00–05:00 MSK, cuatro instrumentales y una canción).",
     "ids": [
      "es-new-danza-del-amor"
@@ -481,6 +490,16 @@
   ]
  },
  "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone.",
+ "featured": [
+  {
+   "_note": "Luis, 2026-12-14: «Non capisco niente» (Progetto R) suona tutti i giorni, una volta, la mattina (07:00–10:00 MSK).",
+   "from": "07:00",
+   "to": "10:00",
+   "tracks": [
+    "it-new-non-capisco-niente"
+   ]
+  }
+ ],
  "specials": [
   {
    "_note": "Domenica 18:00–19:00 (Luis, 2026-12-06). I blocchi con program=a-tavola-con-lucrezia (extra.json) si alternano con una canzone (interleave): blocco, canzone, blocco… Poi canzoni romantiche fino alle 19.",
