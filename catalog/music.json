@@ -3296,6 +3296,24 @@
    "src": "https://luisfader.github.io/mascheradivenezia/audio/15-maschera-di-venezia-alessio.mp3"
   },
   {
+   "id": "maschera-1-i-tuoi-occhi",
+   "title": "I tuoi occhi",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "E",
+   "duration": 192,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/i-tuoi-occhi.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
