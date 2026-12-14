@@ -168,7 +168,7 @@ const inEvening = s => eoA <= eoB ? (s >= eoA && s < eoB) : (s >= eoA || s < eoB
 const isEveningOnly = t => !!eoRe && t.voice !== "talk" && eoRe.test(t.title || "");
 let NOW = -1; // секунда суток, для которой сейчас выбирается песня
 let ABS = -1; // абсолютная секунда недели, для которой сейчас выбирается песня
-// rules.trackRules [{ids, from, to, maxPerDay, farFrom, farMin}]: правила для отдельных песен по id —
+// rules.trackRules [{ids, from, to, days, maxPerDay, farFrom, farMin}]: правила для отдельных песен по id —
 // окно времени (from–to), максимум раз в сутки, selfMin — минут между своими повторами и «подальше от» других песен (farMin минут в обе стороны).
 // (Луис, 2026-12-13: новая версия «El tango de la confusión» — только днём и подальше от оригинала)
 const TRULES = (S.rules.trackRules || []).map(r => ({ ...r, a: r.from ? hm(r.from) : null, b: r.to ? hm(r.to) : null, far: (r.farMin || 0) * 60 }));
@@ -177,6 +177,7 @@ const farOk = (ids, far) => ids.every(o => Math.abs(ABS - (lastPlayed.get(o) ?? 
 const trOk = t => TRULES.every(r => {
   if (r.ids.includes(t.id)) {
     if (r.a != null && !inWin(NOW, r.a, r.b)) return false;
+    if (r.days && !r.days.includes(Math.floor(ABS / DAY) % 7)) return false; // r.days — только в эти дни недели (0 = воскресенье)
     if (r.maxPerDay != null && playsToday(t.id) >= r.maxPerDay) return false;
     if (r.selfMin && ABS - (lastPlayed.get(t.id) ?? -1e9) < r.selfMin * 60) return false;
     if (r.farFrom && !farOk(r.farFrom, r.far)) return false;
