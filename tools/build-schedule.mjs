@@ -219,12 +219,15 @@ function chooseSong(part, absT, slot) {
   const blockedWorld = recentWorlds.length >= S.rules.maxSameWorldInRow &&
     recentWorlds.slice(-S.rules.maxSameWorldInRow).every(w => w === recentWorlds.at(-1)) ? recentWorlds.at(-1) : null;
   const ok = (t, sep) => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep && t.world !== blockedWorld;
-  let c = pool.filter(t => ok(t, sepSec) && (t.voice === "instrumental") === wantInstr);
-  if (!c.length) c = pool.filter(t => ok(t, sepSec));
-  if (!c.length) c = pool.filter(t => ok(t, sepSec / 2));
-  if (!c.length) c = pool.filter(capOk);
-  if (!c.length) c = pool.filter(trOk);
-  if (!c.length) c = pool;
+  // part.onlyInstrumental — только инструменталы («Час инструментала», Луис, 2026-12-14): разнос повторов ослабляется, но песен не берём
+  const P = part.onlyInstrumental ? pool.filter(t => t.voice === "instrumental") : pool;
+  let c = P.filter(t => ok(t, sepSec) && (t.voice === "instrumental") === wantInstr);
+  if (!c.length) c = P.filter(t => ok(t, sepSec));
+  if (!c.length) c = P.filter(t => ok(t, sepSec / 2));
+  if (part.onlyInstrumental && !c.length) c = P.filter(t => ok(t, 3600));
+  if (!c.length) c = P.filter(capOk);
+  if (!c.length) c = P.filter(trOk);
+  if (!c.length) c = P;
   return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
 }
 

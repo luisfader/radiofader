@@ -8716,6 +8716,60 @@
    "mood": "A",
    "duration": 217,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/tiernos-sentimientos.mp3"
+  },
+  {
+   "id": "es-new-danza-del-amor",
+   "title": "Danza del amor",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 185,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-del-amor.mp3"
+  },
+  {
+   "id": "ru-new-begi-so-mnoj",
+   "title": "Беги со мной",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 159,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/begi-so-mnoj.mp3"
+  },
+  {
+   "id": "es-new-insistente",
+   "title": "Insistente",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "*",
+   "duration": 206,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/insistente.mp3"
   }
  ]
 }
