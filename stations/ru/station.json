@@ -966,14 +966,47 @@
   ]
  },
  "hourSpots": {
-  "_note": "Спот «Постановление номер один» (Октавио и Наталья, одобрен Луисом 2026-12-08): в начале каждого часа, первым после hh:00. Позывной этого часа звучит после следующей песни или выпуска.",
+  "_note": "Спот «Постановление номер один» (Октавио и Наталья, одобрен Луисом 2026-12-08): в начале каждого часа, первым после hh:00. Позывной этого часа звучит после следующей песни или выпуска. Луис, 2026-12-14: «Постановление номер один» слишком часто — теперь раз в два часа (чётные часы 00, 02 … 22); в нечётные часы на его месте новогодний спот «В кафе и ресторанах опять играет одна и та же музыка?» (4 варианта по кругу). Поле hours — в какие часы звучит спот.",
   "items": [
    {
     "id": "spot-ru-comunicado-1",
     "music": "Постановление номер один",
     "mood": "comedy",
     "duration": 31.76,
-    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-comunicado-1.mp3"
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-comunicado-1.mp3",
+    "hours": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]
+   },
+   {
+    "id": "spot-ru-ng-1-zimnij-den",
+    "music": "Зимний день",
+    "mood": "newyear",
+    "duration": 19.54,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-1-zimnij-den.mp3",
+    "hours": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
+   },
+   {
+    "id": "spot-ru-ng-2-snezhnoe-serdce",
+    "music": "Снежное сердце",
+    "mood": "newyear",
+    "duration": 19.54,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-2-snezhnoe-serdce.mp3",
+    "hours": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
+   },
+   {
+    "id": "spot-ru-ng-3-corazon-de-invierno",
+    "music": "Corazón de invierno",
+    "mood": "newyear",
+    "duration": 19.54,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-3-corazon-de-invierno.mp3",
+    "hours": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
+   },
+   {
+    "id": "spot-ru-ng-4-nevada-justiciera",
+    "music": "Nevada justiciera",
+    "mood": "newyear",
+    "duration": 19.54,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-4-nevada-justiciera.mp3",
+    "hours": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
    }
   ],
   "after": [
@@ -985,9 +1018,24 @@
   ]
  },
  "_logic": "Логика дня (для всех станций): утро — радостные (E), день — энергичные (F), вечер и ужин — очень романтичные (A, повторы допустимы), 01–05 — ночь: 4 инструментала + 1 песня.",
- "extraSpots": [
+ "extraSpots": [],
+ "_extraSpotsPausa": [
   {
-   "_note": "Новогодние спо́ты (одобрены Луисом 2026-12-06): по одному каждые 3 часа по кругу, в hh:10 после 00, 03, 06… — посередине между позывными каждые 20 минут.",
+   "_note": "Пауза (Луис 2026-12-08): спот «Страсти» с «спокойной ночи» звучит плохо — снят с эфира до замены. Файл остаётся в audio/spots/ru/. Эпический спот Луиса (2026-12-07): голос Луиса с эпическими эффектами на фоне «Страсти (Versión de combate)». Раз в 2 часа, в hh:50 после 01, 03, 05… — между позывными; генератор не ставит его вплотную к другим спо́там и рекламе.",
+   "everyMin": 120,
+   "offsetMin": 110,
+   "items": [
+    {
+     "id": "spot-ru-epic-1-strasti",
+     "music": "Страсти (Versión de combate)",
+     "mood": "epic",
+     "duration": 18.55,
+     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-epic-1-strasti.mp3"
+    }
+   ]
+  },
+  {
+   "_note": "Пауза (Луис 2026-12-14): перенесены в hourSpots — теперь в начале каждого нечётного часа, вместо «Постановления номер один». Раньше: Новогодние спо́ты (одобрены Луисом 2026-12-06): по одному каждые 3 часа по кругу, в hh:10 после 00, 03, 06… — посередине между позывными каждые 20 минут.",
    "everyMin": 180,
    "offsetMin": 10,
    "items": [
@@ -1018,22 +1066,6 @@
      "mood": "newyear",
      "duration": 19.54,
      "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-ng-4-nevada-justiciera.mp3"
-    }
-   ]
-  }
- ],
- "_extraSpotsPausa": [
-  {
-   "_note": "Пауза (Луис 2026-12-08): спот «Страсти» с «спокойной ночи» звучит плохо — снят с эфира до замены. Файл остаётся в audio/spots/ru/. Эпический спот Луиса (2026-12-07): голос Луиса с эпическими эффектами на фоне «Страсти (Versión de combate)». Раз в 2 часа, в hh:50 после 01, 03, 05… — между позывными; генератор не ставит его вплотную к другим спо́там и рекламе.",
-   "everyMin": 120,
-   "offsetMin": 110,
-   "items": [
-    {
-     "id": "spot-ru-epic-1-strasti",
-     "music": "Страсти (Versión de combate)",
-     "mood": "epic",
-     "duration": 18.55,
-     "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-epic-1-strasti.mp3"
     }
    ]
   }
