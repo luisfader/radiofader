@@ -775,10 +775,16 @@
      ]
     },
     {
-     "_note": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — сразу после подкаста 1 и «Ti ricordi?», до «Вечера любви» в 18:00.",
+     "_note": "Луис, 2026-12-14: подкаст 2 о «La squadra invincibile» — сразу после подкаста 1 и «Ti ricordi?»; программу закрывает песня из романа «Vinceremo (Tutti per uno)». До «Вечера любви» в 18:00.",
      "id": "la-squadra-invincibile-02-ru",
      "at": "16:59:59",
-     "highlight": true
+     "highlight": true,
+     "after": [
+      {
+       "type": "song",
+       "id": "it-new-vinceremo-tutti-per-uno"
+      }
+     ]
     }
    ],
    "spots": [
