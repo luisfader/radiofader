@@ -8842,6 +8842,24 @@
    "mood": "*",
    "duration": 182,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/castillo-color-turquesa.mp3"
+  },
+  {
+   "id": "it-new-non-capisco-niente",
+   "title": "Non capisco niente",
+   "artist": "Progetto R",
+   "world": "extra-progetto-r",
+   "worldTitle": "Progetto R",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 197,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/non-capisco-niente.mp3"
   }
  ]
 }
