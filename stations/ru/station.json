@@ -247,6 +247,7 @@
    {"_note": "Луис, 2026-12-12: премьера «Mañana de invierno» — каждое утро дважды, в 07:30 и 10:30 МСК, только тогда (на Radio Fader и Radio Fader en español).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
+   "es-new-la-duena-de-la-noche",
    "es-new-la-cumbia-de-combate",
    "es-new-ataque-de-nieve",
    "es-new-lucecita",
@@ -582,8 +583,17 @@
   ]
  },
  "rules": {
-  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
+  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche"],
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-15: «La dueña de la noche» después de las 18, pero no al mismo tiempo que en la radio en castellano: aquí 18:00–21:00 MSK (allá 22:00–24:00), una vez por día.",
+    "ids": [
+     "es-new-la-duena-de-la-noche"
+    ],
+    "from": "18:00",
+    "to": "21:00",
+    "maxPerDay": 1
+   },
    {
     "_note": "Luis, 2026-12-14: «Danza del amor» (instrumental) suena en la hora instrumental; en esta radio no hay una hora instrumental aparte, así que va en la trasnoche (01:00–05:00 MSK, cuatro instrumentales y una canción).",
     "ids": [

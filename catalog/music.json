@@ -8968,6 +8968,24 @@
    "mood": "*",
    "duration": 262,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/vinceremo-tutti-per-uno.mp3?v=2"
+  },
+  {
+   "id": "es-new-la-duena-de-la-noche",
+   "title": "La dueña de la noche",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 251,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-duena-de-la-noche.mp3"
   }
  ]
 }
