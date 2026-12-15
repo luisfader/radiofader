@@ -695,7 +695,7 @@
   "2026-12-15": {
    "songs": [
     {
-     "_note": "Luis, 2026-12-15: prima di «C'è tutto un universo in te», solo oggi martedì 15 alle 16:00 MSK, insieme a Radio Fader. Per questo oggi «La squadra invincibile» parte subito dopo, alle 16:04:16.",
+     "_note": "Luis, 2026-12-15: prima di «C'è tutto un universo in te», solo oggi martedì 15 alle 16:00 MSK, insieme a Radio Fader. Subito dopo, «La Ragazza e il Mare» (16:04:16); «La squadra invincibile» oggi parte alle 16:07:14.",
      "id": "it-premiere-ce-tutto-un-universo-in-te",
      "at": "16:00",
      "title": "C'è tutto un universo in te",
@@ -704,6 +704,18 @@
      "duration": 252.38,
      "voice": "song",
      "src": "https://luisfader.github.io/radiofader/audio/music/it/ce-tutto-un-universo-in-te.mp3",
+     "highlight": true
+    },
+    {
+     "_note": "Luis, 2026-12-15: prima di «La Ragazza e il Mare», solo oggi martedì 15, subito dopo «C'è tutto un universo in te» (16:00), insieme a Radio Fader.",
+     "id": "it-premiere-la-ragazza-e-il-mare",
+     "at": "16:04:16",
+     "title": "La Ragazza e il Mare",
+     "artist": "Luis Fader",
+     "disc": "★ Prima! Nuova canzone",
+     "duration": 174.43,
+     "voice": "song",
+     "src": "https://luisfader.github.io/radiofader/audio/music/it/la-ragazza-e-il-mare.mp3",
      "highlight": true
     }
    ],
@@ -715,9 +727,9 @@
      "highlight": true
     },
     {
-     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)». Oggi 15 alle 16:04:16, subito dopo la prima di «C'è tutto un universo in te» (16:00).",
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)». Oggi 15 alle 16:07:14, subito dopo le prime di «C'è tutto un universo in te» (16:00) e «La Ragazza e il Mare» (16:04:16).",
      "id": "spie-e-calcetto-it",
-     "at": "16:04:16",
+     "at": "16:07:14",
      "highlight": true,
      "after": [
       { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
@@ -837,9 +849,9 @@
  "announcements": [
   {
    "_note": "Luis, 2026-12-15: annuncio della prima di «C'è tutto un universo in te», oggi alle 16:00 MSK. Solo oggi.",
-   "kicker": "Prima · oggi alle 16:00",
-   "title": "«C'è tutto un universo in te» — Luis Fader",
-   "text": "La nuova canzone di Luis Fader va in onda per la prima volta oggi, martedì 15 dicembre, alle 16:00 (ora di Mosca), insieme a Radio Fader. Subito dopo, «La squadra invincibile».",
+   "kicker": "Doppia prima · oggi alle 16:00",
+   "title": "«C'è tutto un universo in te» e «La Ragazza e il Mare» — Luis Fader",
+   "text": "Due nuove canzoni di Luis Fader vanno in onda per la prima volta oggi, martedì 15 dicembre, dalle 16:00 (ora di Mosca), una dopo l'altra, insieme a Radio Fader. Subito dopo, «La squadra invincibile».",
    "from": "2026-12-15",
    "until": "2026-12-15"
   },
