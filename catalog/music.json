@@ -2388,6 +2388,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/predchuvstvie/strasti-version-de-combate.mp3"
   },
   {
+   "id": "predchuvstvie-1-obyatiya-dush",
+   "title": "Объятия душ",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие",
+   "discNames": {
+    "es": "Предчувствие",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 291,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/predchuvstvie/obyatiya-dush.mp3"
+  },
+  {
    "id": "onde-1-01-ciao-amore",
    "title": "Ciao, amore",
    "world": "onde",
