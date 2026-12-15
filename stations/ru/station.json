@@ -764,6 +764,20 @@
    ]
   },
   "2026-12-15": {
+   "songs": [
+    {
+     "_note": "Луис, 2026-12-15: премьера «C'è tutto un universo in te» — только сегодня, вт 15.12, около 16:00 МСК, вместе с Onda alla Fader (там ровно в 16:00). Здесь в 16:01:32 — сразу после песни, которая уже стоит в эфире в 16:00, чтобы утренний и дневной эфир сегодня не менялся.",
+     "id": "it-premiere-ce-tutto-un-universo-in-te",
+     "at": "16:01:32",
+     "title": "C'è tutto un universo in te",
+     "artist": "Luis Fader",
+     "disc": "★ ПРЕМЬЕРА! Новая песня",
+     "duration": 252.38,
+     "voice": "song",
+     "src": "https://luisfader.github.io/radiofader/audio/music/it/ce-tutto-un-universo-in-te.mp3",
+     "highlight": true
+    }
+   ],
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
    "podcastsAdd": [
     {
@@ -1463,6 +1477,14 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Луис, 2026-12-15: анонс премьеры «C'è tutto un universo in te» сегодня в 16:00 МСК. Только сегодня.",
+   "kicker": "Премьера · сегодня в 16:00",
+   "title": "«C'è tutto un universo in te» — Luis Fader",
+   "text": "Новая песня Луиса Фадера на итальянском впервые в эфире сегодня, во вторник 15 декабря, в 16:00 по Москве — одновременно на Radio Fader и Onda alla Fader.",
+   "from": "2026-12-15",
+   "until": "2026-12-15"
+  },
   {
    "_note": "Луис, 2026-12-13: пока идёт урок английского (пн 12:00 МСК), в «Анонсах» — ссылка на PDF с материалами (onAir).",
    "onAir": ["english-on-radio-fader-02-ru"],
