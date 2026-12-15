@@ -134,6 +134,9 @@
    {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
+   "ru-new-medovye-slyozy",
+   "ru-new-otdalenie",
+   "ru-new-luchi-lyubvi",
    "ru-new-v-tebe-celaya-vselennaya",
    "ru-new-utro",
    "ru-new-ryadom-s-toboj"
@@ -191,8 +194,14 @@
   }
  },
  "rules": {
-  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "es-new-demostracion-empirica", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya"],
+  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "es-new-demostracion-empirica", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi"],
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-15: siete canciones nuevas de Luis Fader («Tiernos abrazos», «Perdido en tu mirada», «Amorosa adorable», «Besos sabor a miel», «Медовые слёзы», «Отдаление», «Лучи любви») solo de noche (20:00–05:00 MSK), todas las noches (también en dailyTracks).",
+    "ids": ["es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi"],
+    "from": "20:00",
+    "to": "05:00"
+   },
    {
     "_note": "Luis, 2026-12-15: «La dueña de la noche» después de las 18, pero no al mismo tiempo que en la radio rusa: aquí 22:00–24:00 MSK (en la rusa 18:00–21:00), una vez por día.",
     "ids": [

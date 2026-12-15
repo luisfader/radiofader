@@ -4139,6 +4139,132 @@
    "mood": "A",
    "duration": 208,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/v-tebe-celaya-vselennaya.mp3"
+  },
+  {
+   "id": "es-new-tiernos-abrazos",
+   "title": "Tiernos abrazos",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 188,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tiernos-abrazos.mp3"
+  },
+  {
+   "id": "es-new-perdido-en-tu-mirada",
+   "title": "Perdido en tu mirada",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 149,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/perdido-en-tu-mirada.mp3"
+  },
+  {
+   "id": "es-new-amorosa-adorable",
+   "title": "Amorosa adorable",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 205,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/amorosa-adorable.mp3"
+  },
+  {
+   "id": "es-new-besos-sabor-a-miel",
+   "title": "Besos sabor a miel",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 157,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/besos-sabor-a-miel.mp3"
+  },
+  {
+   "id": "ru-new-medovye-slyozy",
+   "title": "Медовые слёзы",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 186,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/medovye-slyozy.mp3"
+  },
+  {
+   "id": "ru-new-otdalenie",
+   "title": "Отдаление",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 250,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/otdalenie.mp3"
+  },
+  {
+   "id": "ru-new-luchi-lyubvi",
+   "title": "Лучи любви",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 215,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/luchi-lyubvi.mp3"
   }
  ],
  "blocked": [
