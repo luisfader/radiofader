@@ -4121,6 +4121,24 @@
    "mood": "A",
    "duration": 251,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/la-duena-de-la-noche.mp3"
+  },
+  {
+   "id": "ru-new-v-tebe-celaya-vselennaya",
+   "title": "В тебе целая вселенная",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/v-tebe-celaya-vselennaya.mp3"
   }
  ],
  "blocked": [
