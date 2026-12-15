@@ -196,7 +196,8 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
-   "spie-e-calcetto-it"
+   "spie-e-calcetto-it",
+   "leggiamo-in-italiano-ladro-di-cuori-it"
   ],
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "fixed": [
@@ -271,6 +272,37 @@
    }
   ],
   "split": {
+   "leggiamo-in-italiano-ladro-di-cuori-it": {
+    "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-1.mp3",
+      "duration": 199.01
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-2.mp3",
+      "duration": 219.29
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-3.mp3",
+      "duration": 222.96
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-4.mp3",
+      "duration": 206.64
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-5.mp3",
+      "duration": 212.18
+     }
+    ],
+    "between": [
+     "it-new-cuore-di-ladro",
+     "it-new-citta-segreta",
+     "it-new-il-mistero-del-nostro-amore",
+     "it-new-l-estate-nel-tuo-cuore"
+    ]
+   },
    "spie-e-calcetto-it": {
     "_note": "Luis, 2026-12-14: podcast «Spie e calcetto ne La squadra invincibile» in tre parti (tagli nelle pause: 3:52, 6:41), tra una parte e l'altra «Le donne di fuoco» e «Dare passione»; chiude «Vinceremo (Tutti per uno)».",
     "parts": [
@@ -663,6 +695,12 @@
   "2026-12-15": {
    "podcastsAdd": [
     {
+     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro. Oggi 15 alle 12:01:54, alla fine della canzone già in onda (giornata già iniziata).",
+     "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+     "at": "12:01:54",
+     "highlight": true
+    },
+    {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
      "at": "16:00",
@@ -675,6 +713,12 @@
   },
   "2026-12-16": {
    "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+     "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+     "at": "12:00",
+     "highlight": true
+    },
     {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
@@ -689,6 +733,12 @@
   "2026-12-17": {
    "podcastsAdd": [
     {
+     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+     "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+     "at": "12:00",
+     "highlight": true
+    },
+    {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
      "at": "16:00",
@@ -702,6 +752,12 @@
   "2026-12-18": {
    "podcastsAdd": [
     {
+     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+     "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+     "at": "12:00",
+     "highlight": true
+    },
+    {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
      "at": "16:00",
@@ -714,6 +770,12 @@
   },
   "2026-12-19": {
    "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+     "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+     "at": "12:00",
+     "highlight": true
+    },
     {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
@@ -759,6 +821,42 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro. Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "leggiamo-in-italiano-ladro-di-cuori-it~1",
+    "leggiamo-in-italiano-ladro-di-cuori-it~2",
+    "leggiamo-in-italiano-ladro-di-cuori-it~3",
+    "leggiamo-in-italiano-ladro-di-cuori-it~4",
+    "leggiamo-in-italiano-ladro-di-cuori-it~5"
+   ],
+   "kicker": "Ora in onda · Leggiamo in italiano",
+   "title": "«Ladro di cuori» di Roberto Fader",
+   "text": "Lettura lenta dei primi cinque capitoli, con canzoni italiane tra un capitolo e l'altro. Ascolta, leggi e pensa: il romanzo è gratis su LitFader, con il lessico e le attività per chi studia l'italiano.",
+   "image": {
+    "src": "art/ladro-di-cuori.jpg",
+    "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
+    "width": 1024,
+    "height": 1447
+   },
+   "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+   "from": "2026-12-15",
+   "until": "2026-12-19",
+   "title": "Ogni giorno alle 12:00 · Leggiamo in italiano",
+   "text": "Da martedì 15 a sabato 19 dicembre, ogni giorno alle 12:00 (ora di Mosca): «Leggiamo in italiano», la lettura lenta dei romanzi di Roberto Fader. Questa settimana i capitoli 1–5 di «Ladro di cuori», con canzoni italiane tra un capitolo e l'altro. Ascolta, leggi e pensa.",
+   "image": {
+    "src": "art/ladro-di-cuori.jpg",
+    "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
+    "width": 1024,
+    "height": 1447
+   },
+   "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
   {
    "_note": "Luis, 2026-12-14: mentre va in onda il podcast su «La squadra invincibile», negli Annunci il link al romanzo su LitFader (onAir).",
    "onAir": ["spie-e-calcetto-it~1", "spie-e-calcetto-it~2", "spie-e-calcetto-it~3"],

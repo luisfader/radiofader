@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "leggiamo-in-italiano-ladro-di-cuori-it",
+   "lang": "it",
+   "series": "Leggiamo in italiano",
+   "title": "Leggiamo in italiano · «Ladro di cuori», capitoli 1–5",
+   "issue": "Lettura lenta dei romanzi di Roberto Fader · 15–19 dicembre 2026",
+   "novel": "ladro-di-cuori",
+   "duration": 1060.08,
+   "desc": "Lettura lenta dei primi cinque capitoli di «Ladro di cuori» di Roberto Fader, con canzoni italiane tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/leggiamo-ladro-di-cuori-capitolo-1.mp3"
+  },
+  {
    "id": "spie-e-calcetto-it",
    "lang": "it",
    "series": "La squadra invincibile",
