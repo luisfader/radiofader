@@ -693,6 +693,20 @@
  },
  "datedOverrides": {
   "2026-12-15": {
+   "songs": [
+    {
+     "_note": "Luis, 2026-12-15: prima di «C'è tutto un universo in te», solo oggi martedì 15 alle 16:00 MSK, insieme a Radio Fader. Per questo oggi «La squadra invincibile» parte subito dopo, alle 16:04:16.",
+     "id": "it-premiere-ce-tutto-un-universo-in-te",
+     "at": "16:00",
+     "title": "C'è tutto un universo in te",
+     "artist": "Luis Fader",
+     "disc": "★ Prima! Nuova canzone",
+     "duration": 252.38,
+     "voice": "song",
+     "src": "https://luisfader.github.io/radiofader/audio/music/it/ce-tutto-un-universo-in-te.mp3",
+     "highlight": true
+    }
+   ],
    "podcastsAdd": [
     {
      "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro. Oggi 15 alle 12:01:54, alla fine della canzone già in onda (giornata già iniziata).",
@@ -701,9 +715,9 @@
      "highlight": true
     },
     {
-     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)». Oggi 15 alle 16:04:16, subito dopo la prima di «C'è tutto un universo in te» (16:00).",
      "id": "spie-e-calcetto-it",
-     "at": "16:00",
+     "at": "16:04:16",
      "highlight": true,
      "after": [
       { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
@@ -821,6 +835,14 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-15: annuncio della prima di «C'è tutto un universo in te», oggi alle 16:00 MSK. Solo oggi.",
+   "kicker": "Prima · oggi alle 16:00",
+   "title": "«C'è tutto un universo in te» — Luis Fader",
+   "text": "La nuova canzone di Luis Fader va in onda per la prima volta oggi, martedì 15 dicembre, alle 16:00 (ora di Mosca), insieme a Radio Fader. Subito dopo, «La squadra invincibile».",
+   "from": "2026-12-15",
+   "until": "2026-12-15"
+  },
   {
    "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro. Negli Annunci il link al romanzo mentre va in onda.",
    "onAir": [
