@@ -285,13 +285,41 @@
    "ot-portovyh-bordelej-ru",
    "borhes-internet-ru",
    "la-squadra-invincibile-01-ru",
-   "la-squadra-invincibile-02-ru"
+   "la-squadra-invincibile-02-ru",
+   "kak-mendosa-pobedila-pustynyu-ru"
   ],
+  "_noteExcludeMendosa": "Луис, 2026-12-15: подкаст «Как Мендоса победила пустыню и землетрясения» — только разово, ср 16.12 в 09:00, 13:00 и 21:00 МСК, в ротацию не идёт.",
   "_noteExcludeSquadra": "Луис, 2026-12-14: подкасты 1 и 2 о «La squadra invincibile» — только разово, вт 15.12, в ротацию не идут.",
   "_noteExclude20261213": "Луис, 2026-12-13: выпуск 1 «Литературного понедельника» (Борхес) заменён выпуском 2 и в ротацию не идёт.",
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "kak-mendosa-pobedila-pustynyu-ru": {
+    "_note": "Луис, 2026-12-15: подкаст о Мендосе — 4 части (разрез по паузам: 5:19, 10:43, 14:24), между ними музыка из романа «El misterio de los Fader»: «Otoño mendocino», «Los Andes», «Paz».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/mendosa/kak-mendosa-pobedila-pustynyu-ru-1.mp3",
+      "duration": 319.19
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/mendosa/kak-mendosa-pobedila-pustynyu-ru-2.mp3",
+      "duration": 323.55
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/mendosa/kak-mendosa-pobedila-pustynyu-ru-3.mp3",
+      "duration": 221.05
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/mendosa/kak-mendosa-pobedila-pustynyu-ru-4.mp3",
+      "duration": 307.62
+     }
+    ],
+    "between": [
+     "misterio-1-01-otono-mendocino",
+     "misterio-1-04-los-andes",
+     "misterio-1-08-paz"
+    ]
+   },
    "malenkij-princ-ru": {
     "_note": "Луис, 2026-12-13: «Механика человеческой души в «Маленьком принце»» — 3 части (разрез в 4:46 и 9:19), между ними инструментальная музыка Луиса Фадера: «Eterno» и «Abrazos nocturnos II».",
     "parts": [
@@ -848,6 +876,41 @@
      "id": "malenkij-princ-ru",
      "at": "11:00",
      "highlight": true
+    },
+    {
+     "_note": "Луис, 2026-12-15: подкаст «Как Мендоса победила пустыню и землетрясения» — разово, ср 16.12 в 09:00 МСК.",
+     "id": "kak-mendosa-pobedila-pustynyu-ru",
+     "at": "09:00",
+     "highlight": true
+    },
+    {
+     "_note": "Луис, 2026-12-15: подкаст о Мендосе — повтор, ср 16.12 в 13:00 МСК.",
+     "id": "kak-mendosa-pobedila-pustynyu-ru",
+     "at": "13:00",
+     "highlight": true
+    },
+    {
+     "_note": "Луис, 2026-12-15: подкаст о Мендосе — повтор, ср 16.12 в 21:00 МСК; спот Софии и «Статуя плачет» (обычно 21:15) — сразу после подкаста.",
+     "id": "kak-mendosa-pobedila-pustynyu-ru",
+     "at": "21:00",
+     "highlight": true,
+     "after": [
+      {
+       "type": "spot",
+       "id": "spot-ru-sofia"
+      },
+      {
+       "type": "song",
+       "id": "severnaya-1-05"
+      }
+     ]
+    }
+   ],
+   "musicSkip": [
+    {
+     "_note": "Луис, 2026-12-15: в 21:15 идёт подкаст о Мендосе; София и «Статуя плачет» — после него (см. podcastsAdd 21:00).",
+     "id": "severnaya-1-05",
+     "at": "21:15"
     }
    ],
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
@@ -1499,6 +1562,7 @@
   }
  ],
  "announcements": [
+  {"_note": "Луис, 2026-12-15: анонс подкаста о Мендосе — ср 16.12 в 09:00, 13:00 и 21:00 МСК.", "kicker": "Подкаст · ср 16.12 в 9:00, 13:00 и 21:00", "title": "«Как Мендоса победила пустыню и землетрясения»", "text": "В среду, 16 декабря, три эфира подкаста о Мендосе — в 9:00, 13:00 и 21:00 по Москве. Между частями — музыка из романа «El misterio de los Fader».", "from": "2026-12-15", "until": "2026-12-16"},
   {
    "_note": "Луис, 2026-12-15: анонс премьеры «C'è tutto un universo in te» сегодня в 16:00 МСК. Только сегодня.",
    "kicker": "Двойная премьера · сегодня в 16:00",

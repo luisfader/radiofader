@@ -62,7 +62,9 @@ for (const x of dated?.podcastsAdd || []) fixedPodcasts.push({ ...x, days: [date
 const fixedSpots = S.fixedSpots || [];
 const FIX = [
   ...fixedPodcasts.map(f => ({ ...f, p: pods.find(p => p.id === f.id), type: "podcast" })),
-  ...(M.fixed || []).map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
+  // datedOverrides[дата].musicSkip: [{id, at}] — фиксированная песня (music.fixed) в этот день не звучит в своё время (Луис, 2026-12-15: подкаст о Мендосе в 21:00, София с «Статуя плачет» — сразу после него)
+  ...(M.fixed || []).flatMap(f => (dated?.musicSkip || []).some(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday)) ? [{ ...f, days: f.days.filter(wd => wd !== datedWeekday) }] : [f])
+    .map(f => ({ ...f, p: music.find(t => t.id === f.id), type: "song" })),
   ...(dated?.songs || []).map(song => ({ ...song, days: [datedWeekday], p: song, type: "song", dated: true })),
   ...fixedSpots.map(f => ({ ...f, days: f.days || [0, 1, 2, 3, 4, 5, 6], p: f, type: "spot" })),
   ...(dated?.spots || []).flatMap(spot => {
