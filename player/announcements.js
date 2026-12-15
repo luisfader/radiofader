@@ -6,6 +6,7 @@
  *   3) anuncios escritos a mano en station.json «announcements»:
  *      [{ "title": "…", "text": "…", "from": "2026-12-09", "until": "2026-12-15", "days": [3] }]
  *      (from/until y days son opcionales; days = días de la semana de la radio, 0 = domingo).
+ *      "untilTime": "21:31" — el último día (until) el anuncio sale solo hasta esa hora de la radio.
  *      Con "onAir": ["id-del-spot", …] el anuncio sale solo mientras suena ese spot (la publicidad
  *      de una novela, por ejemplo), y mientras suena queda fijo: el recuadro no rota.
  */
@@ -151,7 +152,7 @@
   function propios() {
     const n = now(), hoy = new Intl.DateTimeFormat("en-CA", { timeZone: S.timezone }).format(new Date());
     const track = window.RadioFaderTrack;
-    return (S.announcements || []).filter(a => (!a.from || a.from <= hoy) && (!a.until || a.until >= hoy) && (!a.days || a.days.includes(n.wd)))
+    return (S.announcements || []).filter(a => (!a.from || a.from <= hoy) && (!a.until || a.until >= hoy) && (!a.untilTime || a.until > hoy || n.s < hms(a.untilTime)) && (!a.days || a.days.includes(n.wd)))
       .filter(a => !a.onAir || a.onAir.includes(track))
       .map(a => {
         const poster = a.image;
