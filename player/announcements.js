@@ -101,7 +101,7 @@
   }
 
   // ── 2) Ranking de LuisFaderMusica ──────────────────────────────────────────
-  let ranking = null, rankingAt = 0, catalog = null, names = null;
+  let ranking = null, rankingAt = 0, catalog = null, names = null, ids = null;
   const here = document.currentScript.src;
   const getJSON = u => fetch(u, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   async function rpc(days) {
@@ -122,7 +122,7 @@
     if (y) return { title: y.title, from: y.from || "" };
     const c = catalog && catalog.find(x => x.src === src);
     if (!c) return null;
-    const out = { title: tr(c.title), from: tr((c.discNames && c.discNames[lang]) || c.disc || c.worldTitle || "") };
+    const out = { title: (ids && ids[c.id]) || tr(c.title), from: tr((c.discNames && c.discNames[lang]) || c.disc || c.worldTitle || "") };
     if (S.lang !== "ru" && cyr(out.title)) return null;
     if (S.lang !== "ru" && cyr(out.from)) out.from = "";
     return out;
@@ -132,7 +132,7 @@
     rankingAt = Date.now();
     try {
       if (!catalog) catalog = (await getJSON(new URL("../catalog/music.json", here).href)).tracks || [];
-      if (S.lang !== "ru" && !names) names = (await getJSON(new URL("../stations/" + S.id + "/translations.json", here).href).catch(() => ({}))).names || {};
+      if (S.lang !== "ru" && !names) { const t = await getJSON(new URL("../stations/" + S.id + "/translations.json", here).href).catch(() => ({})); names = t.names || {}; ids = t.ids || {}; }
       let period = TX.week, rows = await rpc(7);
       if (!rows.length) { period = TX.ever; rows = await rpc(null); }
       const list = rows.map(r => ({ ...info(r.pista), n: +r.escuchas, ok: !!info(r.pista) })).filter(x => x.ok).slice(0, 5)
