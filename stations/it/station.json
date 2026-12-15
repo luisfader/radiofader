@@ -353,8 +353,9 @@
   }
  },
  "rules": {
-  "dailyTracks": ["it-new-vinceremo-tutti-per-uno"],
+  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "it-new-canzone-del-violoncello-nella-fortezza"],
   "trackRules": [
+   {"_note": "Luis, 2026-12-15: «Canzone del Violoncello nella Fortezza» solo per Onda alla Fader, solo dopo le 18:00 MSK (18:00–24:00), almeno una volta al giorno; il giovedì soprattutto in «Notte di Mistero» (featured).", "ids": ["it-new-canzone-del-violoncello-nella-fortezza"], "from": "18:00", "to": "24:00"},
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
     "ids": [
@@ -560,6 +561,7 @@
  },
  "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone.",
  "featured": [
+  {"_note": "Luis, 2026-12-15: il giovedì «Canzone del Violoncello nella Fortezza» suona in «Notte di Mistero» (23:00–24:00 MSK), dopo le puntate di Alice.", "days": [4], "from": "23:00", "to": "24:00", "tracks": ["it-new-canzone-del-violoncello-nella-fortezza"]},
   {
    "_note": "Luis, 2026-12-14: «Sogni di stella» suona una volta la mattina, da lunedì a sabato (non la domenica).",
    "days": [1, 2, 3, 4, 5, 6],

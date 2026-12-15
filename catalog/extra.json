@@ -4103,6 +4103,24 @@
    "mood": "*",
    "duration": 262,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/vinceremo-tutti-per-uno.mp3?v=2"
+  },
+  {
+   "id": "it-new-canzone-del-violoncello-nella-fortezza",
+   "title": "Canzone del Violoncello nella Fortezza",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 229,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/canzone-del-violoncello-nella-fortezza.mp3"
   }
  ],
  "blocked": [
