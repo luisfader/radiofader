@@ -195,7 +195,10 @@
   ],
   "bigEpisodeMin": 600,
   "repeatShort": true,
-  "exclude": [],
+  "exclude": [
+   "spie-e-calcetto-it"
+  ],
+  "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "fixed": [
    {
     "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
@@ -268,6 +271,27 @@
    }
   ],
   "split": {
+   "spie-e-calcetto-it": {
+    "_note": "Luis, 2026-12-14: podcast «Spie e calcetto ne La squadra invincibile» in tre parti (tagli nelle pause: 3:52, 6:41), tra una parte e l'altra «Le donne di fuoco» e «Dare passione»; chiude «Vinceremo (Tutti per uno)».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-squadra-invincibile/spie-e-calcetto-it-1.mp3",
+      "duration": 232.18
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-squadra-invincibile/spie-e-calcetto-it-2.mp3",
+      "duration": 168.91
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-squadra-invincibile/spie-e-calcetto-it-3.mp3",
+      "duration": 221.78
+     }
+    ],
+    "between": [
+     "maska-1-07-le-donne-di-fuoco",
+     "it-new-dare-passione"
+    ]
+   },
    "la-pioggia-nera-it": {
     "_note": "Luis, 2026-12-10: «La pioggia nera della rabbia inespressa» solo di notte, ogni giorno alle 01:00 MSK (fuori dalla rotazione di giorno), in quattro parti con musica di sottofondo e una canzone di «Onde d'amore» tra una parte e l'altra. Sottofondo: «La pioggia», «Penombra misteriosa», «Il tocco della verità», «La pioggia» (~24 dB sotto la voce).",
     "parts": [
@@ -636,6 +660,84 @@
   }
  },
  "datedOverrides": {
+  "2026-12-15": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
+  "2026-12-16": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
+  "2026-12-17": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
+  "2026-12-18": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
+  "2026-12-19": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
+  "2026-12-20": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
+     "id": "spie-e-calcetto-it",
+     "at": "16:00",
+     "highlight": true,
+     "after": [
+      { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
+     ]
+    }
+   ]
+  },
   "2026-12-10": { "endOnTime": true },
   "2026-12-11": {
    "songs": [
@@ -657,6 +759,26 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-14: mentre va in onda il podcast su «La squadra invincibile», negli Annunci il link al romanzo su LitFader (onAir).",
+   "onAir": ["spie-e-calcetto-it~1", "spie-e-calcetto-it~2", "spie-e-calcetto-it~3"],
+   "kicker": "Ora in onda · il romanzo su LitFader",
+   "title": "«La squadra invincibile» di Roberto Fader",
+   "text": "Fabio, portiere dei Leoni, perde 5-1 contro le ragazze delle Aquile e vuole scoprire il loro segreto. Un romanzo in italiano che parte semplice e cresce capitolo dopo capitolo: perfetto per chi comincia a studiare la lingua. Leggilo gratis su LitFader.",
+   "image": { "src": "art/la-squadra-invincibile.jpg", "alt": "Copertina del romanzo «La squadra invincibile» di Roberto Fader: un portiere con il pallone tra le ragazze delle Aquile, in uno stadio illuminato.", "width": 1024, "height": 1447 },
+   "link": "https://luisfader.github.io/litmir/#/la-squadra-invincibile",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-14: promo della settimana: il podcast su «La squadra invincibile» ogni giorno alle 16:00 MSK, dal 15 al 20 dicembre, con link al romanzo.",
+   "from": "2026-12-15",
+   "until": "2026-12-20",
+   "title": "Ogni giorno alle 16:00 · La squadra invincibile",
+   "text": "Questa settimana, ogni giorno dal 15 al 20 dicembre alle 16:00 (ora di Mosca): «Spie e calcetto», il podcast su «La squadra invincibile» di Roberto Fader. Spie, rivalità e calcio in un romanzo per chi studia l'italiano. Chiude la puntata la canzone del romanzo, «Vinceremo (Tutti per uno)».",
+   "image": { "src": "art/la-squadra-invincibile.jpg", "alt": "Copertina del romanzo «La squadra invincibile» di Roberto Fader: un portiere con il pallone tra le ragazze delle Aquile, in uno stadio illuminato.", "width": 1024, "height": 1447 },
+   "link": "https://luisfader.github.io/litmir/#/la-squadra-invincibile",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
   {
    "from": "2026-12-13",
    "until": "2026-12-13",
