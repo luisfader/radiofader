@@ -564,7 +564,11 @@ for (const e of eps) for (const { type, p: x } of e.splitSeq || []) if (used.has
   : library[x.id] || { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
-const TR = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")).names : {};
+// «ids»: título traducido por id de pista (Luis, 2026-12-15: instrumentales con nombre en español o ruso → italiano en Onda alla Fader),
+// para no tocar canciones distintas que se llaman igual (p. ej. la canción «Aquella vez» de Corazonada).
+const TRJ = fs.existsSync(`${dir}/translations.json`) ? JSON.parse(fs.readFileSync(`${dir}/translations.json`, "utf8")) : {};
+const TR = TRJ.names || {}, TRID = TRJ.ids || {};
+for (const [id, x] of Object.entries(library)) if (TRID[id]) x.title = TRID[id];
 for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && TR[x[k]]) x[k] = TR[x[k]];
 if (S.lang !== "ru") for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && /[а-яё]/i.test(x[k])) console.warn(`без перевода (${k}): ${x[k]} → добавьте в ${dir}/translations.json`);
 
