@@ -342,6 +342,12 @@
   an.src = new URL("announcements.js?v=20261216fecha", here).href;
   document.head.appendChild(an);
 
+  // «Эта музыка из романа…»: enlaces a la novela cuando suena su música (player/novel-links.js)
+  const nl = document.createElement("script");
+  nl.src = new URL("novel-links.js?v=20261216novelas", here).href;
+  nl.dataset.v = "20261216";
+  document.head.appendChild(nl);
+
   cur = locate(now());
   render();
   tick();
