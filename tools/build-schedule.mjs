@@ -91,8 +91,9 @@ const splitEp = p => {
 // f.before: [{type:"song"|"spot", id}] — звучит подряд прямо перед фиксированным элементом (он всё равно начинается ровно в f.at)
 const GAP0 = S.rules.gapSec ?? 3;
 // f.after: [{type:"song"|"spot", id}] — звучит подряд сразу после фиксированного элемента
-// спот в before/after ищется среди позывных (S.spots) и спотов trackIntros
-const seqItem = b => ({ type: b.type, p: b.type === "spot" ? [...(S.spots?.items || []), ...(S.trackIntros || []).map(i => i.spot)].find(x => x.id === b.id) : music.find(t => t.id === b.id) });
+// спот в before/after ищется среди позывных (S.spots), спотов trackIntros и S.programSpots
+// S.programSpots: [{id, music, duration, src}] — споты-заставки передач, звучат только в before/after (Луис, 2026-12-16: заставка «Таинственной ночи»)
+const seqItem = b => ({ type: b.type, p: b.type === "spot" ? [...(S.spots?.items || []), ...(S.trackIntros || []).map(i => i.spot), ...(S.programSpots || [])].find(x => x.id === b.id) : music.find(t => t.id === b.id) });
 for (const f of FIX) {
   // фиксированный выпуск из podcasts.split: в эфире части с песнями между ними (Луис, 2026-12-10: «La pioggia nera» в 01:00)
   const split = f.type === "podcast" && SPLIT[f.p.id] ? splitEp(f.p).splitSeq : null;
@@ -275,7 +276,8 @@ for (let wd = 0; wd < 7; wd++) {
   if (HS) for (const f of HS.after || []) if (!f.days || f.days.includes(wd)) lastPlayed.set(f.id, Math.max(lastPlayed.get(f.id) ?? -1e9, wd * DAY + f.hour * 3600));
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
   let dayParts = parts;
-  const specials = (S.specials || []).filter(x => x.days.includes(wd));
+  // special.dates: ["ГГГГ-ММ-ДД"] — передача только в эти дни (через datedOverrides той же даты; Луис, 2026-12-16: «Таинственная ночь» в чт 17.12)
+  const specials = (S.specials || []).filter(x => x.days.includes(wd) && (!x.dates || (dated && wd === datedWeekday && x.dates.includes(date))));
   if (soundtrack) specials.push(soundtrack.part);
   for (const sp of specials) {
     const a = hm(sp.from), b = hm(sp.to), out = [];
@@ -555,7 +557,7 @@ for (const b of AB) for (const x of b.ads) if (used.has(x.id)) library[x.id] = {
 for (const b of AB) for (const x of b.songs) if (used.has(x.id) && !library[x.id]) library[x.id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
 for (const X of XSL) for (const x of X.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const id of afterHourSong) { const x = music.find(m => m.id === id); if (x && used.has(id) && !library[id]) library[id] = { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src }; }
-for (const x of (S.trackIntros || []).map(i => i.spot)) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
+for (const x of [...(S.trackIntros || []).map(i => i.spot), ...(S.programSpots || [])]) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (HS) for (const x of HS.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 if (SP) for (const x of SP.items) if (used.has(x.id)) library[x.id] = { title: S.name, from: S.strings.spot + " · " + x.music, voice: "spot", duration: x.duration, src: x.src };
 for (const { p } of FIX.filter(f => f.type === "spot")) if (used.has(p.id)) library[p.id] = { title: p.title, from: S.name, voice: "spot", duration: p.duration, src: p.src };
