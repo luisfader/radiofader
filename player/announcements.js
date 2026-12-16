@@ -59,9 +59,11 @@
   function eventos() {
     const G = RF.G, n = now(), out = [], seen = new Set();
     for (let k = 0; k < 7 && out.length < 12; k++) {
-      const wd = (n.wd + k) % 7, day = G.days.find(d => d.weekday === wd);
+      // el día real con fecha (datedDays: cambios de un solo día), como lo que suena en el reproductor
+      const wd = (n.wd + k) % 7, date = new Date(Date.parse(n.date) + k * DAY * 1000).toISOString().slice(0, 10);
+      const day = RF.dayOf ? RF.dayOf(wd, date) : G.days.find(d => d.weekday === wd);
       if (!day) continue;
-      const parts = partsOf(wd), specialParts = parts.filter(p => specials.has(p.name));
+      const parts = partsOf(wd, date), specialParts = parts.filter(p => specials.has(p.name));
       const inSpecial = t => specialParts.some(p => t >= hms(p.from) && t < hms(p.to));
       const ev = [];
       for (const p of specialParts) {

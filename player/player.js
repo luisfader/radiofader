@@ -43,7 +43,7 @@
     const day = dated?.weekday === wd ? dated : G.days.find(d => d.weekday === wd);
     const cycle = G.soundtrack;
     if (!cycle || !date || date < cycle.startDate) return day;
-    if (soundtrackCache?.schedule === G && soundtrackCache.date === date) return soundtrackCache.day;
+    if (soundtrackCache?.schedule === G && soundtrackCache.date === date && soundtrackCache.wd === wd) return soundtrackCache.day;
 
     const elapsed = Math.round((Date.parse(date) - Date.parse(cycle.startDate)) / (DAY * 1000));
     const album = cycle.albums[elapsed % cycle.albums.length];
@@ -54,7 +54,7 @@
       dayparts: (day.dayparts || G.dayparts).map(p => p.name === cycle.name ? { ...p, desc: album.title } : p),
       items: [...day.items.filter(([t]) => t < cycle.start), ...items, ...day.items.filter(([t]) => t >= cycle.end)],
     };
-    soundtrackCache = { schedule: G, date, day: result };
+    soundtrackCache = { schedule: G, date, wd, day: result };
     return result;
   };
   const dayItems = (wd, date = now().date) => dayOf(wd, date).items;
@@ -337,9 +337,9 @@
     if (!on) { const L = locate(n); if (!cur || L.i !== cur.i || L.wd !== cur.wd) { cur = L; render(); } }
   }
   // recuadro de anuncios rotativos debajo de «A continuación» (player/announcements.js)
-  window.RadioFader = { S, get G() { return G; }, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
+  window.RadioFader = { S, get G() { return G; }, dayOf, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
   const an = document.createElement("script");
-  an.src = new URL("announcements.js?v=20261215untiltime", here).href;
+  an.src = new URL("announcements.js?v=20261216fecha", here).href;
   document.head.appendChild(an);
 
   cur = locate(now());
