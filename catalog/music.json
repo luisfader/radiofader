@@ -8662,6 +8662,114 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/it/terremoto.mp3"
   },
   {
+   "id": "it-new-credimi",
+   "title": "Credimi",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 279,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/credimi.mp3"
+  },
+  {
+   "id": "it-new-il-silenzio-dei-tuoi-labbri",
+   "title": "Il Silenzio Dei Tuoi Labbri",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 248,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-silenzio-dei-tuoi-labbri.mp3"
+  },
+  {
+   "id": "it-new-la-nostra-occasione",
+   "title": "La nostra occasione",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 292,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/la-nostra-occasione.mp3"
+  },
+  {
+   "id": "it-new-donna-misteriosa",
+   "title": "Donna misteriosa",
+   "artist": "Итальянское настроение",
+   "world": "extra-italianskoe-nastroenie",
+   "worldTitle": "Итальянское настроение",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 193,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/donna-misteriosa.mp3"
+  },
+  {
+   "id": "ru-new-nezhnye-chuvstva",
+   "title": "Нежные чувства",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 172,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/nezhnye-chuvstva.mp3"
+  },
+  {
+   "id": "ru-new-vzryvnaya-lyubov",
+   "title": "Взрывная любовь",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "*",
+   "duration": 166,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/vzryvnaya-lyubov.mp3"
+  },
+  {
    "id": "es-new-el-tango-de-la-confusion-diciembre-2026",
    "title": "El tango de la confusión (diciembre 2026)",
    "artist": "Radio Tango",
