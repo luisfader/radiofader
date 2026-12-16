@@ -264,6 +264,7 @@
    "it-new-prigioniera-del-deserto",
    "it-new-il-nome-che-non-diro-mai",
    "it-new-dare-passione",
+   "it-new-il-volo-dell-angelo",
    "es-new-te-espero",
    "momento-1-01-tre-fermate-dopo",
    "maschera-1-10-duecento-anni",
@@ -653,6 +654,13 @@
   "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias"],
   "trackRules": [
    {
+    "_note": "Луис, 2026-12-16: «Il volo dell'angelo» (La Donna in Rosa) — иногда, не каждый день: не больше одного раза в день, днём и вечером (10:00–23:00 МСК); и после выпуска об ангелах в «Таинственной ночи».",
+    "ids": ["it-new-il-volo-dell-angelo"],
+    "from": "10:00",
+    "to": "23:00",
+    "maxPerDay": 1
+   },
+   {
     "_note": "Luis, 2026-12-15: siete canciones nuevas de Luis Fader («Tiernos abrazos», «Perdido en tu mirada», «Amorosa adorable», «Besos sabor a miel», «Медовые слёзы», «Отдаление», «Лучи любви») solo de noche (20:00–05:00 MSK), todas las noches (también en dailyTracks).",
     "ids": ["es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi"],
     "from": "20:00",
@@ -998,6 +1006,12 @@
        "id": "spot-ru-tainstvennaya-noch"
       }
      ],
+     "after": [
+      {
+       "type": "song",
+       "id": "it-new-il-volo-dell-angelo"
+      }
+     ],
 
      "highlight": true
     }
@@ -1027,6 +1041,12 @@
       {
        "type": "spot",
        "id": "spot-ru-tainstvennaya-noch"
+      }
+     ],
+     "after": [
+      {
+       "type": "song",
+       "id": "it-new-il-volo-dell-angelo"
       }
      ],
 
