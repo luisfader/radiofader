@@ -9,6 +9,9 @@
     { id: "onde", path: "../onde/", name: "Волны любви", note: "музыка романа" },
     { id: "faderok", path: "../faderok/", name: "Faderok", note: "только рок" },
     { id: "tango", path: "../tango/", name: "Radio Tango", note: "solo tango" },
+    // radio aparte (repo luisfader31/luisfadermusica): link absoluto y nota en el idioma de la página
+    { id: "instrumental", href: "https://luisfader31.github.io/luisfadermusica/", name: "Radio Fader · instrumental",
+      note: { ru: "инструментал", es: "instrumental", it: "strumentale" } },
   ];
   const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);
@@ -51,10 +54,10 @@
   for (const s of STATIONS) {
     const li = document.createElement("li");
     const a = document.createElement("a");
-    a.href = new URL(s.path, here).href;
+    a.href = s.href || new URL(s.path, here).href;
     a.textContent = s.name;
     const small = document.createElement("small");
-    small.textContent = s.note;
+    small.textContent = typeof s.note === "string" ? s.note : (s.note[lang] || s.note.es);
     a.appendChild(small);
     if (s.id === current) a.setAttribute("aria-current", "page");
     li.appendChild(a);
