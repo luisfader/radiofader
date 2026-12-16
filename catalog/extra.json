@@ -3761,6 +3761,24 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/it/dare-passione.mp3"
   },
   {
+   "id": "it-new-il-volo-dell-angelo",
+   "title": "Il volo dell'angelo",
+   "artist": "La Donna in Rosa",
+   "world": "extra-la-donna-in-rosa",
+   "worldTitle": "La Donna in Rosa",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 241,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-volo-dell-angelo.mp3"
+  },
+  {
    "id": "es-new-el-tango-de-la-confusion-diciembre-2026",
    "title": "El tango de la confusión (diciembre 2026)",
    "artist": "Radio Tango",

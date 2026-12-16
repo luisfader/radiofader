@@ -213,7 +213,8 @@
      4
     ],
     "at": "23:00",
-    "highlight": true
+    "highlight": true,
+    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}]
    },
    {
     "_note": "Luis, 2026-12-10: «La pioggia nera della rabbia inespressa» solo di notte, ogni giorno alle 01:00 MSK (fuori dalla rotazione di giorno), in quattro parti con musica di sottofondo e una canzone di «Onde d'amore» tra una parte e l'altra.",
@@ -237,6 +238,7 @@
     ],
     "at": "03:00",
     "highlight": true,
+    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}],
     "rerun": true
    },
    {
@@ -246,6 +248,7 @@
     ],
     "at": "23:00",
     "highlight": true,
+    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}],
     "rerun": true
    }
   ],
@@ -339,7 +342,7 @@
   }
  },
  "rules": {
-  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias"],
+  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias", "it-new-il-volo-dell-angelo"],
   "trackRules": [
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
