@@ -834,6 +834,19 @@
  },
  "announcements": [
   {
+   "from": "2026-12-16",
+   "until": "2026-12-18",
+   "kicker": "Notte di Mistero · Seconda puntata",
+   "title": "Da dove vengono gli angeli?",
+   "text": "Tra messaggeri celesti, cherubini e serafini, Alice racconta l’origine degli angeli e delle loro ali. In onda giovedì 17 dicembre alle 23:00. Repliche venerdì 18 dicembre alle 03:00 e alle 23:00. Orari di Mosca.",
+   "image": {
+    "src": "art/locandine/da-dove-vengono-gli-angeli.webp",
+    "alt": "Alice al microfono in una carrozza di notte, con una lanterna e nuvole a forma d’ali oltre il finestrino.",
+    "width": 1536,
+    "height": 1024
+   }
+  },
+  {
    "_note": "Luis, 2026-12-15: annuncio della prima di «C'è tutto un universo in te», oggi alle 16:00 MSK. Solo oggi.",
    "kicker": "Doppia prima · oggi alle 16:00",
    "title": "«C'è tutto un universo in te» e «La Ragazza e il Mare» — Luis Fader",
@@ -925,10 +938,10 @@
    "title": "In onda ogni giovedì alle 23:00",
    "text": "In replica ogni venerdì alle 03:00 e alle 23:00. Orari di Mosca.",
    "image": {
-    "src": "art/notte-di-mistero.jpg",
-    "alt": "Notte di mistero con Alice. Viaggio nell’Inferno di Dante.",
-    "width": 1672,
-    "height": 941
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
    }
   }
  ],
