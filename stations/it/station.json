@@ -199,26 +199,20 @@
   "repeatShort": true,
   "exclude": [
    "spie-e-calcetto-it",
-   "leggiamo-in-italiano-ladro-di-cuori-it"
+   "leggiamo-in-italiano-ladro-di-cuori-it",
+   "notte-di-mistero-01-dante-it",
+   "notte-di-mistero-02-cerchi-it"
   ],
+  "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "fixed": [
    {
-    "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
-    "id": "notte-di-mistero-01-dante-it",
+    "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante.",
+    "id": "notte-di-mistero-03-it",
     "days": [
      4
     ],
     "at": "23:00",
-    "highlight": true
-   },
-   {
-    "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
-    "id": "notte-di-mistero-02-cerchi-it",
-    "days": [
-     4
-    ],
-    "at": "23:01:23",
     "highlight": true
    },
    {
@@ -237,7 +231,7 @@
     "highlight": true
    },
    {
-    "id": "notte-di-mistero-01-dante-it",
+    "id": "notte-di-mistero-03-it",
     "days": [
      5
     ],
@@ -246,34 +240,24 @@
     "rerun": true
    },
    {
-    "id": "notte-di-mistero-02-cerchi-it",
-    "days": [
-     5
-    ],
-    "at": "03:01:23",
-    "highlight": true,
-    "rerun": true
-   },
-   {
-    "id": "notte-di-mistero-01-dante-it",
+    "id": "notte-di-mistero-03-it",
     "days": [
      5
     ],
     "at": "23:00",
     "highlight": true,
     "rerun": true
-   },
-   {
-    "id": "notte-di-mistero-02-cerchi-it",
-    "days": [
-     5
-    ],
-    "at": "23:01:23",
-    "highlight": true,
-    "rerun": true
    }
   ],
   "split": {
+   "notte-di-mistero-03-it": {
+    "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante. Taglio nella pausa a 1:39.",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-1.mp3", "duration": 99.5},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-2.mp3", "duration": 103.65}
+    ],
+    "between": ["onde-1-10-penombra-misteriosa"]
+   },
    "leggiamo-in-italiano-ladro-di-cuori-it": {
     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
     "parts": [
@@ -604,7 +588,7 @@
    "from": "23:00",
    "to": "24:00",
    "name": "Notte di Mistero",
-   "desc": "Ogni giovedì alle 23:00 Alice ci porta nei misteri della letteratura: questa settimana Dante Alighieri e i cerchi dell'Inferno. Poi musica misteriosa fino a mezzanotte.",
+   "desc": "Ogni giovedì alle 23:00 Alice ci porta nei misteri: questa settimana la seconda puntata, in due parti con «Penombra misteriosa» nel mezzo. Poi musica misteriosa fino a mezzanotte.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -616,7 +600,7 @@
    "from": "03:00",
    "to": "04:00",
    "name": "Notte di Mistero",
-   "desc": "Replica con Alice: Dante Alighieri e i cerchi dell’Inferno, seguiti da musica misteriosa.",
+   "desc": "Replica con Alice: la seconda puntata di «Notte di Mistero», seguita da musica misteriosa.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -628,7 +612,7 @@
    "from": "23:00",
    "to": "24:00",
    "name": "Notte di Mistero",
-   "desc": "Replica con Alice: Dante Alighieri e i cerchi dell’Inferno, seguiti da musica misteriosa.",
+   "desc": "Replica con Alice: la seconda puntata di «Notte di Mistero», seguita da musica misteriosa.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0

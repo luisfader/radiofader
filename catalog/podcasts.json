@@ -551,6 +551,16 @@
    "duration": 777.74,
    "desc": "Второй выпуск «Литературного понедельника»: механика человеческой души в «Маленьком принце» Антуана де Сент-Экзюпери.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/malenkij-princ/malenkij-princ-ru-1.mp3"
+  },
+  {
+   "id": "notte-di-mistero-03-it",
+   "lang": "it",
+   "series": "Notte di Mistero",
+   "title": "Seconda puntata",
+   "issue": "Notte di Mistero · Puntata 2 · 17 dicembre 2026",
+   "duration": 203.15,
+   "desc": "Alice ci porta in una nuova notte di mistero.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-1.mp3"
   }
  ]
 }
