@@ -12,6 +12,9 @@
     // radio aparte (repo luisfader31/luisfadermusica): link absoluto y nota en el idioma de la página
     { id: "instrumental", href: "https://luisfader31.github.io/luisfadermusica/", name: "Radio Fader · instrumental",
       note: { ru: "инструментал", es: "instrumental", it: "strumentale" } },
+    // radio aparte (repo luisfader31/romantika)
+    { id: "romantika", href: "https://luisfader31.github.io/romantika/", name: "Luz romántica",
+      note: { ru: "романтика", es: "romántica", it: "romantica" } },
   ];
   const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);
