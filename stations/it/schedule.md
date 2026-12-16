@@ -2062,9 +2062,9 @@ Discoteca della stazione: 196 brani (115 canzoni, 81 strumentali), 10 h 45 min d
 - 22:49 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
 - 22:53 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
 - 22:56 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 23:00 🎙 **Notte di Mistero: «Seconda puntata · parte 1 di 2»** (1:40)
+- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (1:40)
 - 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:04 🎙 **Notte di Mistero: «Seconda puntata · parte 2 di 2»** (1:44)
+- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (1:44)
 
 **Notte di Mistero**
 
@@ -2154,9 +2154,9 @@ Discoteca della stazione: 196 brani (115 canzoni, 81 strumentali), 10 h 45 min d
 - 02:47 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
 - 02:50 𝄞 Torneremo · _Presentimento_ (4:02)
 - 02:55 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 03:00 🎙 **Notte di Mistero: «Seconda puntata · parte 1 di 2»** (replica) (1:40)
+- 03:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
 - 03:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 03:04 🎙 **Notte di Mistero: «Seconda puntata · parte 2 di 2»** (replica) (1:44)
+- 03:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
 
 **Notte di Mistero**
 
@@ -2592,9 +2592,9 @@ Discoteca della stazione: 196 brani (115 canzoni, 81 strumentali), 10 h 45 min d
 - 22:47 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
 - 22:50 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
 - 22:54 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 23:00 🎙 **Notte di Mistero: «Seconda puntata · parte 1 di 2»** (replica) (1:40)
+- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
 - 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:04 🎙 **Notte di Mistero: «Seconda puntata · parte 2 di 2»** (replica) (1:44)
+- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
 
 **Notte di Mistero**
 
