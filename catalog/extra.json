@@ -4282,6 +4282,24 @@
    "mood": "A",
    "duration": 215,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/luchi-lyubvi.mp3"
+  },
+  {
+   "id": "es-new-las-tres-marias",
+   "title": "Las tres Marías",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 152,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/las-tres-marias.mp3"
   }
  ],
  "blocked": [
