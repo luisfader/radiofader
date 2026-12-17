@@ -1236,6 +1236,39 @@
    "title": "Воскресный спот",
    "duration": 19.67,
    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-domingo.mp3"
+  },
+  {
+   "_note": "Луис, 2026-12-17: реклама «Культурного путешествия» (голос Лауры, тихо на фоне «Los Andes») — 4 раза в день, каждый день, на стыке передач, около 06:59, 12:59, 17:59 и 20:59 МСК (прямо перед началом следующей передачи).",
+   "id": "spot-ru-kulturnoe-puteshestvie",
+   "at": "06:59",
+   "approx": 2,
+   "title": "Реклама · «Культурное путешествие»",
+   "duration": 25.13,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-kulturnoe-puteshestvie.mp3"
+  },
+  {
+   "id": "spot-ru-kulturnoe-puteshestvie",
+   "at": "12:59",
+   "approx": 2,
+   "title": "Реклама · «Культурное путешествие»",
+   "duration": 25.13,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-kulturnoe-puteshestvie.mp3"
+  },
+  {
+   "id": "spot-ru-kulturnoe-puteshestvie",
+   "at": "17:59",
+   "approx": 2,
+   "title": "Реклама · «Культурное путешествие»",
+   "duration": 25.13,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-kulturnoe-puteshestvie.mp3"
+  },
+  {
+   "id": "spot-ru-kulturnoe-puteshestvie",
+   "at": "20:59",
+   "approx": 2,
+   "title": "Реклама · «Культурное путешествие»",
+   "duration": 25.13,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-kulturnoe-puteshestvie.mp3"
   }
  ],
  "spots": {
