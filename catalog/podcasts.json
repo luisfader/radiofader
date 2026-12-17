@@ -571,6 +571,16 @@
    "duration": 203.15,
    "desc": "Alice racconta da dove vengono gli angeli: messaggeri, cherubini, serafini e ali.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-1.mp3"
+  },
+  {
+   "id": "tolstoi-guerra-y-paz-es",
+   "lang": "es",
+   "series": "Mundo Literario",
+   "title": "Tolstói detrás de «Guerra y paz»",
+   "issue": "Mundo Literario · Episodio 1 · 17 de diciembre de 2026",
+   "duration": 1724.47,
+   "desc": "Quién era León Tolstói, el hombre detrás de «Guerra y paz».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-1.mp3"
   }
  ]
 }

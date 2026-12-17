@@ -3,7 +3,37 @@
  "lang": "es",
  "timezone": "Europe/Moscow",
  "seed": 1810,
- "datedOverrides": { "2026-12-13": {} },
+ "datedOverrides": {
+  "2026-12-13": {},
+  "2026-12-17": {
+   "_note": "Luis, 2026-12-17: estreno de «Mundo Literario» a las 21:00 MSK; la clase de español de las 21:03 pasa a sonar justo después del programa.",
+   "podcastsAdd": [
+    {
+     "id": "tolstoi-guerra-y-paz-es",
+     "at": "21:00",
+     "before": [
+      {
+       "type": "spot",
+       "id": "spot-es-mundo-literario"
+      }
+     ],
+     "after": [
+      {
+       "type": "song",
+       "id": "es-clase-de-espanol-01"
+      }
+     ],
+     "highlight": true
+    }
+   ],
+   "musicSkip": [
+    {
+     "id": "es-clase-de-espanol-01",
+     "at": "21:03"
+    }
+   ]
+  }
+ },
  "soundtrack": "Cada día, la banda sonora de una novela.",
  "name": "Radio Fader",
  "tagline": "La música y las historias de Luis Fader, las 24 horas",
@@ -57,7 +87,9 @@
    "es",
    "tr"
   ],
-  "includeWorlds": ["duhi"],
+  "includeWorlds": [
+   "duhi"
+  ],
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
    "onde",
@@ -76,7 +108,17 @@
   ],
   "minDuration": 90,
   "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
-  "allowShort": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
+  "allowShort": [
+   "severnaya-2-melodiya-nebesnaya",
+   "severnaya-2-03-faterpediya",
+   "severnaya-2-04-doroga-edinorogov",
+   "severnaya-2-05-nevidimaya-volna",
+   "severnaya-2-06-kolybelnaya",
+   "severnaya-2-07-hranitelnitsa",
+   "severnaya-2-08-skripka-i-shchit",
+   "severnaya-2-09-sveta",
+   "severnaya-2-10-severnoe-siyanie"
+  ],
   "homeLangs": [
    "es",
    "it",
@@ -84,8 +126,66 @@
   ],
   "intlAllDay": true,
   "fixed": [
-   {"_note": "Luis, 2026-12-13: «Tiernos sentimientos» (Luis Fader y Natalia de Arte) solo de noche, todos los días a las 02:00 MSK.", "id": "es-new-tiernos-sentimientos", "days": [0, 1, 2, 3, 4, 5, 6], "at": "02:00"},
-   {"_note": "Luis, 2026-12-13: álbum nuevo en «Nostalgia» (9 temas, ~25 min, en orden), cada dos días desde el lunes 14-dic: lunes, miércoles, viernes y domingo a las 00:30 MSK (segunda media hora del programa). Por ahora; la semana fija no puede repetir exacto cada 48 h (dom→mar).", "id": "nostalgia-album-ecos", "days": [1, 3, 5, 0], "at": "00:30", "highlight": true, "after": [{"type": "song", "id": "nostalgia-album-enero-de-2022"}, {"type": "song", "id": "nostalgia-album-lagrimas-de-princesa"}, {"type": "song", "id": "nostalgia-album-natalia"}, {"type": "song", "id": "nostalgia-album-prekrasnaya-zhenshchina"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-i"}, {"type": "song", "id": "nostalgia-album-protivostoyanie-ii"}, {"type": "song", "id": "nostalgia-album-sonrisitas"}, {"type": "song", "id": "nostalgia-album-tu-esencia"}]},
+   {
+    "_note": "Luis, 2026-12-13: «Tiernos sentimientos» (Luis Fader y Natalia de Arte) solo de noche, todos los días a las 02:00 MSK.",
+    "id": "es-new-tiernos-sentimientos",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "02:00"
+   },
+   {
+    "_note": "Luis, 2026-12-13: álbum nuevo en «Nostalgia» (9 temas, ~25 min, en orden), cada dos días desde el lunes 14-dic: lunes, miércoles, viernes y domingo a las 00:30 MSK (segunda media hora del programa). Por ahora; la semana fija no puede repetir exacto cada 48 h (dom→mar).",
+    "id": "nostalgia-album-ecos",
+    "days": [
+     1,
+     3,
+     5,
+     0
+    ],
+    "at": "00:30",
+    "highlight": true,
+    "after": [
+     {
+      "type": "song",
+      "id": "nostalgia-album-enero-de-2022"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-lagrimas-de-princesa"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-natalia"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-prekrasnaya-zhenshchina"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-protivostoyanie-i"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-protivostoyanie-ii"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-sonrisitas"
+     },
+     {
+      "type": "song",
+      "id": "nostalgia-album-tu-esencia"
+     }
+    ]
+   },
    {
     "_note": "Луис, 2026-12-07: «Сила скрипки» каждый день ровно в 06:00 (и только тогда), на всех четырёх радио.",
     "id": "ru-new-sila-skripki",
@@ -130,8 +230,36 @@
     "at": "21:03",
     "highlight": true
    },
-   {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "07:30", "highlight": true},
-   {"_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
+   {
+    "_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).",
+    "id": "es-new-manana-de-invierno",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "07:30",
+    "highlight": true
+   },
+   {
+    "_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).",
+    "id": "es-new-manana-de-invierno",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "10:30",
+    "highlight": true
+   }
   ],
   "includeTracks": [
    "ru-new-medovye-slyozy",
@@ -150,7 +278,9 @@
   ],
   "bigEpisodeMin": 600,
   "repeatShort": true,
-  "exclude": [],
+  "exclude": [
+   "tolstoi-guerra-y-paz-es"
+  ],
   "fixed": [
    {
     "_note": "Luis, 2026-12-13: «Noche misteriosa» (versión en castellano de «Notte di Mistero») — domingos, miércoles y viernes a las 23:00 MSK. El episodio va en 4 partes cortadas en pausas, con música instrumental entre partes; después música misteriosa hasta medianoche.",
@@ -161,6 +291,36 @@
      5
     ],
     "at": "23:00",
+    "highlight": true
+   },
+   {
+    "_note": "«Mundo Literario» (Luis, 2026-12-17): lunes 11:00 y repetición 21:00 MSK; estreno jue 17-dic 21:00 (datedOverrides). Episodio 1: «Tolstói detrás de Guerra y paz». Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "tolstoi-guerra-y-paz-es",
+    "days": [
+     1
+    ],
+    "at": "11:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-es-mundo-literario"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "_note": "«Mundo Literario» (Luis, 2026-12-17): lunes 11:00 y repetición 21:00 MSK; estreno jue 17-dic 21:00 (datedOverrides). Episodio 1: «Tolstói detrás de Guerra y paz». Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "tolstoi-guerra-y-paz-es",
+    "days": [
+     1
+    ],
+    "at": "21:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-es-mundo-literario"
+     }
+    ],
     "highlight": true
    }
   ],
@@ -190,15 +350,72 @@
      "severnaya-1-07",
      "severnaya-1-08"
     ]
+   },
+   "tolstoi-guerra-y-paz-es": {
+    "_note": "Luis, 2026-12-17: «Tolstói detrás de Guerra y paz» — 4 partes cortadas en pausas; entre partes «Pasiones dramáticas», «Плач с севера» y «Ледяной замок».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-1.mp3",
+      "duration": 427.21
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-2.mp3",
+      "duration": 433.71
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-3.mp3",
+      "duration": 484.49
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-4.mp3",
+      "duration": 379.06
+     }
+    ],
+    "between": [
+     "ru-new-pasiones-dramaticas",
+     "severnaya-2-01",
+     "ru-new-ledyanoj-zamok"
+    ]
    }
   }
  },
  "rules": {
-  "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "es-new-demostracion-empirica", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias"],
+  "dailyTracks": [
+   "es-new-la-cumbia-de-combate",
+   "es-new-ataque-de-nieve",
+   "es-new-demostracion-empirica",
+   "severnaya-2-melodiya-nebesnaya",
+   "severnaya-2-03-faterpediya",
+   "severnaya-2-04-doroga-edinorogov",
+   "severnaya-2-05-nevidimaya-volna",
+   "severnaya-2-06-kolybelnaya",
+   "severnaya-2-07-hranitelnitsa",
+   "severnaya-2-08-skripka-i-shchit",
+   "severnaya-2-09-sveta",
+   "severnaya-2-10-severnoe-siyanie",
+   "es-new-la-duena-de-la-noche",
+   "ru-new-v-tebe-celaya-vselennaya",
+   "es-new-tiernos-abrazos",
+   "es-new-perdido-en-tu-mirada",
+   "es-new-amorosa-adorable",
+   "es-new-besos-sabor-a-miel",
+   "ru-new-medovye-slyozy",
+   "ru-new-otdalenie",
+   "ru-new-luchi-lyubvi",
+   "es-new-las-tres-marias"
+  ],
   "trackRules": [
    {
     "_note": "Luis, 2026-12-15: siete canciones nuevas de Luis Fader («Tiernos abrazos», «Perdido en tu mirada», «Amorosa adorable», «Besos sabor a miel», «Медовые слёзы», «Отдаление», «Лучи любви») solo de noche (20:00–05:00 MSK), todas las noches (también en dailyTracks).",
-    "ids": ["es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi"],
+    "ids": [
+     "es-new-tiernos-abrazos",
+     "es-new-perdido-en-tu-mirada",
+     "es-new-amorosa-adorable",
+     "es-new-besos-sabor-a-miel",
+     "ru-new-medovye-slyozy",
+     "ru-new-otdalenie",
+     "ru-new-luchi-lyubvi"
+    ],
     "from": "20:00",
     "to": "05:00"
    },
@@ -230,17 +447,28 @@
    },
    {
     "_note": "Luis, 2026-12-13: canciones nuevas de Luis Fader solo de noche (20:00–05:00 MSK) en ru, es e it.",
-    "ids": ["es-new-abrazos-nocturnos-ii", "es-new-las-manos-y-las-cartas", "es-new-la-provocadora", "es-new-locos-de-amor", "es-new-palpitos", "ru-new-ryadom-s-toboj"],
+    "ids": [
+     "es-new-abrazos-nocturnos-ii",
+     "es-new-las-manos-y-las-cartas",
+     "es-new-la-provocadora",
+     "es-new-locos-de-amor",
+     "es-new-palpitos",
+     "ru-new-ryadom-s-toboj"
+    ],
     "from": "20:00",
     "to": "05:00"
    },
    {
     "_note": "Luis, 2026-12-13: versión nueva de «El tango de la confusión» (no reemplaza la original): solo por la tarde (13–20 MSK), una vez por día y al menos 3 h lejos de la original.",
-    "ids": ["es-new-el-tango-de-la-confusion-diciembre-2026"],
+    "ids": [
+     "es-new-el-tango-de-la-confusion-diciembre-2026"
+    ],
     "from": "13:00",
     "to": "20:00",
     "maxPerDay": 1,
-    "farFrom": ["corazonada-3-15-el-tango-de-la-confusion"],
+    "farFrom": [
+     "corazonada-3-15-el-tango-de-la-confusion"
+    ],
     "farMin": 180
    }
   ],
@@ -469,6 +697,45 @@
     "corazonada-3-13-mujer-intrigadora",
     "corazonada-3-14-aquella-vez"
    ]
+  },
+  {
+   "_note": "«Mundo Literario» (Luis, 2026-12-17): lunes 11:00 y repetición 21:00 MSK; estreno jue 17-dic 21:00 (datedOverrides). Episodio 1: «Tolstói detrás de Guerra y paz». Para un episodio nuevo cambiar el id acá y en split.",
+   "days": [
+    1
+   ],
+   "from": "11:00",
+   "to": "12:00",
+   "name": "Mundo Literario",
+   "desc": "Literatura en castellano: hoy, Tolstói detrás de «Guerra y paz» — quién era el hombre que escribió la novela. Entre partes, música instrumental de Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.5
+  },
+  {
+   "_note": "«Mundo Literario» (Luis, 2026-12-17): lunes 11:00 y repetición 21:00 MSK; estreno jue 17-dic 21:00 (datedOverrides). Episodio 1: «Tolstói detrás de Guerra y paz». Para un episodio nuevo cambiar el id acá y en split.",
+   "days": [
+    1
+   ],
+   "from": "21:00",
+   "to": "22:00",
+   "name": "Mundo Literario",
+   "desc": "Literatura en castellano: hoy, Tolstói detrás de «Guerra y paz» — quién era el hombre que escribió la novela. Entre partes, música instrumental de Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.5
+  },
+  {
+   "_note": "Luis, 2026-12-17: estreno de «Mundo Literario» hoy jueves 21:00 MSK (por dates).",
+   "days": [
+    4
+   ],
+   "dates": [
+    "2026-12-17"
+   ],
+   "from": "21:00",
+   "to": "22:00",
+   "name": "Mundo Literario",
+   "desc": "Estreno: Tolstói detrás de «Guerra y paz». Se repite el lunes a las 11:00 y a las 21:00.",
+   "moods": "L",
+   "instrumental": 0.5
   }
  ],
  "featured": [
@@ -607,6 +874,24 @@
    "text": "Ya suena en Radio Fader la cumbia nueva de Los Salvajes de Las Heras: acá la única arma es el paso de baile y el único combate es en la pista. ¡Subí el volumen y a bailar!",
    "from": "2026-12-11",
    "until": "2026-12-18"
+  },
+  {
+   "_note": "Luis, 2026-12-17: estreno de «Mundo Literario» (jue 17 21:00, se repite lun 21-dic 11:00 y 21:00 MSK). Hasta la última emisión del lunes.",
+   "kicker": "Estreno · Mundo Literario",
+   "title": "Tolstói detrás de «Guerra y paz»",
+   "text": "Nuevo programa de literatura en Radio Fader. Estreno hoy jueves a las 21:00 (hora de Vinogrado); se repite el lunes a las 11:00 y a las 21:00. Entre partes, música instrumental de Luis Fader.",
+   "from": "2026-12-17",
+   "until": "2026-12-21",
+   "untilTime": "21:40"
+  }
+ ],
+ "programSpots": [
+  {
+   "_note": "Luis, 2026-12-17: presentación de «Mundo Literario», grabada por Luis. Suena antes de cada episodio (before en podcasts.fixed / podcastsAdd).",
+   "id": "spot-es-mundo-literario",
+   "music": "Mundo Literario",
+   "duration": 18.39,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-mundo-literario.mp3"
   }
  ]
 }
