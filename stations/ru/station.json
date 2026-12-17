@@ -627,7 +627,7 @@
     "before": [
      {
       "type": "spot",
-      "id": "spot-ru-tainstvennaya-noch"
+      "id": "spot-ru-tainstvennaya-noch-03-intro"
      }
     ],
     "highlight": true
@@ -642,7 +642,7 @@
     "before": [
      {
       "type": "spot",
-      "id": "spot-ru-tainstvennaya-noch"
+      "id": "spot-ru-tainstvennaya-noch-03-intro"
      }
     ],
     "highlight": true
@@ -1737,6 +1737,13 @@
   }
  },
  "programSpots": [
+  {
+   "_note": "Луис, 2026-12-18: вступление Алисии к выпуску 3 «Таинственной ночи» («Инженерные секреты ацтеков, майя и инков»): тайны древних империй, в конце «передаю микрофон нашим экспертам». Звучит вместо общей заставки прямо перед частью 1.",
+   "id": "spot-ru-tainstvennaya-noch-03-intro",
+   "music": "Таинственная ночь · Алисия · Тайны древних империй",
+   "duration": 106.19,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-tainstvennaya-noch-03-intro.mp3"
+  },
   {
    "_note": "Луис, 2026-12-16: заставка «Таинственной ночи» — Алисия представляет передачу, тихо на фоне «Побег в небо» Луиса Фадера. Звучит перед каждым выпуском (before в podcasts.fixed / podcastsAdd).",
    "id": "spot-ru-tainstvennaya-noch",
