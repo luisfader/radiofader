@@ -128,3 +128,36 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 .poster-dialog button:hover{background:#393c4a}
 .poster-dialog button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 body:has(.poster-dialog[open]){overflow:hidden}
+/* Посты радио (player/posts.js) */
+.rf-posts[hidden]{display:none}
+.rf-post-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rf-post-list a{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:16px;align-items:center;color:inherit;text-decoration:none;padding:10px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);transition:background .2s,border-color .2s}
+.rf-post-list a:hover,.rf-post-list a:focus-visible{background:rgba(255,255,255,.07);border-color:var(--accent)}
+.rf-post-list img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.rf-post-card{display:flex;flex-direction:column;gap:4px}
+.rf-post-card small{color:var(--muted);font-size:13px}
+.rf-post-card b{font-size:19px;line-height:1.25}
+.rf-post-card span{color:var(--muted);font-size:15px}
+.rf-post-card em{font-style:normal;color:var(--accent);font-weight:700;margin-top:4px}
+@media (max-width:560px){.rf-post-list a{grid-template-columns:1fr}}
+.rf-post-dialog{width:min(760px,94vw);max-height:calc(100dvh - 2rem);padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);overflow:hidden;display:none;flex-direction:column}
+.rf-post-dialog[open]{display:flex}
+.rf-post-dialog::backdrop{background:rgba(4,6,13,.78)}
+.rf-post-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.rf-post-live{display:flex;align-items:center;gap:8px;min-width:0}
+.rf-post-now{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rf-post-dot{flex:0 0 8px;height:8px;border-radius:50%;background:#666}
+.rf-post-dialog.is-on .rf-post-dot{background:#ff4d4d;animation:p 1.4s infinite}
+.rf-post-bar form{margin:0}
+.rf-post-close{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);font:28px/1 system-ui,sans-serif;cursor:pointer}
+.rf-post-close:hover{background:rgba(255,255,255,.1)}
+.rf-post-body{overflow-y:auto;padding:0 clamp(16px,4vw,36px) 28px;line-height:1.6;font-size:17px}
+.rf-post-cover{display:block;width:calc(100% + 2*clamp(16px,4vw,36px));margin:0 calc(-1*clamp(16px,4vw,36px));aspect-ratio:2/1;object-fit:cover}
+.rf-post-date{color:var(--muted);font-size:13px;margin:18px 0 0}
+.rf-post-body h2{font-size:clamp(22px,3.4vw,30px);line-height:1.2;margin:4px 0 14px}
+.rf-post-body h3{text-transform:none;letter-spacing:0;color:var(--accent);font-size:19px;margin:26px 0 8px}
+.rf-post-body a{color:var(--accent2)}
+.rf-post-body li{margin:6px 0}
+.rf-post-lead{font-size:18px}
+.rf-post-sign{color:var(--muted);font-style:italic;margin-top:24px}
+body:has(.rf-post-dialog[open]){overflow:hidden}
