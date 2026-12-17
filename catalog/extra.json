@@ -2947,23 +2947,23 @@
    "duration": 200,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/lezione-italiano-02.mp3"
   },
- {
-  "id": "es-textos-faciles-01",
-  "title": "Textos fáciles en español: «Un día típico» (María y Juan)",
-  "artist": "Estela y Valentina",
-  "series": "La clase de español",
-  "issue": "Lección 2 · Un día típico: María y Juan",
-  "desc": "Lectura lenta de los textos de María y Juan del libro «Aquella vez» (página 28), con música suave de fondo («Paz», El misterio de los Fader).",
-  "world": "extra-luis-fader-es",
-  "worldTitle": "Luis Fader",
-  "disc": "La clase de español",
-  "worldLang": "es",
-  "voice": "talk",
-  "mood": "E",
-  "program": "fixed-time",
-  "duration": 126,
-  "src": "https://luisfader.github.io/radiofader/audio/music/programs/textos-faciles-espanol-01.mp3"
- },
+  {
+   "id": "es-textos-faciles-01",
+   "title": "Textos fáciles en español: «Un día típico» (María y Juan)",
+   "artist": "Estela y Valentina",
+   "series": "La clase de español",
+   "issue": "Lección 2 · Un día típico: María y Juan",
+   "desc": "Lectura lenta de los textos de María y Juan del libro «Aquella vez» (página 28), con música suave de fondo («Paz», El misterio de los Fader).",
+   "world": "extra-luis-fader-es",
+   "worldTitle": "Luis Fader",
+   "disc": "La clase de español",
+   "worldLang": "es",
+   "voice": "talk",
+   "mood": "E",
+   "program": "fixed-time",
+   "duration": 126,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/textos-faciles-espanol-01.mp3"
+  },
   {
    "id": "es-clase-de-espanol-01",
    "title": "La clase de español: «Un día normal de Natalia»",
@@ -4444,6 +4444,48 @@
    "mood": "A",
    "duration": 152,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/las-tres-marias.mp3"
+  },
+  {
+   "id": "tango-tradicion-ay-mendoza",
+   "title": "Ay, Mendoza",
+   "artist": "Luis Fader",
+   "series": "Tradición",
+   "issue": "Ay, Mendoza (tonada cuyana)",
+   "desc": "Folklore cuyano: una tonada, la canción típica de Mendoza, San Juan y San Luis.",
+   "world": "folklore-cuyano",
+   "worldTitle": "Folklore cuyano",
+   "disc": "Tradición",
+   "discNames": {
+    "es": "Tradición · folklore cuyano",
+    "ru": "Традиция · фольклор Куйо"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "program": "tradicion",
+   "duration": 246,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/ay-mendoza.mp3"
+  },
+  {
+   "id": "tango-tradicion-la-sangre-tiene-un-rio",
+   "title": "La sangre tiene un río",
+   "artist": "Luis Fader",
+   "series": "Tradición",
+   "issue": "La sangre tiene un río (tonada cuyana)",
+   "desc": "Folklore cuyano: una tonada, la canción típica de Mendoza, San Juan y San Luis.",
+   "world": "folklore-cuyano",
+   "worldTitle": "Folklore cuyano",
+   "disc": "Tradición",
+   "discNames": {
+    "es": "Tradición · folklore cuyano",
+    "ru": "Традиция · фольклор Куйо"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "program": "tradicion",
+   "duration": 270,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/la-sangre-tiene-un-rio.mp3"
   }
  ],
  "blocked": [

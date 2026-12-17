@@ -248,6 +248,26 @@
    "from": "22:00",
    "to": "23:00",
    "desc": "La repetición de la noche: los tangos de la Guardia Vieja, de 1905 a 1923."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Tradición",
+   "from": "18:00",
+   "to": "18:10",
+   "desc": "Un programa de folklore argentino. Hoy, dos tonadas: «Ay, Mendoza» y «La sangre tiene un río». Es folklore cuyano: la tonada es la canción típica de Cuyo (Mendoza, San Juan y San Luis), cantada a dúo en terceras con guitarras y requinto, que se despide con el cogollo, la dedicatoria final.",
+   "moods": "AL",
+   "instrumental": 0,
+   "podcasts": 0,
+   "program": "tradicion"
   }
- ]
+ ],
+ "_noteTradicion": "Luis, 2026-12-17: «Tradición», programa de folklore argentino, todos los días 18:00 MSK (hora elegida por Claude). Abre con la pista del programa (track.program = \"tradicion\"; hoy «Ay, Mendoza» y «La sangre tiene un río», tonadas cuyanas, audio/music/programs/, suenan seguidas), que no suena en la rotación; después vuelve el tango. Tema nuevo: otra pista con program \"tradicion\" en catalog/extra.json + music.json y cambiar desc."
 }
