@@ -543,6 +543,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-1.mp3"
   },
   {
+   "id": "batalla-perun-veles-es",
+   "lang": "es",
+   "series": "Noche misteriosa",
+   "title": "La batalla entre Perún y Veles",
+   "issue": "Noche misteriosa · Episodio 2 · 18 de diciembre de 2026",
+   "duration": 1656.25,
+   "desc": "Mitología eslava: la batalla eterna entre Perún, el dios del trueno, y Veles, el señor de las aguas y del inframundo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-1.mp3"
+  },
+  {
    "id": "mitos-eslavos-taiga-es",
    "lang": "es",
    "series": "Noche misteriosa",
