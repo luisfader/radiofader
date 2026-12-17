@@ -581,6 +581,16 @@
    "duration": 1724.47,
    "desc": "Quién era León Tolstói, el hombre detrás de «Guerra y paz».",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-1.mp3"
+  },
+  {
+   "id": "mondo-letterario-01-guerra-e-pace-it",
+   "lang": "it",
+   "series": "Mondo letterario",
+   "title": "Il tormento dietro Guerra e pace",
+   "issue": "Mondo letterario · Puntata 1 · 19 dicembre 2026",
+   "duration": 1785.19,
+   "desc": "Lev Tolstoj e il tormento che c'è dietro «Guerra e pace».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
   }
  ]
 }

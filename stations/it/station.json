@@ -250,9 +250,35 @@
     "highlight": true,
     "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}],
     "rerun": true
+   },
+   {
+    "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
+    "id": "mondo-letterario-01-guerra-e-pace-it",
+    "days": [
+     6
+    ],
+    "at": "11:00",
+    "highlight": true
+   },
+   {
+    "id": "mondo-letterario-01-guerra-e-pace-it",
+    "days": [
+     0
+    ],
+    "at": "11:00",
+    "highlight": true,
+    "rerun": true
    }
   ],
   "split": {
+   "mondo-letterario-01-guerra-e-pace-it": {
+    "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3", "duration": 832.03},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-2.mp3", "duration": 953.16}
+    ],
+    "between": ["severnaya-2-02-dlya-fortepiano"]
+   },
    "notte-di-mistero-03-it": {
     "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante. Taglio nella pausa a 1:39.",
     "parts": [
@@ -584,6 +610,20 @@
    "interleave": true
   },
   {
+   "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
+   "days": [
+    6,
+    0
+   ],
+   "from": "11:00",
+   "to": "12:00",
+   "name": "Mondo letterario",
+   "desc": "I grandi libri e chi li ha scritti. Questa settimana: «Il tormento dietro Guerra e pace», la storia di Tolstoj e del suo romanzo, in due parti con un pianoforte nel mezzo. Il sabato alle 11:00, replica la domenica.",
+   "moods": "LA",
+   "instrumental": 0.3,
+   "podcasts": 0
+  },
+  {
    "_note": "Luis, 2026-12-10: «Notte di Mistero» ogni giovedì alle 23:00 MSK, dopo «L'ora internazionale». Conduce Alice. Prima la puntata su Dante Alighieri, subito dopo «I cerchi di Dante»; poi musica misteriosa fino a mezzanotte.",
    "days": [
     4
@@ -672,6 +712,10 @@
   "A tavola con Lucrezia": {
    "18:00": "In cucina con Lucrezia",
    "18:30": "Il segreto della ricetta"
+  },
+  "Mondo letterario": {
+   "11:00": "Il libro della settimana",
+   "11:35": "Dopo l'ultima pagina"
   },
   "Notte di Mistero": {
    "03:00": "Le storie di Alice",
