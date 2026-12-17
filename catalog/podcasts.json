@@ -601,6 +601,16 @@
    "duration": 1785.19,
    "desc": "Lev Tolstoj e il tormento che c'è dietro «Guerra e pace».",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
+  },
+  {
+   "id": "kak-dozhd-razlada-ru",
+   "lang": "ru",
+   "series": "Ночные страницы",
+   "title": "Как дождь разлада обнажает внутреннюю тень",
+   "issue": "Ночные страницы · Выпуск 1 · 18 декабря 2026",
+   "duration": 1282.19,
+   "desc": "Ночной разговор о книгах Роберта Фадера: как дождь разлада обнажает внутреннюю тень героев.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/dozhd-razlada/kak-dozhd-razlada-ru.mp3"
   }
  ]
 }
