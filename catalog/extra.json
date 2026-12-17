@@ -4486,6 +4486,27 @@
    "program": "tradicion",
    "duration": 270,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/la-sangre-tiene-un-rio.mp3"
+  },
+  {
+   "id": "tango-tradicion-zorito-zorito",
+   "title": "Zorito, Zorito",
+   "artist": "Luis Fader",
+   "series": "Tradición",
+   "issue": "Zorito, Zorito (folklore cuyano)",
+   "desc": "Folklore cuyano, de Mendoza, San Juan y San Luis.",
+   "world": "folklore-cuyano",
+   "worldTitle": "Folklore cuyano",
+   "disc": "Tradición",
+   "discNames": {
+    "es": "Tradición · folklore cuyano",
+    "ru": "Традиция · фольклор Куйо"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "program": "tradicion",
+   "duration": 167,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/zorito-zorito.mp3"
   }
  ],
  "blocked": [
