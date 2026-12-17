@@ -4528,6 +4528,27 @@
    "program": "tradicion",
    "duration": 140,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/las-dos-reinas.mp3"
+  },
+  {
+   "id": "tango-tradicion-corazon-de-hojalata",
+   "title": "Corazón de hojalata",
+   "artist": "Luis Fader",
+   "series": "Tradición",
+   "issue": "Corazón de hojalata (folklore cuyano)",
+   "desc": "Folklore cuyano, de Mendoza, San Juan y San Luis.",
+   "world": "folklore-cuyano",
+   "worldTitle": "Folklore cuyano",
+   "disc": "Tradición",
+   "discNames": {
+    "es": "Tradición · folklore cuyano",
+    "ru": "Традиция · фольклор Куйо"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "program": "tradicion",
+   "duration": 208,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/corazon-de-hojalata.mp3"
   }
  ],
  "blocked": [

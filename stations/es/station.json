@@ -343,6 +343,27 @@
      0
     ],
     "at": "20:45"
+   },
+   {
+    "id": "tango-tradicion-corazon-de-hojalata",
+    "days": [
+     0
+    ],
+    "at": "12:30"
+   },
+   {
+    "id": "tango-tradicion-corazon-de-hojalata",
+    "days": [
+     0
+    ],
+    "at": "16:45"
+   },
+   {
+    "id": "tango-tradicion-corazon-de-hojalata",
+    "days": [
+     0
+    ],
+    "at": "22:40"
    }
   ],
   "includeTracks": [
@@ -358,7 +379,8 @@
    "tango-tradicion-ay-mendoza",
    "tango-tradicion-la-sangre-tiene-un-rio",
    "tango-tradicion-zorito-zorito",
-   "tango-tradicion-las-dos-reinas"
+   "tango-tradicion-las-dos-reinas",
+   "tango-tradicion-corazon-de-hojalata"
   ]
  },
  "podcasts": {
@@ -496,7 +518,8 @@
    "tango-tradicion-ay-mendoza",
    "tango-tradicion-la-sangre-tiene-un-rio",
    "tango-tradicion-zorito-zorito",
-   "tango-tradicion-las-dos-reinas"
+   "tango-tradicion-las-dos-reinas",
+   "tango-tradicion-corazon-de-hojalata"
   ],
   "trackRules": [
    {
@@ -571,7 +594,8 @@
      "tango-tradicion-ay-mendoza",
      "tango-tradicion-la-sangre-tiene-un-rio",
      "tango-tradicion-zorito-zorito",
-     "tango-tradicion-las-dos-reinas"
+     "tango-tradicion-las-dos-reinas",
+     "tango-tradicion-corazon-de-hojalata"
     ],
     "from": "06:00",
     "to": "12:00",
