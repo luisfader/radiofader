@@ -611,6 +611,17 @@
    "duration": 1282.19,
    "desc": "Ночной разговор о книгах Роберта Фадера: как дождь разлада обнажает внутреннюю тень героев.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/dozhd-razlada/kak-dozhd-razlada-ru.mp3"
+  },
+  {
+   "id": "biryuzovaya-utopiya-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Почему бирюзовая утопия из скорби обречена",
+   "issue": "Страницы в эфире · «Предчувствие» · 19 декабря 2026",
+   "novel": "predchuvstvie",
+   "duration": 989.88,
+   "desc": "Философский и психологический разговор о романе «Предчувствие»: «Наша Утопия», рождённая из скорби, гуманизм, страх, любовь и музыка. Без раскрытия финала.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-utopiya/biryuzovaya-utopiya-ru-1.mp3"
   }
  ]
 }
