@@ -9372,6 +9372,27 @@
    "program": "tradicion",
    "duration": 167,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/zorito-zorito.mp3"
+  },
+  {
+   "id": "tango-tradicion-las-dos-reinas",
+   "title": "Las dos reinas",
+   "artist": "Luis Fader",
+   "series": "Tradición",
+   "issue": "Las dos reinas (folklore cuyano)",
+   "desc": "Folklore cuyano, de Mendoza, San Juan y San Luis.",
+   "world": "folklore-cuyano",
+   "worldTitle": "Folklore cuyano",
+   "disc": "Tradición",
+   "discNames": {
+    "es": "Tradición · folklore cuyano",
+    "ru": "Традиция · фольклор Куйо"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "program": "tradicion",
+   "duration": 140,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/las-dos-reinas.mp3"
   }
  ]
 }

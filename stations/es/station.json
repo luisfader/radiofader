@@ -322,6 +322,27 @@
      0
     ],
     "at": "22:15"
+   },
+   {
+    "id": "tango-tradicion-las-dos-reinas",
+    "days": [
+     0
+    ],
+    "at": "10:15"
+   },
+   {
+    "id": "tango-tradicion-las-dos-reinas",
+    "days": [
+     0
+    ],
+    "at": "15:15"
+   },
+   {
+    "id": "tango-tradicion-las-dos-reinas",
+    "days": [
+     0
+    ],
+    "at": "20:45"
    }
   ],
   "includeTracks": [
@@ -336,7 +357,8 @@
   "rotateProgramTracks": [
    "tango-tradicion-ay-mendoza",
    "tango-tradicion-la-sangre-tiene-un-rio",
-   "tango-tradicion-zorito-zorito"
+   "tango-tradicion-zorito-zorito",
+   "tango-tradicion-las-dos-reinas"
   ]
  },
  "podcasts": {
@@ -473,7 +495,8 @@
    "es-new-las-tres-marias",
    "tango-tradicion-ay-mendoza",
    "tango-tradicion-la-sangre-tiene-un-rio",
-   "tango-tradicion-zorito-zorito"
+   "tango-tradicion-zorito-zorito",
+   "tango-tradicion-las-dos-reinas"
   ],
   "trackRules": [
    {
@@ -547,7 +570,8 @@
     "ids": [
      "tango-tradicion-ay-mendoza",
      "tango-tradicion-la-sangre-tiene-un-rio",
-     "tango-tradicion-zorito-zorito"
+     "tango-tradicion-zorito-zorito",
+     "tango-tradicion-las-dos-reinas"
     ],
     "from": "06:00",
     "to": "12:00",
