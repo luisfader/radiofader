@@ -3890,6 +3890,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/rezonans/ya-po-tebe-skuchayu.mp3"
   },
   {
+   "id": "rezonans-1-ekho-dvukh-serdec",
+   "title": "Эхо двух сердец",
+   "world": "rezonans",
+   "worldTitle": "Резонанс любви",
+   "disc": "Резонанс любви",
+   "discNames": {
+    "es": "Резонанс любви",
+    "ru": "Резонанс любви",
+    "en": "Резонанс любви",
+    "it": "Резонанс любви"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 172,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/rezonans/ekho-dvukh-serdec.mp3"
+  },
+  {
    "id": "retrato-1-cancion-del-retrato",
    "title": "Canción del retrato",
    "world": "retrato",
