@@ -634,6 +634,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/tolstoi-guerra-y-paz/tolstoi-guerra-y-paz-es-1.mp3"
   },
   {
+   "id": "quijote-cordura-es",
+   "lang": "es",
+   "series": "Mundo Literario",
+   "title": "Por qué la cordura mató al Quijote",
+   "issue": "Mundo Literario · Episodio 2 · 24 de diciembre de 2026",
+   "duration": 1431.07,
+   "desc": "Cervantes, Alonso Quijano y por qué el caballero muere cuando recupera la cordura.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/quijote-cordura/quijote-cordura-es-1.mp3"
+  },
+  {
    "id": "mondo-letterario-01-guerra-e-pace-it",
    "lang": "it",
    "series": "Mondo letterario",
