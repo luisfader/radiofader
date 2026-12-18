@@ -197,6 +197,9 @@ const freshW = t => 1 / Math.pow(1 + (VP > 1 ? 1 : 0.3) * (plays.get(t.id) || 0)
 const plays = new Map();
 // rules.dailyTracks: id песен, которые должны прозвучать хотя бы раз в сутки — пока сегодня не звучали, их вес ×40 (Луис, 2026-12-15: «ponelas en rotación, al menos una vez al día»)
 const DAILY = new Set(S.rules.dailyTracks || []);
+// rules.dailyMin: {id: N} — песня должна прозвучать хотя бы N раз в сутки: пока не набрала N, её вес ×40 (Луис, 2026-12-17: «Ты — моя волна» — два раза в день)
+const DMIN = S.rules.dailyMin || {};
+const dailyBoost = t => (DMIN[t.id] ? playsToday(t.id) < DMIN[t.id] : DAILY.has(t.id) && !playsToday(t.id)) ? 40 : 1;
 const recentWorlds = [];
 
 // вес по настроению: первое настроение части — главное (утро: E, день: F, вечер: A …)
@@ -236,7 +239,7 @@ function chooseSong(part, absT, slot) {
   if (!c.length) c = P.filter(capOk);
   if (!c.length) c = P.filter(trOk);
   if (!c.length) c = P;
-  return pickWeighted(c, t => moodW(part, t.mood) * freshW(t) * (DAILY.has(t.id) && !playsToday(t.id) ? 40 : 1));
+  return pickWeighted(c, t => moodW(part, t.mood) * freshW(t) * dailyBoost(t));
 }
 
 const days = [];

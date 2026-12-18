@@ -9957,6 +9957,24 @@
    "mood": "A",
    "duration": 222,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/plen-tvoej-lyubvi.mp3"
+  },
+  {
+   "id": "ru-new-ty-moya-volna",
+   "title": "Ты — моя волна",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 162,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/ty-moya-volna.mp3"
   }
  ]
 }
