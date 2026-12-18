@@ -213,6 +213,7 @@
    {
     "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante.",
     "id": "notte-di-mistero-03-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      4
     ],
@@ -237,6 +238,7 @@
    },
    {
     "id": "notte-di-mistero-03-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      5
     ],
@@ -247,6 +249,7 @@
    },
    {
     "id": "notte-di-mistero-03-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      5
     ],
@@ -623,6 +626,15 @@
    ]
   }
  ],
+ "programSpots": [
+  {
+   "_note": "Luis, 2026-12-18: sigla di «Notte di Mistero» — Alice presenta il programma, sotto «Penombra misteriosa» (Onde d'amore) che sale all'inizio e alla fine. Suona prima di ogni puntata (before).",
+   "id": "spot-it-notte-di-mistero",
+   "music": "Notte di Mistero · sigla · Alice",
+   "duration": 30.04,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-notte-di-mistero.mp3"
+  }
+ ],
  "specials": [
   {"_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).", "days": [6, 0], "dates": ["2026-12-19", "2026-12-20"], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica dello speciale sulle piramidi d'Egitto con Alice: l'introduzione con «Nel deserto», poi «Le piramidi di Giza, tra prove e misteri» con «Miraggi». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {
@@ -862,6 +874,7 @@
     {
      "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
      "id": "notte-di-mistero-04-egitto-intro-it",
+     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
      "at": "23:00",
      "highlight": true
     },
@@ -899,6 +912,7 @@
     {
      "_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).",
      "id": "notte-di-mistero-04-egitto-intro-it",
+     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
      "at": "23:00",
      "highlight": true,
      "rerun": true
@@ -936,6 +950,7 @@
     {
      "_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).",
      "id": "notte-di-mistero-04-egitto-intro-it",
+     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
      "at": "23:00",
      "highlight": true,
      "rerun": true
