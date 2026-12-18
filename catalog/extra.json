@@ -3615,6 +3615,531 @@
    }
   },
   {
+   "id": "tango-dp-una-noche-de-garufa",
+   "title": "Una noche de garufa",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1915",
+   "discNames": {
+    "es": "Guardia Vieja · 1915 · dominio público",
+    "ru": "Гуардия Вьеха · 1915"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 188,
+   "src": "https://archive.org/download/loc-jukebox-15151-una-noche-de-garufa/jukebox-15151_una-noche-de-garufa.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Eduardo Arolas (1892–1924)",
+    "recorded": "13/10/1915 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-15151-una-noche-de-garufa",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-maria-angelica",
+   "title": "María Angélica",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1915",
+   "discNames": {
+    "es": "Guardia Vieja · 1915 · dominio público",
+    "ru": "Гуардия Вьеха · 1915"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 193,
+   "src": "https://archive.org/download/loc-jukebox-15122-mar-a-angelica/jukebox-15122_mar-a-angelica.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Vicente Greco (1888–1924)",
+    "recorded": "13/10/1915 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-15122-mar-a-angelica",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-la-rezongona",
+   "title": "La rezongona",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1915",
+   "discNames": {
+    "es": "Guardia Vieja · 1915 · dominio público",
+    "ru": "Гуардия Вьеха · 1915"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 184,
+   "src": "https://archive.org/download/loc-jukebox-13089-la-rezongona/jukebox-13089_la-rezongona.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Francisco Lomuto (1893–1950)",
+    "recorded": "9/7/1915 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-13089-la-rezongona",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-ca-ra-ca-fu",
+   "title": "Ca-ra-ca-fu",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1915",
+   "discNames": {
+    "es": "Guardia Vieja · 1915 · dominio público",
+    "ru": "Гуардия Вьеха · 1915"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 175,
+   "src": "https://archive.org/download/loc-jukebox-15815-ca-ra-ca-fu/jukebox-15815_ca-ra-ca-fu.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Juan Maglio «Pacho» (1880–1934)",
+    "recorded": "16/12/1915 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-15815-ca-ra-ca-fu",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-y-que-hay",
+   "title": "¿Y qué hay?",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1916",
+   "discNames": {
+    "es": "Guardia Vieja · 1916 · dominio público",
+    "ru": "Гуардия Вьеха · 1916"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 183,
+   "src": "https://archive.org/download/loc-jukebox-15806-y-qu-hay/jukebox-15806_y-qu-hay.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Juan Maglio «Pacho» (1880–1934)",
+    "recorded": "6/1/1916 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-15806-y-qu-hay",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-cielito",
+   "title": "Cielito",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1916",
+   "discNames": {
+    "es": "Guardia Vieja · 1916 · dominio público",
+    "ru": "Гуардия Вьеха · 1916"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 189,
+   "src": "https://archive.org/download/loc-jukebox-18142-cielito/jukebox-18142_cielito.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Juan Maglio «Pacho» (1880–1934)",
+    "recorded": "12/6/1916 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-18142-cielito",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-el-apache-argentino",
+   "title": "El apache argentino",
+   "artist": "Orquesta Setaro",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1916",
+   "discNames": {
+    "es": "Guardia Vieja · 1916 · dominio público",
+    "ru": "Гуардия Вьеха · 1916"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "M",
+   "duration": 203,
+   "src": "https://archive.org/download/loc-jukebox-259103-el-apache-argentino/jukebox-259103_el-apache-argentino.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Manuel Aróztegui (1888–1938)",
+    "recorded": "19/5/1916 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-259103-el-apache-argentino",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-rodriguez-pena",
+   "title": "Rodríguez Peña",
+   "artist": "Victor Orchestra (dir. Rosario Bourdon)",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1916",
+   "discNames": {
+    "es": "Guardia Vieja · 1916 · dominio público",
+    "ru": "Гуардия Вьеха · 1916"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 192,
+   "src": "https://archive.org/download/loc-jukebox-18775-rodr-guez-pe-a/jukebox-18775_rodr-guez-pe-a.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Vicente Greco (1888–1924)",
+    "recorded": "11/7/1916 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-18775-rodr-guez-pe-a",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-de-raza",
+   "title": "De raza",
+   "artist": "Orquesta Típica Argentina Celestino",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1918",
+   "discNames": {
+    "es": "Guardia Vieja · 1918 · dominio público",
+    "ru": "Гуардия Вьеха · 1918"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 183,
+   "src": "https://archive.org/download/loc-jukebox-26905-de-raza/jukebox-26905_de-raza.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Vicente Greco (1888–1924)",
+    "recorded": "30/1/1918 (Victor)",
+    "source": "https://archive.org/details/loc-jukebox-26905-de-raza",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-el-fogonazo",
+   "title": "El fogonazo",
+   "artist": "Banda Municipal (Prince's Band)",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1911",
+   "discNames": {
+    "es": "Guardia Vieja · 1911 · dominio público",
+    "ru": "Гуардия Вьеха · 1911"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 177,
+   "src": "https://archive.org/download/loc-jukebox-747908-el-fogonazo/jukebox-747908_el-fogonazo.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1911 (Columbia)",
+    "source": "https://archive.org/details/loc-jukebox-747908-el-fogonazo",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-prendete-del-brazo-nena",
+   "title": "¡Prendete del brazo, nena!",
+   "artist": "Banda Municipal (Prince's Band)",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1911",
+   "discNames": {
+    "es": "Guardia Vieja · 1911 · dominio público",
+    "ru": "Гуардия Вьеха · 1911"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 199,
+   "src": "https://archive.org/download/loc-jukebox-747907-mena-take-my-arm-prendete-del-brazo-nena/jukebox-747907_mena-take-my-arm-prendete-del-brazo-nena.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Ángel Villoldo (1861–1919)",
+    "recorded": "1911 (Columbia)",
+    "source": "https://archive.org/details/loc-jukebox-747907-mena-take-my-arm-prendete-del-brazo-nena",
+    "archive": "Library of Congress, National Jukebox"
+   }
+  },
+  {
+   "id": "tango-dp-maldito-tango",
+   "title": "Maldito tango",
+   "artist": "Orquesta Roberto Firpo",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1919",
+   "discNames": {
+    "es": "Guardia Vieja · 1919 · dominio público",
+    "ru": "Гуардия Вьеха · 1919"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "L",
+   "duration": 183,
+   "src": "https://archive.org/download/78_maldito-tango_orquesta-roberto-firpo-perez-feire_gbia0345527a/MALDITO%20TANGO%20-%20Orquesta%20Roberto%20Firpo%20-%20Perez%20Feire.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Osmán Pérez Freire (1880–1930)",
+    "recorded": "1919–1922 (Odeon 16433-A)",
+    "source": "https://archive.org/details/78_maldito-tango_orquesta-roberto-firpo-perez-feire_gbia0345527a",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-la-percanta-esta-triste",
+   "title": "La percanta está triste",
+   "artist": "Carlos Gardel",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Guardia Vieja · 1921",
+   "discNames": {
+    "es": "Guardia Vieja · 1921 · dominio público",
+    "ru": "Гуардия Вьеха · 1921"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 156,
+   "src": "https://archive.org/download/78_la-percanta-esta-triste_carlos-gardel-v-greco_gbia0041338b/La%20Percanta%20Esta%20Triste%20-%20Carlos%20Gardel%20-%20V.%20Greco.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público",
+    "composer": "Vicente Greco (1888–1924), música y letra",
+    "recorded": "1921 (Odeon 16467-B)",
+    "source": "https://archive.org/details/78_la-percanta-esta-triste_carlos-gardel-v-greco_gbia0041338b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-derecho-viejo-de-caro",
+   "title": "Derecho viejo",
+   "artist": "Julio De Caro y su Orquesta Típica",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · c. 1926–1931",
+   "discNames": {
+    "es": "Tangos de siempre · c. 1926–1931 · dominio público en Rusia",
+    "ru": "Танго на все времена · c. 1926–1931"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 170,
+   "src": "https://archive.org/download/78_derecho-viejo_julio-de-caro-y-su-orquesta-tipica-e-arolas_gbia7032918b/DERECHO%20VIEJO%20-%20JULIO%20DE%20CARO%20Y%20SU%20ORQUESTA%20TIPICA.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Eduardo Arolas (1892–1924)",
+    "recorded": "c. 1926–1931 (Victor / His Master's Voice X 2559)",
+    "source": "https://archive.org/details/78_derecho-viejo_julio-de-caro-y-su-orquesta-tipica-e-arolas_gbia7032918b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-picardia",
+   "title": "Picardía",
+   "artist": "Orquesta Típica Francisco Canaro",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · 1930",
+   "discNames": {
+    "es": "Tangos de siempre · 1930 · dominio público en Rusia",
+    "ru": "Танго на все времена · 1930"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 188,
+   "src": "https://archive.org/download/78_picardia_canaro-argentinischen-tango-orchester-s-castriota_gbia0253161a/Picardia%20-%20CANARO%20-%20argentinischen%20Tango-Orchester.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Samuel Castriota (1885–1932)",
+    "recorded": "21/11/1930 (Odeon; ed. Parlophon B. 97111)",
+    "source": "https://archive.org/details/78_picardia_canaro-argentinischen-tango-orchester-s-castriota_gbia0253161a",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-pico-blanco",
+   "title": "Pico blanco",
+   "artist": "Orquesta Típica Los Provincianos (Ciriaco Ortiz)",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · 1933",
+   "discNames": {
+    "es": "Tangos de siempre · 1933 · dominio público en Rusia",
+    "ru": "Танго на все времена · 1933"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 172,
+   "src": "https://archive.org/download/78_pico-blanco_orquesta-tipica-los-provincianos-agustin-bardi_gbia7030888b/PICO%20BLANCO%20-%20ORQUESTA%20TIPICA%20LOS%20PROVINCIANOS.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Agustín Bardi (1884–1941)",
+    "recorded": "1/2/1933 (Victor, matriz BAVE-74032)",
+    "source": "https://archive.org/details/78_pico-blanco_orquesta-tipica-los-provincianos-agustin-bardi_gbia7030888b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-la-morocha-canaro",
+   "title": "La morocha",
+   "artist": "Orquesta Típica Francisco Canaro",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · años 30",
+   "discNames": {
+    "es": "Tangos de siempre · años 30 · dominio público en Rusia",
+    "ru": "Танго на все времена · años 30"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 188,
+   "src": "https://archive.org/download/78_la-morocha_orquesta-tipica-francisco-canaro-saborido_gbia7038924a/LA%20MOROCHA%20-%20ORQUESTA%20TIPICA%20FRANCISCO%20CANARO.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Enrique Saborido (1877–1941) y Ángel Villoldo (1861–1919)",
+    "recorded": "antes de 1950 (Parlophone D.P. 257)",
+    "source": "https://archive.org/details/78_la-morocha_orquesta-tipica-francisco-canaro-saborido_gbia7038924a",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-don-juan-canaro",
+   "title": "Don Juan",
+   "artist": "Orquesta Típica Francisco Canaro",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · años 30",
+   "discNames": {
+    "es": "Tangos de siempre · años 30 · dominio público en Rusia",
+    "ru": "Танго на все времена · años 30"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 187,
+   "src": "https://archive.org/download/78_don-juan_orquesta-tipica-francisco-canaro-e-ponzio_gbia7038924b/DON%20JUAN%20-%20ORQUESTA%20TIPICA%20FRANCISCO%20CANARO.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Ernesto Ponzio (1885–1934)",
+    "recorded": "antes de 1950 (Parlophone D.P. 257)",
+    "source": "https://archive.org/details/78_don-juan_orquesta-tipica-francisco-canaro-e-ponzio_gbia7038924b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-la-cumparsita",
+   "title": "La cumparsita",
+   "artist": "Orquesta Típica Argentina (Eduardo Bianco)",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · años 30",
+   "discNames": {
+    "es": "Tangos de siempre · años 30 · dominio público en Rusia",
+    "ru": "Танго на все времена · años 30"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "M",
+   "duration": 285,
+   "src": "https://archive.org/download/78_la-cumparsita_orquesta-tipica-argentina-mattos-y-rodrigues-eduardo-biano_gbia7026409a/La%20Cumparsita%20-%20Orquesta%20Tipica%20Argentina.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Gerardo Matos Rodríguez (1897–1948)",
+    "recorded": "antes de 1950 (Telefunken E 2861)",
+    "source": "https://archive.org/details/78_la-cumparsita_orquesta-tipica-argentina-mattos-y-rodrigues-eduardo-biano_gbia7026409a",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-nueve-de-julio",
+   "title": "9 de julio",
+   "artist": "Eduardo Roy y su Orquesta Argentina",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · años 40",
+   "discNames": {
+    "es": "Tangos de siempre · años 40 · dominio público en Rusia",
+    "ru": "Танго на все времена · años 40"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "F",
+   "duration": 167,
+   "src": "https://archive.org/download/78_9-de-julio_eduardo-roy-y-su-orquesta-argentina-padula_gbia0278690b/9%20de%20JULIO%20-%20EDUARDO%20ROY%20y%20su%20Orquesta%20Argentina.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "José Luis Padula (1893–1945)",
+    "recorded": "años 40 (SMC 1299-B, Nueva York)",
+    "source": "https://archive.org/details/78_9-de-julio_eduardo-roy-y-su-orquesta-argentina-padula_gbia0278690b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
+   "id": "tango-dp-yira-yira",
+   "title": "Yira, yira",
+   "artist": "Eduardo Roy y su Orquesta Argentina",
+   "world": "tango-dominio-publico",
+   "worldTitle": "Tango de dominio público",
+   "disc": "Tangos de siempre · años 40",
+   "discNames": {
+    "es": "Tangos de siempre · años 40 · dominio público en Rusia",
+    "ru": "Танго на все времена · años 40"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 182,
+   "src": "https://archive.org/download/78_yira-yira-march-on_eduardo-roy-y-su-orquesta-argentina-eduardo-roy-discepolo_gbia0195927b/YIRA%2C%20YIRA%20%28March%20On%29%20-%20EDUARDO%20ROY%20y%20su%20Orquesta%20Argentina.mp3",
+   "style": "tango",
+   "license": {
+    "status": "Dominio público en Rusia, Argentina y la UE (en EE. UU. la grabación sigue protegida)",
+    "composer": "Enrique Santos Discépolo (1901–1951), música y letra",
+    "recorded": "años 40 (SMC 1313-B, Nueva York)",
+    "source": "https://archive.org/details/78_yira-yira-march-on_eduardo-roy-y-su-orquesta-argentina-eduardo-roy-discepolo_gbia0195927b",
+    "archive": "Internet Archive, Great 78 Project"
+   }
+  },
+  {
    "id": "es-new-manana-de-invierno",
    "title": "Mañana de invierno",
    "artist": "Frío diciembre",
