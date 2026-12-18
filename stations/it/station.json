@@ -202,7 +202,8 @@
    "leggiamo-in-italiano-ladro-di-cuori-it",
    "notte-di-mistero-01-dante-it",
    "notte-di-mistero-02-cerchi-it",
-   "notte-di-mistero-04-egitto-intro-it"
+   "notte-di-mistero-04-egitto-intro-it",
+   "notte-di-mistero-05-piramidi-giza-it"
   ],
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
@@ -272,6 +273,14 @@
    }
   ],
   "split": {
+   "notte-di-mistero-05-piramidi-giza-it": {
+    "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera, dopo l'introduzione sull'Egitto: il podcast «Le piramidi di Giza, tra prove e misteri» (NotebookLM), in due parti (taglio nella pausa a 4:42) con «Miraggi» (strumentale misterioso) nel mezzo.",
+    "parts": [
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-05-piramidi-giza-it-1.mp3", "duration": 282.54 },
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-05-piramidi-giza-it-2.mp3", "duration": 342.73 }
+    ],
+    "between": ["volny-4-04-mirazhi"]
+   },
    "notte-di-mistero-04-egitto-intro-it": {
     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
     "parts": [
@@ -841,6 +850,12 @@
      "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
      "id": "notte-di-mistero-04-egitto-intro-it",
      "at": "23:00",
+     "highlight": true
+    },
+    {
+     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera, dopo l'introduzione sull'Egitto: il podcast «Le piramidi di Giza, tra prove e misteri» (NotebookLM), in due parti (taglio nella pausa a 4:42) con «Miraggi» (strumentale misterioso) nel mezzo.",
+     "id": "notte-di-mistero-05-piramidi-giza-it",
+     "at": "23:14:00",
      "highlight": true
     }
    ]
