@@ -919,6 +919,31 @@
    "from": "16:00",
    "to": "16:30",
    "program": "natalia-de-arte"
+  },
+  {
+   "_note": "Luis, 2026-12-18: «Aire», «Somos las nubes» y «Pensando en vos (Remix I)» de Natalia de Arte, todos los días a la tardecita, repartidas en la hora: lunes a sábado 18:00–19:00 MSK; domingo 20:00–21:00 (18–19 es «Aroma a tango» y 19–20 el «Саундтрек!»). Solo suenan ahí.",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "18:00",
+   "to": "19:00",
+   "spread": true,
+   "program": "natalia-de-arte-tardecita"
+  },
+  {
+   "_note": "Luis, 2026-12-18: «Aire», «Somos las nubes» y «Pensando en vos (Remix I)» de Natalia de Arte, todos los días a la tardecita, repartidas en la hora: lunes a sábado 18:00–19:00 MSK; domingo 20:00–21:00 (18–19 es «Aroma a tango» y 19–20 el «Саундтрек!»). Solo suenan ahí.",
+   "days": [
+    0
+   ],
+   "from": "20:00",
+   "to": "21:00",
+   "spread": true,
+   "program": "natalia-de-arte-tardecita"
   }
  ],
  "extraSpots": [
