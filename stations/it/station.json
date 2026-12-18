@@ -201,7 +201,8 @@
    "spie-e-calcetto-it",
    "leggiamo-in-italiano-ladro-di-cuori-it",
    "notte-di-mistero-01-dante-it",
-   "notte-di-mistero-02-cerchi-it"
+   "notte-di-mistero-02-cerchi-it",
+   "notte-di-mistero-04-egitto-intro-it"
   ],
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
@@ -271,6 +272,14 @@
    }
   ],
   "split": {
+   "notte-di-mistero-04-egitto-intro-it": {
+    "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
+    "parts": [
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-04-egitto-intro-it-1.mp3", "duration": 357.28 },
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-04-egitto-intro-it-2.mp3", "duration": 295.08 }
+    ],
+    "between": ["predchuvstvie-1-01-v-pustyne"]
+   },
    "mondo-letterario-01-guerra-e-pace-it": {
     "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
     "parts": [
@@ -809,6 +818,9 @@
    ]
   },
   "2026-12-18": {
+   "podcasts": [
+    { "id": "notte-di-mistero-03-it", "at": "23:00", "_note": "Luis, 2026-12-18: stasera niente replica sugli angeli: al suo posto l'introduzione sull'Egitto." }
+   ],
    "podcastsAdd": [
     {
      "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
@@ -824,6 +836,12 @@
      "after": [
       { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
      ]
+    },
+    {
+     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
+     "id": "notte-di-mistero-04-egitto-intro-it",
+     "at": "23:00",
+     "highlight": true
     }
    ]
   },

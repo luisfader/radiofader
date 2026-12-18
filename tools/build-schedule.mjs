@@ -52,6 +52,8 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
   const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
   if (!change) return [soundtrack && f.soundtrackAt ? { ...f, at: f.soundtrackAt } : f];
+  // без moveTo — выпуск в этот день не звучит (Луис, 2026-12-18: в пт 23:00 вместо повтора «ангелов» — введение о Египте)
+  if (!change.moveTo) return [{ ...f, days: f.days.filter(wd => wd !== datedWeekday) }];
   return [
     { ...f, days: f.days.filter(wd => wd !== datedWeekday) },
     { ...f, days: [datedWeekday], at: change.moveTo },
