@@ -593,6 +593,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-1.mp3"
   },
   {
+   "id": "notte-di-mistero-04-egitto-intro-it",
+   "lang": "it",
+   "series": "Notte di Mistero",
+   "title": "Egitto · Introduzione",
+   "issue": "Notte di Mistero · Puntata 3 · 18 dicembre 2026",
+   "duration": 652.36,
+   "desc": "Alice ci introduce nei misteri dell'antico Egitto.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-04-egitto-intro-it-1.mp3"
+  },
+  {
    "id": "tolstoi-guerra-y-paz-es",
    "lang": "es",
    "series": "Mundo Literario",
