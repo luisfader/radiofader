@@ -759,9 +759,17 @@
  },
  "rules": {
   "_noteDailyMin": "Луис, 2026-12-17: «Ты — моя волна» — хотя бы два раза в день.",
-  "dailyMin": {"ru-new-ty-moya-volna": 2},
+  "_noteDailyMin2": "Луис, 2026-12-18: «Эхо двух сердец» (Резонанс любви) — три раза в день.",
+  "dailyMin": {"ru-new-ty-moya-volna": 2, "rezonans-1-ekho-dvukh-serdec": 3},
   "dailyTracks": ["es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias", "it-new-terremoto", "ru-new-nezhnye-chuvstva", "ru-new-vzryvnaya-lyubov"],
   "trackRules": [
+   {
+    "_note": "Луис, 2026-12-18: «Эхо двух сердец» (Резонанс любви) — три раза в день: днём, с 06:00 до полуночи, не чаще раза в 3 часа.",
+    "ids": ["rezonans-1-ekho-dvukh-serdec"],
+    "from": "06:00",
+    "to": "24:00",
+    "selfMin": 180
+   },
    {
     "_note": "Луис, 2026-12-16: «Il volo dell'angelo» (La Donna in Rosa) — иногда, не каждый день: не больше одного раза в день, днём и вечером (10:00–23:00 МСК); и после выпуска об ангелах в «Таинственной ночи».",
     "ids": ["it-new-il-volo-dell-angelo"],
