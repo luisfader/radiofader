@@ -569,6 +569,12 @@ for (const x of FIX.flatMap(f => (f.seq || []).filter(y => y.type === "podcast")
 for (const e of eps) for (const { type, p: x } of e.splitSeq || []) if (used.has(x.id)) library[x.id] = type === "podcast"
   ? { title: x.title, from: x.series, issue: x.issue, desc: x.desc, duration: x.duration, src: x.src }
   : library[x.id] || { title: x.title, artist: x.artist, from: (x.discNames && x.discNames[S.lang]) || x.disc, voice: x.voice, duration: x.duration, src: x.src };
+// créditos («Слова… · Музыка…») y recuadro «about» de una canción: el reproductor los muestra
+// solo mientras suena, no en la grilla ni en «Далее» (Luis, 2026-12-18: «Ясная Матронушка»)
+for (const x of music) if (library[x.id] && library[x.id].voice === x.voice && (x.credits || x.about)) {
+  if (x.credits) library[x.id].credits = x.credits;
+  if (x.about) library[x.id].about = x.about;
+}
 
 // переводы названий для станции (stations/<id>/translations.json): названия, исполнители, диски
 // «ids»: título traducido por id de pista (Luis, 2026-12-15: instrumentales con nombre en español o ruso → italiano en Onda alla Fader),

@@ -161,3 +161,12 @@ body:has(.poster-dialog[open]){overflow:hidden}
 .rf-post-lead{font-size:18px}
 .rf-post-sign{color:var(--muted);font-style:italic;margin-top:24px}
 body:has(.rf-post-dialog[open]){overflow:hidden}
+
+/* recuadro «sobre la canción» (player.js aboutBox): solo mientras suena la canción */
+.rf-about{margin:14px 0 4px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,200,120,.35);
+  background:linear-gradient(135deg,rgba(255,190,110,.13),rgba(160,120,255,.10));font-size:.95em;line-height:1.4;text-align:left;
+  animation:rf-about-in .4s ease}
+.rf-about[hidden]{display:none}
+.rf-about-t{font-weight:700;font-size:1.08em;margin-bottom:5px}
+.rf-about p{margin:0}
+@keyframes rf-about-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
