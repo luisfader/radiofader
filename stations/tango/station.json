@@ -173,7 +173,7 @@
   }
  ],
  "timeNote": "Desde Mendoza · hora de Vinogrado",
- "_noteGuardiaVieja": "Luis, 2026-12-12: los 16 tangos de dominio público (1905–1923, catalog/extra.json, world tango-dominio-publico) suenan SOLO en el programa «La Guardia Vieja», todos los días 09:00–10:00 y 22:00–23:00 (hora de Moscú); fuera de rotación. Fuentes: stations/tango/CREDITOS.md. Para cambiar días: specials[].days (0 = domingo).",
+ "_noteGuardiaVieja": "Luis, 2026-12-12: los tangos de dominio público (catalog/extra.json, world tango-dominio-publico) suenan SOLO en sus programas, fuera de rotación. «La Guardia Vieja» (09:00–10:00 y 22:00–23:00 MSK): grabaciones de 1905–1923, libres en todo el mundo (Commons y, desde 2026-12-18, 13 de la Library of Congress/Internet Archive). «Tangos de siempre» (15:00–15:25 y 02:00–02:25 MSK, sumado 2026-12-18): grabaciones de 1926 a los años 40 del Great 78 Project, libres en Rusia, Argentina y la UE pero no todavía en EE. UU. Fuentes y derechos: stations/tango/CREDITOS.md. Para cambiar días: specials[].days (0 = domingo).",
  "specials": [
   {
    "days": [
@@ -206,11 +206,24 @@
     "tango-dp-adios-buenos-aires",
     "tango-dp-flor-de-fango",
     "tango-dp-loca",
-    "tango-dp-desdichas"
+    "tango-dp-desdichas",
+    "tango-dp-una-noche-de-garufa",
+    "tango-dp-maria-angelica",
+    "tango-dp-la-rezongona",
+    "tango-dp-ca-ra-ca-fu",
+    "tango-dp-y-que-hay",
+    "tango-dp-cielito",
+    "tango-dp-el-apache-argentino",
+    "tango-dp-rodriguez-pena",
+    "tango-dp-de-raza",
+    "tango-dp-el-fogonazo",
+    "tango-dp-prendete-del-brazo-nena",
+    "tango-dp-maldito-tango",
+    "tango-dp-la-percanta-esta-triste"
    ],
    "from": "09:00",
    "to": "10:00",
-   "desc": "Una hora con los tangos de antes: Villoldo, Arolas, Greco, Maglio y el primer Gardel, grabados entre 1905 y 1923."
+   "desc": "Una hora con los tangos de antes: Villoldo, Arolas, Greco, Maglio, la orquesta de Celestino, Firpo y el primer Gardel, grabados entre 1905 y 1923."
   },
   {
    "days": [
@@ -243,7 +256,20 @@
     "tango-dp-adios-buenos-aires",
     "tango-dp-flor-de-fango",
     "tango-dp-loca",
-    "tango-dp-desdichas"
+    "tango-dp-desdichas",
+    "tango-dp-una-noche-de-garufa",
+    "tango-dp-maria-angelica",
+    "tango-dp-la-rezongona",
+    "tango-dp-ca-ra-ca-fu",
+    "tango-dp-y-que-hay",
+    "tango-dp-cielito",
+    "tango-dp-el-apache-argentino",
+    "tango-dp-rodriguez-pena",
+    "tango-dp-de-raza",
+    "tango-dp-el-fogonazo",
+    "tango-dp-prendete-del-brazo-nena",
+    "tango-dp-maldito-tango",
+    "tango-dp-la-percanta-esta-triste"
    ],
    "from": "22:00",
    "to": "23:00",
@@ -267,6 +293,64 @@
    "instrumental": 0,
    "podcasts": 0,
    "program": "tradicion"
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Tangos de siempre",
+   "freshToday": true,
+   "moods": "FLAEM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "tango-dp-derecho-viejo-de-caro",
+    "tango-dp-picardia",
+    "tango-dp-pico-blanco",
+    "tango-dp-la-morocha-canaro",
+    "tango-dp-don-juan-canaro",
+    "tango-dp-la-cumparsita",
+    "tango-dp-nueve-de-julio",
+    "tango-dp-yira-yira"
+   ],
+   "from": "15:00",
+   "to": "15:25",
+   "desc": "Media hora con los clásicos en las grabaciones de su época: De Caro, Canaro, Los Provincianos y Eduardo Bianco tocan «La cumparsita», «Derecho viejo», «Pico blanco», «Yira, yira» y más (1926–años 40)."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Tangos de siempre",
+   "freshToday": true,
+   "moods": "FLAEM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "tango-dp-derecho-viejo-de-caro",
+    "tango-dp-picardia",
+    "tango-dp-pico-blanco",
+    "tango-dp-la-morocha-canaro",
+    "tango-dp-don-juan-canaro",
+    "tango-dp-la-cumparsita",
+    "tango-dp-nueve-de-julio",
+    "tango-dp-yira-yira"
+   ],
+   "from": "02:00",
+   "to": "02:25",
+   "desc": "La repetición de la noche: los clásicos de siempre en sus grabaciones de época."
   }
  ],
  "_noteTradicion": "Luis, 2026-12-17: «Tradición», programa de folklore argentino, todos los días 18:00 MSK (hora elegida por Claude). Abre con la pista del programa (track.program = \"tradicion\"; hoy «Ay, Mendoza», «La sangre tiene un río» , «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata», folklore cuyano, audio/music/programs/, suenan seguidas), que no suena en la rotación; después vuelve el tango. Tema nuevo: otra pista con program \"tradicion\" en catalog/extra.json + music.json y cambiar desc."

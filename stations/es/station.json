@@ -372,7 +372,8 @@
    "ru-new-luchi-lyubvi",
    "ru-new-v-tebe-celaya-vselennaya",
    "ru-new-utro",
-   "ru-new-ryadom-s-toboj"
+   "ru-new-ryadom-s-toboj",
+   "ru-new-plen-tvoej-lyubvi"
   ],
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it.",
   "rotateProgramTracks": [
@@ -381,7 +382,8 @@
    "tango-tradicion-zorito-zorito",
    "tango-tradicion-las-dos-reinas",
    "tango-tradicion-corazon-de-hojalata"
-  ]
+  ],
+  "_noteNew20261217": "Луис, 2026-12-17: «Плен твоей любви» звучит на Radio Fader (ru), Radio Fader en español и Faderok."
  },
  "podcasts": {
   "_note": "Todavía no hay podcasts en castellano en litmir. Cuando se registren en PODCASTS.es, se suman solos a las franjas que tienen lugar para podcasts.",
@@ -391,12 +393,13 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
-   "tolstoi-guerra-y-paz-es"
+   "tolstoi-guerra-y-paz-es",
+   "mitos-eslavos-taiga-es"
   ],
   "fixed": [
    {
-    "_note": "Luis, 2026-12-13: «Noche misteriosa» (versión en castellano de «Notte di Mistero») — domingos, miércoles y viernes a las 23:00 MSK. El episodio va en 4 partes cortadas en pausas, con música instrumental entre partes; después música misteriosa hasta medianoche.",
-    "id": "mitos-eslavos-taiga-es",
+    "_note": "Luis, 2026-12-13: «Noche misteriosa» (versión en castellano de «Notte di Mistero») — domingos, miércoles y viernes a las 23:00 MSK. El episodio va en 4 partes cortadas en pausas, con música instrumental entre partes; después música misteriosa hasta medianoche. Episodio 2 (Luis, 2026-12-18): «La batalla entre Perún y Veles», 4 partes con música épica entre partes. Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "batalla-perun-veles-es",
     "days": [
      0,
      3,
@@ -487,6 +490,32 @@
      "ru-new-pasiones-dramaticas",
      "severnaya-2-01",
      "ru-new-ledyanoj-zamok"
+    ]
+   },
+   "batalla-perun-veles-es": {
+    "_note": "Luis, 2026-12-18: «La batalla entre Perún y Veles» — 4 partes (cortes en pausas), entre partes música épica: «Ледяной путь», «Справедливые», «Гимн Вердеграда».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-1.mp3",
+      "duration": 398.5
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-2.mp3",
+      "duration": 410.96
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-3.mp3",
+      "duration": 442.44
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-4.mp3",
+      "duration": 404.35
+     }
+    ],
+    "between": [
+     "severnaya-1-03",
+     "predchuvstvie-1-06-spravedlivye",
+     "volny-2-09-gimn-verdegrada"
     ]
    }
   }
@@ -783,7 +812,7 @@
    "from": "23:00",
    "to": "24:00",
    "name": "Noche misteriosa",
-   "desc": "Domingos, miércoles y viernes a las 23:00: misterios, mitos y leyendas, con música instrumental entre relato y relato. Esta vez: mitos eslavos en la taiga siberiana. Después, música misteriosa hasta la medianoche.",
+   "desc": "Domingos, miércoles y viernes a las 23:00: misterios, mitos y leyendas, con música instrumental entre relato y relato. Esta vez: la batalla entre Perún y Veles, el dios del trueno contra el señor del inframundo, con música épica entre parte y parte. Después, música misteriosa hasta la medianoche.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0

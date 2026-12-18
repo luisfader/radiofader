@@ -523,6 +523,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/angely/kak-chudovishcha-stali-angelami-ru-1.mp3"
   },
   {
+   "id": "inzhenernye-sekrety-ru",
+   "lang": "ru",
+   "series": "Таинственная ночь",
+   "title": "Инженерные секреты ацтеков, майя и инков",
+   "issue": "Таинственная ночь · Выпуск 3 · 18 декабря 2026",
+   "duration": 1458.97,
+   "desc": "Тайны древних империй: инженерные секреты ацтеков, майя и инков.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/inzhenernye-sekrety/inzhenernye-sekrety-ru-1.mp3"
+  },
+  {
    "id": "kak-zhivoj-golos-oksany-ru",
    "lang": "ru",
    "series": "Сияющий горизонт",
@@ -531,6 +541,16 @@
    "duration": 1051.72,
    "desc": "Подкаст о романе Роберта Фадера «Сияющий горизонт»: как живой голос Оксаны сломал алгоритм КОРОЛЕВЫ.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/siyayushchij-gorizont/kak-zhivoj-golos-oksany-ru-1.mp3"
+  },
+  {
+   "id": "batalla-perun-veles-es",
+   "lang": "es",
+   "series": "Noche misteriosa",
+   "title": "La batalla entre Perún y Veles",
+   "issue": "Noche misteriosa · Episodio 2 · 18 de diciembre de 2026",
+   "duration": 1656.25,
+   "desc": "Mitología eslava: la batalla eterna entre Perún, el dios del trueno, y Veles, el señor de las aguas y del inframundo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/batalla-perun-veles/batalla-perun-veles-es-1.mp3"
   },
   {
    "id": "mitos-eslavos-taiga-es",
@@ -591,6 +611,38 @@
    "duration": 1785.19,
    "desc": "Lev Tolstoj e il tormento che c'è dietro «Guerra e pace».",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
+  },
+  {
+   "id": "kak-dozhd-razlada-ru",
+   "lang": "ru",
+   "series": "Ночные страницы",
+   "title": "Как дождь разлада обнажает внутреннюю тень",
+   "issue": "Ночные страницы · Выпуск 1 · 18 декабря 2026",
+   "duration": 1282.19,
+   "desc": "Ночной разговор о книгах Роберта Фадера: как дождь разлада обнажает внутреннюю тень героев.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/dozhd-razlada/kak-dozhd-razlada-ru.mp3"
+  },
+  {
+   "id": "biryuzovaya-utopiya-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Почему бирюзовая утопия из скорби обречена",
+   "issue": "Страницы в эфире · «Предчувствие» · 19 декабря 2026",
+   "novel": "predchuvstvie",
+   "duration": 989.88,
+   "desc": "Философский и психологический разговор о романе «Предчувствие»: «Наша Утопия», рождённая из скорби, гуманизм, страх, любовь и музыка. Без раскрытия финала.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-utopiya/biryuzovaya-utopiya-ru-1.mp3"
+  },
+  {
+   "id": "biryuzovye-steny-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Бирюзовые стены Нашей Утопии",
+   "issue": "Страницы в эфире · «Предчувствие» · 20 декабря 2026",
+   "novel": "predchuvstvie",
+   "duration": 1906.94,
+   "desc": "Второй разговор о романе «Предчувствие»: бирюзовые стены «Нашей Утопии», люди за ними и музыка романа.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-steny/predchuvstvie-steny-ru-1.mp3"
   }
  ]
 }

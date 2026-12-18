@@ -28,4 +28,47 @@ Quedaron afuera a propósito: «Cara sucia» (1919, orquesta de Francisco Canaro
 | 15 | Loca | Carlos Gardel | Manuel Jovés (1886–1927) y Antonio Martínez Viérgol (1872–1935) | 1922 | Dominio público | [Commons](https://commons.wikimedia.org/wiki/File:Carlos_Gardel_-Loca_%281922%29.ogg) |
 | 16 | Desdichas | Carlos Gardel | Augusto Gentile (1891–1932) y Pascual Contursi (1888–1932) | 1923 | Dominio público | [Commons](https://commons.wikimedia.org/wiki/File:Carlos_Gardel-Desdichas_%281923%29.ogg) |
 
+## Sumados el 2026-12-18
+
+### A «La Guardia Vieja»: 13 grabaciones de 1911 a 1923, libres en todo el mundo
+
+Mismas dos condiciones que arriba (autores muertos hace más de 70 años, grabación anterior a 1926). Once vienen del **National Jukebox de la Library of Congress**, que las publica con la marca de dominio público (Public Domain Mark 1.0), y dos del **Great 78 Project** del Internet Archive (discos Odeon de 1919–1922). Se reproducen desde el MP3 del Internet Archive (`archive.org/download/…`).
+
+| # | Tema | Intérprete | Autores | Grabación | Fuente |
+|---|---|---|---|---|---|
+| 17 | Una noche de garufa | Orquesta Típica Argentina Celestino | Eduardo Arolas (1892–1924) | 13/10/1915 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-15151-una-noche-de-garufa) |
+| 18 | María Angélica | Orquesta Típica Argentina Celestino | Vicente Greco (1888–1924) | 13/10/1915 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-15122-mar-a-angelica) |
+| 19 | La rezongona | Orquesta Típica Argentina Celestino | Francisco Lomuto (1893–1950) | 9/7/1915 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-13089-la-rezongona) |
+| 20 | Ca-ra-ca-fu | Orquesta Típica Argentina Celestino | Juan Maglio «Pacho» (1880–1934) | 16/12/1915 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-15815-ca-ra-ca-fu) |
+| 21 | ¿Y qué hay? | Orquesta Típica Argentina Celestino | Juan Maglio «Pacho» (1880–1934) | 6/1/1916 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-15806-y-qu-hay) |
+| 22 | Cielito | Orquesta Típica Argentina Celestino | Juan Maglio «Pacho» (1880–1934) | 12/6/1916 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-18142-cielito) |
+| 23 | El apache argentino | Orquesta Setaro | Manuel Aróztegui (1888–1938) | 19/5/1916 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-259103-el-apache-argentino) |
+| 24 | Rodríguez Peña | Victor Orchestra (dir. Rosario Bourdon) | Vicente Greco (1888–1924) | 11/7/1916 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-18775-rodr-guez-pe-a) |
+| 25 | De raza | Orquesta Típica Argentina Celestino | Vicente Greco (1888–1924) | 30/1/1918 (Victor) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-26905-de-raza) |
+| 26 | El fogonazo | Banda Municipal (Prince's Band) | Ángel Villoldo (1861–1919) | 1911 (Columbia) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-747908-el-fogonazo) |
+| 27 | ¡Prendete del brazo, nena! | Banda Municipal (Prince's Band) | Ángel Villoldo (1861–1919) | 1911 (Columbia) | [LoC / Internet Archive](https://archive.org/details/loc-jukebox-747907-mena-take-my-arm-prendete-del-brazo-nena) |
+| 28 | Maldito tango | Orquesta Roberto Firpo | Osmán Pérez Freire (1880–1930) | 1919–1922 (Odeon 16433-A) | [Internet Archive (Great 78)](https://archive.org/details/78_maldito-tango_orquesta-roberto-firpo-perez-feire_gbia0345527a) |
+| 29 | La percanta está triste | Carlos Gardel | Vicente Greco (1888–1924), música y letra | 1921 (Odeon 16467-B) | [Internet Archive (Great 78)](https://archive.org/details/78_la-percanta-esta-triste_carlos-gardel-v-greco_gbia0041338b) |
+
+### Programa nuevo «Tangos de siempre»: 8 grabaciones de 1926 a los años 40, libres en Rusia
+
+Todos los días 15:00–15:25 y 02:00–02:25 (hora de Moscú), fuera de rotación. Son los clásicos tocados por las orquestas de su época, sacados del **Great 78 Project** del Internet Archive (discos de pasta digitalizados por George Blood).
+
+- **Composición libre**: igual que arriba, todos los autores murieron hace más de 70 años. El último es Enrique Santos Discépolo (murió el 23/12/1951): su obra quedó libre el 1/1/2022, y aunque se le sumaran los 4 años extra que la ley rusa da a quienes trabajaron durante la Gran Guerra Patria, también estaría libre desde el 1/1/2026.
+- **Grabación libre en Rusia, Argentina y la UE**: en Rusia el fonograma se protege 50 años (Código Civil, art. 1327) y la interpretación, toda la vida del intérprete pero al menos 50 años (art. 1318); en Argentina y en la UE, 70 años desde la publicación. Todas son anteriores a 1950 y los directores murieron hace décadas (Bianco en 1959, Canaro en 1964, Ciriaco Ortiz en 1970, De Caro en 1980). De Eduardo Roy, que grababa en Nueva York en los años 40, no aparece la fecha de muerte, pero hoy tendría más de 100 años.
+- **Ojo con EE. UU.**: allá las grabaciones de 1923–1946 recién se liberan a los 100 años (Music Modernization Act), así que estas todavía están protegidas en EE. UU. La radio emite para Rusia; si algún día se quiere que suene sin dudas también para oyentes de EE. UU., hay que sacar este programa (sus ids en `music.excludeTracks`).
+
+| # | Tema | Intérprete | Autores | Grabación | Fuente |
+|---|---|---|---|---|---|
+| 30 | Derecho viejo | Julio De Caro y su Orquesta Típica | Eduardo Arolas (1892–1924) | c. 1926–1931 (Victor / His Master's Voice X 2559) | [Internet Archive (Great 78)](https://archive.org/details/78_derecho-viejo_julio-de-caro-y-su-orquesta-tipica-e-arolas_gbia7032918b) |
+| 31 | Picardía | Orquesta Típica Francisco Canaro | Samuel Castriota (1885–1932) | 21/11/1930 (Odeon; ed. Parlophon B. 97111) | [Internet Archive (Great 78)](https://archive.org/details/78_picardia_canaro-argentinischen-tango-orchester-s-castriota_gbia0253161a) |
+| 32 | Pico blanco | Orquesta Típica Los Provincianos (Ciriaco Ortiz) | Agustín Bardi (1884–1941) | 1/2/1933 (Victor, matriz BAVE-74032) | [Internet Archive (Great 78)](https://archive.org/details/78_pico-blanco_orquesta-tipica-los-provincianos-agustin-bardi_gbia7030888b) |
+| 33 | La morocha | Orquesta Típica Francisco Canaro | Enrique Saborido (1877–1941) y Ángel Villoldo (1861–1919) | antes de 1950 (Parlophone D.P. 257) | [Internet Archive (Great 78)](https://archive.org/details/78_la-morocha_orquesta-tipica-francisco-canaro-saborido_gbia7038924a) |
+| 34 | Don Juan | Orquesta Típica Francisco Canaro | Ernesto Ponzio (1885–1934) | antes de 1950 (Parlophone D.P. 257) | [Internet Archive (Great 78)](https://archive.org/details/78_don-juan_orquesta-tipica-francisco-canaro-e-ponzio_gbia7038924b) |
+| 35 | La cumparsita | Orquesta Típica Argentina (Eduardo Bianco) | Gerardo Matos Rodríguez (1897–1948) | antes de 1950 (Telefunken E 2861) | [Internet Archive (Great 78)](https://archive.org/details/78_la-cumparsita_orquesta-tipica-argentina-mattos-y-rodrigues-eduardo-biano_gbia7026409a) |
+| 36 | 9 de julio | Eduardo Roy y su Orquesta Argentina | José Luis Padula (1893–1945) | años 40 (SMC 1299-B, Nueva York) | [Internet Archive (Great 78)](https://archive.org/details/78_9-de-julio_eduardo-roy-y-su-orquesta-argentina-padula_gbia0278690b) |
+| 37 | Yira, yira | Eduardo Roy y su Orquesta Argentina | Enrique Santos Discépolo (1901–1951), música y letra | años 40 (SMC 1313-B, Nueva York) | [Internet Archive (Great 78)](https://archive.org/details/78_yira-yira-march-on_eduardo-roy-y-su-orquesta-argentina-eduardo-roy-discepolo_gbia0195927b) |
+
+Quedaron afuera a propósito: las grabaciones de Gardel de 1934–1935 («Por una cabeza», «Volver», «Mi Buenos Aires querido»), porque en el Internet Archive solo hay subidas de particulares sin dato de origen (no son copias de discos de época); «Gallo ciego» de Krever y «La viruta» y «Suipacha» del sello Pampa, porque no tienen fecha de grabación; «La payanca» (Augusto Berto murió en 1953) y los tangos de Juan Carlos Cobián (murió en 1953), por la prórroga rusa de 4 años; «Adiós Pilar» de Firpo, que es un pasodoble; y todo lo de autores que murieron después de 1951 (Canaro, Firpo, Fresedo, Mores, Filiberto, Razzano, Piana, Donato…), aunque la grabación sea vieja.
+
 Para sacar un tema: su id (`tango-dp-…`) en `music.excludeTracks` de `stations/tango/station.json` y `node tools/build-schedule.mjs tango`.
