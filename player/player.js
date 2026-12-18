@@ -251,7 +251,9 @@
     $("#kind").textContent = isPod ? "🎙 " + T.podcast + (L.item[2] ? " · " + T.rerun : "") : (x.voice === "spot" ? "📻 " + T.spot : x.voice === "song" ? "♪ " + T.song : "𝄞 " + T.instrumental);
     $("#title").textContent = isPod ? "«" + x.title + "»" : x.title;
     $("#from").textContent = isPod ? (x.issue || x.from) : [x.artist, x.from].filter(Boolean).join(" · ");
-    $("#desc").textContent = isPod ? (x.desc || "") : "";
+    // créditos de la canción (p. ej. «Слова: … · Музыка: …»): solo mientras suena, no en las listas
+    $("#desc").textContent = isPod ? (x.desc || "") : (x.credits || "");
+    aboutBox(isPod ? null : x.about);
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: x.title, artist: isPod ? x.from : (x.artist || x.from), album: S.name });
 
     const items = dayItems(L.wd, L.date), nowS = now().s;
@@ -274,6 +276,23 @@
       else nb.scrollTop = keep;
     }
     scrollToCur = false;
+  }
+
+  // Recuadro «sobre la canción» (library[id].about = {title, text}): aparece debajo de los
+  // controles mientras suena esa canción y se cierra solo cuando termina.
+  let about = null;
+  function aboutBox(a) {
+    if (!about || !about.isConnected) {
+      about = document.createElement("aside");
+      about.className = "rf-about";
+      about.hidden = true;
+      about.setAttribute("aria-live", "polite");
+      const at = $(".onair .controls") || $(".now");
+      if (at) at.insertAdjacentElement("afterend", about); else document.body.appendChild(about);
+    }
+    const html = a ? (a.title ? `<div class="rf-about-t">${esc(a.title)}</div>` : "") + `<p>${esc(a.text)}</p>` : "";
+    if (about.innerHTML !== html) about.innerHTML = html;
+    about.hidden = !a;
   }
 
   // ★ Sorpresa: los estrenos no se muestran en la grilla ni en «Далее» hasta que empiezan a sonar

@@ -9975,6 +9975,29 @@
    "mood": "F",
    "duration": 162,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/ty-moya-volna.mp3"
+  },
+  {
+   "id": "ru-new-yasnaya-matronushka",
+   "title": "Ясная Матронушка",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 149,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/yasnaya-matronushka.mp3",
+   "credits": "Слова: Надежда Макарова · Музыка: Luis Fader",
+   "about": {
+    "title": "«Тайные шифры Матрёшки»",
+    "text": "Проект помогает человеку понимать свой внутренний мир через метафору Семицветной Матрёшки, предлагая подсказки, видео и статьи для развития осознанности. Основное направление канала — эмоциональный интеллект: обучение пониманию и управлению эмоциями."
+   }
   }
  ]
 }
