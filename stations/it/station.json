@@ -202,7 +202,8 @@
    "leggiamo-in-italiano-ladro-di-cuori-it",
    "notte-di-mistero-01-dante-it",
    "notte-di-mistero-02-cerchi-it",
-   "notte-di-mistero-04-egitto-intro-it"
+   "notte-di-mistero-04-egitto-intro-it",
+   "notte-di-mistero-05-piramidi-giza-it"
   ],
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
@@ -272,6 +273,14 @@
    }
   ],
   "split": {
+   "notte-di-mistero-05-piramidi-giza-it": {
+    "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera, dopo l'introduzione sull'Egitto: il podcast «Le piramidi di Giza, tra prove e misteri» (NotebookLM), in due parti (taglio nella pausa a 4:42) con «Miraggi» (strumentale misterioso) nel mezzo.",
+    "parts": [
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-05-piramidi-giza-it-1.mp3", "duration": 282.54 },
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-05-piramidi-giza-it-2.mp3", "duration": 342.73 }
+    ],
+    "between": ["volny-4-04-mirazhi"]
+   },
    "notte-di-mistero-04-egitto-intro-it": {
     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera (venerdì 18 alle 23:00 MSK, al posto della replica sugli angeli): introduzione di Alice sull'Egitto, in due parti (taglio nella pausa a 5:57) con «Nel deserto» (strumentale misterioso di «Presentimento») nel mezzo. Il podcast fatto con NotebookLM arriva dopo.",
     "parts": [
@@ -603,6 +612,7 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).", "days": [6, 0], "dates": ["2026-12-19", "2026-12-20"], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica dello speciale sulle piramidi d'Egitto con Alice: l'introduzione con «Nel deserto», poi «Le piramidi di Giza, tra prove e misteri» con «Miraggi». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {
    "_note": "Domenica 18:00–19:00 (Luis, 2026-12-06). I blocchi con program=a-tavola-con-lucrezia (extra.json) si alternano con una canzone (interleave): blocco, canzone, blocco… Poi canzoni romantiche fino alle 19.",
    "days": [
@@ -842,6 +852,12 @@
      "id": "notte-di-mistero-04-egitto-intro-it",
      "at": "23:00",
      "highlight": true
+    },
+    {
+     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera, dopo l'introduzione sull'Egitto: il podcast «Le piramidi di Giza, tra prove e misteri» (NotebookLM), in due parti (taglio nella pausa a 4:42) con «Miraggi» (strumentale misterioso) nel mezzo.",
+     "id": "notte-di-mistero-05-piramidi-giza-it",
+     "at": "23:14:00",
+     "highlight": true
     }
    ]
   },
@@ -861,6 +877,19 @@
      "after": [
       { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
      ]
+    },
+    {
+     "_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).",
+     "id": "notte-di-mistero-04-egitto-intro-it",
+     "at": "23:00",
+     "highlight": true,
+     "rerun": true
+    },
+    {
+     "id": "notte-di-mistero-05-piramidi-giza-it",
+     "at": "23:14:00",
+     "highlight": true,
+     "rerun": true
     }
    ]
   },
@@ -874,6 +903,19 @@
      "after": [
       { "type": "song", "id": "it-new-vinceremo-tutti-per-uno" }
      ]
+    },
+    {
+     "_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).",
+     "id": "notte-di-mistero-04-egitto-intro-it",
+     "at": "23:00",
+     "highlight": true,
+     "rerun": true
+    },
+    {
+     "id": "notte-di-mistero-05-piramidi-giza-it",
+     "at": "23:14:00",
+     "highlight": true,
+     "rerun": true
     }
    ]
   },
@@ -898,6 +940,23 @@
   }
  },
  "announcements": [
+ {
+  "_note": "Luis, 2026-12-18: locandina dello speciale «Notte di Mistero» sulle piramidi negli Annunci, con prima e repliche, e il PDF da scaricare per prepararsi.",
+  "from": "2026-12-18",
+  "until": "2026-12-20",
+  "untilTime": "23:30",
+  "kicker": "Notte di Mistero · Speciale piramidi d'Egitto",
+  "title": "I segreti millenari di Giza",
+  "text": "Alice ci porta tra le piramidi di Giza: prima un'introduzione sull'antico Egitto, poi «Le piramidi di Giza, tra prove e misteri». In onda venerdì 18 dicembre alle 23:00. Repliche sabato 19 e domenica 20 dicembre alle 23:00. Orari di Mosca. Preparati con il quaderno del mistero da scaricare: le tre piramidi, le prove, i misteri e un piccolo glossario.",
+  "image": {
+   "src": "art/locandine/notte-di-mistero-piramidi.webp",
+   "alt": "Alice al microfono di una radio d'epoca nel deserto, con le piramidi di Giza sotto la luna piena.",
+   "width": 864,
+   "height": 1152
+  },
+  "link": "https://luisfader.github.io/radiofader/it/pdf/notte-di-mistero-piramidi-di-giza.pdf",
+  "linkText": "Scarica il quaderno del mistero (PDF)"
+ },
   {
    "from": "2026-12-16",
    "until": "2026-12-18",
