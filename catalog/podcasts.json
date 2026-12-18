@@ -632,6 +632,17 @@
    "duration": 989.88,
    "desc": "Философский и психологический разговор о романе «Предчувствие»: «Наша Утопия», рождённая из скорби, гуманизм, страх, любовь и музыка. Без раскрытия финала.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-utopiya/biryuzovaya-utopiya-ru-1.mp3"
+  },
+  {
+   "id": "biryuzovye-steny-ru",
+   "lang": "ru",
+   "series": "Страницы в эфире",
+   "title": "Бирюзовые стены Нашей Утопии",
+   "issue": "Страницы в эфире · «Предчувствие» · 20 декабря 2026",
+   "novel": "predchuvstvie",
+   "duration": 1906.94,
+   "desc": "Второй разговор о романе «Предчувствие»: бирюзовые стены «Нашей Утопии», люди за ними и музыка романа.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-steny/predchuvstvie-steny-ru-1.mp3"
   }
  ]
 }
