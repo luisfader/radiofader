@@ -480,6 +480,17 @@
    "src": "https://luisfader.github.io/podcasts/podcasts/maschera-di-venezia-it.mp3"
   },
   {
+   "id": "venezia-non-e-nata-sull-acqua-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "Venezia non è nata sull'acqua",
+   "issue": "Pagine in onda · Maschera di Venezia · 18 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 715.65,
+   "desc": "Un podcast sul romanzo «Maschera di Venezia» di Roberto Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/venezia-non-e-nata-sull-acqua-it.mp3"
+  },
+  {
    "id": "antonio-e-il-segreto-di-roma-it",
    "lang": "it",
    "series": "Pagine in onda",

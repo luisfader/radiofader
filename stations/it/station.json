@@ -203,10 +203,12 @@
    "notte-di-mistero-01-dante-it",
    "notte-di-mistero-02-cerchi-it",
    "notte-di-mistero-04-egitto-intro-it",
-   "notte-di-mistero-05-piramidi-giza-it"
+   "notte-di-mistero-05-piramidi-giza-it",
+   "venezia-non-e-nata-sull-acqua-it"
   ],
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
+  "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
    {
     "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante.",
@@ -591,6 +593,16 @@
    }
   ]
  },
+ "fixedSpots": [
+  {
+   "_note": "Luis, 2026-12-18: intro di «Pagine in onda» (audio di Luis, con la musica già dentro; volume abbassato da −10,6 a −16,6 LUFS, come gli altri spot). Ogni giorno alle 10:00 MSK, all'inizio del programma.",
+   "id": "spot-it-pagine-in-onda-intro",
+   "at": "10:00",
+   "title": "Pagine in onda · Intro",
+   "duration": 45.69,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/it/spot-it-pagine-in-onda-intro.mp3"
+  }
+ ],
  "_logic": "Logica della giornata (uguale nelle tre radio): mattina allegra (E), pomeriggio ritmato (F), sera e cena molto romantiche (A, anche con ripetizioni), 01–05 notte: 4 strumentali + 1 canzone.",
  "featured": [
   {
@@ -858,6 +870,12 @@
      "id": "notte-di-mistero-05-piramidi-giza-it",
      "at": "23:14:00",
      "highlight": true
+    },
+    {
+     "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "22:00",
+     "highlight": true
     }
    ]
   },
@@ -890,6 +908,17 @@
      "at": "23:14:00",
      "highlight": true,
      "rerun": true
+    },
+    {
+     "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "10:00:49",
+     "highlight": true
+    },
+    {
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "20:30",
+     "highlight": true
     }
    ]
   },
@@ -916,6 +945,32 @@
      "at": "23:14:00",
      "highlight": true,
      "rerun": true
+    },
+    {
+     "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "10:00:49",
+     "highlight": true
+    },
+    {
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "20:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2026-12-21": {
+   "podcastsAdd": [
+    {
+     "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "10:00:49",
+     "highlight": true
+    },
+    {
+     "id": "venezia-non-e-nata-sull-acqua-it",
+     "at": "20:30",
+     "highlight": true
     }
    ]
   },
@@ -940,6 +995,14 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
+   "from": "2026-12-18",
+   "until": "2026-12-21",
+   "kicker": "Pagine in onda · Maschera di Venezia",
+   "title": "Venezia non è nata sull'acqua",
+   "text": "Un podcast sul romanzo «Maschera di Venezia» di Roberto Fader. Stasera, venerdì 18 dicembre, alle 22:00; sabato, domenica e lunedì alle 10:00 e alle 20:30. Orari di Mosca."
+  },
  {
   "_note": "Luis, 2026-12-18: locandina dello speciale «Notte di Mistero» sulle piramidi negli Annunci, con prima e repliche, e il PDF da scaricare per prepararsi.",
   "from": "2026-12-18",
