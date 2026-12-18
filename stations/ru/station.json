@@ -281,7 +281,8 @@
   "_noteNew20261210": "Луис, 2026-12-10: «Madrugada de ensueño», «Besos secretos», «La encantadora» и «Утро» звучат на ru, es и it.",
   "_noteNew20261211": "Луис, 2026-12-11: «La cumbia de combate» (Los Salvajes de Las Heras) звучит на ru и es.",
   "_noteNew20261213": "Луис, 2026-12-13: танго «Amanecer de invierno» звучит на ru, es и Radio Tango (только утром, по правилу «amanecer»).",
-  "_noteNew20261217": "Луис, 2026-12-17: «Плен твоей любви» звучит на Radio Fader (ru), Radio Fader en español и Faderok."
+  "_noteNew20261217": "Луис, 2026-12-17: «Плен твоей любви» звучит на Radio Fader (ru), Radio Fader en español и Faderok.",
+  "_noteNew20261218": "Луис, 2026-12-18: «Ясная Матронушка» (слова: Надежда Макарова, музыка: Luis Fader) — только на Radio Fader (ru). Пока звучит, под плеером — авторы и рамка о канале «Тайные шифры Матрёшки» (поля credits и about в catalog/extra.json)."
  },
  "podcasts": {
   "langs": [
