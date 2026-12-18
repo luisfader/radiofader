@@ -800,6 +800,18 @@
    }
   ]
  },
+ "hourSpots": {
+  "_note": "Luis, 2026-12-18: spot «Radio Fader: música y programas» (audio de Luis, 5,6 s) sobre «Buen despertar» (El misterio de los Fader), al inicio de cada hora, primero después de hh:00 entre temas. El identificador de esa hora suena después del tema siguiente.",
+  "items": [
+   {
+    "id": "spot-es-musica-y-programas",
+    "music": "Buen despertar",
+    "mood": "upbeat",
+    "duration": 8.83,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/es/spot-es-musica-y-programas.mp3"
+   }
+  ]
+ },
  "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción.",
  "specials": [
   {
