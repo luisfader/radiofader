@@ -266,6 +266,7 @@
    "it-new-dare-passione",
    "it-new-il-volo-dell-angelo",
    "it-new-terremoto",
+   "it-new-il-giorno-piu-lungo-dell-inverno",
    "es-new-te-espero",
    "momento-1-01-tre-fermate-dopo",
    "maschera-1-10-duecento-anni",
@@ -1186,6 +1187,12 @@
    ]
   },
   "2026-12-19": {
+    "songs": [
+     {"_note": "Луис, 2026-12-19: премьера «Il giorno più lungo dell'inverno» (Luis Fader) — сегодня, сб 19.12, четыре раза: 15:33, 16:29, 21:26 и 23:48 МСК (вместо песен той же длины, остальной эфир не сдвигается).", "id": "it-new-il-giorno-piu-lungo-dell-inverno", "at": "15:33:30", "title": "Il giorno più lungo dell'inverno", "artist": "Luis Fader", "disc": "★ ПРЕМЬЕРА! Новая песня", "duration": 203.64, "voice": "song", "src": "https://luisfader.github.io/radiofader/audio/music/it/il-giorno-piu-lungo-dell-inverno.mp3", "highlight": true},
+     {"id": "it-new-il-giorno-piu-lungo-dell-inverno", "at": "16:29:14", "title": "Il giorno più lungo dell'inverno", "artist": "Luis Fader", "disc": "★ ПРЕМЬЕРА! Новая песня", "duration": 203.64, "voice": "song", "src": "https://luisfader.github.io/radiofader/audio/music/it/il-giorno-piu-lungo-dell-inverno.mp3", "highlight": true},
+     {"id": "it-new-il-giorno-piu-lungo-dell-inverno", "at": "21:25:59", "title": "Il giorno più lungo dell'inverno", "artist": "Luis Fader", "disc": "★ ПРЕМЬЕРА! Новая песня", "duration": 203.64, "voice": "song", "src": "https://luisfader.github.io/radiofader/audio/music/it/il-giorno-piu-lungo-dell-inverno.mp3", "highlight": true},
+     {"id": "it-new-il-giorno-piu-lungo-dell-inverno", "at": "23:48:14", "title": "Il giorno più lungo dell'inverno", "artist": "Luis Fader", "disc": "★ ПРЕМЬЕРА! Новая песня", "duration": 203.64, "voice": "song", "src": "https://luisfader.github.io/radiofader/audio/music/it/il-giorno-piu-lungo-dell-inverno.mp3", "highlight": true}
+    ],
    "_note": "Луис, 2026-12-13: реклама романа «Похититель сердец» — два раза в день, 11:45 и 21:40 МСК, с 13.12 по 20.12 включительно.",
    "spots": [
     {
@@ -1863,6 +1870,7 @@
   }
  ],
  "announcements": [
+  {"_note": "Луис, 2026-12-19: анонс премьеры «Il giorno più lungo dell'inverno». Только сегодня, до последнего эфира.", "kicker": "Премьера · сегодня, 19 декабря", "title": "«Il giorno più lungo dell'inverno» — Luis Fader", "text": "Новая песня Луиса Фадера на итальянском впервые в эфире! Самый длинный день зимы, снег за окном и любовь, которая согревает. Слушайте сегодня четыре раза: в 15:33, 16:29, 21:26 и 23:48 по Москве. ❄️", "from": "2026-12-19", "until": "2026-12-19", "untilTime": "23:52"},
   {
    "_note": "Луис, 2026-12-18: анонс выпуска 3 «Таинственной ночи» (пт 18.12 в 23:00 МСК). Показывается до конца эфира.",
    "kicker": "Таинственная ночь · пятница, 23:00",
