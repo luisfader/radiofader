@@ -4431,6 +4431,24 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/it/il-volo-dell-angelo.mp3"
   },
   {
+   "id": "it-new-il-giorno-piu-lungo-dell-inverno",
+   "title": "Il giorno più lungo dell'inverno",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "★ PRIMA ASSOLUTA! Nuova canzone",
+   "discNames": {
+    "it": "★ PRIMA ASSOLUTA! Nuova canzone",
+    "es": "★ ¡ESTRENO! Nueva canción",
+    "ru": "★ ПРЕМЬЕРА! Новая песня"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "*",
+   "duration": 204,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/il-giorno-piu-lungo-dell-inverno.mp3"
+  },
+  {
    "id": "it-new-terremoto",
    "title": "Terremoto",
    "artist": "La Donna in Rosa",
