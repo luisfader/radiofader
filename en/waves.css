@@ -22,9 +22,13 @@ body.fw {
 }
 
 /* banner */
-.fw-hero { position: relative; min-height: clamp(300px, 42vw, 460px); display: flex; align-items: center; overflow: hidden; isolation: isolate; }
+.fw-hero { position: relative; min-height: clamp(300px, 42vw, 460px); display: flex; align-items: center; isolation: isolate; }
+/* el fondo (imagen + olas) se recorta aparte, para que el menú «Change station» pueda salir del banner */
+.fw-hero-bg { position: absolute; inset: 0; overflow: hidden; z-index: -2; }
+/* con el menú abierto, el banner pasa por encima de la tarjeta «en vivo» */
+.fw-hero:has(.rf-switch > button[aria-expanded=true]) { z-index: 5; }
 .fw-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; z-index: -2; filter: saturate(.85) hue-rotate(-12deg) brightness(.75); animation: fw-drift 40s ease-in-out infinite alternate; }
-.fw-hero::before { content: ""; position: absolute; inset: 0; z-index: -1;
+.fw-hero-bg::after { content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(100deg, rgba(4, 18, 31, .92) 0%, rgba(4, 18, 31, .55) 45%, rgba(11, 59, 92, .25) 100%),
               linear-gradient(180deg, transparent 50%, rgba(4, 18, 31, .6) 100%); }
 @keyframes fw-drift { to { transform: scale(1.08) translateX(-2%); } }
@@ -42,7 +46,7 @@ body.fw {
 .fw-hero p#tagline { margin: 14px 0 0; font: 500 clamp(17px, 2.2vw, 22px)/1.4 Sora, Inter, sans-serif; color: #cfeaf5; text-shadow: 0 1px 14px rgba(0, 0, 0, .6); max-width: 560px; }
 
 /* olas */
-.fw-sea { position: absolute; left: 0; bottom: -1px; width: 200%; height: 120px; }
+.fw-sea { z-index: 0; position: absolute; left: 0; bottom: -1px; width: 200%; height: 120px; }
 .fw-sea path { transform-origin: center; }
 .fw-sea .w1 { fill: rgba(63, 224, 208, .18); animation: fw-wave 14s linear infinite; }
 .fw-sea .w2 { fill: rgba(11, 59, 92, .75); animation: fw-wave 10s linear infinite reverse; }
@@ -124,3 +128,11 @@ body.fw {
   color: #04121f; background: var(--accent2); }
 .fw-pin-pdf:hover { filter: brightness(1.08); }
 @media (max-width: 640px) { .fw .fw-pin { grid-template-columns: 1fr; } .fw-pin-art { max-width: 220px; } }
+
+/* «Change station»: en el celular el menú se abre hacia la derecha, bajo el botón (Luis, 2026-12-19: quedaba fuera de la pantalla y detrás de la tarjeta) */
+.fw .rf-switch { position: relative; z-index: 6; }
+.fw .rf-switch ul { left: 0; right: auto; max-width: calc(100vw - 32px); background: #0a2236; }
+/* encabezado de la tarjeta: «Live · hora · Moscow time» y «Listening now» sin partirse letra por letra */
+.fw-top { flex-wrap: wrap; row-gap: 6px; }
+.fw .live, .fw .listeners { white-space: nowrap; overflow-wrap: normal; }
+.fw .fw-eq { margin-left: auto; }
