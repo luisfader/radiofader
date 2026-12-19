@@ -460,7 +460,8 @@
   "exclude": [
    "tolstoi-guerra-y-paz-es",
    "mitos-eslavos-taiga-es",
-   "quijote-cordura-es"
+   "quijote-cordura-es",
+   "martin-fierro-es"
   ],
   "fixed": [
    {
@@ -500,6 +501,22 @@
      {
       "type": "spot",
       "id": "spot-es-mundo-literario"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "_note": "Luis, 2026-12-19: «Tradición» en Radio Fader (es) — «Martín Fierro: del cuchillo al canto», 4 partes cortadas en pausas (3:09, 6:27, 9:43), entre partes folklore cuyano de Luis Fader. Estreno sáb 19-dic 18:00 MSK; sábados y miércoles 18:00 (días y hora elegidos por Claude). Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "martin-fierro-es",
+    "days": [
+     3,
+     6
+    ],
+    "at": "18:00",
+    "after": [
+     {
+      "type": "song",
+      "id": "tango-tradicion-ay-mendoza"
      }
     ],
     "highlight": true
@@ -603,6 +620,32 @@
     "between": [
      "predchuvstvie-1-03-my-vernyomsya",
      "misterio-1-06-caen-las-hojas"
+    ]
+   },
+   "martin-fierro-es": {
+    "_note": "Luis, 2026-12-19: «Martín Fierro: del cuchillo al canto» — 4 partes; entre partes «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata»; al final «Ay, Mendoza» (after).",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-1.mp3",
+      "duration": 189.36
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-2.mp3",
+      "duration": 198.14
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-3.mp3",
+      "duration": 195.5
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-4.mp3",
+      "duration": 195.58
+     }
+    ],
+    "between": [
+     "tango-tradicion-zorito-zorito",
+     "tango-tradicion-las-dos-reinas",
+     "tango-tradicion-corazon-de-hojalata"
     ]
    }
   }
@@ -1039,6 +1082,19 @@
    "desc": "Estreno: por qué la cordura mató al Quijote. Se repite el lunes 28 a las 11:00 y a las 21:00.",
    "moods": "L",
    "instrumental": 0.5
+  },
+  {
+   "_note": "Luis, 2026-12-19: «Tradición» en Radio Fader (es) — «Martín Fierro: del cuchillo al canto», 4 partes cortadas en pausas (3:09, 6:27, 9:43), entre partes folklore cuyano de Luis Fader. Estreno sáb 19-dic 18:00 MSK; sábados y miércoles 18:00 (días y hora elegidos por Claude). Para un episodio nuevo cambiar el id acá y en split.",
+   "days": [
+    3,
+    6
+   ],
+   "from": "18:00",
+   "to": "18:30",
+   "name": "Tradición",
+   "desc": "Folklore y tradición argentina: hoy, Martín Fierro, del cuchillo al canto — el gaucho de José Hernández. Entre partes, tonadas cuyanas de Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.3
   }
  ],
  "featured": [
@@ -1220,6 +1276,15 @@
    "from": "2026-12-22",
    "until": "2026-12-28",
    "untilTime": "21:30"
+  },
+  {
+   "_note": "Luis, 2026-12-19: estreno de «Tradición» en Radio Fader (sáb 19-dic 18:00 MSK). Hasta el miércoles 23 después de la repetición.",
+   "kicker": "Estreno · Tradición",
+   "title": "Martín Fierro: del cuchillo al canto",
+   "text": "Nuevo programa de folklore en Radio Fader: la historia del gaucho Martín Fierro, con tonadas cuyanas de Luis Fader entre parte y parte. Estreno hoy sábado a las 18:00 (hora de Vinogrado); se repite los miércoles y sábados a las 18:00.",
+   "from": "2026-12-19",
+   "until": "2026-12-23",
+   "untilTime": "18:30"
   }
  ],
  "programSpots": [
