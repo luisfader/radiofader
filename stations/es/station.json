@@ -33,6 +33,32 @@
     }
    ]
   },
+  "2026-12-20": {
+   "_note": "Luis, 2026-12-19: «pasalo mañana también» — repetición puntual de «Tradición» (Martín Fierro) el domingo 20-dic a las 17:00 MSK, antes de «Aroma a tango» (18–19). Zorito (17:15) y Corazón de hojalata (16:45) ese día no suenan en su hora fija: van dentro del programa.",
+   "podcastsAdd": [
+    {
+     "id": "martin-fierro-es",
+     "at": "17:00",
+     "after": [
+      {
+       "type": "song",
+       "id": "tango-tradicion-ay-mendoza"
+      }
+     ],
+     "highlight": true
+    }
+   ],
+   "musicSkip": [
+    {
+     "id": "tango-tradicion-zorito-zorito",
+     "at": "17:15"
+    },
+    {
+     "id": "tango-tradicion-corazon-de-hojalata",
+     "at": "16:45"
+    }
+   ]
+  },
   "2026-12-21": {
    "_note": "Luis, 2026-12-18: el lunes 21-dic todavía se repite Tolstói (anunciado); el Quijote entra en los lunes desde el 28-dic.",
    "podcasts": [
@@ -1094,6 +1120,21 @@
    "to": "18:30",
    "name": "Tradición",
    "desc": "Folklore y tradición argentina: hoy, Martín Fierro, del cuchillo al canto — el gaucho de José Hernández. Entre partes, tonadas cuyanas de Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.3
+  },
+  {
+   "_note": "Luis, 2026-12-19: repetición puntual de «Tradición» el domingo 20-dic 17:00 MSK (por dates).",
+   "days": [
+    0
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "from": "17:00",
+   "to": "17:30",
+   "name": "Tradición",
+   "desc": "Repetición: Martín Fierro, del cuchillo al canto — el gaucho de José Hernández. Entre partes, tonadas cuyanas de Luis Fader. Después, la hora del tango.",
    "moods": "L",
    "instrumental": 0.3
   }
