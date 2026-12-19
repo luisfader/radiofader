@@ -113,9 +113,9 @@
   ]
  },
  "rules": {
-  "_note": "Hay pocas canciones en inglés (8; 19-dic: «Paper Fox», «The Rain That Remembers», «Two Staircases» y «Glass Silence», inspiradas en «Волны любви»): cada una hasta 5 veces por día y al menos una vez (dailyTracks); el resto, instrumentales.",
-  "songSeparationMin": 90,
-  "maxPerDay": 5,
+  "_note": "Luis, 2026-12-19: las canciones en inglés suenan MÁS que los instrumentales aunque sean pocas → dayparts con pattern \"SSI\" (dos canciones, un instrumental), maxPerDay 30, separación 35 min. Al sumar canciones en inglés se puede volver a subir la separación.",
+  "songSeparationMin": 35,
+  "maxPerDay": 30,
   "maxSameWorldInRow": 2,
   "songsBetweenPodcasts": [
    4,
@@ -140,8 +140,9 @@
    "name": "Night Waves",
    "desc": "The night shift: calm, mysterious instrumentals for the small hours.",
    "moods": "LMA",
-   "instrumental": 0.9,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "06:00",
@@ -149,8 +150,9 @@
    "name": "Morning Tide",
    "desc": "Wake up with bright, easy music and a song or two in English.",
    "moods": "EFA",
-   "instrumental": 0.75,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "10:00",
@@ -158,8 +160,9 @@
    "name": "Daylight Drift",
    "desc": "Late morning: music to work and read to.",
    "moods": "FEA",
-   "instrumental": 0.75,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "12:00",
@@ -167,8 +170,9 @@
    "name": "English on Radio Fader",
    "desc": "Kate's English lesson for beginners, then music.",
    "moods": "AFE",
-   "instrumental": 0.75,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "13:00",
@@ -176,8 +180,9 @@
    "name": "Afternoon Current",
    "desc": "The afternoon: stronger rhythms and a touch of adventure.",
    "moods": "FEM",
-   "instrumental": 0.75,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "18:00",
@@ -185,8 +190,9 @@
    "name": "Sunset Waves",
    "desc": "Evening falls: romantic songs and warm instrumentals.",
    "moods": "ALM",
-   "instrumental": 0.7,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "20:00",
@@ -194,8 +200,9 @@
    "name": "English on Radio Fader",
    "desc": "Tonight's rerun of Kate's English lesson, then music.",
    "moods": "AL",
-   "instrumental": 0.75,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   },
   {
    "from": "21:00",
@@ -203,8 +210,9 @@
    "name": "Midnight Shore",
    "desc": "Late night: love, rain and mystery before you fall asleep.",
    "moods": "LAM",
-   "instrumental": 0.8,
-   "podcasts": 0
+   "podcasts": 0,
+   "pattern": "SSI",
+   "instrumental": 0.33
   }
  ],
  "timeNote": "Moscow time",
