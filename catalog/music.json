@@ -10161,6 +10161,44 @@
     "title": "«Тайные шифры Матрёшки»",
     "text": "Проект помогает человеку понимать свой внутренний мир через метафору Семицветной Матрёшки, предлагая подсказки, видео и статьи для развития осознанности. Основное направление канала — эмоциональный интеллект: обучение пониманию и управлению эмоциями."
    }
+  },
+  {
+   "id": "en-new-paper-fox",
+   "title": "Paper Fox",
+   "artist": "Waves of Love",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 223,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/paper-fox.mp3"
+  },
+  {
+   "id": "en-new-the-rain-that-remembers",
+   "title": "The Rain That Remembers",
+   "artist": "Waves of Love",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/the-rain-that-remembers.mp3"
   }
  ]
 }

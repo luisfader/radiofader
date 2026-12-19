@@ -113,7 +113,7 @@
   ]
  },
  "rules": {
-  "_note": "Hay pocas canciones en inglés (4): cada una hasta 5 veces por día y al menos una vez (dailyTracks); el resto, instrumentales.",
+  "_note": "Hay pocas canciones en inglés (6; 19-dic: «Paper Fox» y «The Rain That Remembers», inspiradas en «Волны любви»): cada una hasta 5 veces por día y al menos una vez (dailyTracks); el resto, instrumentales.",
   "songSeparationMin": 90,
   "maxPerDay": 5,
   "maxSameWorldInRow": 2,
@@ -126,7 +126,9 @@
    "future-1-come-with-me-to-the-future-baby",
    "future-1-are-you-available",
    "en-new-let-me-dream",
-   "en-new-in-the-moonlight"
+   "en-new-in-the-moonlight",
+   "en-new-paper-fox",
+   "en-new-the-rain-that-remembers"
   ]
  },
  "dayparts": [
