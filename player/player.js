@@ -42,7 +42,8 @@
     const dated = G.datedDays?.[date];
     const day = dated?.weekday === wd ? dated : G.days.find(d => d.weekday === wd);
     const cycle = G.soundtrack;
-    if (!cycle || !date || date < cycle.startDate) return day;
+    // день с пометкой ownSoundtrack уже содержит свой час саундтрека (разовая правка)
+    if (!cycle || !date || date < cycle.startDate || (dated?.weekday === wd && dated.ownSoundtrack)) return day;
     if (soundtrackCache?.schedule === G && soundtrackCache.date === date && soundtrackCache.wd === wd) return soundtrackCache.day;
 
     const elapsed = Math.round((Date.parse(date) - Date.parse(cycle.startDate)) / (DAY * 1000));
