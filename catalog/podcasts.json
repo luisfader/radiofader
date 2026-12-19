@@ -726,6 +726,17 @@
    "duration": 924.45,
    "desc": "A podcast about Luis Fader's comedy mystery «The Date»: detective Frank Stevenson goes on one strange date after another to find the woman behind his brother's death. With songs about dates, the moon and mystery between the parts.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-1.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-simple-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future in Simple English",
+   "issue": "Novels · a podcast about «A Man from the Future» by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 820.74,
+   "desc": "A podcast in simple English about Luis Fader's novel «A Man from the Future»: Moscow in the year 3024, a world without women, and Alex's red time machine. With the songs of the novel between the parts.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-1.mp3"
   }
  ]
 }
