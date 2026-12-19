@@ -694,6 +694,16 @@
    "duration": 614.3,
    "desc": "Una conversazione filosofica su come impariamo a riconoscerci, oltre i muri che ci separano.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/oltre-i-muri-it-1.mp3"
+  },
+  {
+   "id": "martin-fierro-es",
+   "lang": "es",
+   "series": "Tradición",
+   "title": "Martín Fierro: del cuchillo al canto",
+   "issue": "Tradición · 19 de diciembre de 2026",
+   "duration": 778.58,
+   "desc": "El gaucho Martín Fierro y el poema de José Hernández: del cuchillo al canto.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-1.mp3"
   }
  ]
 }
