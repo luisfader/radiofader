@@ -704,6 +704,17 @@
    "duration": 778.58,
    "desc": "El gaucho Martín Fierro y el poema de José Hernández: del cuchillo al canto.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/martin-fierro/martin-fierro-es-1.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-01-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future · Chapter 1",
+   "issue": "Novels · A Man from the Future by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 269.17,
+   "desc": "Luis Fader's novel in English, chapter by chapter. Chapter 1: Moscow, the year 3024. Alex lives in a world without women, dreams of finding love and has a red time machine in his workshop.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-01.mp3"
   }
  ]
 }

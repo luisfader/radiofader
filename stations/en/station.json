@@ -112,8 +112,36 @@
      6
     ],
     "at": "20:00"
+   },
+   {
+    "id": "a-man-from-the-future-01-en",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "19:00",
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-01-en",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "09:00"
    }
-  ]
+  ],
+  "_noteNovels": "Luis, 2026-12-19: programa fijo «Novelas» (Novels): su novela «A Man from the Future» en inglés, un capítulo por episodio. Todos los días 19:00 MSK y repetición 09:00 (horas elegidas por Claude). Capítulo nuevo: cambiar el id en los dos fixed (audio en audio/podcasts/en/, entrada en catalog/podcasts.json)."
  },
  "rules": {
   "_note": "Luis, 2026-12-19: las canciones en inglés suenan MÁS que los instrumentales aunque sean pocas → dayparts con pattern \"SSI\" (dos canciones, un instrumental), maxPerDay 30, separación 35 min. Al sumar canciones en inglés se puede volver a subir la separación.",
