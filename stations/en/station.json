@@ -74,7 +74,10 @@
   "intlAllDay": false,
   "includeTracks": [],
   "fixed": [],
-  "_noteExclude": "«Падение» (Caída) solo en Faderok (Luis, 2026-12-10). Disco «Onde d'amore» fuera: son los mismos instrumentales de «Волны любви» con otro nombre."
+  "_noteExclude": "«Падение» (Caída) solo en Faderok (Luis, 2026-12-10). Disco «Onde d'amore» fuera: son los mismos instrumentales de «Волны любви» con otro nombre.",
+  "rotateProgramTracks": [
+   "en-new-the-moon-goes-on-and-on"
+  ]
  },
  "podcasts": {
   "_note": "Luis, 2026-12-19: la clase de inglés «English on Radio Fader» (lección 2) todos los días 12:00 y repetición 20:00 MSK. Lección nueva: cambiar el id en los dos fixed (y en onAir del anuncio).",
@@ -130,7 +133,8 @@
    "en-new-paper-fox",
    "en-new-the-rain-that-remembers",
    "en-new-two-staircases",
-   "en-new-glass-silence"
+   "en-new-glass-silence",
+   "en-new-the-moon-goes-on-and-on"
   ]
  },
  "dayparts": [
@@ -240,6 +244,29 @@
    "text": "Radio Fader in English: songs in English, instrumentals from all of Luis Fader's worlds, and Kate's English lesson every day at 12:00 and 20:00 Moscow time.",
    "from": "2026-12-19",
    "until": "2026-12-31"
+  }
+ ],
+ "_noteNightsToDream": "Luis, 2026-12-19: programa «Noches para soñar» (Nights to Dream), jazz para la noche: todos los días 22:00–23:00 MSK (hora elegida por Claude). Abre con la pista del programa (program \"nights-to-dream\"): hoy «The Moon Goes On and On», que además suena en la rotación (rotateProgramTracks). Jazz nuevo: otra pista con program \"nights-to-dream\" en catalog/extra.json + music.json (y en rotateProgramTracks si también va en rotación).",
+ "specials": [
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Nights to Dream",
+   "from": "22:00",
+   "to": "23:00",
+   "desc": "Jazz for dreaming: the night opens with «The Moon Goes On and On», then soft songs and dreamy instrumentals.",
+   "moods": "LA",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0,
+   "program": "nights-to-dream"
   }
  ]
 }
