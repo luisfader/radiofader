@@ -13,6 +13,8 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 
 - **Radio Tango**: `tango/` · hora de Moscú («hora de Vinogrado») · interfaz en castellano · «Donde el ser es como una milonga» · solo tango: todo lo de Antitango (incluido «Milonga del fin del mundo»), «Estrellas de julio» y «El tango de la confusión», el programa diario **«La Guardia Vieja»** (09–10 y 22–23): 29 tangos de 1905–1923 en dominio público tomados de Wikimedia Commons y de la Library of Congress / Internet Archive (Villoldo, Arolas, Greco, Maglio, Firpo, Gardel…), y **«Tangos de siempre»** (15:00–15:25 y 02:00–02:25): 8 clásicos en grabaciones de 1926 a los años 40 del Great 78 Project (De Caro, Canaro, Los Provincianos, Bianco…), libres en Rusia pero no todavía en EE. UU.; suenan solo ahí (`specials` de `stations/tango/station.json`; mundo `tango-dominio-publico`, fuentes y licencias en `stations/tango/CREDITOS.md`; las demás radios excluyen ese mundo); sin podcasts ni spots. Para sumar un tango: su id en `music.includeTracks` de `stations/tango/station.json` y `node tools/build-schedule.mjs tango`
 
+- **Fader Waves** (inglés): `en/` · hora de Moscú · interfaz en inglés · las canciones cantadas en inglés (worldLang `en`, entran solas) + instrumentales de todos los mundos con título en inglés (`stations/en/translations.json` → `ids`; un instrumental nuevo sin traducción sale con su título original) + la clase «English on Radio Fader» todos los días 12:00 y 20:00 (`podcasts.fixed`). `node tools/build-schedule.mjs en`
+
 ## App instalable
 
 La portada (`index.html`) ofrece **«Descargar la app»**: el sitio es una app web instalable (PWA) que abre en el portal con todas las radios.

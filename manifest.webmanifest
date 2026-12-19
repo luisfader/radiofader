@@ -106,6 +106,17 @@
           "sizes": "192x192"
         }
       ]
+    },
+    {
+      "name": "Fader Waves",
+      "short_name": "Fader Waves",
+      "url": "en/",
+      "icons": [
+        {
+          "src": "app/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

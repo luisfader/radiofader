@@ -82,7 +82,7 @@
 
   // botón «Cambiar de radio» (player/switcher.js)
   const sw = document.createElement("script");
-  sw.src = new URL("switcher.js?v=20261216romantika", here).href;
+  sw.src = new URL("switcher.js?v=20261219faderwaves", here).href;
   document.head.appendChild(sw);
 
   // app instalable (manifest.webmanifest + sw.js en la raíz del sitio)
@@ -108,7 +108,7 @@
   // Guardián: si un tema no empieza a sonar en 15 s (red lenta, archivo que no responde)
   // lo intentamos una vez más; si vuelve a fallar, ponemos un instrumental de relleno
   // hasta que empiece lo siguiente de la programación.
-  const TAP = { es: "Tocá ▶ para escuchar", it: "Tocca ▶ per ascoltare", ru: "Нажмите ▶, чтобы слушать" };
+  const TAP = { es: "Tocá ▶ para escuchar", it: "Tocca ▶ per ascoltare", en: "Tap ▶ to listen", ru: "Нажмите ▶, чтобы слушать" };
   let watchdog = null, fails = 0, failedKey = null;
   const keyOf = L => L.date + ":" + L.i + ":" + L.item[1];
   function guard() {
@@ -299,8 +299,8 @@
   // ★ Sorpresa: los estrenos no se muestran en la grilla ni en «Далее» hasta que empiezan a sonar
   const SURPRISE = () => T.surprise || { es: "★ Sorpresa", it: "★ Sorpresa", ru: "★ Сюрприз" }[S.lang] || "★ Сюрприз";
   const HINT = S.sections
-    ? { es: "Tocá un programa para ver sus secciones", it: "Tocca un programma per vedere le sue sezioni", ru: "Нажмите на передачу — откроются её рубрики" }
-    : { es: "Tocá un programa para ver qué va a sonar", it: "Tocca un programma per vedere cosa suonerà", ru: "Нажмите на передачу — откроется, что в ней прозвучит" };
+    ? { es: "Tocá un programa para ver sus secciones", it: "Tocca un programma per vedere le sue sezioni", en: "Tap a show to see its segments", ru: "Нажмите на передачу — откроются её рубрики" }
+    : { es: "Tocá un programa para ver qué va a sonar", it: "Tocca un programma per vedere cosa suonerà", en: "Tap a show to see what's coming up", ru: "Нажмите на передачу — откроется, что в ней прозвучит" };
   const premiere = y => /★/.test((y.from || "") + (y.artist || ""));
   const hidden = (y, t, nowS) => premiere(y) && t > nowS;
   let openPart = null, scrollToCur = false;
@@ -359,7 +359,7 @@
   // recuadro de anuncios rotativos debajo de «A continuación» (player/announcements.js)
   window.RadioFader = { S, get G() { return G; }, dayOf, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
   const an = document.createElement("script");
-  an.src = new URL("announcements.js?v=20261216fecha", here).href;
+  an.src = new URL("announcements.js?v=20261219faderwaves", here).href;
   document.head.appendChild(an);
 
   // «Эта музыка из романа…»: enlaces a la novela cuando suena su música (player/novel-links.js)
