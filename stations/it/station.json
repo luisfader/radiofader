@@ -161,20 +161,6 @@
     ],
     "at": "23:00"
    },
-   {
-    "_note": "Luis, 2026-12-10: lezione di italiano ogni sera dal 10 al 18 dicembre (venerdì) incluso. Togliere sabato 19.",
-    "id": "it-lezione-italiano-02",
-    "days": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "at": "22:30"
-   },
    {"_note": "Luis, 2026-12-14: «I tuoi occhi» (Maschera di Venezia, canta Natalia) quattro volte a settimana e solo allora: lunedì, mercoledì, venerdì e domenica alle 20:00 MSK («Serata d'amore»).", "id": "maschera-1-i-tuoi-occhi", "days": [1, 3, 5, 0], "at": "20:00"}
   ],
   "includeTracks": [
@@ -210,6 +196,8 @@
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
+   {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "id": "filosofia-01-oltre-i-muri-it", "days": [3], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
+   {"id": "filosofia-01-oltre-i-muri-it", "days": [5], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}], "rerun": true},
    {
     "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante.",
     "id": "notte-di-mistero-03-it",
@@ -278,6 +266,14 @@
    }
   ],
   "split": {
+   "filosofia-01-oltre-i-muri-it": {
+    "_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».",
+    "parts": [
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/oltre-i-muri-it-1.mp3", "duration": 322.35 },
+     { "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/oltre-i-muri-it-2.mp3", "duration": 291.94 }
+    ],
+    "between": ["misterio-1-06-caen-las-hojas"]
+   },
    "notte-di-mistero-05-piramidi-giza-it": {
     "_note": "Luis, 2026-12-18: «Notte di Mistero» di stasera, dopo l'introduzione sull'Egitto: il podcast «Le piramidi di Giza, tra prove e misteri» (NotebookLM), in due parti (taglio nella pausa a 4:42) con «Miraggi» (strumentale misterioso) nel mezzo.",
     "parts": [
@@ -636,6 +632,8 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "days": [3, 5], "from": "11:00", "to": "12:00", "name": "Filosofia in onda", "desc": "Domande grandi, parole semplici. Questa settimana: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo. Il mercoledì alle 11:00, replica il venerdì.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
+  {"_note": "Luis, 2026-12-19: prima assoluta di «Filosofia in onda», solo sabato 19 dicembre alle 17:00 MSK.", "days": [6], "dates": ["2026-12-19"], "from": "17:00", "to": "18:00", "name": "Filosofia in onda", "desc": "Prima assoluta! Il nuovo programma di filosofia di Onda alla Fader: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).", "days": [6, 0], "dates": ["2026-12-19", "2026-12-20"], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica dello speciale sulle piramidi d'Egitto con Alice: l'introduzione con «Nel deserto», poi «Le piramidi di Giza, tra prove e misteri» con «Miraggi». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {
    "_note": "Domenica 18:00–19:00 (Luis, 2026-12-06). I blocchi con program=a-tavola-con-lucrezia (extra.json) si alternano con una canzone (interleave): blocco, canzone, blocco… Poi canzoni romantiche fino alle 19.",
@@ -705,6 +703,12 @@
   }
  ],
  "sections": {
+  "Filosofia in onda": {
+   "11:00": "La domanda della settimana",
+   "11:15": "Pensieri in musica",
+   "17:00": "La domanda della settimana",
+   "17:15": "Pensieri in musica"
+  },
   "Nostalgia": {
    "00:00": "Vecchie lettere",
    "00:30": "Il cassetto delle foto"
@@ -894,6 +898,7 @@
   },
   "2026-12-19": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-19: prima assoluta di «Filosofia in onda», oggi sabato alle 17:00 MSK.", "id": "filosofia-01-oltre-i-muri-it", "at": "17:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
     {
      "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
      "id": "leggiamo-in-italiano-ladro-di-cuori-it",

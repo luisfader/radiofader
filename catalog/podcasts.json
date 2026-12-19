@@ -684,6 +684,16 @@
    "duration": 1906.94,
    "desc": "Второй разговор о романе «Предчувствие»: бирюзовые стены «Нашей Утопии», люди за ними и музыка романа.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/predchuvstvie-steny/predchuvstvie-steny-ru-1.mp3"
+  },
+  {
+   "id": "filosofia-01-oltre-i-muri-it",
+   "lang": "it",
+   "series": "Filosofia in onda",
+   "title": "Oltre i muri: come impariamo a riconoscerci",
+   "issue": "Filosofia in onda · Puntata 1 · 19 dicembre 2026",
+   "duration": 614.3,
+   "desc": "Una conversazione filosofica su come impariamo a riconoscerci, oltre i muri che ci separano.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/oltre-i-muri-it-1.mp3"
   }
  ]
 }

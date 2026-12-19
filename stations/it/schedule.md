@@ -25,2619 +25,22 @@ Discoteca della stazione: 203 brani (121 canzoni, 82 strumentali), 11 h 13 min d
 
 - 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
 - 00:02 📻 _Sigla · La profondità dell'amore_
-- 00:02 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 00:06 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 00:09 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 00:13 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 00:16 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
-- 00:19 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 00:23 📻 _Sigla · La pioggia_
-- 00:23 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:26 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 00:29 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 00:33 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 00:38 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 00:42 📻 _Sigla · Onde d'amore (tema)_
-- 00:42 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 00:46 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 00:50 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
-- 00:55 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
-- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
-- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
-- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
-
-**Notte fonda**
-
-- 01:33 📻 _Sigla · La profondità dell'amore_
-- 01:34 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 01:37 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 01:40 📻 _Sigla · La pioggia_
-- 01:40 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 01:44 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 01:46 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 01:49 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 01:52 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 01:56 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · Onde d'amore (tema)_
-- 02:03 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
-- 02:06 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 02:11 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 02:14 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 02:16 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 02:19 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 02:22 📻 _Sigla · La profondità dell'amore_
-- 02:23 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 02:26 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 02:28 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 02:32 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 02:36 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 02:39 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 02:42 📻 _Sigla · La pioggia_
-- 02:42 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 02:45 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 02:50 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 02:53 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 02:55 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 02:59 𝄞 Passioni · _Presentimento_ (2:53)
-- 03:02 📻 _Sigla · Onde d'amore (tema)_
-- 03:02 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 03:05 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 03:08 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 03:11 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
-- 03:14 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 03:16 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 03:19 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 03:21 📻 _Sigla · La profondità dell'amore_
-- 03:22 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 03:25 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 03:29 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 03:31 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 03:36 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 03:38 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 03:42 📻 _Sigla · La pioggia_
-- 03:42 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 03:45 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
-- 03:48 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:53 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 03:56 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 04:00 📻 _Sigla · Onde d'amore (tema)_
-- 04:00 ♪ Il destino · _Onde d'amore_ (3:17)
-- 04:04 𝄞 La città insidiata · _La voce_ (3:28)
-- 04:07 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
-- 04:10 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 04:13 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 04:16 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 04:20 📻 _Sigla · La profondità dell'amore_
-- 04:20 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 04:25 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 04:28 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 04:31 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 04:34 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 04:38 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 04:41 📻 _Sigla · La pioggia_
-- 04:41 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 04:44 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 04:48 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 04:51 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 04:55 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 04:58 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-
-**Alba**
-
-- 05:01 📻 _Sigla · Onde d'amore (tema)_
-- 05:01 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 05:04 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 05:07 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 05:11 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 05:13 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 05:16 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 05:20 📻 _Sigla · La profondità dell'amore_
-- 05:20 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 05:24 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 05:28 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 05:30 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 05:34 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 05:37 𝄞 Passioni · _Presentimento_ (2:53)
-- 05:40 📻 _Sigla · La pioggia_
-- 05:40 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 05:44 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 05:48 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 05:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · Onde d'amore (tema)_
-- 06:04 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 06:08 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 06:11 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 06:14 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 06:17 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 06:21 📻 _Sigla · La profondità dell'amore_
-- 06:21 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 06:24 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 06:27 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 06:31 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 06:35 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 06:39 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 06:42 📻 _Sigla · La pioggia_
-- 06:43 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 06:46 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 06:49 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 06:51 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 06:54 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 06:57 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-
-**Buongiorno, Sinea**
-
-- 07:01 📻 _Sigla · La profondità dell'amore_
-- 07:01 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
-- 07:05 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 07:10 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 07:12 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 07:16 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 07:19 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 07:22 📻 _Sigla · La pioggia_
-- 07:23 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 07:26 ♪ Primavera · _Anima italiana_ (3:27)
-- 07:29 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 07:33 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 07:36 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:44 📻 _Sigla · Il segreto verde_
-- 07:45 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 07:48 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 07:51 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 07:54 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 07:57 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 08:00 📻 _Sigla · Il tocco della verità_
-- 08:00 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:03 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 08:07 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 08:10 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 08:13 𝄞 Vola · _Cuore di drago_ (2:39)
-- 08:16 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 08:18 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 08:22 📻 _Sigla · Penombra misteriosa_
-- 08:23 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 08:25 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 08:28 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 08:32 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 08:36 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 08:39 ♪ Amore mio · _Anima italiana_ (2:53)
-- 08:42 📻 _Sigla · Inno di Verdegrado_
-- 08:42 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 08:45 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 08:49 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 08:51 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 08:55 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 08:59 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 09:02 📻 _Sigla · Maschera di Venezia (II)_
-- 09:02 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 09:06 ♪ Primavera · _Anima italiana_ (3:27)
-- 09:10 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 09:14 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 09:17 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 09:20 📻 _Sigla · Onde d'amore (tema)_
-- 09:20 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
-- 09:23 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 09:27 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 09:29 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 09:33 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 09:37 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 09:40 📻 _Sigla · La profondità dell'amore_
-- 09:40 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 09:44 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 09:47 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 09:51 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 09:55 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 10:00 📻 _Onda alla Fader_
-
-**Pagine in onda**
-
-- 10:00 📻 _Sigla · La pioggia_
-- 10:01 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
-- 10:05 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 10:09 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 10:12 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 10:15 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 10:19 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 10:22 📻 _Sigla · Il segreto verde_
-- 10:22 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 10:26 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 10:30 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 10:33 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 10:35 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:39 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 10:42 📻 _Sigla · Il tocco della verità_
-- 10:43 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 10:46 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 10:49 𝄞 Divino incanto · _Presentimento_ (3:33)
-- 10:53 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 10:57 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 11:00 📻 _Sigla · Penombra misteriosa_
-- 11:01 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 11:04 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 11:09 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 11:11 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 11:15 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 11:18 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 11:21 📻 _Sigla · Inno di Verdegrado_
-- 11:22 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 11:25 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 11:29 ♪ Primavera · _Anima italiana_ (3:27)
-- 11:32 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 11:36 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 11:39 𝄞 Torneremo · _Presentimento_ (4:02)
-- 11:43 📻 _Sigla · Maschera di Venezia (II)_
-- 11:43 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 11:47 ♪ Amore mio · _Anima italiana_ (2:53)
-- 11:50 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 11:54 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 11:58 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 12:01 📻 _Sigla · Onde d'amore (tema)_
-- 12:01 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 12:04 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 12:08 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 12:12 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 12:15 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:18 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 12:21 📻 _Sigla · La profondità dell'amore_
-- 12:22 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 12:25 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 12:28 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 12:31 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:34 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 12:37 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 12:41 📻 _Sigla · La pioggia_
-- 12:41 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 12:45 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 12:48 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 12:53 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 12:56 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 12:58 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-
-**Mezzogiorno**
-
-- 13:03 📻 _Sigla · Il segreto verde_
-- 13:03 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 13:06 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 13:10 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 13:12 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 13:16 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 13:20 📻 _Sigla · Il tocco della verità_
-- 13:20 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 13:23 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 13:25 ♪ Primavera · _Anima italiana_ (3:27)
-- 13:29 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
-- 13:32 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 13:35 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 13:40 📻 _Sigla · Penombra misteriosa_
-- 13:40 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 13:42 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 13:45 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 13:48 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 13:51 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 13:56 𝄞 Torneremo · _Presentimento_ (4:02)
-
-**Pomeriggio a tutto ritmo**
-
-- 14:00 📻 _Sigla · Inno di Verdegrado_
-- 14:00 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 14:03 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 14:07 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 14:12 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 14:15 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 14:20 📻 _Sigla · Maschera di Venezia (II)_
-- 14:20 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 14:24 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 14:27 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 14:30 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 14:34 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 14:37 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:52 📻 _Sigla · Onde d'amore (tema)_
-- 14:53 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 14:56 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 15:00 📻 _Sigla · La profondità dell'amore_
-- 15:00 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 15:04 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 15:07 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 15:10 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 15:13 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 15:16 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 15:19 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 15:23 📻 _Sigla · La pioggia_
-- 15:23 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 15:27 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 15:30 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 15:33 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 15:36 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 15:38 𝄞 I giusti · _Presentimento_ (3:24)
-- 15:42 📻 _Sigla · Il segreto verde_
-- 15:42 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 15:45 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 15:48 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 15:51 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 15:54 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 15:57 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 16:01 📻 _Sigla · Il tocco della verità_
-- 16:02 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 16:05 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 16:08 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
-- 16:11 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 16:14 𝄞 Motivazione 38 · _Presentimento_ (2:57)
-- 16:17 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 16:21 📻 _Sigla · Penombra misteriosa_
-- 16:21 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 16:25 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 16:28 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 16:31 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 16:34 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 16:37 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 16:41 📻 _Sigla · Inno di Verdegrado_
-- 16:41 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 16:45 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 16:48 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 16:51 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 16:56 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 17:00 📻 _Sigla · Maschera di Venezia (II)_
-- 17:00 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 17:03 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 17:06 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 17:09 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 17:13 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 17:16 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 17:19 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 17:23 📻 _Sigla · Onde d'amore (tema)_
-- 17:24 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 17:27 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 17:30 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 17:34 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 17:37 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 17:40 📻 _Sigla · La profondità dell'amore_
-- 17:41 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 17:43 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 17:48 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 17:51 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 17:56 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 17:58 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-
-**Serata d'amore**
-
-- 18:02 📻 _Sigla · La pioggia_
-- 18:03 ♪ Amore mio · _Anima italiana_ (2:53)
-- 18:06 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 18:08 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 18:12 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 18:16 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 18:19 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 18:23 📻 _Sigla · Il segreto verde_
-- 18:23 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 18:26 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 18:29 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:32 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 18:35 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:38 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 18:42 📻 _Sigla · Il tocco della verità_
-- 18:42 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 18:46 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 18:49 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 18:53 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 18:57 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 19:01 📻 _Sigla · Penombra misteriosa_
-- 19:01 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 19:06 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 19:10 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 19:13 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 19:17 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 19:21 📻 _Sigla · Inno di Verdegrado_
-- 19:21 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 19:24 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 19:27 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 19:31 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 19:35 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 19:39 ♪ Amore mio · _Anima italiana_ (2:53)
-- 19:42 📻 _Sigla · Maschera di Venezia (II)_
-- 19:43 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 19:45 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 19:49 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 19:53 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 19:56 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
-- 20:03 📻 _Sigla · Onde d'amore (tema)_
-- 20:03 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 20:06 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 20:09 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 20:14 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 20:16 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 20:21 📻 _Sigla · La profondità dell'amore_
-- 20:21 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 20:24 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 20:27 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 20:30 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 20:33 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 20:36 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 20:40 📻 _Sigla · La pioggia_
-- 20:40 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 20:44 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 20:48 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 20:51 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 20:54 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 20:57 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-
-**L'ora internazionale**
-
-- 21:01 📻 _Sigla · Il segreto verde_
-- 21:01 ♪ Let me dream — The Robert Project · _Nuove canzoni_ (2:58)
-- 21:04 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
-- 21:08 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:11 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:14 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:17 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:21 📻 _Sigla · Il tocco della verità_
-- 21:21 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:24 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:27 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:31 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:34 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:38 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:42 📻 _Sigla · Penombra misteriosa_
-- 21:42 ♪ Kralica · _L'ora selvaggia_ (2:42)
-- 21:45 ♪ Let me dream — The Robert Project · _Nuove canzoni_ (2:58)
-- 21:48 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
-- 21:52 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:54 ♪ Sudbina moja · _L'ora selvaggia_ (3:24)
-- 21:58 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-
-**Notte di insonnia**
-
-- 22:01 📻 _Sigla · Onde d'amore (tema)_
-- 22:01 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 22:04 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 22:08 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 22:11 𝄞 Passioni · _Presentimento_ (2:53)
-- 22:14 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 22:18 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 22:23 📻 _Sigla · La profondità dell'amore_
-- 22:23 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 22:26 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 22:36 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:40 📻 _Sigla · La pioggia_
-- 22:40 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 22:45 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 22:48 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 22:53 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 22:57 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 23:01 📻 _Sigla · Onde d'amore (tema)_
-- 23:01 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 23:04 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 23:08 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 23:11 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 23:14 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 23:17 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 23:21 📻 _Sigla · La profondità dell'amore_
-- 23:21 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 23:24 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 23:27 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 23:31 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 23:34 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 23:38 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 23:42 📻 _Sigla · La pioggia_
-- 23:42 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-- 23:45 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 23:48 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 23:53 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 23:57 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-
-## Martedì
-
-**Nostalgia**
-
-- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
-- 00:02 📻 _Sigla · Onde d'amore (tema)_
-- 00:02 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 00:05 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 00:09 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 00:13 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 00:17 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 00:21 📻 _Sigla · La profondità dell'amore_
-- 00:22 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:24 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 00:28 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 00:31 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 00:34 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 00:39 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 00:42 📻 _Sigla · La pioggia_
-- 00:42 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 00:46 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 00:49 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 00:52 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 00:57 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
-- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
-- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
-- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
-
-**Notte fonda**
-
-- 01:33 📻 _Sigla · Onde d'amore (tema)_
-- 01:34 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 01:37 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 01:40 📻 _Sigla · La profondità dell'amore_
-- 01:40 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 01:44 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 01:47 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 01:52 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 01:55 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · La pioggia_
-- 02:03 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 02:07 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 02:10 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 02:15 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 02:18 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 02:22 📻 _Sigla · Onde d'amore (tema)_
-- 02:23 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 02:26 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 02:28 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 02:31 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 02:34 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 02:37 𝄞 Danza dell'amore — Luis Fader · _Nuovi brani_ (3:05)
-- 02:40 📻 _Sigla · La profondità dell'amore_
-- 02:40 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 02:44 ♪ Il destino · _Onde d'amore_ (3:17)
-- 02:47 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 02:50 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 02:53 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 02:56 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 02:59 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 03:02 📻 _Sigla · La pioggia_
-- 03:02 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 03:05 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 03:08 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 03:11 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 03:20 📻 _Sigla · Onde d'amore (tema)_
-- 03:20 𝄞 Divino incanto · _Presentimento_ (3:33)
-- 03:24 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:27 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:29 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 03:32 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 03:36 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:39 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 03:41 📻 _Sigla · La profondità dell'amore_
-- 03:42 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 03:45 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:48 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 03:51 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 03:54 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:58 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 04:01 📻 _Sigla · La pioggia_
-- 04:01 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 04:03 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 04:07 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 04:10 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 04:14 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 04:18 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 04:21 📻 _Sigla · Onde d'amore (tema)_
-- 04:22 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 04:25 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 04:28 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 04:31 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 04:36 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 04:39 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 04:42 📻 _Sigla · La profondità dell'amore_
-- 04:42 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 04:47 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 04:49 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 04:52 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 04:54 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 04:57 𝄞 I giusti · _Presentimento_ (3:24)
-
-**Alba**
-
-- 05:01 📻 _Sigla · La pioggia_
-- 05:01 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 05:04 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 05:09 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 05:12 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 05:15 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 05:19 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 05:22 📻 _Sigla · Onde d'amore (tema)_
-- 05:23 ♪ Il destino · _Onde d'amore_ (3:17)
-- 05:26 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 05:29 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 05:32 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 05:34 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 05:38 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 05:41 📻 _Sigla · La profondità dell'amore_
-- 05:41 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 05:44 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 05:47 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 05:49 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 05:52 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
-- 05:56 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · La pioggia_
-- 06:04 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 06:07 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 06:10 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 06:13 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 06:18 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 06:22 📻 _Sigla · Onde d'amore (tema)_
-- 06:23 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 06:25 𝄞 Vola · _Cuore di drago_ (2:39)
-- 06:28 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 06:32 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 06:35 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 06:40 📻 _Sigla · La profondità dell'amore_
-- 06:40 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 06:42 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 06:45 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 06:48 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 06:51 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 06:54 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 06:57 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-
-**Buongiorno, Sinea**
-
-- 07:01 📻 _Sigla · Inno di Verdegrado_
-- 07:01 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
-- 07:05 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 07:09 ♪ Primavera · _Anima italiana_ (3:27)
-- 07:12 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 07:15 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 07:19 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 07:23 📻 _Sigla · Maschera di Venezia (II)_
-- 07:23 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 07:27 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 07:32 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 07:34 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 07:37 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:46 📻 _Sigla · Onde d'amore (tema)_
-- 07:46 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 07:49 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 07:53 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 07:57 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 08:00 📻 _Sigla · La profondità dell'amore_
-- 08:00 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:03 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 08:06 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 08:10 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 08:14 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 08:17 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 08:20 📻 _Sigla · La pioggia_
-- 08:20 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 08:24 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 08:27 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 08:30 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 08:33 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 08:35 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 08:38 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 08:41 📻 _Sigla · Il segreto verde_
-- 08:41 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 08:44 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 08:47 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 08:50 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 08:54 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 08:57 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 09:01 📻 _Sigla · Il tocco della verità_
-- 09:01 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 09:04 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 09:07 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 09:11 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 09:14 ♪ Primavera · _Anima italiana_ (3:27)
-- 09:18 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 09:20 📻 _Sigla · Penombra misteriosa_
-- 09:20 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 09:24 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 09:27 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 09:31 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 09:34 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 09:37 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 09:41 📻 _Sigla · Inno di Verdegrado_
-- 09:41 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 09:45 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 09:47 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 09:50 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 09:54 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 09:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 10:00 📻 _Onda alla Fader_
-
-**Pagine in onda**
-
-- 10:00 📻 _Sigla · Maschera di Venezia (II)_
-- 10:01 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 10:05 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 10:07 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 10:10 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 10:14 ♪ Amore mio · _Anima italiana_ (2:53)
-- 10:17 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 10:21 📻 _Sigla · Onde d'amore (tema)_
-- 10:22 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 10:25 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 10:28 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 10:30 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 10:33 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:36 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 10:40 📻 _Sigla · La profondità dell'amore_
-- 10:40 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 10:44 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 10:47 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 10:50 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 10:53 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 10:57 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 11:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 11:03 📻 _Sigla · La pioggia_
-- 11:03 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 11:06 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 11:09 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 11:13 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 11:16 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 11:20 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 11:23 📻 _Sigla · Il segreto verde_
-- 11:23 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 11:27 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 11:30 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 11:34 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 11:37 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 11:41 📻 _Sigla · Il tocco della verità_
-- 11:41 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 11:46 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 11:50 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 11:53 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 11:58 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 12:00 📻 _Sigla · Penombra misteriosa_
-- 12:00 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 12:04 ♪ Amore mio · _Anima italiana_ (2:53)
-- 12:07 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:10 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 12:14 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 12:17 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 12:19 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 12:23 📻 _Sigla · Inno di Verdegrado_
-- 12:23 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 12:26 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 12:30 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 12:34 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 12:37 ♪ Primavera · _Anima italiana_ (3:27)
-- 12:40 📻 _Sigla · Maschera di Venezia (II)_
-- 12:41 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 12:45 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 12:48 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 12:52 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 12:55 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 13:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-
-**Mezzogiorno**
-
-- 13:03 📻 _Sigla · Onde d'amore (tema)_
-- 13:03 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 13:06 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 13:09 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 13:12 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 13:15 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 13:18 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 13:21 📻 _Sigla · La profondità dell'amore_
-- 13:22 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 13:25 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 13:28 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-- 13:31 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 13:34 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 13:37 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 13:42 📻 _Sigla · La pioggia_
-- 13:42 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 13:45 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 13:50 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 13:54 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 13:57 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-
-**Pomeriggio a tutto ritmo**
-
-- 14:00 📻 _Sigla · Il segreto verde_
-- 14:01 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 14:03 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 14:06 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 14:09 𝄞 Anime ribelli · _Presentimento_ (4:17)
-- 14:13 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 14:17 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 14:22 📻 _Sigla · Il tocco della verità_
-- 14:22 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 14:25 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 14:28 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 14:33 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 14:36 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:51 📻 _Sigla · Penombra misteriosa_
-- 14:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 15:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 15:03 📻 _Sigla · Inno di Verdegrado_
-- 15:03 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 15:07 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 15:10 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 15:13 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 15:16 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 15:21 📻 _Sigla · Maschera di Venezia (II)_
-- 15:21 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 15:23 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 15:26 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 15:30 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 15:33 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 15:36 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 15:40 📻 _Sigla · Onde d'amore (tema)_
-- 15:40 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 15:43 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 15:46 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 15:50 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 15:54 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 15:57 𝄞 Motivazione 38 · _Presentimento_ (2:57)
-- 16:00 📻 _Sigla · La profondità dell'amore_
-- 16:00 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 16:03 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 16:06 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 16:09 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 16:12 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 16:15 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 16:18 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 16:21 📻 _Sigla · La pioggia_
-- 16:21 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 16:25 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 16:28 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 16:33 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 16:37 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 16:41 📻 _Sigla · Il segreto verde_
-- 16:41 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 16:44 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 16:48 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 16:51 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 16:54 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 16:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 17:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 17:03 📻 _Sigla · Il tocco della verità_
-- 17:03 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 17:07 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 17:10 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 17:13 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
-- 17:16 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 17:19 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 17:22 📻 _Sigla · Penombra misteriosa_
-- 17:22 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
-- 17:26 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 17:30 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 17:34 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 17:37 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 17:41 📻 _Sigla · Inno di Verdegrado_
-- 17:41 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 17:45 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 17:48 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 17:52 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 17:57 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-
-**Serata d'amore**
-
-- 18:01 📻 _Sigla · Maschera di Venezia (II)_
-- 18:01 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 18:05 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 18:08 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 18:12 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 18:16 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 18:19 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
-- 18:22 📻 _Sigla · Onde d'amore (tema)_
-- 18:22 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 18:25 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 18:29 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 18:32 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:34 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 18:41 📻 _Sigla · La profondità dell'amore_
-- 18:41 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 18:46 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 18:49 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 18:52 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 18:56 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 19:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 19:03 📻 _Sigla · La pioggia_
-- 19:03 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 19:06 𝄞 Passioni · _Presentimento_ (2:53)
-- 19:09 ♪ Amore mio · _Anima italiana_ (2:53)
-- 19:12 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 19:16 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 19:19 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 19:24 📻 _Sigla · Il segreto verde_
-- 19:24 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 19:27 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 19:31 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 19:35 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 19:37 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 19:41 📻 _Sigla · Il tocco della verità_
-- 19:41 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 19:44 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 19:47 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 19:50 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 19:55 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 19:58 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 20:01 📻 _Sigla · Penombra misteriosa_
-- 20:01 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 20:04 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 20:08 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 20:12 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 20:15 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 20:19 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 20:23 📻 _Sigla · Inno di Verdegrado_
-- 20:23 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 20:26 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 20:28 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 20:32 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 20:35 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 20:38 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 20:41 📻 _Sigla · Maschera di Venezia (II)_
-- 20:41 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 20:44 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 20:47 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 20:50 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 20:54 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 20:57 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 21:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-
-**L'ora internazionale**
-
-- 21:03 📻 _Sigla · Onde d'amore (tema)_
-- 21:03 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:06 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:10 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:13 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:17 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:20 📻 _Sigla · La profondità dell'amore_
-- 21:21 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:23 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:28 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:31 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:34 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:38 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:41 📻 _Sigla · La pioggia_
-- 21:42 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:45 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:48 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:52 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:56 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-
-**Notte di insonnia**
-
-- 22:01 📻 _Sigla · La pioggia_
-- 22:01 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 22:03 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:07 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 22:11 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 22:14 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 22:17 𝄞 Passioni · _Presentimento_ (2:53)
-- 22:20 📻 _Sigla · Onde d'amore (tema)_
-- 22:20 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 22:23 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 22:27 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 22:36 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 22:39 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 22:42 📻 _Sigla · La profondità dell'amore_
-- 22:42 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 22:45 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 22:49 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 22:53 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 22:56 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 23:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 23:03 📻 _Sigla · La pioggia_
-- 23:03 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
-- 23:06 𝄞 Divino incanto · _Presentimento_ (3:33)
-- 23:09 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 23:13 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 23:17 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 23:21 📻 _Sigla · Onde d'amore (tema)_
-- 23:21 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 23:24 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 23:28 ♪ Amore mio · _Anima italiana_ (2:53)
-- 23:31 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 23:34 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 23:37 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 23:40 📻 _Sigla · La profondità dell'amore_
-- 23:40 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 23:44 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 23:48 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 23:53 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 23:56 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 23:59 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-
-## Mercoledì
-
-**Nostalgia**
-
-- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
-- 00:02 📻 _Sigla · La pioggia_
-- 00:02 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 00:07 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 00:09 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 00:13 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 00:17 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:20 📻 _Sigla · Onde d'amore (tema)_
-- 00:20 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 00:24 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 00:28 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 00:30 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 00:34 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 00:38 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 00:42 📻 _Sigla · La profondità dell'amore_
-- 00:42 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 00:46 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 00:51 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 00:55 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
-- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
-- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
-- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
-
-**Notte fonda**
-
-- 01:33 📻 _Sigla · La pioggia_
-- 01:34 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-- 01:37 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 01:39 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 01:43 📻 _Sigla · Onde d'amore (tema)_
-- 01:43 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 01:46 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 01:48 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 01:52 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 01:55 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · La profondità dell'amore_
-- 02:03 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 02:07 ♪ Il destino · _Onde d'amore_ (3:17)
-- 02:10 𝄞 La città insidiata · _La voce_ (3:28)
-- 02:13 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 02:16 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 02:19 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 02:21 📻 _Sigla · La pioggia_
-- 02:22 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 02:26 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 02:29 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 02:31 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 02:35 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 02:39 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 02:42 📻 _Sigla · Onde d'amore (tema)_
-- 02:43 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 02:45 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 02:48 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 02:51 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 02:54 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 02:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 02:59 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:04 📻 _Sigla · La profondità dell'amore_
-- 03:04 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:06 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:10 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 03:14 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 03:17 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 03:19 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 03:23 📻 _Sigla · La pioggia_
-- 03:23 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 03:26 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 03:28 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 03:31 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 03:34 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 03:37 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 03:40 📻 _Sigla · Onde d'amore (tema)_
-- 03:40 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 03:45 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
-- 03:47 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 03:50 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 03:54 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:56 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 04:00 📻 _Sigla · La profondità dell'amore_
-- 04:00 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 04:04 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 04:07 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 04:10 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 04:13 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 04:16 𝄞 La città insidiata · _La voce_ (3:28)
-- 04:19 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
-- 04:22 📻 _Sigla · La pioggia_
-- 04:22 𝄞 Passioni · _Presentimento_ (2:53)
-- 04:25 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 04:27 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 04:30 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 04:34 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 04:37 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 04:40 📻 _Sigla · Onde d'amore (tema)_
-- 04:41 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 04:45 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 04:48 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 04:51 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 04:53 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 04:56 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 04:59 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-
-**Alba**
-
-- 05:02 📻 _Sigla · La profondità dell'amore_
-- 05:02 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 05:07 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 05:10 𝄞 Vola · _Cuore di drago_ (2:39)
-- 05:13 ♪ Primavera · _Anima italiana_ (3:27)
-- 05:17 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 05:19 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 05:24 📻 _Sigla · La pioggia_
-- 05:24 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 05:28 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 05:31 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 05:34 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 05:37 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 05:40 📻 _Sigla · Onde d'amore (tema)_
-- 05:41 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 05:44 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 05:48 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 05:52 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 05:55 𝄞 Torneremo · _Presentimento_ (4:02)
-- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · La profondità dell'amore_
-- 06:04 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 06:08 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 06:12 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 06:16 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 06:20 📻 _Sigla · La pioggia_
-- 06:20 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 06:24 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 06:27 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
-- 06:30 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 06:33 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 06:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 06:41 📻 _Sigla · Onde d'amore (tema)_
-- 06:41 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 06:44 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 06:47 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 06:50 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 06:54 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 06:58 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-
-**Buongiorno, Sinea**
-
-- 07:01 📻 _Sigla · Il segreto verde_
-- 07:01 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
-- 07:04 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 07:09 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 07:12 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 07:15 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 07:19 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 07:24 📻 _Sigla · Il tocco della verità_
-- 07:24 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 07:29 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 07:32 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 07:36 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 07:40 📻 _Sigla · Penombra misteriosa_
-- 07:40 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:49 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 07:51 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 07:54 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 07:57 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 08:01 📻 _Sigla · Inno di Verdegrado_
-- 08:02 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:04 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 08:08 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 08:11 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 08:15 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 08:19 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 08:24 📻 _Sigla · Maschera di Venezia (II)_
-- 08:24 ♪ Primavera · _Anima italiana_ (3:27)
-- 08:27 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 08:30 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
-- 08:34 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 08:38 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 08:41 📻 _Sigla · Onde d'amore (tema)_
-- 08:42 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 08:45 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 08:48 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
-- 08:51 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 08:54 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 08:57 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 09:02 📻 _Sigla · La profondità dell'amore_
-- 09:02 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 09:05 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 09:08 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 09:10 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 09:14 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 09:18 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 09:21 📻 _Sigla · La pioggia_
-- 09:21 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 09:25 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 09:28 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 09:32 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 09:36 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 09:39 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 09:43 📻 _Sigla · Il segreto verde_
-- 09:43 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 09:46 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 09:49 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 09:53 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 09:56 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 10:00 📻 _Onda alla Fader_
-
-**Pagine in onda**
-
-- 10:00 📻 _Sigla · Il tocco della verità_
-- 10:01 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 10:04 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 10:08 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 10:12 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 10:15 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 10:18 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 10:22 📻 _Sigla · Penombra misteriosa_
-- 10:22 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 10:24 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 10:28 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 10:31 ♪ Primavera · _Anima italiana_ (3:27)
-- 10:35 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:38 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 10:41 📻 _Sigla · Inno di Verdegrado_
-- 10:41 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 10:44 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 10:47 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 10:51 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 10:54 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 10:57 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 11:01 📻 _Sigla · Maschera di Venezia (II)_
-- 11:01 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 11:05 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 11:09 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 11:12 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 11:15 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 11:19 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 11:22 📻 _Sigla · Onde d'amore (tema)_
-- 11:23 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 11:25 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 11:29 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 11:32 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 11:37 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 11:41 📻 _Sigla · La profondità dell'amore_
-- 11:42 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 11:45 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 11:48 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 11:53 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 11:56 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 11:59 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 12:02 📻 _Sigla · La pioggia_
-- 12:03 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 12:07 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 12:09 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 12:12 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 12:17 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 12:20 📻 _Sigla · Il segreto verde_
-- 12:21 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 12:24 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 12:27 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 12:31 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 12:35 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 12:38 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 12:40 📻 _Sigla · Il tocco della verità_
-- 12:41 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 12:43 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 12:46 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 12:50 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 12:53 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 12:56 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 12:59 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
-
-**Mezzogiorno**
-
-- 13:02 📻 _Sigla · Penombra misteriosa_
-- 13:02 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 13:05 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 13:08 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 13:12 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 13:16 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 13:20 📻 _Sigla · Inno di Verdegrado_
-- 13:20 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 13:24 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 13:28 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 13:32 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 13:36 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 13:39 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 13:43 📻 _Sigla · Maschera di Venezia (II)_
-- 13:43 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 13:46 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 13:49 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 13:52 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 13:55 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 13:57 ♪ Primavera · _Anima italiana_ (3:27)
-
-**Pomeriggio a tutto ritmo**
-
-- 14:01 📻 _Sigla · Onde d'amore (tema)_
-- 14:01 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 14:04 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 14:07 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 14:10 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 14:13 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 14:16 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 14:21 📻 _Sigla · La profondità dell'amore_
-- 14:21 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 14:24 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
-- 14:27 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 14:32 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 14:36 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:51 📻 _Sigla · La pioggia_
-- 14:51 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 14:54 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 14:58 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 15:02 📻 _Sigla · Il segreto verde_
-- 15:02 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 15:06 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 15:09 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 15:12 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 15:15 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 15:18 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 15:22 📻 _Sigla · Il tocco della verità_
-- 15:22 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 15:26 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 15:29 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 15:32 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 15:35 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
-- 15:37 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 15:41 📻 _Sigla · Penombra misteriosa_
-- 15:41 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 15:44 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 15:47 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 15:52 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 15:56 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 15:59 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 16:02 📻 _Sigla · Inno di Verdegrado_
-- 16:03 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 16:05 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 16:10 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 16:15 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 16:18 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 16:20 📻 _Sigla · Maschera di Venezia (II)_
-- 16:21 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 16:24 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 16:27 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 16:30 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 16:34 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 16:38 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 16:41 📻 _Sigla · Onde d'amore (tema)_
-- 16:41 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 16:44 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 16:48 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 16:51 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 16:55 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 16:59 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 17:03 📻 _Sigla · La profondità dell'amore_
-- 17:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 17:07 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 17:11 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 17:13 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 17:16 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
-- 17:20 📻 _Sigla · La pioggia_
-- 17:20 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 17:23 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 17:26 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 17:29 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 17:32 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 17:35 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 17:38 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 17:42 📻 _Sigla · Il segreto verde_
-- 17:42 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 17:45 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 17:48 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 17:51 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 17:56 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-
-**Serata d'amore**
-
-- 18:00 📻 _Sigla · Il tocco della verità_
-- 18:00 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 18:03 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 18:07 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 18:11 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 18:15 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 18:19 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 18:23 📻 _Sigla · Penombra misteriosa_
-- 18:23 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 18:27 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 18:30 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 18:34 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 18:36 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:39 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 18:42 📻 _Sigla · Inno di Verdegrado_
-- 18:42 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 18:47 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:50 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 18:55 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 18:59 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 19:01 📻 _Sigla · Maschera di Venezia (II)_
-- 19:02 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 19:06 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 19:09 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 19:12 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 19:16 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 19:20 📻 _Sigla · Onde d'amore (tema)_
-- 19:21 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 19:24 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 19:27 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 19:31 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 19:34 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 19:36 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 19:40 📻 _Sigla · La profondità dell'amore_
-- 19:40 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 19:45 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 19:49 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 19:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
-- 20:03 📻 _Sigla · La pioggia_
-- 20:03 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 20:07 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 20:09 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 20:13 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 20:17 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 20:20 📻 _Sigla · Il segreto verde_
-- 20:20 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 20:23 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 20:28 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 20:32 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 20:35 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 20:39 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 20:43 📻 _Sigla · Il tocco della verità_
-- 20:44 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 20:47 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 20:49 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 20:52 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 20:55 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 20:59 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-
-**L'ora internazionale**
-
-- 21:02 📻 _Sigla · Penombra misteriosa_
-- 21:02 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:06 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:08 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:12 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:14 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:18 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:22 📻 _Sigla · Inno di Verdegrado_
-- 21:22 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:26 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
-- 21:28 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:31 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:34 ♪ Sudbina moja · _L'ora selvaggia_ (3:24)
-- 21:38 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:41 📻 _Sigla · Maschera di Venezia (II)_
-- 21:42 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:44 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:47 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:51 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:56 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:58 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-
-**Notte di insonnia**
-
-- 22:02 📻 _Sigla · La profondità dell'amore_
-- 22:03 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:06 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 22:08 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 22:11 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 22:14 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 22:16 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 22:19 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 22:22 📻 _Sigla · La pioggia_
-- 22:23 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 22:25 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 22:37 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 22:40 📻 _Sigla · Onde d'amore (tema)_
-- 22:40 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 22:43 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 22:47 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-- 22:50 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 22:54 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 22:57 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 23:01 📻 _Sigla · La profondità dell'amore_
-- 23:02 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 23:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 23:09 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 23:12 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 23:15 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 23:18 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 23:20 📻 _Sigla · La pioggia_
-- 23:21 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 23:24 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 23:26 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 23:31 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 23:35 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 23:43 📻 _Sigla · Onde d'amore (tema)_
-- 23:43 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 23:46 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 23:49 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 23:53 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 23:56 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 23:59 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-
-## Giovedì
-
-**Nostalgia**
-
-- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
-- 00:02 📻 _Sigla · La profondità dell'amore_
-- 00:02 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 00:06 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 00:02 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 00:05 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
 - 00:10 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 00:12 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 00:16 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
-- 00:19 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 00:24 📻 _Sigla · La pioggia_
-- 00:24 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:27 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 00:29 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 00:32 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 00:35 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 00:38 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 00:41 📻 _Sigla · Onde d'amore (tema)_
-- 00:41 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 00:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 00:49 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 00:53 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 00:56 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
-- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
-- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
-- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
-
-**Notte fonda**
-
-- 01:33 📻 _Sigla · La profondità dell'amore_
-- 01:34 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 01:36 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 01:39 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 01:42 📻 _Sigla · La pioggia_
-- 01:42 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 01:45 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 01:47 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 01:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · Onde d'amore (tema)_
-- 02:03 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 02:06 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 02:09 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 02:12 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 02:14 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 02:17 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 02:22 📻 _Sigla · La profondità dell'amore_
-- 02:22 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 02:25 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 02:28 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 02:33 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 02:36 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 02:39 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 02:43 📻 _Sigla · La pioggia_
-- 02:43 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 02:46 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 02:49 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 02:52 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 02:56 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 03:00 📻 _Sigla · Onde d'amore (tema)_
-- 03:00 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 03:04 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 03:08 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 03:11 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 03:14 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 03:16 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 03:20 📻 _Sigla · La profondità dell'amore_
-- 03:20 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:22 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:26 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 03:29 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 03:32 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 03:35 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 03:39 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 03:42 📻 _Sigla · La pioggia_
-- 03:42 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 03:45 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 03:48 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 03:51 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 03:54 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:58 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 04:01 📻 _Sigla · Onde d'amore (tema)_
-- 04:01 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 04:04 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
-- 04:06 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 04:10 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 04:13 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 04:16 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 04:19 ♪ Il destino · _Onde d'amore_ (3:17)
-- 04:22 📻 _Sigla · La profondità dell'amore_
-- 04:22 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 04:25 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 04:29 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 04:31 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 04:34 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 04:37 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 04:40 📻 _Sigla · La pioggia_
-- 04:40 𝄞 Danza dell'amore — Luis Fader · _Nuovi brani_ (3:05)
-- 04:43 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 04:48 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 04:52 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 04:56 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-
-**Alba**
-
-- 05:01 📻 _Sigla · Onde d'amore (tema)_
-- 05:01 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 05:04 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 05:07 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 05:11 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 05:13 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 05:17 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 05:20 📻 _Sigla · La profondità dell'amore_
-- 05:21 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 05:24 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 05:27 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 05:30 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 05:33 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 05:36 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 05:41 📻 _Sigla · La pioggia_
-- 05:41 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 05:44 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 05:46 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 05:50 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 05:53 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 05:56 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · Onde d'amore (tema)_
-- 06:04 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
-- 06:08 𝄞 Vola · _Cuore di drago_ (2:39)
-- 06:10 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 06:14 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 06:16 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 06:19 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 06:23 📻 _Sigla · La profondità dell'amore_
-- 06:23 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 06:26 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 06:29 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 06:33 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 06:36 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 06:40 📻 _Sigla · La pioggia_
-- 06:40 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 06:43 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 06:46 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 06:51 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 06:55 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 06:59 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
-
-**Buongiorno, Sinea**
-
-- 07:03 📻 _Sigla · Onde d'amore (tema)_
-- 07:03 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 07:07 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 07:11 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 07:14 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 07:17 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 07:22 📻 _Sigla · La profondità dell'amore_
-- 07:22 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 07:25 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 07:29 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 07:32 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 07:36 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 07:40 📻 _Sigla · La pioggia_
-- 07:40 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:49 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 07:52 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 07:55 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:02 📻 _Sigla · Il segreto verde_
-- 08:03 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 08:05 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 08:09 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 08:13 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 08:16 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 08:20 📻 _Sigla · Il tocco della verità_
-- 08:20 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 08:25 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 08:28 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 08:32 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 08:35 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 08:37 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 08:40 📻 _Sigla · Penombra misteriosa_
-- 08:40 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 08:43 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 08:47 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 08:51 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 08:54 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 08:57 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 09:00 📻 _Sigla · Inno di Verdegrado_
-- 09:00 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 09:04 ♪ Primavera · _Anima italiana_ (3:27)
-- 09:07 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 09:11 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 09:14 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 09:17 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 09:19 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 09:23 📻 _Sigla · Maschera di Venezia (II)_
-- 09:23 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 09:27 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 09:31 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 09:34 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
-- 09:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 09:41 📻 _Sigla · Onde d'amore (tema)_
-- 09:41 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 09:45 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 09:48 ♪ Amore mio · _Anima italiana_ (2:53)
-- 09:51 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 09:54 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 09:57 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 10:00 📻 _Onda alla Fader_
-
-**Pagine in onda**
-
-- 10:00 📻 _Sigla · La profondità dell'amore_
-- 10:01 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 10:05 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 10:07 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 10:11 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 10:13 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 10:16 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 10:20 📻 _Sigla · La pioggia_
-- 10:20 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 10:25 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 10:28 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 10:31 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 10:35 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:38 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 10:40 📻 _Sigla · Il segreto verde_
-- 10:41 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 10:45 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 10:47 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 10:50 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 10:54 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 10:58 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 11:01 📻 _Sigla · Il tocco della verità_
-- 11:01 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 11:05 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 11:09 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 11:13 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 11:15 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 11:20 📻 _Sigla · Penombra misteriosa_
-- 11:20 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 11:23 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 11:27 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 11:31 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 11:34 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 11:37 ♪ Primavera · _Anima italiana_ (3:27)
-- 11:40 📻 _Sigla · Inno di Verdegrado_
-- 11:40 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 11:44 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 11:47 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 11:51 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 11:55 ♪ Amore mio · _Anima italiana_ (2:53)
-- 11:58 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 12:00 📻 _Sigla · Maschera di Venezia (II)_
-- 12:00 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 12:04 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 12:08 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 12:12 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 12:16 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 12:19 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 12:23 📻 _Sigla · Onde d'amore (tema)_
-- 12:23 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 12:26 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 12:28 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 12:32 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 12:36 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 12:39 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 12:43 📻 _Sigla · La profondità dell'amore_
-- 12:43 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 12:46 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 12:49 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 12:52 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 12:56 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 12:58 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-
-**Mezzogiorno**
-
-- 13:03 📻 _Sigla · La pioggia_
-- 13:03 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 13:07 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 13:10 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 13:14 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 13:17 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 13:20 📻 _Sigla · Il segreto verde_
-- 13:20 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 13:24 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 13:27 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 13:30 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 13:33 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 13:36 𝄞 I giusti · _Presentimento_ (3:24)
-- 13:40 📻 _Sigla · Il tocco della verità_
-- 13:40 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 13:43 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 13:47 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 13:50 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 13:53 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 13:57 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-
-**Pomeriggio a tutto ritmo**
-
-- 14:00 📻 _Sigla · Penombra misteriosa_
-- 14:00 𝄞 Vola · _Cuore di drago_ (2:39)
-- 14:03 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 14:06 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 14:10 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 14:12 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 14:16 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 14:21 📻 _Sigla · Inno di Verdegrado_
-- 14:21 ♪ Il destino · _Onde d'amore_ (3:17)
-- 14:25 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 14:28 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 14:32 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 14:36 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:52 📻 _Sigla · Maschera di Venezia (II)_
-- 14:52 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 14:56 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 14:59 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 15:02 📻 _Sigla · Onde d'amore (tema)_
-- 15:02 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 15:06 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 15:11 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 15:16 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 15:20 📻 _Sigla · La profondità dell'amore_
-- 15:21 𝄞 I giusti · _Presentimento_ (3:24)
-- 15:24 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 15:27 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 15:31 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 15:34 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 15:38 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 15:42 📻 _Sigla · La pioggia_
-- 15:42 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 15:44 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 15:47 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 15:51 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 15:55 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 15:58 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 16:01 📻 _Sigla · Il segreto verde_
-- 16:02 ♪ Il destino · _Onde d'amore_ (3:17)
-- 16:05 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 16:10 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 16:13 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 16:17 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 16:20 📻 _Sigla · Il tocco della verità_
-- 16:20 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 16:24 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-- 16:26 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 16:29 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 16:32 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 16:35 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 16:38 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 16:42 📻 _Sigla · Penombra misteriosa_
-- 16:42 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 16:45 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 16:48 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 16:50 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 16:54 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 16:57 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 17:02 📻 _Sigla · Inno di Verdegrado_
-- 17:02 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 17:06 𝄞 I giusti · _Presentimento_ (3:24)
-- 17:10 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 17:14 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 17:18 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 17:22 📻 _Sigla · Maschera di Venezia (II)_
-- 17:22 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 17:25 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 17:29 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 17:34 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 17:37 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 17:41 📻 _Sigla · Onde d'amore (tema)_
-- 17:41 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 17:44 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 17:48 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 17:51 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 17:54 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 17:58 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-
-**Serata d'amore**
-
-- 18:01 📻 _Sigla · La profondità dell'amore_
-- 18:01 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 18:04 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 18:07 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 18:10 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 18:14 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 18:18 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 18:21 📻 _Sigla · La pioggia_
-- 18:22 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 18:25 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 18:28 ♪ Amore mio · _Anima italiana_ (2:53)
-- 18:31 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 18:35 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:38 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 18:41 📻 _Sigla · Il segreto verde_
-- 18:41 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 18:44 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 18:49 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 18:53 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 18:56 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 18:59 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 19:02 📻 _Sigla · Il tocco della verità_
-- 19:02 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 19:06 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 19:11 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 19:15 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 19:19 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 19:23 📻 _Sigla · Penombra misteriosa_
-- 19:23 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 19:26 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 19:29 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 19:31 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 19:34 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 19:37 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 19:40 📻 _Sigla · Inno di Verdegrado_
-- 19:41 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 19:43 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 19:46 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 19:49 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 19:52 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 19:56 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 19:59 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 20:02 📻 _Sigla · Maschera di Venezia (II)_
-- 20:02 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 20:05 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 20:10 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 20:13 ♪ Amore mio · _Anima italiana_ (2:53)
-- 20:16 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 20:20 📻 _Sigla · Onde d'amore (tema)_
-- 20:20 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 20:23 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 20:27 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 20:31 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 20:34 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 20:38 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 20:40 📻 _Sigla · La profondità dell'amore_
-- 20:41 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 20:43 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 20:47 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 20:50 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 20:53 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 20:57 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 20:59 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-
-**L'ora internazionale**
-
-- 21:03 📻 _Sigla · La pioggia_
-- 21:04 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:06 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:09 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:13 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:16 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:20 📻 _Sigla · Il segreto verde_
-- 21:20 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:24 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:26 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:29 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:32 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:36 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:40 📻 _Sigla · Il tocco della verità_
-- 21:40 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:43 ♪ Kralica · _L'ora selvaggia_ (2:42)
-- 21:46 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:51 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:54 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:57 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-
-**Notte di insonnia**
-
-- 22:00 📻 _Sigla · Onde d'amore (tema)_
-- 22:00 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:04 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 22:07 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 22:12 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 22:14 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 22:18 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 22:21 📻 _Sigla · La profondità dell'amore_
-- 22:21 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 22:24 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 22:27 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 22:36 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-- 22:40 📻 _Sigla · La pioggia_
-- 22:40 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 22:45 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 22:48 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 22:51 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 22:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (1:40)
-- 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (1:44)
-- 23:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-
-**Notte di Mistero**
-
-- 23:10 📻 _Sigla · Onde d'amore (tema)_
-- 23:10 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 23:14 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 23:16 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 23:20 📻 _Sigla · La profondità dell'amore_
-- 23:20 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 23:24 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 23:29 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 23:31 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 23:34 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 23:37 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:40 📻 _Sigla · La pioggia_
-- 23:41 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 23:44 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:46 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 23:50 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 23:53 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 23:56 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 23:59 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-
-## Venerdì
-
-**Nostalgia**
-
-- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
-- 00:02 📻 _Sigla · Onde d'amore (tema)_
-- 00:02 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 00:06 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:08 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 00:13 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 00:16 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 00:18 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 00:21 📻 _Sigla · La profondità dell'amore_
-- 00:21 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 00:24 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
-- 00:28 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 00:32 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 00:34 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 00:38 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
-- 00:40 📻 _Sigla · La pioggia_
-- 00:41 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:12 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 00:16 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 00:19 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 00:22 📻 _Sigla · La pioggia_
+- 00:22 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 00:26 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 00:29 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:34 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 00:37 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 00:40 📻 _Sigla · Onde d'amore (tema)_
+- 00:40 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 - 00:44 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 00:48 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 00:51 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 00:54 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 00:57 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
-- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
-- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
-- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
-
-**Notte fonda**
-
-- 01:33 📻 _Sigla · Onde d'amore (tema)_
-- 01:34 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 01:36 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 01:39 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 01:42 📻 _Sigla · La profondità dell'amore_
-- 01:42 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 01:45 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 01:48 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 01:52 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 01:56 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · La pioggia_
-- 02:03 𝄞 Motivazione 38 · _Presentimento_ (2:57)
-- 02:06 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 02:11 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 02:14 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 02:19 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 02:22 📻 _Sigla · Onde d'amore (tema)_
-- 02:22 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 02:27 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 02:30 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 02:33 𝄞 Danza dell'amore — Luis Fader · _Nuovi brani_ (3:05)
-- 02:36 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 02:40 📻 _Sigla · La profondità dell'amore_
-- 02:40 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 02:43 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 02:47 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 02:51 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
-- 03:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 03:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
-- 03:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-
-**Notte di Mistero**
-
-- 03:10 📻 _Sigla · La pioggia_
-- 03:10 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:13 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 03:17 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:20 📻 _Sigla · Onde d'amore (tema)_
-- 03:20 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 03:25 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:27 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 03:30 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:33 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 03:38 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 03:42 📻 _Sigla · La profondità dell'amore_
-- 03:43 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 03:46 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 03:50 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 03:55 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 03:58 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-
-**Notte fonda**
-
-- 04:02 📻 _Sigla · La pioggia_
-- 04:02 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 04:05 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
-- 04:08 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 04:10 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 04:13 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 04:15 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 04:18 𝄞 Anime ribelli · _Presentimento_ (4:17)
-- 04:23 📻 _Sigla · Onde d'amore (tema)_
-- 04:23 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 04:27 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 04:30 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 04:34 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 04:38 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 04:42 📻 _Sigla · La profondità dell'amore_
-- 04:42 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 04:46 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 04:49 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 04:51 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 04:54 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 04:57 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
-
-**Alba**
-
-- 05:01 📻 _Sigla · La pioggia_
-- 05:01 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 05:03 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 05:06 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 05:09 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 05:13 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 05:17 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 05:20 📻 _Sigla · Onde d'amore (tema)_
-- 05:21 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 05:23 ♪ Amore mio · _Anima italiana_ (2:53)
-- 05:26 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 05:30 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 05:32 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 05:35 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 05:39 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 05:42 📻 _Sigla · La profondità dell'amore_
-- 05:42 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 05:46 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 05:49 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 05:51 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 05:56 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · La pioggia_
-- 06:04 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 06:07 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 06:10 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
-- 06:14 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 06:18 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 06:22 📻 _Sigla · Onde d'amore (tema)_
-- 06:22 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 06:26 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 06:30 ♪ Primavera · _Anima italiana_ (3:27)
-- 06:33 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 06:36 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 06:39 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 06:42 📻 _Sigla · La profondità dell'amore_
-- 06:42 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 06:46 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 06:48 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 06:52 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 06:56 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 06:59 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
-
-**Buongiorno, Sinea**
-
-- 07:03 📻 _Sigla · Penombra misteriosa_
-- 07:03 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 07:07 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 07:10 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 07:15 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 07:18 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 07:21 📻 _Sigla · Inno di Verdegrado_
-- 07:22 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 07:26 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 07:29 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 07:32 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 07:35 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 07:40 📻 _Sigla · Maschera di Venezia (II)_
-- 07:40 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:49 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 07:52 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 07:56 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:02 📻 _Sigla · Onde d'amore (tema)_
-- 08:02 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 08:05 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 08:08 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 08:11 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 08:14 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 08:17 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 08:21 📻 _Sigla · La profondità dell'amore_
-- 08:22 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 08:25 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 08:29 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 08:32 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 08:34 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 08:38 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 08:42 📻 _Sigla · La pioggia_
-- 08:42 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 08:45 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 08:48 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 08:52 ♪ Primavera · _Anima italiana_ (3:27)
-- 08:56 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 09:00 📻 _Sigla · Il segreto verde_
-- 09:00 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 09:03 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 09:06 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 09:10 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
-- 09:13 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 09:18 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 09:21 📻 _Sigla · Il tocco della verità_
-- 09:22 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 09:24 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 09:29 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 09:32 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 09:36 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 09:39 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 09:42 📻 _Sigla · Penombra misteriosa_
-- 09:42 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 09:45 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 09:48 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 09:51 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 09:54 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 09:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 10:00 📻 _Onda alla Fader_
-
-**Pagine in onda**
-
-- 10:00 📻 _Sigla · Inno di Verdegrado_
-- 10:01 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 10:03 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 10:06 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 10:10 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 10:13 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 10:17 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 10:20 📻 _Sigla · Maschera di Venezia (II)_
-- 10:20 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 10:24 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 10:27 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 10:31 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 10:35 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:38 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 10:41 📻 _Sigla · Onde d'amore (tema)_
-- 10:42 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 10:45 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 10:49 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 10:52 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 10:56 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 11:00 📻 _Sigla · La profondità dell'amore_
-- 11:00 ♪ Amore mio · _Anima italiana_ (2:53)
-- 11:03 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 11:07 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 11:09 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 11:14 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 11:18 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 11:21 📻 _Sigla · La pioggia_
-- 11:22 ♪ Primavera · _Anima italiana_ (3:27)
-- 11:25 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 11:29 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 11:33 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 11:37 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 11:39 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 11:42 📻 _Sigla · Il segreto verde_
-- 11:43 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 11:46 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 11:50 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 11:53 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 11:56 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 11:59 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 12:02 📻 _Sigla · Il tocco della verità_
-- 12:02 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 12:06 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 12:10 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-- 12:13 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 12:16 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:19 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 12:23 📻 _Sigla · Penombra misteriosa_
-- 12:24 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 12:27 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 12:30 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:33 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 12:36 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 12:41 📻 _Sigla · Inno di Verdegrado_
-- 12:41 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 12:44 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 12:46 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 12:51 𝄞 Vola · _Cuore di drago_ (2:39)
-- 12:54 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 12:56 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-
-**Mezzogiorno**
-
-- 13:00 📻 _Sigla · Maschera di Venezia (II)_
-- 13:00 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 13:03 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 13:07 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 13:09 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 13:13 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 13:16 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 13:19 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 13:22 📻 _Sigla · Onde d'amore (tema)_
-- 13:23 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 13:25 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 13:28 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 13:32 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 13:36 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 13:40 📻 _Sigla · La profondità dell'amore_
-- 13:40 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 13:45 ♪ Primavera · _Anima italiana_ (3:27)
-- 13:48 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 13:51 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 13:54 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 13:57 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 13:59 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-
-**Pomeriggio a tutto ritmo**
-
-- 14:02 📻 _Sigla · La pioggia_
-- 14:02 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 14:05 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 14:09 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 14:12 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 14:16 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 14:20 📻 _Sigla · Il segreto verde_
-- 14:21 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 14:25 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 14:29 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 14:32 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 14:36 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 14:39 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:55 📻 _Sigla · Il tocco della verità_
-- 14:55 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 14:58 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 15:01 📻 _Sigla · Penombra misteriosa_
-- 15:01 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 15:05 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 15:08 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 15:11 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 15:14 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 15:18 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 15:22 📻 _Sigla · Inno di Verdegrado_
-- 15:22 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 15:25 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 15:29 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 15:32 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 15:35 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 15:40 📻 _Sigla · Maschera di Venezia (II)_
-- 15:40 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 15:44 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 15:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 15:51 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 15:54 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 15:57 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 16:00 📻 _Sigla · Onde d'amore (tema)_
-- 16:01 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 16:04 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 16:07 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 16:09 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 16:13 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 16:17 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 16:20 📻 _Sigla · La profondità dell'amore_
-- 16:20 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 16:23 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 16:27 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
-- 16:30 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 16:33 ♪ Il destino · _Onde d'amore_ (3:17)
-- 16:37 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 16:40 📻 _Sigla · La pioggia_
-- 16:40 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 16:44 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 16:49 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 16:51 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 16:55 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 16:58 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 17:01 📻 _Sigla · Il segreto verde_
-- 17:01 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 17:05 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 17:07 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 17:12 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 17:15 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 17:19 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 17:23 📻 _Sigla · Il tocco della verità_
-- 17:23 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 17:26 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
-- 17:28 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 17:32 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 17:35 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 17:38 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 17:41 📻 _Sigla · Penombra misteriosa_
-- 17:41 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 17:45 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 17:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 17:51 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 17:54 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 17:57 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-
-**Serata d'amore**
-
-- 18:00 📻 _Sigla · Inno di Verdegrado_
-- 18:00 ♪ Amore mio · _Anima italiana_ (2:53)
-- 18:03 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 18:06 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 18:08 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 18:12 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 18:16 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 18:20 📻 _Sigla · Maschera di Venezia (II)_
-- 18:20 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 18:24 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 18:27 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 18:32 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 18:35 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:38 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:41 📻 _Sigla · Onde d'amore (tema)_
-- 18:41 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 18:45 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 18:50 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 18:52 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 18:55 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 18:59 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 19:03 📻 _Sigla · La profondità dell'amore_
-- 19:04 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 19:06 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 19:09 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 19:14 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 19:17 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 19:22 📻 _Sigla · La pioggia_
-- 19:22 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 19:26 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 19:30 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 19:33 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 19:36 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 19:40 📻 _Sigla · Il segreto verde_
-- 19:40 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 19:44 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 19:47 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 19:50 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 19:54 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 19:57 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
-- 20:03 📻 _Sigla · Il tocco della verità_
-- 20:03 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 20:06 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 20:09 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 20:13 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 20:16 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 20:18 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 20:21 📻 _Sigla · Penombra misteriosa_
-- 20:21 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 20:25 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 20:29 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 20:33 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 20:38 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 20:42 📻 _Sigla · Inno di Verdegrado_
-- 20:42 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 20:46 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 20:49 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 20:53 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 20:56 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-
-**L'ora internazionale**
-
-- 21:01 📻 _Sigla · Maschera di Venezia (II)_
-- 21:01 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:04 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:08 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:12 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:15 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:19 ♪ Kralica · _L'ora selvaggia_ (2:42)
-- 21:22 📻 _Sigla · Onde d'amore (tema)_
-- 21:22 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:25 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:28 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:30 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:34 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:36 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:41 📻 _Sigla · La profondità dell'amore_
-- 21:41 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:45 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:48 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:52 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:56 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:59 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-
-**Notte di insonnia**
-
-- 22:02 📻 _Sigla · La pioggia_
-- 22:02 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 22:06 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 22:08 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 22:13 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 22:17 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 22:21 📻 _Sigla · Onde d'amore (tema)_
-- 22:22 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 22:35 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 22:38 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 22:41 📻 _Sigla · La profondità dell'amore_
-- 22:41 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 22:46 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 22:48 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 22:53 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
-- 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
-- 23:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-
-**Notte di Mistero**
-
-- 23:10 📻 _Sigla · La pioggia_
-- 23:10 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 23:13 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 23:17 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 23:22 📻 _Sigla · Onde d'amore (tema)_
-- 23:22 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 23:26 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 23:28 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 23:31 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 23:33 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 23:36 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 23:39 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:42 📻 _Sigla · La profondità dell'amore_
-- 23:42 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 23:46 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 23:49 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 23:53 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:55 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 23:58 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-
-## Sabato
-
-**Nostalgia**
-
-- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
-- 00:02 📻 _Sigla · La pioggia_
-- 00:02 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 00:06 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 00:10 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:13 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 00:16 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 00:20 📻 _Sigla · Onde d'amore (tema)_
-- 00:20 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
-- 00:23 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 00:25 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
-- 00:29 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 00:32 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 00:35 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 00:38 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 00:41 📻 _Sigla · La profondità dell'amore_
-- 00:42 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 00:46 ♪ Amore mio · _Anima italiana_ (2:53)
-- 00:49 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 00:48 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
 - 00:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
 - 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
 - 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
@@ -2649,207 +52,2817 @@ Discoteca della stazione: 203 brani (121 canzoni, 82 strumentali), 11 h 13 min d
 
 **Notte fonda**
 
-- 01:33 📻 _Sigla · La pioggia_
-- 01:34 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 01:37 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 01:41 📻 _Sigla · Onde d'amore (tema)_
-- 01:41 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 01:44 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 01:47 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 01:51 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 01:54 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 01:33 📻 _Sigla · La profondità dell'amore_
+- 01:34 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 01:36 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 01:40 📻 _Sigla · La pioggia_
+- 01:40 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 01:43 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 01:47 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 01:50 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 01:54 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 01:57 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
 - 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
-- 02:03 📻 _Sigla · La profondità dell'amore_
-- 02:03 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 02:08 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 02:11 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 02:15 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 02:18 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 02:20 📻 _Sigla · La pioggia_
-- 02:21 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 02:25 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
-- 02:29 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 02:32 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 02:35 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 02:40 📻 _Sigla · Onde d'amore (tema)_
-- 02:40 𝄞 Passioni · _Presentimento_ (2:53)
-- 02:43 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 02:46 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
-- 02:49 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 02:52 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 02:55 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 02:57 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 03:00 📻 _Sigla · La profondità dell'amore_
-- 03:01 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 03:05 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 03:08 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 03:11 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 03:14 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:18 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 03:22 📻 _Sigla · La pioggia_
-- 03:23 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 03:26 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 03:29 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 03:31 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 03:34 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 03:39 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 03:42 📻 _Sigla · Onde d'amore (tema)_
-- 03:42 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 03:46 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 03:49 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 03:52 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 03:56 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:59 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 04:03 📻 _Sigla · La profondità dell'amore_
-- 04:04 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 04:06 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 04:08 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 04:13 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 04:15 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 04:18 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 04:21 📻 _Sigla · La pioggia_
-- 04:22 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 04:26 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 04:30 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 04:33 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 04:36 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 04:39 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 04:41 📻 _Sigla · Onde d'amore (tema)_
-- 04:41 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 04:46 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 04:50 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 04:53 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 04:56 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 04:58 ♪ Il destino · _Onde d'amore_ (3:17)
+- 02:03 📻 _Sigla · Onde d'amore (tema)_
+- 02:03 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 02:07 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 02:11 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 02:14 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 02:17 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 02:21 📻 _Sigla · La profondità dell'amore_
+- 02:21 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 02:24 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 02:27 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 02:30 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 02:34 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 02:38 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 02:41 📻 _Sigla · La pioggia_
+- 02:41 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 02:46 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 02:49 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 02:51 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 02:55 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 02:58 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 03:01 📻 _Sigla · Onde d'amore (tema)_
+- 03:01 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 03:04 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 03:06 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 03:10 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 03:14 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 03:17 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 03:20 📻 _Sigla · La profondità dell'amore_
+- 03:20 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 03:23 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:26 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 03:29 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 03:33 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 03:36 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:40 📻 _Sigla · La pioggia_
+- 03:40 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 03:45 𝄞 La città insidiata · _La voce_ (3:28)
+- 03:49 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+- 03:52 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:56 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 03:58 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 04:01 📻 _Sigla · Onde d'amore (tema)_
+- 04:01 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 04:04 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 04:08 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 04:11 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 04:14 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 04:17 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 04:20 📻 _Sigla · La profondità dell'amore_
+- 04:20 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 04:25 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 04:28 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 04:31 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 04:34 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 04:37 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 04:41 📻 _Sigla · La pioggia_
+- 04:41 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 04:44 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 04:47 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 04:50 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 04:53 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 04:57 𝄞 Nel deserto · _Presentimento_ (3:07)
 
 **Alba**
 
-- 05:01 📻 _Sigla · La profondità dell'amore_
-- 05:02 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 05:05 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 05:08 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
-- 05:12 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 05:15 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 05:18 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 05:21 📻 _Sigla · La pioggia_
-- 05:21 ♪ Amore mio · _Anima italiana_ (2:53)
-- 05:24 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 05:28 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 05:32 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 05:34 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 05:37 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 05:42 📻 _Sigla · Onde d'amore (tema)_
-- 05:42 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 05:47 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
-- 05:51 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 05:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 05:00 📻 _Sigla · Onde d'amore (tema)_
+- 05:01 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 05:04 ♪ Primavera · _Anima italiana_ (3:27)
+- 05:08 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 05:11 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 05:14 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 05:17 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 05:20 📻 _Sigla · La profondità dell'amore_
+- 05:21 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 05:24 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 05:28 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 05:32 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 05:34 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 05:37 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 05:41 📻 _Sigla · La pioggia_
+- 05:41 𝄞 Passioni · _Presentimento_ (2:53)
+- 05:44 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 05:48 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 05:52 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 05:55 ♪ Balla con me · _Maschera di Venezia_ (4:10)
 - 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
-- 06:04 📻 _Sigla · La profondità dell'amore_
-- 06:04 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 06:08 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 06:10 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 06:14 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 06:17 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 06:21 📻 _Sigla · La pioggia_
-- 06:21 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 06:25 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 06:28 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 06:30 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 06:34 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 06:37 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 06:40 📻 _Sigla · Onde d'amore (tema)_
+- 06:04 📻 _Sigla · Onde d'amore (tema)_
+- 06:04 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 06:07 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 06:10 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 06:12 𝄞 Torneremo · _Presentimento_ (4:02)
+- 06:16 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 06:21 📻 _Sigla · La profondità dell'amore_
+- 06:21 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 06:24 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 06:28 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 06:31 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 06:34 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 06:38 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 06:40 📻 _Sigla · La pioggia_
 - 06:40 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 06:43 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 06:47 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 06:49 𝄞 Vola · _Cuore di drago_ (2:39)
-- 06:52 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 06:55 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 06:44 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 06:47 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 06:50 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 06:53 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 06:58 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+
+**Buongiorno, Sinea**
+
+- 07:01 📻 _Sigla · La profondità dell'amore_
+- 07:01 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
+- 07:04 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 07:08 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 07:12 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 07:14 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 07:18 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 07:21 📻 _Sigla · La pioggia_
+- 07:22 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 07:25 ♪ Il destino · _Onde d'amore_ (3:17)
+- 07:29 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 07:32 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 07:35 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:44 📻 _Sigla · Il segreto verde_
+- 07:44 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 07:48 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 07:51 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 07:53 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 07:57 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 08:00 📻 _Sigla · Il tocco della verità_
+- 08:00 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
+- 08:03 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 08:07 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 08:10 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 08:12 ♪ Primavera · _Anima italiana_ (3:27)
+- 08:16 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 08:20 📻 _Sigla · Penombra misteriosa_
+- 08:20 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 08:23 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
+- 08:27 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 08:31 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 08:34 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 08:39 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 08:42 📻 _Sigla · Inno di Verdegrado_
+- 08:42 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 08:46 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 08:50 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 08:55 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 08:57 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 09:00 📻 _Sigla · Maschera di Venezia (II)_
+- 09:01 ♪ Amore mio · _Anima italiana_ (2:53)
+- 09:04 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 09:07 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 09:11 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 09:14 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 09:18 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 09:20 📻 _Sigla · Onde d'amore (tema)_
+- 09:21 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 09:25 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 09:29 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 09:32 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 09:36 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 09:39 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 09:42 📻 _Sigla · La profondità dell'amore_
+- 09:42 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 09:46 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 09:49 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 09:53 𝄞 Torneremo · _Presentimento_ (4:02)
+- 09:57 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 10:00 📻 _Onda alla Fader_
+
+**Pagine in onda**
+
+- 10:00 📻 _Sigla · La pioggia_
+- 10:01 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 10:04 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 10:08 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 10:10 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 10:13 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 10:18 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 10:21 📻 _Sigla · Il segreto verde_
+- 10:21 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 10:24 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 10:27 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 10:30 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 10:33 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:36 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 10:39 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 10:42 📻 _Sigla · Il tocco della verità_
+- 10:43 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 10:47 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 10:51 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 10:53 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 10:57 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 11:00 📻 _Sigla · Penombra misteriosa_
+- 11:00 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 11:03 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 11:06 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 11:10 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 11:13 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 11:16 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 11:19 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 11:23 📻 _Sigla · Inno di Verdegrado_
+- 11:23 ♪ Primavera · _Anima italiana_ (3:27)
+- 11:27 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 11:31 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 11:34 𝄞 Torneremo · _Presentimento_ (4:02)
+- 11:38 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 11:43 📻 _Sigla · Maschera di Venezia (II)_
+- 11:43 ♪ Amore mio · _Anima italiana_ (2:53)
+- 11:46 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 11:48 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 11:53 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 11:55 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 11:59 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 12:02 📻 _Sigla · Onde d'amore (tema)_
+- 12:02 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 12:07 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 12:10 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 12:13 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 12:16 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 12:19 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 12:22 📻 _Sigla · La profondità dell'amore_
+- 12:22 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 12:25 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 12:29 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 12:32 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 12:36 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 12:39 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 12:43 📻 _Sigla · La pioggia_
+- 12:43 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 12:47 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 12:51 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 12:55 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 12:59 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+
+**Mezzogiorno**
+
+- 13:03 📻 _Sigla · Il segreto verde_
+- 13:04 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 13:07 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 13:11 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 13:15 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 13:18 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 13:21 📻 _Sigla · Il tocco della verità_
+- 13:21 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 13:24 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 13:28 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 13:31 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 13:34 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 13:39 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 13:43 📻 _Sigla · Penombra misteriosa_
+- 13:43 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 13:47 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 13:49 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 13:52 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 13:55 𝄞 I giusti · _Presentimento_ (3:24)
+- 13:58 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+
+**Pomeriggio a tutto ritmo**
+
+- 14:01 📻 _Sigla · Inno di Verdegrado_
+- 14:01 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 14:04 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 14:09 ♪ Primavera · _Anima italiana_ (3:27)
+- 14:12 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 14:16 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 14:19 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 14:22 📻 _Sigla · Maschera di Venezia (II)_
+- 14:22 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 14:26 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 14:30 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 14:34 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 14:37 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:52 📻 _Sigla · Onde d'amore (tema)_
+- 14:52 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 14:55 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 14:59 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 15:04 📻 _Sigla · La profondità dell'amore_
+- 15:04 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 15:07 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 15:11 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 15:14 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 15:17 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 15:20 📻 _Sigla · La pioggia_
+- 15:20 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 15:24 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 15:27 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 15:30 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 15:33 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 15:37 𝄞 I giusti · _Presentimento_ (3:24)
+- 15:40 📻 _Sigla · Il segreto verde_
+- 15:40 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 15:43 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 15:47 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 15:51 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 15:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 15:59 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 16:02 📻 _Sigla · Il tocco della verità_
+- 16:02 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 16:05 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 16:08 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 16:12 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 16:14 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
+- 16:17 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 16:20 📻 _Sigla · Penombra misteriosa_
+- 16:21 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 16:25 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 16:28 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 16:32 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 16:35 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 16:38 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 16:42 📻 _Sigla · Inno di Verdegrado_
+- 16:42 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 16:46 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 16:49 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 16:51 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 16:55 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 16:58 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 17:01 📻 _Sigla · Maschera di Venezia (II)_
+- 17:01 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 17:05 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 17:08 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 17:13 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 17:15 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 17:19 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 17:23 📻 _Sigla · Onde d'amore (tema)_
+- 17:23 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 17:26 𝄞 Passioni · _Presentimento_ (2:53)
+- 17:29 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 17:32 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 17:36 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 17:39 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 17:42 📻 _Sigla · La profondità dell'amore_
+- 17:42 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 17:47 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 17:50 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 17:55 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 17:59 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+
+**Serata d'amore**
+
+- 18:03 📻 _Sigla · La pioggia_
+- 18:04 ♪ Amore mio · _Anima italiana_ (2:53)
+- 18:07 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 18:09 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 18:13 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 18:17 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 18:21 📻 _Sigla · Il segreto verde_
+- 18:21 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 18:24 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 18:27 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:30 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 18:33 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:36 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:39 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 18:43 📻 _Sigla · Il tocco della verità_
+- 18:43 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 18:47 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 18:50 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 18:54 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 18:57 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 19:01 📻 _Sigla · Penombra misteriosa_
+- 19:01 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 19:06 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 19:09 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 19:12 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 19:16 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 19:20 📻 _Sigla · Inno di Verdegrado_
+- 19:20 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 19:24 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 19:27 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 19:29 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 19:33 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 19:38 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 19:42 📻 _Sigla · Maschera di Venezia (II)_
+- 19:42 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 19:46 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 19:49 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 19:51 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 19:56 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
+- 20:03 📻 _Sigla · Onde d'amore (tema)_
+- 20:03 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 20:06 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 20:08 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 20:12 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 20:15 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 20:19 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 20:22 📻 _Sigla · La profondità dell'amore_
+- 20:22 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 20:26 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 20:29 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 20:32 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 20:36 ♪ Amore mio · _Anima italiana_ (2:53)
+- 20:39 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 20:42 📻 _Sigla · La pioggia_
+- 20:42 ♪ Primavera · _Anima italiana_ (3:27)
+- 20:46 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 20:50 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 20:54 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 20:58 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+
+**L'ora internazionale**
+
+- 21:02 📻 _Sigla · Il segreto verde_
+- 21:02 ♪ Let me dream — The Robert Project · _Nuove canzoni_ (2:58)
+- 21:05 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
+- 21:09 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:12 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:15 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:18 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:22 📻 _Sigla · Il tocco della verità_
+- 21:22 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:25 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:28 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:32 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:36 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:39 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:43 📻 _Sigla · Penombra misteriosa_
+- 21:43 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:46 ♪ Sudbina moja · _L'ora selvaggia_ (3:24)
+- 21:50 ♪ Let me dream — The Robert Project · _Nuove canzoni_ (2:58)
+- 21:53 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
+- 21:57 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:59 ♪ Kralica · _L'ora selvaggia_ (2:42)
+
+**Notte di insonnia**
+
+- 22:02 📻 _Sigla · Onde d'amore (tema)_
+- 22:02 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 22:05 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 22:07 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 22:10 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 22:14 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 22:18 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 22:21 📻 _Sigla · La profondità dell'amore_
+- 22:21 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 22:24 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 22:27 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 22:30 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 22:34 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 22:38 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 22:41 📻 _Sigla · La pioggia_
+- 22:41 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 22:43 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 22:46 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 22:50 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 22:53 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 22:56 ♪ Amore mio · _Anima italiana_ (2:53)
+- 22:59 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 23:02 📻 _Sigla · Onde d'amore (tema)_
+- 23:02 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 23:06 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 23:08 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 23:12 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 23:15 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 23:18 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 23:21 📻 _Sigla · La profondità dell'amore_
+- 23:21 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 23:24 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 23:27 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 23:30 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 23:34 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 23:37 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 23:40 📻 _Sigla · La pioggia_
+- 23:40 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 23:43 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 23:46 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+- 23:49 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 23:53 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 23:57 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+
+## Martedì
+
+**Nostalgia**
+
+- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
+- 00:02 📻 _Sigla · Onde d'amore (tema)_
+- 00:02 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:07 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 00:11 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 00:15 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 00:19 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 00:23 📻 _Sigla · La profondità dell'amore_
+- 00:23 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 00:26 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 00:29 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 00:33 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 00:38 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:41 📻 _Sigla · La pioggia_
+- 00:42 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 00:46 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 00:50 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 00:54 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
+- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
+- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
+- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
+
+**Notte fonda**
+
+- 01:33 📻 _Sigla · Onde d'amore (tema)_
+- 01:34 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
+- 01:41 📻 _Sigla · La profondità dell'amore_
+- 01:42 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 01:44 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 01:47 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 01:50 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 01:54 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 01:56 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
+- 02:03 📻 _Sigla · La pioggia_
+- 02:03 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 02:07 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 02:10 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 02:14 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 02:18 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 02:20 📻 _Sigla · Onde d'amore (tema)_
+- 02:21 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 02:24 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 02:27 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 02:30 𝄞 Danza dell'amore — Luis Fader · _Nuovi brani_ (3:05)
+- 02:33 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 02:36 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 02:41 📻 _Sigla · La profondità dell'amore_
+- 02:41 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 02:44 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 02:47 𝄞 Passioni · _Presentimento_ (2:53)
+- 02:50 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 02:54 𝄞 La città insidiata · _La voce_ (3:28)
+- 02:58 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 03:00 📻 _Sigla · La pioggia_
+- 03:00 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
+- 03:04 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 03:07 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:11 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 03:15 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 03:19 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 03:23 📻 _Sigla · Onde d'amore (tema)_
+- 03:24 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 03:27 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 03:31 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 03:34 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 03:36 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 03:41 📻 _Sigla · La profondità dell'amore_
+- 03:41 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 03:44 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 03:48 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 03:51 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 03:54 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 03:57 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 04:00 📻 _Sigla · La pioggia_
+- 04:00 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 04:03 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
+- 04:05 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 04:10 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 04:14 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 04:17 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 04:21 📻 _Sigla · Onde d'amore (tema)_
+- 04:21 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 04:24 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 04:26 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 04:31 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 04:36 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 04:39 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 04:41 📻 _Sigla · La profondità dell'amore_
+- 04:41 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 04:46 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 04:49 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 04:52 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 04:56 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+
+**Alba**
+
+- 05:00 📻 _Sigla · La pioggia_
+- 05:00 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 05:03 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 05:06 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 05:10 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 05:12 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 05:17 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 05:20 📻 _Sigla · Onde d'amore (tema)_
+- 05:21 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 05:24 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 05:27 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 05:30 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 05:33 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 05:37 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 05:40 📻 _Sigla · La profondità dell'amore_
+- 05:40 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 05:45 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 05:47 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 05:51 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 05:55 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
+- 06:04 📻 _Sigla · La pioggia_
+- 06:04 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 06:07 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 06:10 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 06:13 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 06:16 ♪ Primavera · _Anima italiana_ (3:27)
+- 06:20 📻 _Sigla · Onde d'amore (tema)_
+- 06:20 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 06:23 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 06:28 𝄞 Vola · _Cuore di drago_ (2:39)
+- 06:30 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 06:34 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 06:36 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 06:40 📻 _Sigla · La profondità dell'amore_
+- 06:40 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 06:43 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 06:45 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 06:49 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 06:52 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 06:55 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
 - 06:59 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
 
 **Buongiorno, Sinea**
 
-- 07:02 📻 _Sigla · La pioggia_
-- 07:02 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 07:06 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 07:09 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 07:11 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 07:15 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 07:18 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 07:23 📻 _Sigla · Il segreto verde_
-- 07:23 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 07:27 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 07:31 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 07:36 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 07:39 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
-- 07:47 📻 _Sigla · Il tocco della verità_
-- 07:48 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 07:51 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 07:55 ♪ Primavera · _Anima italiana_ (3:27)
+- 07:02 📻 _Sigla · Inno di Verdegrado_
+- 07:03 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 07:05 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 07:09 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 07:11 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 07:15 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 07:18 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 07:22 📻 _Sigla · Maschera di Venezia (II)_
+- 07:22 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 07:26 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 07:30 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 07:33 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 07:37 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:46 📻 _Sigla · Onde d'amore (tema)_
+- 07:46 ♪ Amore mio · _Anima italiana_ (2:53)
+- 07:49 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 07:52 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 07:56 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
 - 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
-- 08:02 📻 _Sigla · Penombra misteriosa_
-- 08:02 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 08:06 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 08:09 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 08:12 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 08:15 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 08:18 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 08:21 📻 _Sigla · Inno di Verdegrado_
-- 08:22 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 08:25 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 08:28 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 08:32 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 08:36 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 08:02 📻 _Sigla · La profondità dell'amore_
+- 08:02 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 08:06 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 08:08 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 08:13 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 08:16 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 08:20 📻 _Sigla · La pioggia_
+- 08:20 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 08:23 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 08:27 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 08:31 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 08:35 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 08:40 📻 _Sigla · Il segreto verde_
+- 08:40 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 08:44 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 08:47 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 08:50 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 08:53 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 08:56 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 08:59 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 09:02 📻 _Sigla · Il tocco della verità_
+- 09:02 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 09:06 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 09:11 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 09:14 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 09:17 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+- 09:20 📻 _Sigla · Penombra misteriosa_
+- 09:21 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 09:24 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 09:27 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 09:29 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 09:32 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 09:35 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 09:39 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 09:42 📻 _Sigla · Inno di Verdegrado_
+- 09:43 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 09:46 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 09:48 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 09:52 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 09:55 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 10:00 📻 _Onda alla Fader_
+
+**Pagine in onda**
+
+- 10:00 📻 _Sigla · Maschera di Venezia (II)_
+- 10:01 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 10:04 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 10:07 ♪ Primavera · _Anima italiana_ (3:27)
+- 10:10 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 10:14 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 10:17 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 10:20 📻 _Sigla · Onde d'amore (tema)_
+- 10:21 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 10:24 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 10:28 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 10:32 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 10:34 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:38 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 10:40 📻 _Sigla · La profondità dell'amore_
+- 10:40 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 10:43 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 10:48 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 10:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
+- 11:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 11:03 📻 _Sigla · La pioggia_
+- 11:03 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 11:07 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 11:10 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 11:13 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 11:16 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 11:20 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 11:23 📻 _Sigla · Il segreto verde_
+- 11:23 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 11:26 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 11:29 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 11:33 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 11:36 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 11:40 📻 _Sigla · Il tocco della verità_
+- 11:40 ♪ Primavera · _Anima italiana_ (3:27)
+- 11:43 ♪ Amore mio · _Anima italiana_ (2:53)
+- 11:46 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 11:49 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 11:53 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 11:56 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 12:00 📻 _Sigla · Penombra misteriosa_
+- 12:00 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 12:03 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 12:05 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 12:10 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 12:14 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 12:18 𝄞 Torneremo · _Presentimento_ (4:02)
+- 12:22 📻 _Sigla · Inno di Verdegrado_
+- 12:22 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 12:27 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 12:30 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 12:33 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 12:37 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 12:40 📻 _Sigla · Maschera di Venezia (II)_
+- 12:41 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 12:45 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 12:47 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 12:51 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 12:55 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 13:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+
+**Mezzogiorno**
+
+- 13:03 📻 _Sigla · Onde d'amore (tema)_
+- 13:03 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 13:07 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 13:11 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 13:14 𝄞 Motivazione 38 · _Presentimento_ (2:57)
+- 13:17 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 13:20 📻 _Sigla · La profondità dell'amore_
+- 13:21 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 13:25 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 13:28 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 13:31 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 13:34 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 13:37 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 13:40 📻 _Sigla · La pioggia_
+- 13:40 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 13:44 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 13:47 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 13:51 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
+- 13:53 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 13:56 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+
+**Pomeriggio a tutto ritmo**
+
+- 14:00 📻 _Sigla · Il segreto verde_
+- 14:00 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 14:04 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 14:07 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 14:11 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 14:13 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 14:16 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 14:21 📻 _Sigla · Il tocco della verità_
+- 14:21 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 14:26 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 14:28 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 14:31 𝄞 I giusti · _Presentimento_ (3:24)
+- 14:35 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:50 📻 _Sigla · Penombra misteriosa_
+- 14:51 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 14:54 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 14:57 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 15:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 15:03 📻 _Sigla · Inno di Verdegrado_
+- 15:03 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 15:08 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 15:12 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 15:15 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 15:19 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 15:22 📻 _Sigla · Maschera di Venezia (II)_
+- 15:22 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 15:25 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 15:28 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 15:32 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 15:34 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 15:37 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 15:40 📻 _Sigla · Onde d'amore (tema)_
+- 15:41 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 15:45 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 15:49 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 15:51 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 15:55 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 15:59 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 16:04 📻 _Sigla · La profondità dell'amore_
+- 16:04 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 16:06 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 16:09 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 16:12 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 16:16 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 16:19 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 16:22 📻 _Sigla · La pioggia_
+- 16:23 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 16:26 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 16:30 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 16:34 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 16:37 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 16:40 📻 _Sigla · Il segreto verde_
+- 16:41 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 16:45 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 16:48 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 16:52 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 16:55 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 17:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 17:03 📻 _Sigla · Il tocco della verità_
+- 17:03 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 17:06 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 17:09 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 17:13 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 17:15 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 17:19 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 17:23 📻 _Sigla · Penombra misteriosa_
+- 17:24 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 17:27 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 17:30 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 17:35 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 17:38 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 17:42 📻 _Sigla · Inno di Verdegrado_
+- 17:42 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 17:46 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 17:49 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 17:53 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 17:56 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 17:59 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+
+**Serata d'amore**
+
+- 18:02 📻 _Sigla · Maschera di Venezia (II)_
+- 18:02 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 18:05 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 18:09 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 18:13 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 18:17 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 18:21 📻 _Sigla · Onde d'amore (tema)_
+- 18:21 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 18:24 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 18:26 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 18:30 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 18:34 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 18:38 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:40 📻 _Sigla · La profondità dell'amore_
+- 18:41 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 18:45 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 18:49 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 18:54 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 18:56 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 19:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 19:03 📻 _Sigla · La pioggia_
+- 19:03 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 19:07 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 19:09 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 19:13 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 19:15 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 19:19 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 19:21 📻 _Sigla · Il segreto verde_
+- 19:22 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 19:26 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 19:30 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 19:34 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 19:37 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 19:41 📻 _Sigla · Il tocco della verità_
+- 19:41 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 19:46 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 19:50 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 19:54 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 19:57 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 20:00 📻 _Sigla · Penombra misteriosa_
+- 20:00 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 20:03 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 20:07 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 20:10 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 20:13 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 20:17 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 20:20 📻 _Sigla · Inno di Verdegrado_
+- 20:20 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 20:25 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 20:28 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 20:32 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 20:36 ♪ Amore mio · _Anima italiana_ (2:53)
+- 20:38 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 20:42 📻 _Sigla · Maschera di Venezia (II)_
+- 20:42 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 20:45 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 20:49 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 20:51 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 20:55 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 21:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+
+**L'ora internazionale**
+
+- 21:03 📻 _Sigla · Onde d'amore (tema)_
+- 21:03 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:06 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:10 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:14 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:18 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:20 📻 _Sigla · La profondità dell'amore_
+- 21:21 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:24 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:28 ♪ Kralica · _L'ora selvaggia_ (2:42)
+- 21:31 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:33 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:36 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:40 📻 _Sigla · La pioggia_
+- 21:40 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:43 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:48 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:51 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:55 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:59 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
+
+**Notte di insonnia**
+
+- 22:02 📻 _Sigla · La pioggia_
+- 22:02 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 22:06 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 22:08 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 22:11 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 22:14 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 22:19 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 22:21 📻 _Sigla · Onde d'amore (tema)_
+- 22:22 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 22:25 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 22:28 ♪ Primavera · _Anima italiana_ (3:27)
+- 22:32 ♪ Amore mio · _Anima italiana_ (2:53)
+- 22:35 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 22:39 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 22:42 📻 _Sigla · La profondità dell'amore_
+- 22:43 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 22:47 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 22:51 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 22:54 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 23:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 23:03 📻 _Sigla · La pioggia_
+- 23:03 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 23:07 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 23:11 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 23:15 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 23:17 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 23:21 📻 _Sigla · Onde d'amore (tema)_
+- 23:21 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 23:23 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 23:26 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:29 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 23:32 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:35 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 23:39 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 23:42 📻 _Sigla · La profondità dell'amore_
+- 23:43 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 23:45 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 23:48 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 23:51 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 23:55 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 23:59 ♪ Il destino · _Onde d'amore_ (3:17)
+
+## Mercoledì
+
+**Nostalgia**
+
+- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
+- 00:02 📻 _Sigla · La pioggia_
+- 00:02 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 00:05 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 00:08 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 00:12 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 00:15 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:20 📻 _Sigla · Onde d'amore (tema)_
+- 00:20 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 00:23 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 00:28 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 00:32 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 00:35 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 00:38 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 00:41 📻 _Sigla · La profondità dell'amore_
+- 00:41 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 00:45 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:48 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 00:51 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
+- 00:55 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
+- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
+- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
+- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
+
+**Notte fonda**
+
+- 01:33 📻 _Sigla · La pioggia_
+- 01:34 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 01:37 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 01:40 📻 _Sigla · Onde d'amore (tema)_
+- 01:40 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 01:42 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 01:45 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 01:49 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 01:53 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 01:57 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
+- 02:03 📻 _Sigla · La profondità dell'amore_
+- 02:03 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 02:07 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 02:11 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 02:14 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 02:17 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 02:20 📻 _Sigla · La pioggia_
+- 02:20 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 02:23 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 02:27 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 02:30 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 02:32 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 02:35 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 02:38 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 02:42 📻 _Sigla · Onde d'amore (tema)_
+- 02:42 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 02:47 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 02:50 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 02:55 𝄞 La città insidiata · _La voce_ (3:28)
+- 02:58 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 03:02 📻 _Sigla · La profondità dell'amore_
+- 03:02 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 03:05 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 03:08 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 03:12 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:14 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 03:17 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 03:21 📻 _Sigla · La pioggia_
+- 03:22 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 03:25 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 03:28 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 03:31 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 03:34 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 03:37 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 03:41 📻 _Sigla · Onde d'amore (tema)_
+- 03:41 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 03:44 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 03:47 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 03:50 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 03:53 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 03:55 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 03:58 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 04:02 📻 _Sigla · La profondità dell'amore_
+- 04:02 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 04:06 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 04:08 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 04:12 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 04:16 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 04:20 📻 _Sigla · La pioggia_
+- 04:20 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 04:24 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 04:27 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 04:30 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 04:33 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
+- 04:36 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 04:41 📻 _Sigla · Onde d'amore (tema)_
+- 04:41 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 04:44 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 04:47 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 04:50 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 04:53 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 04:57 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+
+**Alba**
+
+- 05:00 📻 _Sigla · La profondità dell'amore_
+- 05:00 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 05:04 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 05:08 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 05:11 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 05:14 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 05:16 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 05:20 📻 _Sigla · La pioggia_
+- 05:20 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 05:22 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 05:26 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 05:29 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 05:32 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 05:36 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 05:38 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 05:41 📻 _Sigla · Onde d'amore (tema)_
+- 05:41 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 05:46 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 05:49 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 05:53 ♪ Primavera · _Anima italiana_ (3:27)
+- 05:57 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
+- 06:04 📻 _Sigla · La profondità dell'amore_
+- 06:04 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 06:07 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 06:10 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 06:13 𝄞 Motivazione 38 · _Presentimento_ (2:57)
+- 06:16 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 06:20 📻 _Sigla · La pioggia_
+- 06:20 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 06:23 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 06:26 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 06:29 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 06:32 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 06:35 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 06:39 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 06:42 📻 _Sigla · Onde d'amore (tema)_
+- 06:42 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 06:45 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 06:47 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 06:51 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 06:56 𝄞 Vola · _Cuore di drago_ (2:39)
+- 06:58 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+
+**Buongiorno, Sinea**
+
+- 07:01 📻 _Sigla · Il segreto verde_
+- 07:01 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
+- 07:05 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 07:07 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 07:11 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 07:14 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 07:17 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 07:20 📻 _Sigla · Il tocco della verità_
+- 07:20 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 07:23 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 07:26 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 07:29 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 07:32 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:41 📻 _Sigla · Penombra misteriosa_
+- 07:41 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 07:46 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 07:49 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 07:52 𝄞 Torneremo · _Presentimento_ (4:02)
+- 07:56 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
+- 08:02 📻 _Sigla · Inno di Verdegrado_
+- 08:03 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 08:06 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 08:09 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 08:13 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 08:16 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 08:19 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 08:22 📻 _Sigla · Maschera di Venezia (II)_
+- 08:23 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 08:26 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 08:29 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 08:33 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 08:37 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 08:41 📻 _Sigla · Onde d'amore (tema)_
+- 08:41 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 08:45 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 08:48 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 08:51 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 08:54 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 08:59 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 09:03 📻 _Sigla · La profondità dell'amore_
+- 09:03 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 09:06 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 09:09 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 09:12 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 09:15 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 09:18 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 09:22 📻 _Sigla · La pioggia_
+- 09:22 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 09:27 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 09:30 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 09:34 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 09:37 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 09:41 📻 _Sigla · Il segreto verde_
+- 09:41 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 09:44 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 09:47 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 09:50 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 09:53 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 09:56 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 10:00 📻 _Onda alla Fader_
+
+**Pagine in onda**
+
+- 10:00 📻 _Sigla · Il tocco della verità_
+- 10:01 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 10:04 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 10:08 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 10:13 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 10:16 ♪ Amore mio · _Anima italiana_ (2:53)
+- 10:19 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 10:23 📻 _Sigla · Penombra misteriosa_
+- 10:23 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 10:27 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 10:31 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:34 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 10:37 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 10:41 📻 _Sigla · Inno di Verdegrado_
+- 10:41 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 10:45 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 10:49 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 10:53 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 10:55 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 11:00 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 11:05 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 11:09 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 11:14 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+
+**Filosofia in onda**
+
+- 11:17 📻 _Sigla · La profondità dell'amore_
+- 11:17 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 11:21 📻 _Sigla · La pioggia_
+- 11:21 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 11:25 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 11:28 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 11:31 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 11:36 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 11:39 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 11:43 📻 _Sigla · Onde d'amore (tema)_
+- 11:43 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 11:46 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 11:49 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 11:53 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 11:57 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+
+**Pagine in onda**
+
+- 12:01 📻 _Sigla · Maschera di Venezia (II)_
+- 12:02 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 12:04 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 12:07 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 12:10 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 12:14 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 12:16 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 12:20 📻 _Sigla · Onde d'amore (tema)_
+- 12:21 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 12:25 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 12:28 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 12:31 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 12:34 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 12:37 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 12:40 📻 _Sigla · La profondità dell'amore_
+- 12:40 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 12:43 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 12:46 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 12:51 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 12:54 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 12:57 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+
+**Mezzogiorno**
+
+- 13:01 📻 _Sigla · La pioggia_
+- 13:01 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 13:04 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 13:07 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 13:10 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 13:14 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 13:18 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 13:21 📻 _Sigla · Il segreto verde_
+- 13:22 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 13:25 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 13:28 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 13:31 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 13:36 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 13:39 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 13:42 📻 _Sigla · Il tocco della verità_
+- 13:42 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 13:45 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 13:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 13:51 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 13:54 𝄞 Torneremo · _Presentimento_ (4:02)
+- 13:58 ♪ Primavera · _Anima italiana_ (3:27)
+
+**Pomeriggio a tutto ritmo**
+
+- 14:01 📻 _Sigla · Penombra misteriosa_
+- 14:01 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 14:06 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 14:08 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 14:13 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 14:16 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 14:19 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 14:22 📻 _Sigla · Inno di Verdegrado_
+- 14:22 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 14:25 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 14:28 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 14:32 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 14:35 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:51 📻 _Sigla · Maschera di Venezia (II)_
+- 14:51 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 14:54 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 14:58 𝄞 Anime ribelli · _Presentimento_ (4:17)
+- 15:02 📻 _Sigla · Onde d'amore (tema)_
+- 15:03 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 15:07 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 15:09 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 15:12 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 15:14 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 15:17 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 15:22 📻 _Sigla · La profondità dell'amore_
+- 15:22 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 15:26 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 15:30 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 15:34 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 15:38 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 15:42 📻 _Sigla · La pioggia_
+- 15:42 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 15:45 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 15:47 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 15:50 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 15:54 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 15:58 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 16:01 📻 _Sigla · Il segreto verde_
+- 16:01 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 16:04 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 16:09 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 16:14 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 16:18 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 16:21 📻 _Sigla · Il tocco della verità_
+- 16:21 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 16:24 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
+- 16:26 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 16:29 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 16:33 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 16:37 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 16:40 📻 _Sigla · Penombra misteriosa_
+- 16:40 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 16:43 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 16:46 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 16:49 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 16:53 𝄞 I giusti · _Presentimento_ (3:24)
+- 16:56 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 17:00 📻 _Sigla · Inno di Verdegrado_
+- 17:01 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 17:04 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 17:08 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 17:11 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 17:14 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 17:18 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 17:21 📻 _Sigla · Maschera di Venezia (II)_
+- 17:22 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 17:25 ♪ Primavera · _Anima italiana_ (3:27)
+- 17:29 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 17:32 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 17:35 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 17:38 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 17:40 📻 _Sigla · Onde d'amore (tema)_
+- 17:41 ♪ Il destino · _Onde d'amore_ (3:17)
+- 17:44 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 17:46 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 17:50 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 17:54 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 17:58 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+
+**Serata d'amore**
+
+- 18:01 📻 _Sigla · La profondità dell'amore_
+- 18:01 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 18:05 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 18:09 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 18:11 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 18:14 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 18:19 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 18:23 📻 _Sigla · La pioggia_
+- 18:23 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 18:27 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 18:29 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 18:33 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:36 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:39 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 18:42 📻 _Sigla · Il segreto verde_
+- 18:42 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 18:46 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 18:50 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 18:53 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 18:57 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 19:00 📻 _Sigla · Il tocco della verità_
+- 19:00 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 19:04 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 19:07 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 19:11 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 19:15 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 19:18 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 19:21 📻 _Sigla · Penombra misteriosa_
+- 19:21 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 19:24 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 19:29 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 19:33 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 19:37 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 19:40 📻 _Sigla · Inno di Verdegrado_
+- 19:40 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 19:43 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 19:47 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 19:52 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
+- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
+- 20:03 📻 _Sigla · Maschera di Venezia (II)_
+- 20:03 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 20:07 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 20:09 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 20:12 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 20:16 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 20:20 📻 _Sigla · Onde d'amore (tema)_
+- 20:20 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 20:23 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 20:27 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 20:31 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 20:33 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 20:36 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 20:40 📻 _Sigla · La profondità dell'amore_
+- 20:40 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 20:43 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 20:45 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 20:50 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 20:53 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 20:58 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+
+**L'ora internazionale**
+
+- 21:00 📻 _Sigla · La pioggia_
+- 21:01 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:03 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:07 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:10 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:15 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:19 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:22 📻 _Sigla · Il segreto verde_
+- 21:23 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:26 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:29 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:33 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:35 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:38 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:42 📻 _Sigla · Il tocco della verità_
+- 21:42 ♪ Kralica · _L'ora selvaggia_ (2:42)
+- 21:45 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:48 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
+- 21:52 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:55 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:59 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+
+**Notte di insonnia**
+
+- 22:02 📻 _Sigla · La profondità dell'amore_
+- 22:03 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 22:06 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 22:09 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 22:11 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 22:14 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 22:18 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 22:21 📻 _Sigla · La pioggia_
+- 22:21 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 22:26 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 22:28 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 22:32 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 22:35 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 22:38 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 22:42 📻 _Sigla · Onde d'amore (tema)_
+- 22:42 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 22:45 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 22:47 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 22:51 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 22:54 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 22:58 ♪ Amore mio · _Anima italiana_ (2:53)
+- 23:00 📻 _Sigla · La profondità dell'amore_
+- 23:01 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 23:03 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 23:06 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 23:10 𝄞 Passioni · _Presentimento_ (2:53)
+- 23:13 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:16 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 23:19 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 23:22 📻 _Sigla · La pioggia_
+- 23:22 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 23:26 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 23:30 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 23:32 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:35 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 23:39 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 23:43 📻 _Sigla · Onde d'amore (tema)_
+- 23:44 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 23:48 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 23:51 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 23:54 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 23:59 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+
+## Giovedì
+
+**Nostalgia**
+
+- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
+- 00:02 📻 _Sigla · La profondità dell'amore_
+- 00:02 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 00:07 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 00:11 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 00:14 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 00:16 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 00:20 📻 _Sigla · La pioggia_
+- 00:20 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:24 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 00:29 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 00:32 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:35 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
+- 00:39 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 00:42 📻 _Sigla · Onde d'amore (tema)_
+- 00:42 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 00:45 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 00:49 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 00:53 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 00:57 ♪ Amore mio · _Anima italiana_ (2:53)
+- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
+- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
+- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
+- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
+
+**Notte fonda**
+
+- 01:33 📻 _Sigla · La profondità dell'amore_
+- 01:34 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 01:38 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 01:40 📻 _Sigla · La pioggia_
+- 01:41 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 01:44 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 01:47 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 01:52 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 01:55 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
+- 02:03 📻 _Sigla · Onde d'amore (tema)_
+- 02:03 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 02:07 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 02:09 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 02:14 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 02:18 𝄞 I giusti · _Presentimento_ (3:24)
+- 02:21 📻 _Sigla · La profondità dell'amore_
+- 02:21 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 02:25 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 02:27 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 02:30 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 02:33 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 02:36 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 02:40 📻 _Sigla · La pioggia_
+- 02:41 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 02:43 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 02:47 𝄞 La città insidiata · _La voce_ (3:28)
+- 02:51 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 02:54 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 02:57 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 02:59 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 03:04 📻 _Sigla · Onde d'amore (tema)_
+- 03:04 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 03:07 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 03:09 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 03:12 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 03:15 ♪ Il destino · _Onde d'amore_ (3:17)
+- 03:18 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 03:22 📻 _Sigla · La profondità dell'amore_
+- 03:22 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 03:25 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 03:27 𝄞 Vola · _Cuore di drago_ (2:39)
+- 03:30 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 03:34 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 03:39 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 03:42 📻 _Sigla · La pioggia_
+- 03:42 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 03:45 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 03:48 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 03:51 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:54 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 03:57 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 04:00 📻 _Sigla · Onde d'amore (tema)_
+- 04:00 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 04:04 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 04:06 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 04:09 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 04:12 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 04:14 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 04:18 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
+- 04:21 📻 _Sigla · La profondità dell'amore_
+- 04:21 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 04:25 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 04:28 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 04:31 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 04:34 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 04:39 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 04:42 📻 _Sigla · La pioggia_
+- 04:42 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 04:45 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 04:48 𝄞 Passioni · _Presentimento_ (2:53)
+- 04:51 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 04:54 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 04:57 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+
+**Alba**
+
+- 05:00 📻 _Sigla · Onde d'amore (tema)_
+- 05:00 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 05:03 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 05:07 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 05:10 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 05:13 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 05:17 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 05:20 📻 _Sigla · La profondità dell'amore_
+- 05:21 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 05:25 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 05:28 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 05:31 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 05:34 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
+- 05:37 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 05:41 📻 _Sigla · La pioggia_
+- 05:41 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 05:45 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 05:49 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 05:53 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 05:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
+- 06:04 📻 _Sigla · Onde d'amore (tema)_
+- 06:04 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 06:07 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 06:10 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 06:12 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 06:16 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 06:20 📻 _Sigla · La profondità dell'amore_
+- 06:20 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 06:23 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 06:26 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 06:30 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 06:33 ♪ Amore mio · _Anima italiana_ (2:53)
+- 06:36 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 06:39 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 06:43 📻 _Sigla · La pioggia_
+- 06:43 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 06:46 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 06:49 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 06:53 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 06:55 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 06:58 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+
+**Buongiorno, Sinea**
+
+- 07:02 📻 _Sigla · Penombra misteriosa_
+- 07:02 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
+- 07:05 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 07:09 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 07:12 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 07:17 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 07:20 📻 _Sigla · Inno di Verdegrado_
+- 07:20 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 07:22 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 07:25 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 07:29 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 07:34 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 07:38 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:46 📻 _Sigla · Maschera di Venezia (II)_
+- 07:47 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 07:49 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 07:53 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 07:56 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 08:00 📻 _Sigla · Onde d'amore (tema)_
+- 08:00 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
+- 08:03 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 08:07 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 08:11 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 08:14 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 08:17 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 08:21 📻 _Sigla · La profondità dell'amore_
+- 08:21 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 08:26 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 08:29 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 08:32 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
+- 08:36 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 08:39 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 08:42 📻 _Sigla · La pioggia_
+- 08:42 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 08:46 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 08:48 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 08:52 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 08:54 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 08:58 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 09:01 📻 _Sigla · Il segreto verde_
+- 09:01 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 09:04 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 09:07 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 09:11 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 09:13 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 09:16 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 09:20 📻 _Sigla · Il tocco della verità_
+- 09:21 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 09:24 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 09:28 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 09:30 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 09:35 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 09:39 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 09:43 📻 _Sigla · Penombra misteriosa_
+- 09:43 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 09:46 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 09:49 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 09:53 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 09:56 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 10:00 📻 _Onda alla Fader_
+
+**Pagine in onda**
+
+- 10:00 📻 _Sigla · Inno di Verdegrado_
+- 10:01 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 10:04 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 10:07 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 10:10 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 10:13 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 10:16 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 10:19 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 10:23 📻 _Sigla · Maschera di Venezia (II)_
+- 10:23 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 10:26 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 10:30 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 10:33 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:36 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 10:39 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 10:43 📻 _Sigla · Onde d'amore (tema)_
+- 10:43 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 10:47 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 10:51 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 10:54 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 10:57 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 11:00 📻 _Sigla · La profondità dell'amore_
+- 11:01 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 11:04 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 11:07 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 11:10 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 11:12 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 11:15 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 11:18 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 11:22 📻 _Sigla · La pioggia_
+- 11:22 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 11:25 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 11:30 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 11:34 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 11:38 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 11:41 📻 _Sigla · Il segreto verde_
+- 11:41 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 11:44 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 11:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 11:51 ♪ Primavera · _Anima italiana_ (3:27)
+- 11:55 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 11:57 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 12:02 📻 _Sigla · Il tocco della verità_
+- 12:02 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 12:05 𝄞 Torneremo · _Presentimento_ (4:02)
+- 12:09 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 12:12 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 12:16 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 12:20 📻 _Sigla · Penombra misteriosa_
+- 12:20 𝄞 Passioni · _Presentimento_ (2:53)
+- 12:23 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 12:27 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 12:30 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 12:34 𝄞 Vola · _Cuore di drago_ (2:39)
+- 12:37 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 12:41 📻 _Sigla · Inno di Verdegrado_
+- 12:41 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 12:45 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 12:47 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 12:50 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 12:53 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 12:56 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 12:58 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+
+**Mezzogiorno**
+
+- 13:01 📻 _Sigla · Maschera di Venezia (II)_
+- 13:02 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 13:05 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 13:09 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 13:12 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 13:15 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 13:18 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 13:20 📻 _Sigla · Onde d'amore (tema)_
+- 13:20 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 13:23 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 13:26 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 13:31 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 13:34 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 13:36 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 13:39 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 13:43 📻 _Sigla · La profondità dell'amore_
+- 13:43 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 13:47 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 13:50 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 13:53 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 13:56 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+
+**Pomeriggio a tutto ritmo**
+
+- 14:00 📻 _Sigla · La pioggia_
+- 14:00 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 14:03 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 14:06 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 14:10 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 14:13 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 14:18 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 14:21 📻 _Sigla · Il segreto verde_
+- 14:21 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 14:26 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 14:30 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 14:34 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 14:38 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:54 📻 _Sigla · Il tocco della verità_
+- 14:54 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 14:58 𝄞 Motivazione 38 · _Presentimento_ (2:57)
+- 15:01 📻 _Sigla · Penombra misteriosa_
+- 15:02 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 15:04 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 15:07 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 15:11 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 15:14 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 15:17 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 15:20 📻 _Sigla · Inno di Verdegrado_
+- 15:20 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 15:24 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 15:26 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 15:30 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 15:33 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 15:37 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 15:40 📻 _Sigla · Maschera di Venezia (II)_
+- 15:40 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 15:44 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 15:47 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 15:51 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 15:53 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 15:57 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 16:02 📻 _Sigla · Onde d'amore (tema)_
+- 16:02 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 16:05 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 16:09 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 16:12 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 16:14 𝄞 I giusti · _Presentimento_ (3:24)
+- 16:18 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 16:20 📻 _Sigla · La profondità dell'amore_
+- 16:20 𝄞 Vola · _Cuore di drago_ (2:39)
+- 16:23 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 16:26 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 16:31 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 16:34 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 16:37 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 16:40 📻 _Sigla · La pioggia_
+- 16:40 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 16:43 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 16:46 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 16:49 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 16:52 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 16:55 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 17:00 📻 _Sigla · Il segreto verde_
+- 17:00 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 17:03 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 17:07 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 17:10 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 17:13 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 17:18 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 17:22 📻 _Sigla · Il tocco della verità_
+- 17:22 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 17:26 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 17:30 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 17:32 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 17:37 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 17:39 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 17:43 📻 _Sigla · Penombra misteriosa_
+- 17:43 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 17:46 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 17:49 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 17:52 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 17:55 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 17:58 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+
+**Serata d'amore**
+
+- 18:01 📻 _Sigla · Inno di Verdegrado_
+- 18:02 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 18:05 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 18:09 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 18:12 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 18:16 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 18:18 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 18:22 📻 _Sigla · Maschera di Venezia (II)_
+- 18:22 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 18:25 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 18:28 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 18:31 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 18:34 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:37 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 18:40 📻 _Sigla · Onde d'amore (tema)_
+- 18:41 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 18:44 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 18:48 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 18:50 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 18:54 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 18:57 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 19:01 📻 _Sigla · La profondità dell'amore_
+- 19:02 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 19:06 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 19:10 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 19:14 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 19:17 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 19:21 📻 _Sigla · La pioggia_
+- 19:21 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 19:24 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 19:27 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 19:31 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 19:34 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 19:39 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 19:42 📻 _Sigla · Il segreto verde_
+- 19:42 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 19:46 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 19:51 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 19:54 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 19:56 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 19:59 ♪ Amore mio · _Anima italiana_ (2:53)
+- 20:02 📻 _Sigla · Il tocco della verità_
+- 20:02 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 20:05 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 20:08 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 20:11 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 20:14 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 20:17 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 20:21 📻 _Sigla · Penombra misteriosa_
+- 20:21 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 20:25 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 20:28 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 20:31 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 20:35 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 20:39 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 20:42 📻 _Sigla · Inno di Verdegrado_
+- 20:42 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 20:45 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 20:49 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 20:51 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 20:54 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 20:57 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+
+**L'ora internazionale**
+
+- 21:02 📻 _Sigla · Maschera di Venezia (II)_
+- 21:02 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:07 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:10 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:14 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:17 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:21 📻 _Sigla · Onde d'amore (tema)_
+- 21:21 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:23 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:27 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:31 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:33 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:38 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:41 📻 _Sigla · La profondità dell'amore_
+- 21:42 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:44 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:48 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:52 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:55 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:59 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+
+**Notte di insonnia**
+
+- 22:02 📻 _Sigla · Onde d'amore (tema)_
+- 22:03 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 22:06 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 22:09 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 22:12 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 22:15 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 22:19 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 22:23 📻 _Sigla · La profondità dell'amore_
+- 22:23 𝄞 Passioni · _Presentimento_ (2:53)
+- 22:26 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 22:30 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 22:33 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 22:37 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 22:41 📻 _Sigla · La pioggia_
+- 22:42 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 22:45 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 22:48 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 22:52 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 22:57 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
+- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (1:40)
+- 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (1:44)
+- 23:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+
+**Notte di Mistero**
+
+- 23:10 📻 _Sigla · Onde d'amore (tema)_
+- 23:10 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:13 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:18 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 23:22 📻 _Sigla · La profondità dell'amore_
+- 23:22 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 23:25 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:27 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 23:29 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:33 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 23:36 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 23:39 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 23:42 📻 _Sigla · La pioggia_
+- 23:42 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 23:45 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 23:50 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 23:54 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:57 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+
+## Venerdì
+
+**Nostalgia**
+
+- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
+- 00:02 📻 _Sigla · Onde d'amore (tema)_
+- 00:02 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 00:05 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 00:08 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 00:10 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 00:14 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 00:18 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 00:21 📻 _Sigla · La profondità dell'amore_
+- 00:22 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 00:25 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 00:30 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 00:33 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 00:36 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 00:39 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:43 📻 _Sigla · La pioggia_
+- 00:43 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 00:47 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 00:51 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 00:53 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:56 ♪ Amore mio · _Anima italiana_ (2:53)
+- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
+- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
+- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
+- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
+
+**Notte fonda**
+
+- 01:33 📻 _Sigla · Onde d'amore (tema)_
+- 01:34 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 01:37 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 01:40 📻 _Sigla · La profondità dell'amore_
+- 01:40 𝄞 La città insidiata · _La voce_ (3:28)
+- 01:44 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 01:46 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 01:49 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 01:52 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 01:54 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 01:56 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
+- 02:03 📻 _Sigla · La pioggia_
+- 02:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 02:07 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 02:11 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 02:14 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 02:17 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 02:20 📻 _Sigla · Onde d'amore (tema)_
+- 02:20 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 02:24 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 02:26 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 02:29 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 02:33 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 02:36 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 02:39 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 02:42 📻 _Sigla · La profondità dell'amore_
+- 02:42 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 02:46 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 02:49 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 02:52 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 02:56 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
+- 03:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
+- 03:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 03:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
+- 03:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+
+**Notte di Mistero**
+
+- 03:10 📻 _Sigla · La pioggia_
+- 03:10 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 03:14 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 03:18 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 03:21 📻 _Sigla · Onde d'amore (tema)_
+- 03:22 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 03:25 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
+- 03:32 𝄞 La città insidiata · _La voce_ (3:28)
+- 03:36 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 03:40 📻 _Sigla · La profondità dell'amore_
+- 03:40 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 03:43 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 03:46 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 03:50 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 03:55 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+
+**Notte fonda**
+
+- 04:00 📻 _Sigla · La pioggia_
+- 04:00 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 04:04 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 04:07 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 04:09 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 04:12 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 04:17 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 04:20 📻 _Sigla · Onde d'amore (tema)_
+- 04:20 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 04:22 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 04:26 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 04:28 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 04:32 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 04:35 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 04:38 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 04:41 📻 _Sigla · La profondità dell'amore_
+- 04:41 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 04:44 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 04:47 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 04:50 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 04:53 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 04:57 𝄞 Divino incanto · _Presentimento_ (3:33)
+
+**Alba**
+
+- 05:01 📻 _Sigla · La pioggia_
+- 05:01 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 05:04 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 05:07 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 05:11 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 05:14 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 05:17 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 05:20 📻 _Sigla · Onde d'amore (tema)_
+- 05:20 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 05:23 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 05:27 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 05:30 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 05:32 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 05:37 ♪ Primavera · _Anima italiana_ (3:27)
+- 05:40 📻 _Sigla · La profondità dell'amore_
+- 05:40 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 05:43 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 05:47 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 05:51 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 05:55 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
+- 06:04 📻 _Sigla · La pioggia_
+- 06:04 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 06:08 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 06:12 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 06:17 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 06:21 📻 _Sigla · Onde d'amore (tema)_
+- 06:21 𝄞 Torneremo · _Presentimento_ (4:02)
+- 06:25 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 06:28 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 06:32 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 06:34 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 06:37 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 06:42 📻 _Sigla · La profondità dell'amore_
+- 06:42 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
+- 06:45 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 06:48 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 06:52 ♪ Amore mio · _Anima italiana_ (2:53)
+- 06:55 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 06:58 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+
+**Buongiorno, Sinea**
+
+- 07:01 📻 _Sigla · La pioggia_
+- 07:02 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
+- 07:05 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 07:09 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 07:13 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 07:16 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 07:19 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 07:22 📻 _Sigla · Il segreto verde_
+- 07:23 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 07:26 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 07:29 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 07:33 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 07:36 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:45 📻 _Sigla · Il tocco della verità_
+- 07:45 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 07:48 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 07:51 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 07:54 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 07:57 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 08:01 📻 _Sigla · Penombra misteriosa_
+- 08:01 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
+- 08:04 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 08:08 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 08:11 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 08:15 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 08:17 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 08:20 📻 _Sigla · Inno di Verdegrado_
+- 08:20 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 08:23 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 08:26 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 08:30 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 08:33 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 08:37 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
 - 08:40 📻 _Sigla · Maschera di Venezia (II)_
-- 08:40 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 08:44 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 08:48 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 08:52 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 08:55 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 08:58 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 09:02 📻 _Sigla · Onde d'amore (tema)_
-- 09:02 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 09:05 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 09:09 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 09:12 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 09:14 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 09:17 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 09:20 📻 _Sigla · La profondità dell'amore_
-- 09:21 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 09:23 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 09:27 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 09:30 ♪ Primavera · _Anima italiana_ (3:27)
-- 09:34 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 09:37 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 09:40 📻 _Sigla · La pioggia_
-- 09:40 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 09:45 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 09:47 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 09:51 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 09:55 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 08:40 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 08:43 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 08:47 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 08:49 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 08:54 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 08:57 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 09:00 📻 _Sigla · Onde d'amore (tema)_
+- 09:00 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 09:03 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 09:07 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 09:11 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 09:15 ♪ Amore mio · _Anima italiana_ (2:53)
+- 09:18 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 09:22 📻 _Sigla · La profondità dell'amore_
+- 09:22 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 09:27 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 09:29 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 09:33 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 09:36 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 09:38 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 09:41 📻 _Sigla · La pioggia_
+- 09:41 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 09:44 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 09:48 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 09:50 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 09:54 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 09:57 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
 - 10:00 📻 _Onda alla Fader_
 
 **Pagine in onda**
 
 - 10:00 📻 _Sigla · Il segreto verde_
-- 10:01 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 10:05 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 10:09 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 10:13 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 10:17 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 10:21 📻 _Sigla · Il tocco della verità_
-- 10:21 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 10:24 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
-- 10:28 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:31 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 10:33 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 10:36 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 10:39 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 10:42 📻 _Sigla · Penombra misteriosa_
-- 10:43 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 10:45 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 10:49 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 10:52 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 10:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 10:01 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 10:04 ♪ Primavera · _Anima italiana_ (3:27)
+- 10:07 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 10:12 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 10:15 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 10:19 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 10:22 📻 _Sigla · Il tocco della verità_
+- 10:22 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
+- 10:26 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 10:30 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:33 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 10:37 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 10:41 📻 _Sigla · Penombra misteriosa_
+- 10:41 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 10:44 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 10:47 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 10:50 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 10:53 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 10:56 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 11:00 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (replica) (5:22)
+- 11:05 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 11:09 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (replica) (4:52)
+- 11:14 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+
+**Filosofia in onda**
+
+- 11:17 📻 _Sigla · La pioggia_
+- 11:17 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 11:21 📻 _Sigla · Onde d'amore (tema)_
+- 11:21 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 11:24 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 11:27 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 11:31 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 11:34 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 11:39 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
+- 11:46 📻 _Sigla · La profondità dell'amore_
+- 11:47 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 11:50 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 11:53 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 11:56 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 11:59 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+
+**Pagine in onda**
+
+- 12:02 📻 _Sigla · Inno di Verdegrado_
+- 12:02 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 12:07 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 12:09 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 12:13 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 12:15 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 12:19 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 12:23 📻 _Sigla · Maschera di Venezia (II)_
+- 12:23 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 12:26 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 12:29 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 12:32 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 12:34 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 12:38 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:42 📻 _Sigla · Onde d'amore (tema)_
+- 12:42 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 12:46 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 12:49 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 12:51 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 12:56 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 12:59 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+
+**Mezzogiorno**
+
+- 13:03 📻 _Sigla · La profondità dell'amore_
+- 13:04 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 13:09 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 13:12 ♪ Primavera · _Anima italiana_ (3:27)
+- 13:15 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 13:18 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 13:21 📻 _Sigla · La pioggia_
+- 13:21 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 13:24 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 13:26 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 13:31 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 13:35 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 13:37 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 13:40 📻 _Sigla · Il segreto verde_
+- 13:40 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 13:43 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 13:47 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 13:50 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 13:54 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 13:56 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 13:59 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+
+**Pomeriggio a tutto ritmo**
+
+- 14:03 📻 _Sigla · Il tocco della verità_
+- 14:03 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 14:06 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 14:09 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 14:13 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 14:16 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 14:18 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 14:23 📻 _Sigla · Penombra misteriosa_
+- 14:24 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 14:28 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 14:30 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 14:34 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 14:38 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:53 📻 _Sigla · Inno di Verdegrado_
+- 14:53 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 14:57 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 15:00 📻 _Sigla · Maschera di Venezia (II)_
+- 15:01 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 15:05 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 15:09 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 15:12 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 15:16 𝄞 I giusti · _Presentimento_ (3:24)
+- 15:19 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 15:23 📻 _Sigla · Onde d'amore (tema)_
+- 15:23 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 15:26 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 15:29 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 15:32 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 15:35 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 15:38 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 15:40 📻 _Sigla · La profondità dell'amore_
+- 15:41 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 15:44 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 15:47 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 15:50 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 15:53 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 15:56 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 15:59 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 16:02 📻 _Sigla · La pioggia_
+- 16:03 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 16:06 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 16:09 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 16:13 𝄞 Ricominciare · _Presentimento_ (3:54)
+- 16:17 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 16:21 📻 _Sigla · Il segreto verde_
+- 16:22 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 16:25 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 16:29 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 16:34 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 16:36 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 16:39 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 16:43 📻 _Sigla · Il tocco della verità_
+- 16:43 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 16:47 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 16:50 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 16:54 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 16:57 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 17:01 📻 _Sigla · Penombra misteriosa_
+- 17:01 ♪ Il destino · _Onde d'amore_ (3:17)
+- 17:05 𝄞 Motivazione 38 · _Presentimento_ (2:57)
+- 17:08 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 17:11 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 17:14 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 17:18 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 17:21 📻 _Sigla · Inno di Verdegrado_
+- 17:21 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 17:24 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 17:27 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 17:30 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 17:32 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 17:36 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 17:39 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 17:43 📻 _Sigla · Maschera di Venezia (II)_
+- 17:43 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 17:46 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 17:50 ♪ Primavera · _Anima italiana_ (3:27)
+- 17:53 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 17:56 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 17:59 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+
+**Serata d'amore**
+
+- 18:02 📻 _Sigla · Onde d'amore (tema)_
+- 18:02 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 18:06 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 18:11 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 18:15 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 18:18 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 18:21 📻 _Sigla · La profondità dell'amore_
+- 18:22 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 18:26 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 18:30 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 18:34 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 18:37 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 18:41 📻 _Sigla · La pioggia_
+- 18:41 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:44 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 18:48 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 18:52 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 18:56 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 18:59 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 19:01 📻 _Sigla · Il segreto verde_
+- 19:02 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 19:05 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 19:08 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 19:11 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 19:14 ♪ Amore mio · _Anima italiana_ (2:53)
+- 19:17 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 19:20 📻 _Sigla · Il tocco della verità_
+- 19:21 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 19:24 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 19:27 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 19:30 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 19:34 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 19:38 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 19:42 📻 _Sigla · Penombra misteriosa_
+- 19:42 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 19:47 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 19:50 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 19:52 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 19:56 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 20:00 ♪ I tuoi occhi · _Maschera di Venezia_ (3:12)
+- 20:03 📻 _Sigla · Inno di Verdegrado_
+- 20:03 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 20:07 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 20:11 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 20:14 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 20:17 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 20:21 📻 _Sigla · Maschera di Venezia (II)_
+- 20:21 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 20:24 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 20:27 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 20:31 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 20:33 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 20:38 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 20:40 📻 _Sigla · Onde d'amore (tema)_
+- 20:41 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 20:44 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 20:49 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 20:52 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 20:55 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 20:58 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+
+**L'ora internazionale**
+
+- 21:00 📻 _Sigla · La profondità dell'amore_
+- 21:01 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:04 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:07 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:10 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:14 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:17 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:21 📻 _Sigla · La pioggia_
+- 21:21 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:26 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:28 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:32 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
+- 21:35 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:39 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:42 📻 _Sigla · Il segreto verde_
+- 21:43 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:46 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:49 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:53 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:56 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:59 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+
+**Notte di insonnia**
+
+- 22:02 📻 _Sigla · La pioggia_
+- 22:02 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 22:05 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 22:09 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
+- 22:12 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 22:16 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 22:21 📻 _Sigla · Onde d'amore (tema)_
+- 22:21 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 22:25 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 22:28 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 22:31 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 22:36 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 22:38 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 22:42 📻 _Sigla · La profondità dell'amore_
+- 22:43 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 22:46 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 22:51 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 22:53 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
+- 23:00 🎙 **Notte di Mistero: «L'origine degli angeli · parte 1 di 2»** (replica) (1:40)
+- 23:01 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 23:04 🎙 **Notte di Mistero: «L'origine degli angeli · parte 2 di 2»** (replica) (1:44)
+- 23:06 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+
+**Notte di Mistero**
+
+- 23:10 📻 _Sigla · La pioggia_
+- 23:10 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 23:13 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 23:16 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 23:19 𝄞 La città insidiata · _La voce_ (3:28)
+- 23:23 📻 _Sigla · Onde d'amore (tema)_
+- 23:23 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 23:26 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 23:28 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 23:32 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 23:36 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 23:40 📻 _Sigla · La profondità dell'amore_
+- 23:40 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:45 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 23:49 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 23:52 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:54 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 23:57 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+
+## Sabato
+
+**Nostalgia**
+
+- 00:00 ♪ Horizonte — Luis Fader · _Horizonte_ (2:31)
+- 00:02 📻 _Sigla · La pioggia_
+- 00:02 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 00:05 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 00:08 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 00:12 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 00:16 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+- 00:20 📻 _Sigla · Onde d'amore (tema)_
+- 00:20 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 00:23 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 00:26 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 00:31 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 00:36 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 00:40 📻 _Sigla · La profondità dell'amore_
+- 00:40 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 00:43 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 00:46 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 00:49 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 00:52 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 00:55 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
+- 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
+- 01:15 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 01:20 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 3 di 4»** (5:55)
+- 01:26 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 01:28 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 4 di 4»** (4:56)
+
+**Notte fonda**
+
+- 01:33 📻 _Sigla · La pioggia_
+- 01:34 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 01:37 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 01:40 📻 _Sigla · Onde d'amore (tema)_
+- 01:40 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 01:43 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 01:47 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 01:51 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 01:55 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
+- 02:03 📻 _Sigla · La profondità dell'amore_
+- 02:03 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 02:06 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 02:09 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 02:13 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 02:15 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 02:18 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 02:21 📻 _Sigla · La pioggia_
+- 02:22 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 02:25 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 02:29 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 02:32 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 02:35 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 02:37 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 02:41 📻 _Sigla · Onde d'amore (tema)_
+- 02:41 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 02:45 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 02:48 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 02:52 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 02:56 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 02:59 ♪ Il destino · _Onde d'amore_ (3:17)
+- 03:02 📻 _Sigla · La profondità dell'amore_
+- 03:02 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 03:06 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 03:10 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 03:15 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 03:18 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 03:22 📻 _Sigla · La pioggia_
+- 03:22 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 03:25 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 03:29 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 03:32 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 03:35 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 03:39 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 03:42 📻 _Sigla · Onde d'amore (tema)_
+- 03:42 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 03:45 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:48 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 03:51 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 03:55 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:58 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 04:01 📻 _Sigla · La profondità dell'amore_
+- 04:01 𝄞 Vola · _Cuore di drago_ (2:39)
+- 04:04 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 04:09 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 04:12 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 04:15 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 04:18 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 04:20 📻 _Sigla · La pioggia_
+- 04:21 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 04:23 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 04:27 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 04:30 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 04:34 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 04:37 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 04:40 📻 _Sigla · Onde d'amore (tema)_
+- 04:40 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 04:44 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 04:46 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 04:51 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 04:55 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 04:58 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+
+**Alba**
+
+- 05:02 📻 _Sigla · La profondità dell'amore_
+- 05:02 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 05:05 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 05:09 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 05:12 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 05:16 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 05:19 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 05:23 📻 _Sigla · La pioggia_
+- 05:23 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 05:26 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 05:30 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 05:33 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 05:36 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 05:39 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 05:41 📻 _Sigla · Onde d'amore (tema)_
+- 05:42 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 05:44 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 05:47 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 05:50 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 05:54 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 05:57 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 06:00 𝄞 La forza del violino — Luis Fader · _Amore nel cosmo_ (4:25)
+- 06:04 📻 _Sigla · La profondità dell'amore_
+- 06:04 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 06:09 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 06:11 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 06:15 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 06:18 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 06:22 📻 _Sigla · La pioggia_
+- 06:22 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 06:26 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 06:30 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 06:32 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 06:35 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
+- 06:38 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 06:43 📻 _Sigla · Onde d'amore (tema)_
+- 06:43 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 06:47 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 06:51 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 06:55 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 06:59 ♪ Non capisco niente — Progetto R · _Nuove canzoni_ (3:17)
+
+**Buongiorno, Sinea**
+
+- 07:02 📻 _Sigla · Il tocco della verità_
+- 07:02 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
+- 07:05 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 07:08 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 07:11 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 07:14 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 07:17 ♪ Primavera · _Anima italiana_ (3:27)
+- 07:20 📻 _Sigla · Penombra misteriosa_
+- 07:21 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 07:24 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 07:27 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 07:30 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 07:33 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
+- 07:41 📻 _Sigla · Inno di Verdegrado_
+- 07:42 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 07:45 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 07:48 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 07:53 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 07:56 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
+- 08:02 📻 _Sigla · Maschera di Venezia (II)_
+- 08:03 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 08:06 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 08:10 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 08:14 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 08:17 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 08:21 📻 _Sigla · Onde d'amore (tema)_
+- 08:21 ♪ Amore mio · _Anima italiana_ (2:53)
+- 08:24 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 08:28 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 08:31 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 08:34 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 08:36 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 08:40 📻 _Sigla · La profondità dell'amore_
+- 08:41 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 08:44 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 08:47 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 08:49 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 08:53 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 08:57 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 09:01 📻 _Sigla · La pioggia_
+- 09:01 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 09:04 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 09:07 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 09:11 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 09:14 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 09:16 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 09:19 ♪ Primavera · _Anima italiana_ (3:27)
+- 09:23 📻 _Sigla · Il segreto verde_
+- 09:23 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+- 09:25 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 09:29 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 09:33 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 09:37 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 09:39 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 09:43 📻 _Sigla · Il tocco della verità_
+- 09:43 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 09:46 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 09:49 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 09:53 𝄞 Vola · _Cuore di drago_ (2:39)
+- 09:56 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 10:00 📻 _Onda alla Fader_
+
+**Pagine in onda**
+
+- 10:00 📻 _Sigla · Penombra misteriosa_
+- 10:01 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 10:05 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 10:08 ♪ Amore mio · _Anima italiana_ (2:53)
+- 10:11 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
+- 10:15 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 10:18 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 10:21 📻 _Sigla · Inno di Verdegrado_
+- 10:21 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 10:24 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 10:27 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
+- 10:30 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:33 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 10:38 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 10:40 📻 _Sigla · Maschera di Venezia (II)_
+- 10:41 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 10:44 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 10:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 10:50 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 10:55 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
 - 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (13:52)
 - 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
 - 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (15:53)
@@ -2857,277 +2870,277 @@ Discoteca della stazione: 203 brani (121 canzoni, 82 strumentali), 11 h 13 min d
 **Mondo letterario**
 
 - 11:32 📻 _Sigla · La profondità dell'amore_
-- 11:33 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 11:36 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 11:39 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 11:43 📻 _Sigla · La pioggia_
-- 11:43 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
-- 11:46 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 11:50 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 11:53 𝄞 Passioni · _Presentimento_ (2:53)
-- 11:56 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 11:33 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 11:36 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 11:39 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 11:42 📻 _Sigla · La pioggia_
+- 11:42 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
+- 11:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 11:49 𝄞 La statua piange · _Amore del nord_ (2:29)
+- 11:52 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 11:55 ♪ Ti ricordi? · _Onde d'amore_ (3:26)
+- 11:59 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
 
 **Pagine in onda**
 
-- 12:00 📻 _Sigla · Inno di Verdegrado_
-- 12:00 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 12:03 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 12:07 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 12:10 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:13 𝄞 Vola · _Cuore di drago_ (2:39)
-- 12:15 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 12:20 📻 _Sigla · Maschera di Venezia (II)_
-- 12:20 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 12:24 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 12:26 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 12:30 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 12:34 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 12:38 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 12:42 📻 _Sigla · Onde d'amore (tema)_
-- 12:42 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 12:45 𝄞 Tempeste del cuore · _Il mondo dipinto_ (2:49)
-- 12:48 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 12:51 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 12:54 ♪ Primavera · _Anima italiana_ (3:27)
-- 12:58 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 12:03 📻 _Sigla · Onde d'amore (tema)_
+- 12:03 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 12:06 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 12:09 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 12:12 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 12:14 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 12:19 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 12:21 📻 _Sigla · La profondità dell'amore_
+- 12:21 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 12:26 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
+- 12:30 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 12:35 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 12:38 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 12:42 📻 _Sigla · La pioggia_
+- 12:42 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
+- 12:45 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 12:48 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 12:52 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+- 12:54 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 12:57 𝄞 Torneremo · _Presentimento_ (4:02)
 
 **Mezzogiorno**
 
-- 13:01 📻 _Sigla · La profondità dell'amore_
-- 13:01 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 13:04 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 13:07 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 13:11 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 13:16 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 13:19 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 13:22 📻 _Sigla · La pioggia_
-- 13:22 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 13:26 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 13:29 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 13:32 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 13:35 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 13:38 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 13:41 📻 _Sigla · Il segreto verde_
-- 13:41 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 13:45 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 13:48 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 13:51 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 13:54 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 13:57 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 13:02 📻 _Sigla · Il segreto verde_
+- 13:02 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 13:04 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 13:07 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 13:10 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 13:13 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 13:16 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
+- 13:20 📻 _Sigla · Il tocco della verità_
+- 13:20 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 13:23 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 13:28 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 13:32 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 13:34 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
+- 13:37 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 13:41 📻 _Sigla · Penombra misteriosa_
+- 13:41 ♪ Primavera · _Anima italiana_ (3:27)
+- 13:45 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 13:48 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 13:50 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 13:53 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 13:56 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 13:59 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
 
 **Pomeriggio a tutto ritmo**
 
-- 14:01 📻 _Sigla · Il tocco della verità_
-- 14:01 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
-- 14:05 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 14:09 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 14:13 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 14:15 ♪ Il destino · _Onde d'amore_ (3:17)
-- 14:19 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 14:22 📻 _Sigla · Penombra misteriosa_
-- 14:22 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 14:27 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 14:30 𝄞 Anime ribelli · _Presentimento_ (4:17)
-- 14:35 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
-- 14:38 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
-- 14:54 📻 _Sigla · Inno di Verdegrado_
-- 14:54 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 14:58 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
-- 15:01 📻 _Sigla · Maschera di Venezia (II)_
-- 15:01 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 15:05 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 15:08 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 15:11 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 15:14 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 15:17 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 15:20 📻 _Sigla · Onde d'amore (tema)_
-- 15:21 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 15:24 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 15:27 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 15:30 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 15:33 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 15:36 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 15:39 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 15:44 📻 _Sigla · La profondità dell'amore_
-- 15:44 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 15:48 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 15:52 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 15:54 𝄞 La donna di petali · _La donna di petali_ (2:43)
-- 15:57 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 16:01 📻 _Sigla · La pioggia_
-- 16:01 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 16:04 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 16:08 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 16:11 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-- 16:15 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 16:18 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 16:20 📻 _Sigla · Il segreto verde_
-- 16:20 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 16:24 𝄞 I giusti · _Presentimento_ (3:24)
-- 16:28 ♪ Due parole potenti · _Onde d'amore_ (2:31)
-- 16:30 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 16:33 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 16:38 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 16:41 📻 _Sigla · Il tocco della verità_
-- 16:41 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 16:45 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 16:48 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 16:52 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 16:56 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 17:00 📻 _Sigla · Penombra misteriosa_
-- 17:00 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 17:03 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 17:06 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 17:08 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 17:11 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 17:14 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
-- 17:17 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 17:20 📻 _Sigla · Inno di Verdegrado_
-- 17:20 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 17:23 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 17:27 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
-- 17:31 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 17:34 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 17:37 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 17:41 📻 _Sigla · Maschera di Venezia (II)_
-- 17:42 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 17:45 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 17:49 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 17:53 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 17:56 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 14:02 📻 _Sigla · Inno di Verdegrado_
+- 14:02 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 14:05 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 14:10 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 14:14 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
+- 14:17 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 14:22 📻 _Sigla · Maschera di Venezia (II)_
+- 14:22 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 14:25 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 14:28 ♪ Il destino · _Onde d'amore_ (3:17)
+- 14:31 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 14:34 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 14:39 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
+- 14:54 📻 _Sigla · Onde d'amore (tema)_
+- 14:55 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 14:58 𝄞 Anime ribelli · _Presentimento_ (4:17)
+- 15:03 📻 _Sigla · La profondità dell'amore_
+- 15:03 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 15:06 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 15:10 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
+- 15:13 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 15:16 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 15:20 📻 _Sigla · La pioggia_
+- 15:20 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 15:23 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 15:26 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 15:29 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 15:32 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
+- 15:36 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 15:39 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 15:42 📻 _Sigla · Il segreto verde_
+- 15:42 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 15:45 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 15:48 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 15:51 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
+- 15:55 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 15:59 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 16:03 📻 _Sigla · Il tocco della verità_
+- 16:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 16:07 𝄞 La città insidiata · _La voce_ (3:28)
+- 16:10 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 16:13 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 16:16 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 16:19 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 16:22 📻 _Sigla · Penombra misteriosa_
+- 16:22 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 16:25 ♪ Controcorrente · _Onde d'amore_ (2:48)
+- 16:28 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 16:31 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 16:35 𝄞 I giusti · _Presentimento_ (3:24)
+- 16:39 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 16:43 📻 _Sigla · Inno di Verdegrado_
+- 16:44 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 16:46 ♪ Il destino · _Onde d'amore_ (3:17)
+- 16:50 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 16:53 ♪ Primavera · _Anima italiana_ (3:27)
+- 16:57 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 17:00 📻 _Sigla · Maschera di Venezia (II)_
+- 17:00 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 17:03 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 17:07 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 17:10 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
+- 17:13 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
+- 17:16 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 17:20 📻 _Sigla · Onde d'amore (tema)_
+- 17:20 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 17:23 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 17:27 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 17:30 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 17:33 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 17:35 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
+- 17:39 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 17:43 📻 _Sigla · La profondità dell'amore_
+- 17:44 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 17:47 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 17:50 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 17:54 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 17:57 𝄞 Verdegrado · _Onde d'amore_ (3:38)
 
 **Serata d'amore**
 
-- 18:01 📻 _Sigla · Onde d'amore (tema)_
-- 18:01 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 18:05 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 18:09 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 18:11 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 18:14 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 18:17 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 18:20 📻 _Sigla · La profondità dell'amore_
-- 18:21 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 18:24 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 18:27 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 18:32 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 18:35 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
-- 18:37 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 18:41 📻 _Sigla · La pioggia_
-- 18:42 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:44 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 18:49 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 18:52 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 18:54 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 18:58 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 19:01 📻 _Sigla · Il segreto verde_
-- 19:01 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 19:05 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 19:08 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 19:12 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 19:15 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 19:18 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 19:22 📻 _Sigla · Il tocco della verità_
-- 19:22 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 19:25 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 19:28 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 19:31 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 19:34 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 19:38 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 19:41 📻 _Sigla · Penombra misteriosa_
-- 19:41 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 19:44 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 19:46 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 19:50 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 19:53 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 19:56 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 19:59 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 20:02 📻 _Sigla · Inno di Verdegrado_
-- 20:02 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 20:05 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 20:08 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 20:13 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 20:16 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 20:20 📻 _Sigla · Maschera di Venezia (II)_
-- 20:20 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 20:23 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 20:26 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 20:28 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 20:33 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 20:36 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 20:39 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 20:43 📻 _Sigla · Onde d'amore (tema)_
-- 20:43 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 20:47 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
-- 20:50 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 20:53 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 20:56 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 20:59 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
+- 18:01 📻 _Sigla · La pioggia_
+- 18:01 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 18:05 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 18:09 ♪ Amore mio · _Anima italiana_ (2:53)
+- 18:12 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 18:14 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 18:17 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 18:19 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 18:23 📻 _Sigla · Il segreto verde_
+- 18:23 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 18:26 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 18:29 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 18:33 🎙 **Pagine in onda: «Onde d'amore»** (2:48)
+- 18:36 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 18:40 📻 _Sigla · Il tocco della verità_
+- 18:40 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 18:44 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
+- 18:47 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 18:50 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
+- 18:52 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 18:55 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 18:58 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
+- 19:02 📻 _Sigla · Penombra misteriosa_
+- 19:02 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 19:06 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 19:10 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 19:14 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 19:18 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 19:20 📻 _Sigla · Inno di Verdegrado_
+- 19:21 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 19:23 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 19:26 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 19:29 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 19:32 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 19:35 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 19:39 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 19:44 📻 _Sigla · Maschera di Venezia (II)_
+- 19:44 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 19:48 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 19:51 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 19:55 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 19:57 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 20:01 📻 _Sigla · Onde d'amore (tema)_
+- 20:01 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 20:03 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 20:07 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 20:10 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 20:14 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 20:17 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 20:21 📻 _Sigla · La profondità dell'amore_
+- 20:21 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 20:25 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 20:29 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 20:33 ♪ Il quaderno · _Onde d'amore_ (4:22)
+- 20:37 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 20:41 📻 _Sigla · La pioggia_
+- 20:42 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 20:46 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 20:50 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
+- 20:53 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
+- 20:55 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 20:59 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
 
 **L'ora internazionale**
 
-- 21:02 📻 _Sigla · La profondità dell'amore_
-- 21:02 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:06 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:10 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:13 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:16 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:20 📻 _Sigla · La pioggia_
-- 21:20 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:23 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:27 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:29 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:33 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:36 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:41 📻 _Sigla · Il segreto verde_
-- 21:41 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:44 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:47 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:50 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:53 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:57 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:01 📻 _Sigla · Il segreto verde_
+- 21:02 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:05 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:09 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:12 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:17 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:20 📻 _Sigla · Il tocco della verità_
+- 21:21 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:24 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
+- 21:28 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
+- 21:30 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:34 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:37 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:40 📻 _Sigla · Penombra misteriosa_
+- 21:40 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
+- 21:44 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:46 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:50 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
+- 21:53 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
+- 21:56 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
 
 **Notte di insonnia**
 
-- 22:00 📻 _Sigla · Onde d'amore (tema)_
-- 22:01 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 22:03 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 22:07 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 22:11 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 22:13 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 22:18 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 22:01 📻 _Sigla · Onde d'amore (tema)_
+- 22:01 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
+- 22:04 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 22:09 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 22:13 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
+- 22:16 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
 - 22:21 📻 _Sigla · La profondità dell'amore_
-- 22:21 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 22:25 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 22:37 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 22:40 📻 _Sigla · La pioggia_
-- 22:41 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 22:44 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 22:48 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 22:51 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 22:55 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 22:58 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 23:00 📻 _Sigla · Onde d'amore (tema)_
-- 23:00 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 23:03 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 23:07 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 23:10 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 23:14 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
-- 23:16 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 23:20 📻 _Sigla · La profondità dell'amore_
-- 23:20 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 23:24 ♪ Prigioniera del Deserto — La Donna in Rosa · _Nuove canzoni_ (3:12)
-- 23:28 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
-- 23:31 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 23:35 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 23:38 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
+- 22:21 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 22:24 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 22:28 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 22:32 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 22:36 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 22:39 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 22:42 📻 _Sigla · La pioggia_
+- 22:42 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 22:46 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 22:49 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 22:52 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 22:55 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 22:58 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 23:01 📻 _Sigla · Onde d'amore (tema)_
+- 23:02 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 23:06 ♪ Amore mio · _Anima italiana_ (2:53)
+- 23:09 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 23:13 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 23:16 𝄞 Passioni · _Presentimento_ (2:53)
+- 23:19 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
+- 23:22 📻 _Sigla · La profondità dell'amore_
+- 23:22 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:25 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
+- 23:29 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
+- 23:32 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 23:34 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 23:37 𝄞 Sotto la luna · _Amore del nord_ (3:20)
 - 23:41 📻 _Sigla · La pioggia_
-- 23:42 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 23:46 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 23:50 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 23:53 ♪ Amore mio · _Anima italiana_ (2:53)
-- 23:56 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 23:41 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+- 23:43 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 23:47 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 23:49 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 23:53 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 23:57 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
 
 ## Domenica
 
@@ -3617,35 +3630,34 @@ Discoteca della stazione: 203 brani (121 canzoni, 82 strumentali), 11 h 13 min d
 - 22:17 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
 - 22:21 📻 _Sigla · La pioggia_
 - 22:21 ♪ Il destino · _Onde d'amore_ (3:17)
-- 22:25 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 22:30 𝄞 Lezione di italiano · _Lezione di italiano_ (3:20)
-- 22:33 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 22:37 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 22:39 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 22:44 📻 _Sigla · Onde d'amore (tema)_
-- 22:44 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 22:48 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
-- 22:51 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
-- 22:56 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 23:00 📻 _Sigla · La profondità dell'amore_
-- 23:00 ♪ Amore mio · _Anima italiana_ (2:53)
-- 23:03 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 23:07 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 23:10 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 23:13 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 23:17 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 23:19 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 23:23 📻 _Sigla · La pioggia_
-- 23:23 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 23:27 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:29 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 23:33 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 23:36 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 23:40 📻 _Sigla · Onde d'amore (tema)_
-- 23:41 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 23:44 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 23:48 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 23:51 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 23:54 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 23:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 23:59 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 22:25 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
+- 22:29 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
+- 22:32 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 22:35 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 22:38 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 22:41 📻 _Sigla · Onde d'amore (tema)_
+- 22:41 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 22:44 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
+- 22:47 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 22:51 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 22:54 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
+- 22:58 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 23:01 📻 _Sigla · La profondità dell'amore_
+- 23:02 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 23:05 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 23:09 ♪ Onde d'amore · _Anima italiana_ (3:08)
+- 23:12 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 23:17 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 23:20 📻 _Sigla · La pioggia_
+- 23:20 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 23:24 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 23:28 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 23:32 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 23:36 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 23:39 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 23:42 📻 _Sigla · Onde d'amore (tema)_
+- 23:42 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 23:45 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 23:48 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 23:52 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 23:56 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
