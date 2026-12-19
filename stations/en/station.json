@@ -113,7 +113,7 @@
   ]
  },
  "rules": {
-  "_note": "Hay pocas canciones en inglés (6; 19-dic: «Paper Fox» y «The Rain That Remembers», inspiradas en «Волны любви»): cada una hasta 5 veces por día y al menos una vez (dailyTracks); el resto, instrumentales.",
+  "_note": "Hay pocas canciones en inglés (7; 19-dic: «Paper Fox», «The Rain That Remembers» y «Two Staircases», inspiradas en «Волны любви»): cada una hasta 5 veces por día y al menos una vez (dailyTracks); el resto, instrumentales.",
   "songSeparationMin": 90,
   "maxPerDay": 5,
   "maxSameWorldInRow": 2,
@@ -128,7 +128,8 @@
    "en-new-let-me-dream",
    "en-new-in-the-moonlight",
    "en-new-paper-fox",
-   "en-new-the-rain-that-remembers"
+   "en-new-the-rain-that-remembers",
+   "en-new-two-staircases"
   ]
  },
  "dayparts": [
