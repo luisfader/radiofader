@@ -10316,6 +10316,24 @@
    "mood": "M",
    "duration": 233,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/waves-of-love.mp3"
+  },
+  {
+   "id": "ru-new-volny-nad-sineej",
+   "title": "Волны над Синеей",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 206,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/volny-nad-sineej.mp3"
   }
  ]
 }
