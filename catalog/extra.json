@@ -5335,6 +5335,25 @@
    "mood": "M",
    "duration": 201,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/two-staircases.mp3"
+  },
+  {
+   "id": "en-new-glass-silence",
+   "title": "Glass Silence",
+   "artist": "Waves of Love",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 172,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/glass-silence.mp3"
   }
  ],
  "blocked": [
