@@ -1770,6 +1770,25 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/horizonte.mp3"
   },
   {
+   "id": "nostalgia-misterio-triste",
+   "title": "Misterio triste",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "nostalgia",
+   "duration": 230,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/misterio-triste.mp3"
+  },
+  {
    "id": "nostalgia-album-ecos",
    "title": "Ecos",
    "artist": "Luis Fader",
