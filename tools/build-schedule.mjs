@@ -32,7 +32,8 @@ const pickWeighted = (arr, w) => { const ws = arr.map(w); const sum = ws.reduce(
 // ---------- фонотека станции ----------
 const M = S.music;
 // треки передач (track.program): звучат только в своей передаче (daypart.program), в начале часа
-const progTracks = music.filter(t => t.program);
+// music.excludeTracks тоже действует на треки передач (2026-12-19: «Misterio triste» — только в «Ностальгии» ru)
+const progTracks = music.filter(t => t.program && !(M.excludeTracks || []).includes(t.id));
 // music.allowShort: id треков, которым можно быть короче minDuration (Луис, 2026-12-14: «Tristeza y alegría», 1:07)
 // music.rotateProgramTracks: id треков передач (track.program), которые всё же звучат в общей ротации (Луис, 2026-12-15: «Спасибо, друзья!»)
 const pool = music.filter(t => (!t.program || (M.rotateProgramTracks || []).includes(t.id)) &&
