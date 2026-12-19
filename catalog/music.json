@@ -10199,6 +10199,25 @@
    "mood": "M",
    "duration": 200,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/the-rain-that-remembers.mp3"
+  },
+  {
+   "id": "en-new-two-staircases",
+   "title": "Two Staircases",
+   "artist": "Waves of Love",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 201,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/two-staircases.mp3"
   }
  ]
 }
