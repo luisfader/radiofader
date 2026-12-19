@@ -10297,6 +10297,25 @@
    "program": "nights-to-dream",
    "duration": 268,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-night-of-my-insomnia.mp3"
+  },
+  {
+   "id": "en-new-waves-of-love",
+   "title": "Waves of Love",
+   "artist": "Waves of Love",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 233,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/waves-of-love.mp3"
   }
  ]
 }
