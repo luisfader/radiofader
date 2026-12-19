@@ -15,7 +15,7 @@
   if (!RF) return;
   const { S, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc } = RF;
   const DAY = 86400, ANUNCIO_MS = 10000, MAX_EVENTOS = 3;
-  const lang = S.lang === "es" || S.lang === "it" ? S.lang : "ru";
+  const lang = S.lang === "es" || S.lang === "it" || S.lang === "en" ? S.lang : "ru";
 
   // Mismo proyecto de Supabase que luisfadermusica/app.js (clave pública, solo lee el ranking ya contado)
   const RANKING = { url: "https://nvhzkbbjskibqotiwqee.supabase.co", key: "sb_publishable_kn8ScAq4TfpjyNsYh0gUdA_Wgp5LsOo" };
@@ -37,6 +37,13 @@
       plays: n => n + (n === 1 ? " ascolto" : " ascolti"), site: "Ascoltali su LuisFaderMusica →",
       prev: "Annuncio precedente", nextA: "Annuncio successivo", pick: n => "Vedi l'annuncio " + n,
       h: "h", m: "min", special: "Programma speciale", pod: "Podcast", talk: "Programma", hl: "In evidenza",
+    },
+    en: {
+      head: "Announcements", soon: "Coming up", onAir: "On air now", today: "Today", tomorrow: "Tomorrow",
+      inT: d => "in " + d, top: "Most played on LuisFaderMusica", week: "this week", ever: "all time",
+      plays: n => n + (n === 1 ? " play" : " plays"), site: "Listen on LuisFaderMusica →",
+      prev: "Previous announcement", nextA: "Next announcement", pick: n => "Show announcement " + n,
+      h: "h", m: "min", special: "Special", pod: "Podcast", talk: "Show", hl: "Don't miss",
     },
     ru: {
       head: "Анонсы", soon: "Скоро в эфире", onAir: "Сейчас в эфире", today: "Сегодня", tomorrow: "Завтра",

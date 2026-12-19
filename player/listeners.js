@@ -9,7 +9,7 @@
   const BROKER = new URLSearchParams(location.search).get("presence") || "wss://broker.hivemq.com:8884/mqtt";
   const LIB = "https://cdn.jsdelivr.net/npm/mqtt@5.17.0/dist/mqtt.min.js";
   const BEAT = 60e3, STALE = 150e3; // latido cada minuto; sin latido en 2,5 min = ya no está
-  const TEXT = { ru: "Сейчас слушают", es: "Escuchando ahora", it: "In ascolto ora" };
+  const TEXT = { ru: "Сейчас слушают", es: "Escuchando ahora", it: "In ascolto ora", en: "Listening now" };
 
   window.RadioFaderListeners = function start(station, lang) {
     const el = document.createElement("div");

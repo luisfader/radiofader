@@ -3,7 +3,7 @@
   const dialog = document.createElement("dialog");
   if (!gallery || typeof dialog.showModal !== "function") return;
 
-  const closeLabels = { es: "Cerrar afiche", it: "Chiudi locandina", ru: "Закрыть афишу" };
+  const closeLabels = { es: "Cerrar afiche", it: "Chiudi locandina", en: "Close poster", ru: "Закрыть афишу" };
   const closeLabel = closeLabels[document.documentElement.lang] || "Close poster";
   dialog.className = "poster-dialog";
   dialog.innerHTML = '<form method="dialog"><button type="submit" autofocus>×</button></form><img alt="">';

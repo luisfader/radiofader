@@ -9,14 +9,15 @@
     { id: "onde", path: "../onde/", name: "Волны любви", note: "музыка романа" },
     { id: "faderok", path: "../faderok/", name: "Faderok", note: "только рок" },
     { id: "tango", path: "../tango/", name: "Radio Tango", note: "solo tango" },
+    { id: "en", path: "../en/", name: "Fader Waves", note: "in English" },
     // radio aparte (repo luisfader31/luisfadermusica): link absoluto y nota en el idioma de la página
     { id: "instrumental", href: "https://luisfader31.github.io/luisfadermusica/", name: "Radio Fader · instrumental",
-      note: { ru: "инструментал", es: "instrumental", it: "strumentale" } },
+      note: { ru: "инструментал", es: "instrumental", it: "strumentale", en: "instrumental" } },
     // radio aparte (repo luisfader31/romantika)
     { id: "romantika", href: "https://luisfader31.github.io/romantika/", name: "Luz romántica",
-      note: { ru: "романтика", es: "romántica", it: "romantica" } },
+      note: { ru: "романтика", es: "romántica", it: "romantica", en: "romantic" } },
   ];
-  const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio" };
+  const LABEL = { ru: "Сменить радио", es: "Cambiar de radio", it: "Cambia radio", en: "Change station" };
   const lang = (document.documentElement.lang || "es").slice(0, 2);
   const m = (document.body.dataset.station || "").match(/stations\/([^/]+)/);
   const current = m ? m[1] : null;
@@ -47,7 +48,7 @@
   const list = document.createElement("ul");
   list.hidden = true;
   // primero, volver al portal con todas las radios
-  const HOME = { ru: "Все радио", es: "Todas las radios", it: "Tutte le radio" };
+  const HOME = { ru: "Все радио", es: "Todas las radios", it: "Tutte le radio", en: "All stations" };
   const hli = document.createElement("li");
   const ha = document.createElement("a");
   ha.href = new URL("../", here).href;
