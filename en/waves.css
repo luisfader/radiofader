@@ -102,3 +102,25 @@ body.fw {
 @media (prefers-reduced-motion: reduce) {
   .fw-hero-img, .fw-sea path, .fw .dot, .fw.on .fw-eq i { animation: none; }
 }
+
+/* bloque fijado: canción de la semana con material de estudio (pinned.js) */
+.fw .fw-pin { margin-top: 20px; display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 24px; align-items: center;
+  border-color: rgba(255, 214, 120, .4); background: linear-gradient(120deg, rgba(40, 52, 110, .85), rgba(9, 32, 52, .85) 60%); }
+.fw-pin-art { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 10px 30px rgba(0, 0, 0, .4); transform: rotate(-2deg); transition: transform .4s; }
+.fw-pin.playing .fw-pin-art { transform: rotate(0) scale(1.03); }
+.fw-pin-kicker { margin: 0 0 4px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #ffd678; }
+.fw-pin h2 { margin: 0 0 8px; font-size: clamp(24px, 3.2vw, 34px); letter-spacing: -.02em; }
+.fw-pin-text { margin: 0 0 14px; color: #cfe3ef; }
+.fw-pin-player { display: flex; align-items: center; gap: 14px; }
+.fw-pin-play { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; font-size: 18px; color: #241a00;
+  background: linear-gradient(135deg, #ffe39a, #ffc24d); box-shadow: 0 6px 20px rgba(255, 200, 80, .35); }
+.fw-pin-play:hover { filter: brightness(1.06); }
+.fw-pin-track { flex: 1; min-width: 0; }
+.fw-pin-bar { height: 8px; border-radius: 8px; background: rgba(255, 255, 255, .1); overflow: hidden; cursor: pointer; }
+.fw-pin-bar div { height: 100%; width: 0; background: linear-gradient(90deg, #ffd678, #ff9f8a); }
+.fw-pin-time { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+.fw-pin-note { margin: 10px 0 12px; font-size: 13px; color: var(--muted); }
+.fw-pin-pdf { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px; text-decoration: none; font-weight: 600;
+  color: #04121f; background: var(--accent2); }
+.fw-pin-pdf:hover { filter: brightness(1.08); }
+@media (max-width: 640px) { .fw .fw-pin { grid-template-columns: 1fr; } .fw-pin-art { max-width: 220px; } }

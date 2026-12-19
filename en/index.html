@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../player/style.css">
-<link rel="stylesheet" href="waves.css?v=20261219">
+<link rel="stylesheet" href="waves.css?v=20261219pin">
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#04121f">
 <link rel="icon" type="image/png" sizes="32x32" href="../app/favicon-32.png">
@@ -57,6 +57,27 @@
     </div>
   </section>
 
+  <section class="fw-pin" id="pin-moon" data-until="2026-12-26" aria-labelledby="pin-moon-t">
+    <!-- Luis, 2026-12-19: canción fijada una semana (hasta el 26-dic inclusive, hora de Moscú) con el material para estudiar inglés.
+         Tiene su propio reproductor: al darle play se pausa la radio, y si vuelve la radio se pausa la canción (pinned.js). -->
+    <img class="fw-pin-art" src="art/the-moon-goes-on-and-on.webp" width="360" height="360" alt="Crayon drawing of a big yellow moon over a striped sea and a sandy shore.">
+    <div class="fw-pin-body">
+      <p class="fw-pin-kicker">📌 Song of the week · learn English with a song</p>
+      <h2 id="pin-moon-t">The Moon Goes On and On</h2>
+      <p class="fw-pin-text">A slow jazz song about a night by the sea. Listen, read the lyrics and practise: words about the sea and the moon, the Present Simple and <i>will / won't</i>. Level A1–A2.</p>
+      <div class="fw-pin-player">
+        <button type="button" class="fw-pin-play" aria-label="Play the song">▶</button>
+        <div class="fw-pin-track">
+          <div class="fw-pin-bar"><div></div></div>
+          <div class="fw-pin-time"><span class="cur">0:00</span><span class="dur">4:32</span></div>
+        </div>
+      </div>
+      <p class="fw-pin-note">Playing the song pauses the radio. Press ▶ Listen to go back to the live radio.</p>
+      <a class="fw-pin-pdf" href="materials/The-Moon-Goes-On-and-On-урок-по-песне-материалы.pdf" target="_blank" rel="noopener">📄 Study materials (PDF)</a>
+      <audio preload="none" src="../audio/music/en/the-moon-goes-on-and-on.mp3"></audio>
+    </div>
+  </section>
+
   <div class="fw-cols">
     <section>
       <h3 id="nextH">Up next</h3>
@@ -70,5 +91,6 @@
   </div>
 </main>
 <script src="../player/player.js?v=20261219faderwaves"></script>
+<script src="pinned.js?v=20261219"></script>
 </body>
 </html>
