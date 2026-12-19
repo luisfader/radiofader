@@ -186,6 +186,32 @@
      "en-new-the-moon-goes-on-and-on",
      "volny-2-04-tainstvennyj-polumrak"
     ]
+   },
+   "a-man-from-the-future-simple-en": {
+    "_note": "Luis, 2026-12-19: podcast «A Man from the Future in Simple English» cortado en 4 partes (en pausas) con la música de la novela entre partes: «Come with me to the future, baby!», «We Will Return» (instrumental: la novela solo tiene dos canciones) y «Are You Available?».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-1.mp3",
+      "duration": 187.79
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-2.mp3",
+      "duration": 206.0
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-3.mp3",
+      "duration": 205.35
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-4.mp3",
+      "duration": 221.6
+     }
+    ],
+    "between": [
+     "future-1-come-with-me-to-the-future-baby",
+     "predchuvstvie-1-03-my-vernyomsya",
+     "future-1-are-you-available"
+    ]
    }
   },
   "_noteTheDate": "Luis, 2026-12-19: podcast sobre la novela «The Date» en «Novels», todos los días 16:00 MSK (hora elegida por Claude) + special 16:00–16:30."
@@ -375,6 +401,55 @@
    "pattern": "SSI",
    "instrumental": 0.33,
    "podcasts": 0
+  },
+  {
+   "days": [
+    0
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "name": "Novels",
+   "from": "10:00",
+   "to": "10:30",
+   "desc": "Luis Fader's novels in English. Today: «A Man from the Future» in simple English, a podcast about Alex, Moscow in 3024 and a red time machine, with the songs of the novel between the parts.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "name": "Novels",
+   "from": "21:00",
+   "to": "21:30",
+   "desc": "Luis Fader's novels in English. Today: «A Man from the Future» in simple English, a podcast about Alex, Moscow in 3024 and a red time machine, with the songs of the novel between the parts.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
   }
- ]
+ ],
+ "datedOverrides": {
+  "2026-12-20": {
+   "_note": "Luis, 2026-12-19: estreno de «A Man from the Future in Simple English» el domingo 20-dic a las 10:00 MSK (después del capítulo 1 de las 09:00) y a las 21:00 MSK (franja libre), dentro de «Novels».",
+   "podcastsAdd": [
+    {
+     "id": "a-man-from-the-future-simple-en",
+     "at": "10:00",
+     "highlight": true
+    },
+    {
+     "id": "a-man-from-the-future-simple-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  }
+ }
 }
