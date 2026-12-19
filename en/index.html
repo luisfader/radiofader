@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../player/style.css">
-<link rel="stylesheet" href="waves.css?v=20261219pin">
+<link rel="stylesheet" href="waves.css?v=20261219menu">
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#04121f">
 <link rel="icon" type="image/png" sizes="32x32" href="../app/favicon-32.png">
@@ -23,16 +23,18 @@
 </head>
 <body class="fw" data-station="../stations/en/">
 <header class="fw-hero">
-  <img class="fw-hero-img" src="art/fader-waves.webp" width="960" height="640" alt="" fetchpriority="high">
+  <div class="fw-hero-bg" aria-hidden="true">
+    <img class="fw-hero-img" src="art/fader-waves.webp" width="960" height="640" alt="" fetchpriority="high">
+    <svg class="fw-sea" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="w1" d="M0 60 C 240 20 480 100 720 60 S 1200 20 1440 60 V120 H0Z"/>
+      <path class="w2" d="M0 80 C 240 50 480 110 720 80 S 1200 50 1440 80 V120 H0Z"/>
+      <path class="w3" d="M0 96 C 240 80 480 116 720 96 S 1200 80 1440 96 V120 H0Z"/>
+  </svg>
+  </div>
   <div class="fw-hero-in">
     <div class="logo"><span class="dot"></span><h1 id="name">Fader Waves</h1></div>
     <p id="tagline"></p>
   </div>
-  <svg class="fw-sea" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path class="w1" d="M0 60 C 240 20 480 100 720 60 S 1200 20 1440 60 V120 H0Z"/>
-    <path class="w2" d="M0 80 C 240 50 480 110 720 80 S 1200 50 1440 80 V120 H0Z"/>
-    <path class="w3" d="M0 96 C 240 80 480 116 720 96 S 1200 80 1440 96 V120 H0Z"/>
-  </svg>
 </header>
 
 <main class="wrap">
