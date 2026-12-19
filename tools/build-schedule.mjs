@@ -587,7 +587,7 @@ const TR = TRJ.names || {}, TRID = TRJ.ids || {};
 for (const [id, x] of Object.entries(library)) if (TRID[id]) x.title = TRID[id];
 // «descs»: descripción por id (Luis, 2026-12-19: Fader Waves, la clase de inglés con descripción en inglés)
 for (const [id, d] of Object.entries(TRJ.descs || {})) if (library[id]) library[id].desc = d;
-for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && TR[x[k]]) x[k] = TR[x[k]];
+for (const x of Object.values(library)) for (const k of ["title", "artist", "from", "issue"]) if (x[k] && TR[x[k]]) x[k] = TR[x[k]];
 if (S.lang !== "ru") for (const x of Object.values(library)) for (const k of ["title", "artist", "from"]) if (x[k] && /[а-яё]/i.test(x[k])) console.warn(`без перевода (${k}): ${x[k]} → добавьте в ${dir}/translations.json`);
 
 const out = {

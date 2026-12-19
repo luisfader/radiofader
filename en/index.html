@@ -7,10 +7,13 @@
 <meta name="description" content="Fader Waves: Radio Fader in English. Songs in English, instrumentals from all of Luis Fader's worlds and a daily English lesson, around the clock.">
 <meta property="og:title" content="Fader Waves">
 <meta property="og:image" content="art/fader-waves.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../player/style.css">
-<link rel="stylesheet" href="../ru/studio.css">
+<link rel="stylesheet" href="waves.css?v=20261219">
 <link rel="manifest" href="../manifest.webmanifest">
-<meta name="theme-color" content="#0b1424">
+<meta name="theme-color" content="#04121f">
 <link rel="icon" type="image/png" sizes="32x32" href="../app/favicon-32.png">
 <link rel="apple-touch-icon" href="../app/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,39 +21,43 @@
 <meta name="apple-mobile-web-app-title" content="Radio Fader">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
-<body class="radio-studio" data-station="../stations/en/">
-<main class="wrap">
-  <header class="station-header">
-    <div>
-      <div class="logo"><span class="dot"></span><h1 id="name">Fader Waves</h1></div>
-      <p id="tagline"></p>
-    </div>
-  </header>
-
-  <div class="studio-layout">
-    <img class="studio-art" src="art/fader-waves.webp" width="960" height="640"
-         alt="Alex from the novel «A Man from the Future» in a workshop of the future, next to a red time machine."
-         fetchpriority="high">
-    <section class="onair">
-      <div class="live"><span class="pulse"></span> <span>Live</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
-      <h2 id="program"></h2>
-      <p id="programDesc" class="muted"></p>
-      <div class="now">
-        <div id="kind" class="kind"></div>
-        <div id="title" class="title"></div>
-        <div id="from" class="muted"></div>
-        <p id="desc" class="desc"></p>
-        <div class="progress"><div id="bar"></div></div>
-        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
-      </div>
-      <div class="controls">
-        <button id="play" class="play">▶ Listen</button>
-        <input id="vol" type="range" min="0" max="1" step="0.01">
-      </div>
-    </section>
+<body class="fw" data-station="../stations/en/">
+<header class="fw-hero">
+  <img class="fw-hero-img" src="art/fader-waves.webp" width="960" height="640" alt="" fetchpriority="high">
+  <div class="fw-hero-in">
+    <div class="logo"><span class="dot"></span><h1 id="name">Fader Waves</h1></div>
+    <p id="tagline"></p>
   </div>
+  <svg class="fw-sea" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="w1" d="M0 60 C 240 20 480 100 720 60 S 1200 20 1440 60 V120 H0Z"/>
+    <path class="w2" d="M0 80 C 240 50 480 110 720 80 S 1200 50 1440 80 V120 H0Z"/>
+    <path class="w3" d="M0 96 C 240 80 480 116 720 96 S 1200 80 1440 96 V120 H0Z"/>
+  </svg>
+</header>
 
-  <div class="schedule-layout">
+<main class="wrap">
+  <section class="onair">
+    <div class="fw-top">
+      <div class="live"><span class="pulse"></span> <span>Live</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <div class="fw-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <h2 id="program"></h2>
+    <p id="programDesc" class="muted"></p>
+    <div class="now">
+      <div id="kind" class="kind"></div>
+      <div id="title" class="title"></div>
+      <div id="from" class="muted"></div>
+      <p id="desc" class="desc"></p>
+      <div class="progress"><div id="bar"></div></div>
+      <div class="row"><span id="time" class="muted"></span><span id="status" class="muted"></span></div>
+    </div>
+    <div class="controls">
+      <button id="play" class="play">▶ Listen</button>
+      <input id="vol" type="range" min="0" max="1" step="0.01" aria-label="Volume">
+    </div>
+  </section>
+
+  <div class="fw-cols">
     <section>
       <h3 id="nextH">Up next</h3>
       <ol id="next" class="next"></ol>
