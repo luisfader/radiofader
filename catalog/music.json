@@ -10257,6 +10257,46 @@
    "program": "nights-to-dream",
    "duration": 272,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/the-moon-goes-on-and-on.mp3"
+  },
+  {
+   "id": "en-new-rich-in-love",
+   "title": "Rich in Love",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "program": "nights-to-dream",
+   "duration": 202,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/rich-in-love.mp3"
+  },
+  {
+   "id": "en-new-in-the-night-of-my-insomnia",
+   "title": "In the Night of My Insomnia",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "L",
+   "program": "nights-to-dream",
+   "duration": 268,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-night-of-my-insomnia.mp3"
   }
  ]
 }

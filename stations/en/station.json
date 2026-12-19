@@ -76,7 +76,9 @@
   "fixed": [],
   "_noteExclude": "«Падение» (Caída) solo en Faderok (Luis, 2026-12-10). Disco «Onde d'amore» fuera: son los mismos instrumentales de «Волны любви» con otro nombre.",
   "rotateProgramTracks": [
-   "en-new-the-moon-goes-on-and-on"
+   "en-new-the-moon-goes-on-and-on",
+   "en-new-rich-in-love",
+   "en-new-in-the-night-of-my-insomnia"
   ]
  },
  "podcasts": {
@@ -162,7 +164,20 @@
    "en-new-the-rain-that-remembers",
    "en-new-two-staircases",
    "en-new-glass-silence",
-   "en-new-the-moon-goes-on-and-on"
+   "en-new-the-moon-goes-on-and-on",
+   "en-new-rich-in-love",
+   "en-new-in-the-night-of-my-insomnia"
+  ],
+  "trackRules": [
+   {
+    "_note": "Luis, 2026-12-19: «Rich in Love» e «In the Night of My Insomnia» (jazz) «para la noche»: en «Nights to Dream» y en la rotación solo de 20:00 a 05:00 MSK.",
+    "ids": [
+     "en-new-rich-in-love",
+     "en-new-in-the-night-of-my-insomnia"
+    ],
+    "from": "20:00",
+    "to": "05:00"
+   }
   ]
  },
  "dayparts": [
@@ -274,7 +289,7 @@
    "until": "2026-12-31"
   }
  ],
- "_noteNightsToDream": "Luis, 2026-12-19: programa «Noches para soñar» (Nights to Dream), jazz para la noche: todos los días 22:00–23:00 MSK (hora elegida por Claude). Abre con la pista del programa (program \"nights-to-dream\"): hoy «The Moon Goes On and On», que además suena en la rotación (rotateProgramTracks). Jazz nuevo: otra pista con program \"nights-to-dream\" en catalog/extra.json + music.json (y en rotateProgramTracks si también va en rotación).",
+ "_noteNightsToDream": "Luis, 2026-12-19: programa «Noches para soñar» (Nights to Dream), jazz para la noche: todos los días 22:00–23:00 MSK (hora elegida por Claude). Abre con la pista del programa (program \"nights-to-dream\"): «The Moon Goes On and On», «Rich in Love» e «In the Night of My Insomnia», que además suena en la rotación (rotateProgramTracks). Jazz nuevo: otra pista con program \"nights-to-dream\" en catalog/extra.json + music.json (y en rotateProgramTracks si también va en rotación).",
  "specials": [
   {
    "days": [
@@ -289,7 +304,7 @@
    "name": "Nights to Dream",
    "from": "22:00",
    "to": "23:00",
-   "desc": "Jazz for dreaming: the night opens with «The Moon Goes On and On», then soft songs and dreamy instrumentals.",
+   "desc": "Jazz for dreaming: «The Moon Goes On and On», «Rich in Love» and «In the Night of My Insomnia», then soft songs and dreamy instrumentals.",
    "moods": "LA",
    "pattern": "SSI",
    "instrumental": 0.33,
