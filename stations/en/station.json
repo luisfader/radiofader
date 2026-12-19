@@ -48,7 +48,9 @@
    "what": "What's on",
    "h": "h",
    "min": "min"
-  }
+  },
+  "part": "part",
+  "partOf": "of"
  },
  "music": {
   "_note": "Canciones cantadas en inglés + instrumentales de todos los mundos.",
@@ -141,9 +143,52 @@
      6
     ],
     "at": "09:00"
+   },
+   {
+    "id": "the-date-frank-en",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "16:00",
+    "highlight": true
    }
   ],
-  "_noteNovels": "Luis, 2026-12-19: programa fijo «Novelas» (Novels): su novela «A Man from the Future» en inglés, un capítulo por episodio. Todos los días 19:00 MSK y repetición 09:00 (horas elegidas por Claude). Capítulo nuevo: cambiar el id en los dos fixed (audio en audio/podcasts/en/, entrada en catalog/podcasts.json)."
+  "_noteNovels": "Luis, 2026-12-19: programa fijo «Novelas» (Novels): su novela «A Man from the Future» en inglés, un capítulo por episodio. Todos los días 19:00 MSK y repetición 09:00 (horas elegidas por Claude). Capítulo nuevo: cambiar el id en los dos fixed (audio en audio/podcasts/en/, entrada en catalog/podcasts.json).",
+  "split": {
+   "the-date-frank-en": {
+    "_note": "Luis, 2026-12-19: podcast «The Date: Frank's Secret Mystery» cortado en 4 partes (pausas) con música relacionada: «Are You Available?» (citas), «The Moon Goes On and On» (la mujer que le habla a la luna) y «Mysterious Twilight» (misterio).",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-1.mp3",
+      "duration": 323.71
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-2.mp3",
+      "duration": 266.76
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-3.mp3",
+      "duration": 153.81
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-4.mp3",
+      "duration": 180.17
+     }
+    ],
+    "between": [
+     "future-1-are-you-available",
+     "en-new-the-moon-goes-on-and-on",
+     "volny-2-04-tainstvennyj-polumrak"
+    ]
+   }
+  },
+  "_noteTheDate": "Luis, 2026-12-19: podcast sobre la novela «The Date» en «Novels», todos los días 16:00 MSK (hora elegida por Claude) + special 16:00–16:30."
  },
  "rules": {
   "_note": "Luis, 2026-12-19: las canciones en inglés suenan MÁS que los instrumentales aunque sean pocas → dayparts con pattern \"SSI\" (dos canciones, un instrumental), maxPerDay 30, separación 35 min. Al sumar canciones en inglés se puede volver a subir la separación.",
@@ -310,6 +355,25 @@
    "instrumental": 0.33,
    "podcasts": 0,
    "program": "nights-to-dream"
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Novels",
+   "from": "16:00",
+   "to": "16:30",
+   "desc": "Luis Fader's novels in English. Today: a podcast about «The Date», a comedy mystery about a detective and his very strange dates, with songs between the parts.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
   }
  ]
 }

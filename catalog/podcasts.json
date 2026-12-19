@@ -715,6 +715,17 @@
    "duration": 269.17,
    "desc": "Luis Fader's novel in English, chapter by chapter. Chapter 1: Moscow, the year 3024. Alex lives in a world without women, dreams of finding love and has a red time machine in his workshop.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-01.mp3"
+  },
+  {
+   "id": "the-date-frank-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "The Date: Frank's Secret Mystery",
+   "issue": "Novels · a podcast about «The Date» by Luis Fader",
+   "novel": "the-date",
+   "duration": 924.45,
+   "desc": "A podcast about Luis Fader's comedy mystery «The Date»: detective Frank Stevenson goes on one strange date after another to find the woman behind his brother's death. With songs about dates, the moon and mystery between the parts.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/the-date/the-date-frank-en-1.mp3"
   }
  ]
 }
