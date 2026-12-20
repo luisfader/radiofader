@@ -678,6 +678,27 @@
      "tango-tradicion-las-dos-reinas",
      "tango-tradicion-corazon-de-hojalata"
     ]
+   },
+   "natasha-hora-salvaje-es": {
+    "_note": "Luis, 2026-12-20: «Nátasha y la Hora Salvaje de Belgrado» («Páginas al aire», novela «Дикий час») — 3 partes cortadas en pausas (3:52 y 6:28); entre partes canciones en serbio de la novela: «Дивљи час» y «Моја тајна». Va en la rotación, como los otros episodios de «Páginas al aire».",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/natasha-hora-salvaje/natasha-hora-salvaje-es-1.mp3",
+      "duration": 232.31
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/natasha-hora-salvaje/natasha-hora-salvaje-es-2.mp3",
+      "duration": 155.61
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/natasha-hora-salvaje/natasha-hora-salvaje-es-3.mp3",
+      "duration": 200.25
+     }
+    ],
+    "between": [
+     "dikij-1-03-divlji-chas",
+     "dikij-1-01-moja-tajna"
+    ]
    }
   }
  },

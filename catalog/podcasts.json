@@ -546,6 +546,17 @@
    "src": "https://luisfader.github.io/podcasts/podcasts/el-tren-fantasma-es.mp3"
   },
   {
+   "id": "natasha-hora-salvaje-es",
+   "lang": "es",
+   "series": "Páginas al aire",
+   "title": "Nátasha y la Hora Salvaje de Belgrado",
+   "issue": "Páginas al aire · Episodio 2 · 21 de diciembre de 2026",
+   "novel": "dikij-chas",
+   "duration": 588.17,
+   "desc": "Nátasha y «La hora salvaje»: la novela de Luis Fader que transcurre en Belgrado. Entre partes, canciones en serbio de la novela.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/natasha-hora-salvaje/natasha-hora-salvaje-es-1.mp3"
+  },
+  {
    "id": "i-sorrisi-di-sinea-it",
    "lang": "it",
    "series": "Pagine in onda",
