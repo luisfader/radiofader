@@ -66,12 +66,14 @@
    "tango-argentino"
   ],
   "excludeTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "predchuvstvie-pasiones-presentimiento",
    "predchuvstvie-2-3-tu-regreso",
    "predchuvstvie-2-3-ausente-y-presente",
    "ru-new-padenie"
   ],
   "minDuration": 90,
+  "_notePasionesTurquesas": "Luis, 2026-12-21: «Pasiones turquesas» (Proyecto R, instrumental) — solo en Faderok y Radio Tango.",
   "homeLangs": [
    "es",
    "it",

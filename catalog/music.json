@@ -586,6 +586,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/corazonada/11-los-que-si-suenan.mp3"
   },
   {
+   "id": "corazonada-2-12-pasiones-turquesas",
+   "title": "Pasiones turquesas",
+   "world": "corazonada",
+   "worldTitle": "La Corazonada",
+   "disc": "Proyecto R: Nuestra Utopía",
+   "discNames": {
+    "es": "Proyecto R: Nuestra Utopía",
+    "ru": "Proyecto R: Nuestra Utopía",
+    "en": "Proyecto R: Nuestra Utopía",
+    "it": "Proyecto R: Nuestra Utopía"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 216,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/corazonada/12-pasiones-turquesas.mp3"
+  },
+  {
    "id": "corazonada-3-10-tu-amor-es-de-mentira",
    "title": "Tu amor es de mentira",
    "world": "corazonada",

@@ -40,6 +40,7 @@
   "excludeWorlds": [],
   "excludeTracks": [],
   "minDuration": 90,
+  "_notePasionesTurquesas": "Luis, 2026-12-21: «Pasiones turquesas» (Proyecto R, instrumental) — solo en Faderok y Radio Tango.",
   "homeLangs": [
    "es",
    "it",
@@ -47,6 +48,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "predchuvstvie-2-3-tu-regreso",
    "predchuvstvie-2-3-ausente-y-presente",
    "predchuvstvie-1-obyatiya-dush",
@@ -141,7 +143,7 @@
   "trackRules": [
    {
     "_note": "Луис, 2026-12-20: «Tu regreso» и «Ausente y presente» (инструменталы, «Предчувствие 2.3») — в «Часе инструментала» (23:00–24:00 МСК).",
-    "ids": ["predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente"],
+    "ids": ["predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "corazonada-2-12-pasiones-turquesas"],
     "from": "23:00",
     "to": "24:00"
    },

@@ -55,6 +55,7 @@
   "excludeWorlds": [],
   "excludeTracks": [],
   "minDuration": 90,
+  "_notePasionesTurquesas": "Luis, 2026-12-21: «Pasiones turquesas» (Proyecto R, instrumental) — solo en Faderok y Radio Tango.",
   "homeLangs": [
    "es",
    "it",
@@ -62,6 +63,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "es-new-ingrata-y-traicionera",
    "es-new-el-malon",
    "es-new-canto-al-encanto",
@@ -129,6 +131,7 @@
  },
  "rules": {
   "dailyTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "predchuvstvie-pasiones-presentimiento"
   ],
   "songSeparationMin": 60,
@@ -460,6 +463,7 @@
    "instrumental": 1,
    "podcasts": 0,
    "tracks": [
+    "corazonada-2-12-pasiones-turquesas",
     "es-new-la-tragedia",
     "predchuvstvie-pasiones-presentimiento",
     "tango-dp-el-choclo-banda",
