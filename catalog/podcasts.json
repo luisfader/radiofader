@@ -584,6 +584,17 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/english-on-radio-fader-02-ru.mp3"
   },
   {
+   "id": "anglijskij-skvoz-vremya-ru",
+   "lang": "ru",
+   "series": "Подкаст",
+   "title": "Английский сквозь время: роман Луиса Фадера",
+   "issue": "Подкаст · 20 декабря 2026",
+   "novel": "a-man-from-the-future",
+   "duration": 1609.56,
+   "desc": "Подкаст о том, как учить английский по роману Луиса Фадера «A Man from the Future»: 3024 год, мир без женщин и красная машина времени Алекса. А по понедельникам в 12:00 — урок «English on Radio Fader» с учительницей Кейт.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/anglijskij-skvoz-vremya-ru.mp3"
+  },
+  {
    "id": "malenkij-princ-ru",
    "lang": "ru",
    "series": "Литературный понедельник",
