@@ -61,7 +61,9 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
    "tango-dominio-publico",
-   "onde"
+   "onde",
+   "tango-electrotango",
+   "tango-argentino"
   ],
   "excludeTracks": [
    "ru-new-padenie"
