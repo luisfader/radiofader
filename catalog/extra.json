@@ -6403,6 +6403,24 @@
    "mood": "A",
    "duration": 183,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-celeste.mp3"
+  },
+  {
+   "id": "es-new-baila-sin-parar",
+   "title": "Baila sin parar",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 176,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/baila-sin-parar.mp3"
   }
  ],
  "blocked": [
