@@ -189,6 +189,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "notte-di-mistero-07-draghi-it",
    "notte-di-mistero-03-it",
    "spie-e-calcetto-it",
    "leggiamo-in-italiano-ladro-di-cuori-it",
@@ -210,6 +211,7 @@
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
+  "_noteExcludeDraghi": "Luis, 2026-12-21: «Che fine hanno fatto i draghi?» va in onda solo negli orari fissi di «Notte di Mistero» (lunedì 23:00, repliche martedì 03:00 e sabato 23:00), non in rotazione.",
   "_noteExcludeAngeli": "Luis, 2026-12-20: dal 24 dicembre «Notte di Mistero» trasmette «Dalle lapidi d'Asia alla nascita della quarantena»; la puntata sugli angeli non entra in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
@@ -280,6 +282,33 @@
     "at": "23:00",
     "highlight": true,
     "after": [{"type": "song", "id": "severnaya-1-08"}],
+    "rerun": true
+   },
+   {
+    "_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 19:45), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.",
+    "id": "notte-di-mistero-07-draghi-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
+    "days": [1],
+    "at": "23:00",
+    "highlight": true,
+    "after": [{"type": "song", "id": "drakon-1-02-leti"}]
+   },
+   {
+    "id": "notte-di-mistero-07-draghi-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
+    "days": [2],
+    "at": "03:00",
+    "highlight": true,
+    "after": [{"type": "song", "id": "drakon-1-02-leti"}],
+    "rerun": true
+   },
+   {
+    "id": "notte-di-mistero-07-draghi-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
+    "days": [6],
+    "at": "23:00",
+    "highlight": true,
+    "after": [{"type": "song", "id": "drakon-1-02-leti"}],
     "rerun": true
    },
    {
@@ -463,6 +492,14 @@
      {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-2.mp3", "duration": 953.16}
     ],
     "between": ["severnaya-2-02-dlya-fortepiano"]
+   },
+   "notte-di-mistero-07-draghi-it": {
+    "_note": "Luis, 2026-12-21: «Notte di Mistero», «Che fine hanno fatto i draghi?» (NotebookLM, 19:45, portato a −18 LUFS), in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale di «Сердце дракона») nel mezzo.",
+    "parts": [
+     {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-07-draghi-it-1.mp3", "duration": 624.25},
+     {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-07-draghi-it-2.mp3", "duration": 560.93}
+    ],
+    "between": ["drakon-1-01-serdce-drakona"]
    },
    "notte-di-mistero-06-quarantena-it": {
     "_note": "Luis, 2026-12-20: «Notte di Mistero», «Dalle lapidi d'Asia alla nascita della quarantena», in due parti (taglio nella pausa a 4:01) con «La città insidiata» (strumentale) nel mezzo.",
@@ -825,6 +862,9 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 19:45), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.", "days": [1], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni lunedì alle 23:00 Alice ci porta nei misteri: «Che fine hanno fatto i draghi?», in due parti con «Cuore di drago» nel mezzo, poi «Vola». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
+  {"days": [2], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «Che fine hanno fatto i draghi?», poi «Vola» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
+  {"days": [6], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «Che fine hanno fatto i draghi?», in due parti con «Cuore di drago» nel mezzo, poi «Vola». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {
    "_note": "Luis, 2026-12-20: «Notte di Mistero» anche il martedì alle 23:00 MSK (replica mercoledì alle 03:00) con la puntata sugli angeli e «Amore celeste».",
    "days": [2],
@@ -1451,6 +1491,7 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sui draghi negli Annunci, dalla prima fino alla replica di sabato.", "from": "2026-12-21", "until": "2026-12-26", "untilTime": "23:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Che fine hanno fatto i draghi?", "text": "La nuova puntata di Alice: «Che fine hanno fatto i draghi?». Prima assoluta lunedì 21 dicembre alle 23:00. Repliche martedì 22 dicembre alle 03:00 e sabato 26 dicembre alle 23:00, poi ogni lunedì alle 23:00. Orari di Mosca. 🐉", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {
    "_note": "Luis, 2026-12-20: nuova puntata di «Notte di Mistero» negli Annunci, dal 21 dicembre fino all'ultima replica.",
    "from": "2026-12-21",
