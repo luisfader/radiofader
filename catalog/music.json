@@ -11230,6 +11230,25 @@
    "program": "fixed-time",
    "duration": 97.88,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/malambo.mp3"
+  },
+  {
+   "id": "es-new-la-tragedia",
+   "title": "La tragedia",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango instrumental",
+   "discNames": {
+    "es": "Tango instrumental",
+    "ru": "Инструментальное танго",
+    "it": "Tango strumentale"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "L",
+   "style": "tango",
+   "duration": 160,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia.mp3"
   }
  ]
 }
