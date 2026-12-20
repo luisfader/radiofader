@@ -5555,6 +5555,24 @@
    "mood": "A",
    "duration": 194,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-di-notte.mp3"
+  },
+  {
+   "id": "it-new-finestre-preziose",
+   "title": "Finestre preziose",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 213,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/finestre-preziose.mp3"
   }
  ],
  "blocked": [
