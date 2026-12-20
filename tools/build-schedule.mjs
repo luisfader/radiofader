@@ -86,9 +86,12 @@ const splitEp = p => {
   const n = sp.parts.length, seq = [];
   sp.parts.forEach((pt, k) => {
     seq.push({ type: "podcast", p: { ...p, id: `${p.id}~${k + 1}`, title: `${p.title} · ${sp.partLabel || S.strings.part || "часть"} ${(sp.partStart || 1) + k} ${S.strings.partOf || "из"} ${sp.partTotal || n}`, duration: pt.duration, src: pt.src } });
-    const sid = sp.between[k % sp.between.length], song = k < n - 1 && music.find(t => t.id === sid);
-    if (k < n - 1 && !song) throw new Error(`split ${p.id}: нет трека ${sid}`);
-    if (song) seq.push({ type: "song", p: song });
+    // элемент between может быть массивом id — несколько треков подряд в одной паузе (Луис, 2026-12-20: «Misterio argentino» + «Malambo»)
+    if (k < n - 1) for (const sid of [].concat(sp.between[k % sp.between.length])) {
+      const song = music.find(t => t.id === sid);
+      if (!song) throw new Error(`split ${p.id}: нет трека ${sid}`);
+      seq.push({ type: "song", p: song });
+    }
   });
   return { ...p, splitSeq: seq, duration: seq.reduce((a, x) => a + x.p.duration, 0) + (seq.length - 1) * (S.rules.gapSec ?? 3) };
 };
