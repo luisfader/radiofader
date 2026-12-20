@@ -10402,6 +10402,24 @@
    "mood": "M",
    "duration": 206,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/volny-nad-sineej.mp3"
+  },
+  {
+   "id": "ru-new-i-poshli-volny-lyubvi",
+   "title": "И пошли волны любви",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 266,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/i-poshli-volny-lyubvi.mp3"
   }
  ]
 }
