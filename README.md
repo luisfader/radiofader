@@ -15,6 +15,16 @@ Radio por internet con **programación fija**: música y podcasts de Luis Fader,
 
 - **Fader Waves** (inglés): `en/` · hora de Moscú · interfaz en inglés · las canciones cantadas en inglés (worldLang `en`, entran solas) + instrumentales de todos los mundos con título en inglés (`stations/en/translations.json` → `ids`; un instrumental nuevo sin traducción sale con su título original) + la clase «English on Radio Fader» todos los días 12:00 y 20:00 (`podcasts.fixed`). `node tools/build-schedule.mjs en`
 
+## Dónde está el audio (límite de 1 GB de GitHub Pages)
+
+El 20-dic-2026 el sitio pasó los 2 GB, así que el audio que ya estaba se mudó a tres repos aparte, cada uno con su GitHub Pages y con la misma ruta `audio/...`:
+
+- `robertfader4-pixel/radiofader-musica-es` → `audio/music/{es,en,fr,tr}`
+- `robertfader4-pixel/radiofader-musica` → `audio/music/{ru,it,programs}`
+- `robertfader4-pixel/radiofader-podcasts` → `audio/podcasts`
+
+Los spots (`audio/spots/`) siguen acá. Audio nuevo puede seguir subiéndose acá mientras el sitio quede por debajo de ~900 MB (`du -sh --exclude=.git .`); si se acerca, mudarlo igual: copiar a uno de esos repos (o uno nuevo, por debajo de 1 GB) y cambiar la URL completa en catálogos, `station.json` y `schedule.json`.
+
 ## App instalable
 
 La portada (`index.html`) ofrece **«Descargar la app»**: el sitio es una app web instalable (PWA) que abre en el portal con todas las radios.

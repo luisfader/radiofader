@@ -116,7 +116,7 @@ if (clonesDir) {
   };
   let missing = 0;
   for (const x of [...music, ...podcasts]) {
-    const rel = x.src.replace(BASE, "").replace(/\?.*$/, "");
+    const rel = x.src.replace(/^https:\/\/[^/]+\.github\.io\//, "").replace(/\?.*$/, ""); // cualquier dueño (2026-12-20: audio en robertfader4-pixel/radiofader-*)
     const [repo, ...rest] = rel.split("/");
     if (!tree(repo).has(decodeURIComponent(rest.join("/")))) { missing++; x.missing = true; console.warn("нет файла:", rel); }
   }
