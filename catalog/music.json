@@ -9980,6 +9980,24 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/v-tebe-celaya-vselennaya.mp3"
   },
   {
+   "id": "es-new-baila-sin-parar",
+   "title": "Baila sin parar",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 176,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/baila-sin-parar.mp3"
+  },
+  {
    "id": "es-new-tiernos-abrazos",
    "title": "Tiernos abrazos",
    "artist": "Luis Fader",
