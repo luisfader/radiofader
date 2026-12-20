@@ -187,6 +187,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "notte-di-mistero-03-it",
    "spie-e-calcetto-it",
    "leggiamo-in-italiano-ladro-di-cuori-it",
    "ladro-di-cuori-podcast-it",
@@ -207,21 +208,22 @@
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
+  "_noteExcludeAngeli": "Luis, 2026-12-20: dal 24 dicembre «Notte di Mistero» trasmette «Dalle lapidi d'Asia alla nascita della quarantena»; la puntata sugli angeli non entra in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
    {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "id": "filosofia-01-oltre-i-muri-it", "days": [3], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
    {"id": "filosofia-01-oltre-i-muri-it", "days": [5], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}], "rerun": true},
    {
-    "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante.",
-    "id": "notte-di-mistero-03-it",
+    "_note": "Luis, 2026-12-20: «Notte di Mistero», quarta puntata (dal 24 dicembre): «Dalle lapidi d'Asia alla nascita della quarantena» (10:16), ogni giovedì alle 23:00 MSK, repliche venerdì 03:00 e 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 4:01) con «La città insidiata» nel mezzo, poi «Melodia fantasma» e musica misteriosa fino a mezzanotte. Sostituisce la puntata sugli angeli.",
+    "id": "notte-di-mistero-06-quarantena-it",
     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      4
     ],
     "at": "23:00",
     "highlight": true,
-    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}]
+    "after": [{"type": "song", "id": "severnaya-1-08"}]
    },
    {
     "_note": "Luis, 2026-12-10: «La pioggia nera della rabbia inespressa» solo di notte, ogni giorno alle 01:00 MSK (fuori dalla rotazione di giorno), in quattro parti con musica di sottofondo e una canzone di «Onde d'amore» tra una parte e l'altra.",
@@ -239,25 +241,25 @@
     "highlight": true
    },
    {
-    "id": "notte-di-mistero-03-it",
+    "id": "notte-di-mistero-06-quarantena-it",
     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      5
     ],
     "at": "03:00",
     "highlight": true,
-    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}],
+    "after": [{"type": "song", "id": "severnaya-1-08"}],
     "rerun": true
    },
    {
-    "id": "notte-di-mistero-03-it",
+    "id": "notte-di-mistero-06-quarantena-it",
     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
      5
     ],
     "at": "23:00",
     "highlight": true,
-    "after": [{"type": "song", "id": "it-new-il-volo-dell-angelo"}],
+    "after": [{"type": "song", "id": "severnaya-1-08"}],
     "rerun": true
    },
    {
@@ -441,6 +443,14 @@
      {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-2.mp3", "duration": 953.16}
     ],
     "between": ["severnaya-2-02-dlya-fortepiano"]
+   },
+   "notte-di-mistero-06-quarantena-it": {
+    "_note": "Luis, 2026-12-20: «Notte di Mistero», «Dalle lapidi d'Asia alla nascita della quarantena», in due parti (taglio nella pausa a 4:01) con «La città insidiata» (strumentale) nel mezzo.",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-06-quarantena-it-1.mp3", "duration": 240.9},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-06-quarantena-it-2.mp3", "duration": 375.46}
+    ],
+    "between": ["golos-1-01-la-ciudad-acechada"]
    },
    "notte-di-mistero-03-it": {
     "_note": "Luis, 2026-12-16: «Notte di Mistero», seconda puntata (dal 17 dicembre): ogni giovedì alle 23:00 MSK, conduce Alice, in due parti con «Penombra misteriosa» (strumentale di «Onde d'amore») nel mezzo; poi musica misteriosa fino a mezzanotte. Repliche venerdì 03:00 e 23:00. Sostituisce la puntata su Dante. Taglio nella pausa a 1:39.",
@@ -837,7 +847,7 @@
    "from": "23:00",
    "to": "24:00",
    "name": "Notte di Mistero",
-   "desc": "Ogni giovedì alle 23:00 Alice ci porta nei misteri: questa settimana «L'origine degli angeli», in due parti con «Penombra misteriosa» nel mezzo. Poi musica misteriosa fino a mezzanotte.",
+   "desc": "Ogni giovedì alle 23:00 Alice ci porta nei misteri: questa settimana «Dalle lapidi d'Asia alla nascita della quarantena», in due parti con «La città insidiata» nel mezzo. Poi musica misteriosa fino a mezzanotte.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -849,7 +859,7 @@
    "from": "03:00",
    "to": "04:00",
    "name": "Notte di Mistero",
-   "desc": "Replica con Alice: «L'origine degli angeli», seguita da musica misteriosa.",
+   "desc": "Replica con Alice: «Dalle lapidi d'Asia alla nascita della quarantena», seguita da musica misteriosa.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -861,7 +871,7 @@
    "from": "23:00",
    "to": "24:00",
    "name": "Notte di Mistero",
-   "desc": "Replica con Alice: «L'origine degli angeli», seguita da musica misteriosa.",
+   "desc": "Replica con Alice: «Dalle lapidi d'Asia alla nascita della quarantena», seguita da musica misteriosa.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -1393,6 +1403,16 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-20: nuova puntata di «Notte di Mistero» negli Annunci, dal 21 dicembre fino all'ultima replica.",
+   "from": "2026-12-21",
+   "until": "2026-12-25",
+   "untilTime": "23:30",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "Dalle lapidi d'Asia alla nascita della quarantena",
+   "text": "La nuova puntata di Alice: «Dalle lapidi d'Asia alla nascita della quarantena». In onda giovedì 24 dicembre alle 23:00. Repliche venerdì 25 dicembre alle 03:00 e alle 23:00. Orari di Mosca.",
+   "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}
+  },
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "21:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Onde d'amore», prima parte, alle 20:00", "text": "Uno sguardo in un piccolo caffè, un disegno, una mano sopra un tavolo. E il tempo si ferma. «Onde d'amore» di Roberto Fader, la prima parte del romanzo (capitoli 1–10, fino alla Torre dell'Amore) in due puntate alle 20:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda (capitoli 6–10): 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/onde-d-amore-romanzo.jpg", "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/onde-d-amore", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-onde-1-it~1", "radioromanzo-onde-1-it~2", "radioromanzo-onde-1-it~3", "radioromanzo-onde-1-it~4", "radioromanzo-onde-1-it~5", "radioromanzo-onde-2-it~1", "radioromanzo-onde-2-it~2", "radioromanzo-onde-2-it~3", "radioromanzo-onde-2-it~4", "radioromanzo-onde-2-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«Onde d'amore» di Roberto Fader", "text": "Luis disegna e suona il pianoforte, Natalia canta da sempre, sottovoce. A Sinea scoprono che il loro amore crea onde di luce turchese e rosa, capaci di fermare il male. Il romanzo, un romanzo musicale con le canzoni dell'album «Onde d'amore», è gratis su LitFader.", "image": {"src": "art/locandine/onde-d-amore-romanzo.jpg", "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/onde-d-amore", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "15:10", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«La macchina dei sogni» in tre puntate", "text": "Irina non crede alla magia. Ma una notte sogna i quattro cavalieri dell'apocalisse… «La macchina dei sogni» di Roberto Fader, il romanzo intero in tre puntate alle 14:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–6): 23, 26 e 29 dicembre, 1, 4, 7, 10 e 13 gennaio. Seconda (capitoli 7–12): 24, 27 e 30 dicembre, 2, 5, 8, 11 e 14 gennaio. Terza (capitoli 13–18): 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-macchina-dei-sogni.jpg", "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni", "linkText": "Leggi il romanzo su LitFader"},
