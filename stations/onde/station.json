@@ -82,8 +82,6 @@
    "es-new-tristeza-y-alegria"
   ],
   "includeTracks": [
-   "it-new-la-dama-di-velluto",
-   "it-new-finestre-preziose",
    "it-new-amore-di-notte",
    "es-new-tristeza-y-alegria",
    "es-new-danza-del-amor",
@@ -152,9 +150,7 @@
  "rules": {
   "_noteDaily20261220": "Луис, 2026-12-20: «И пошли волны любви» (новая версия «Волны над Синеей») — на «Волны любви», хотя бы раз в день",
   "_noteDaily20261220b": "Луис, 2026-12-20: «Amore di notte» (Luis Fader, на итальянском) — на «Волны любви», хотя бы раз в день",
-  "_noteDaily20261220c": "Луис, 2026-12-20: «Finestre preziose» (Luis Fader, на итальянском) — на «Волны любви», хотя бы раз в день",
-  "_noteDaily20261220d": "Луис, 2026-12-20: «La Dama di Velluto» (Luis Fader, на итальянском) — на «Волны любви», хотя бы раз в день",
-  "dailyTracks": ["ru-new-i-poshli-volny-lyubvi", "it-new-amore-di-notte", "it-new-finestre-preziose", "it-new-la-dama-di-velluto"],
+  "dailyTracks": ["ru-new-i-poshli-volny-lyubvi", "it-new-amore-di-notte"],
   "trackRules": [
    {
     "_note": "Луис, 2026-12-14: «Danza del amor» («Танец любви») и «Tristeza y alegría» («Грусть и радость», 1:07) звучат только в «Часе инструментала» (23:00–24:00 МСК).",
