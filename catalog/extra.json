@@ -6366,6 +6366,25 @@
    "style": "tango",
    "duration": 160,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia.mp3"
+  },
+  {
+   "id": "predchuvstvie-pasiones-presentimiento",
+   "title": "Pasiones (Presentimiento)",
+   "artist": "Luis Fader",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие",
+   "discNames": {
+    "es": "Предчувствие",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 218,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/pasiones-presentimiento.mp3"
   }
  ],
  "blocked": [
