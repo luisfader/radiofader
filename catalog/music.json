@@ -10705,6 +10705,405 @@
    "mood": "A",
    "duration": 147,
    "src": "https://luisfader.github.io/radiofader/audio/music/en/always-say-i-love-you-2.mp3"
+  },
+  {
+   "id": "es-new-ano-dificil",
+   "title": "Año difícil",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "style": "electrotango",
+   "duration": 175,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/ano-dificil.mp3"
+  },
+  {
+   "id": "es-new-bailamos-en-la-niebla",
+   "title": "Bailamos en la niebla",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "style": "electrotango",
+   "duration": 213,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/bailamos-en-la-niebla.mp3"
+  },
+  {
+   "id": "es-new-control-de-tu-universo",
+   "title": "Control de tu universo",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "style": "electrotango",
+   "duration": 127,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/control-de-tu-universo.mp3"
+  },
+  {
+   "id": "es-new-la-fiesta-de-la-vendimia",
+   "title": "La Fiesta de la Vendimia",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "style": "electrotango",
+   "duration": 114,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-fiesta-de-la-vendimia.mp3"
+  },
+  {
+   "id": "es-new-la-vieja-pirata",
+   "title": "La vieja pirata",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "style": "electrotango",
+   "duration": 196,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/la-vieja-pirata.mp3"
+  },
+  {
+   "id": "es-new-me-gusta-el-tango",
+   "title": "Me gusta el tango",
+   "artist": "Mariana",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Electrotango",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "E",
+   "style": "electrotango",
+   "duration": 161,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/me-gusta-el-tango.mp3"
+  },
+  {
+   "id": "ru-new-vspominaj-menya",
+   "title": "Вспоминай меня",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Электротанго",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "style": "electrotango",
+   "duration": 120,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/vspominaj-menya.mp3"
+  },
+  {
+   "id": "ru-new-sudba-neizbezhna",
+   "title": "Судьба неизбежна",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Электротанго",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "style": "electrotango",
+   "duration": 214,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/sudba-neizbezhna.mp3"
+  },
+  {
+   "id": "ru-new-tanec-v-tumane",
+   "title": "Танец в тумане",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Электротанго",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "style": "electrotango",
+   "duration": 186,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/tanec-v-tumane.mp3"
+  },
+  {
+   "id": "ru-new-tvoya-ulybka-vdali",
+   "title": "Твоя улыбка вдали",
+   "artist": "Luis Fader",
+   "world": "tango-electrotango",
+   "worldTitle": "Electrotango",
+   "disc": "Электротанго",
+   "discNames": {
+    "es": "Electrotango",
+    "ru": "Электротанго",
+    "it": "Electrotango"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "style": "electrotango",
+   "duration": 187,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/tvoya-ulybka-vdali.mp3"
+  },
+  {
+   "id": "es-new-abuelo-roberto",
+   "title": "Abuelo Roberto",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "style": "tango",
+   "duration": 150,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/abuelo-roberto.mp3"
+  },
+  {
+   "id": "es-new-alma-de-natalia",
+   "title": "Alma de Natalia",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 115,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/alma-de-natalia.mp3"
+  },
+  {
+   "id": "es-new-danzando-en-las-estrellas",
+   "title": "Danzando en las estrellas",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 146,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/danzando-en-las-estrellas.mp3"
+  },
+  {
+   "id": "es-new-desde-afuera",
+   "title": "Desde afuera",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "style": "tango",
+   "duration": 112,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/desde-afuera.mp3"
+  },
+  {
+   "id": "it-new-formaggio-e-vino-rosso",
+   "title": "Formaggio e vino rosso",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "E",
+   "style": "tango",
+   "duration": 168,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/formaggio-e-vino-rosso.mp3"
+  },
+  {
+   "id": "it-new-ladra-di-cuori",
+   "title": "Ladra di cuori",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/ladra-di-cuori.mp3"
+  },
+  {
+   "id": "es-new-mujer-misteriosa",
+   "title": "Mujer misteriosa",
+   "artist": "Adriana",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "M",
+   "style": "tango",
+   "duration": 219,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/mujer-misteriosa.mp3"
+  },
+  {
+   "id": "es-new-natalia-la-rusa",
+   "title": "Natalia la rusa",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "style": "tango",
+   "duration": 204,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/natalia-la-rusa.mp3"
+  },
+  {
+   "id": "es-new-regreso-a-buenos-aires",
+   "title": "Regreso a Buenos Aires",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "style": "tango",
+   "duration": 181,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/regreso-a-buenos-aires.mp3"
+  },
+  {
+   "id": "es-new-tango-de-piedra",
+   "title": "Tango de piedra",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Tango argentino",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "style": "tango",
+   "duration": 209,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tango-de-piedra.mp3"
+  },
+  {
+   "id": "ru-new-prelest-odinochestva",
+   "title": "Прелесть одиночества",
+   "artist": "Luis Fader",
+   "world": "tango-argentino",
+   "worldTitle": "Tango argentino",
+   "disc": "Аргентинское танго",
+   "discNames": {
+    "es": "Tango argentino",
+    "ru": "Аргентинское танго",
+    "it": "Tango argentino"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "style": "tango",
+   "duration": 240,
+   "src": "https://luisfader.github.io/radiofader/audio/music/ru/prelest-odinochestva.mp3"
   }
  ]
 }

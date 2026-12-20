@@ -184,7 +184,9 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": [
    "onde",
-   "tango-dominio-publico"
+   "tango-dominio-publico",
+   "tango-electrotango",
+   "tango-argentino"
   ],
   "excludeTracks": [
    "nostalgia-misterio-triste",
