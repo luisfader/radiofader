@@ -10420,6 +10420,24 @@
    "mood": "M",
    "duration": 266,
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/i-poshli-volny-lyubvi.mp3"
+  },
+  {
+   "id": "it-new-amore-di-notte",
+   "title": "Amore di notte",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 194,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-di-notte.mp3"
   }
  ]
 }

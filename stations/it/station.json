@@ -466,7 +466,8 @@
   }
  },
  "rules": {
-  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias", "it-new-il-volo-dell-angelo", "it-new-terremoto", "it-new-credimi", "it-new-il-silenzio-dei-tuoi-labbri", "it-new-la-nostra-occasione", "it-new-donna-misteriosa"],
+  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias", "it-new-il-volo-dell-angelo", "it-new-terremoto", "it-new-credimi", "it-new-il-silenzio-dei-tuoi-labbri", "it-new-la-nostra-occasione", "it-new-donna-misteriosa", "it-new-amore-di-notte"],
+  "_noteAmoreDiNotte": "Luis, 2026-12-20: «Amore di notte» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "trackRules": [
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
