@@ -187,6 +187,7 @@
   "exclude": [
    "spie-e-calcetto-it",
    "leggiamo-in-italiano-ladro-di-cuori-it",
+   "ladro-di-cuori-podcast-it",
    "notte-di-mistero-01-dante-it",
    "notte-di-mistero-02-cerchi-it",
    "notte-di-mistero-04-egitto-intro-it",
@@ -306,6 +307,15 @@
      {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-03-it-2.mp3", "duration": 103.65}
     ],
     "between": ["onde-1-10-penombra-misteriosa"]
+   },
+   "ladro-di-cuori-podcast-it": {
+    "_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/ladro-di-cuori-1-introduzione-it.mp3", "duration": 127.19},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/ladro-di-cuori-2-analisi-1-it.mp3", "duration": 321.33},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/ladro-di-cuori-3-analisi-2-it.mp3", "duration": 320.03}
+    ],
+    "between": ["it-new-il-sorriso-proibito", "it-new-perche-ti-amo"]
    },
    "leggiamo-in-italiano-ladro-di-cuori-it": {
     "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
@@ -950,6 +960,8 @@
   },
   "2026-12-20": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
+    {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true},
     {
      "_note": "Luis, 2026-12-14: «La squadra invincibile» ogni giorno di questa settimana (15–20 dicembre) alle 16:00 MSK, poi «Vinceremo (Tutti per uno)».",
      "id": "spie-e-calcetto-it",
@@ -988,6 +1000,8 @@
   },
   "2026-12-21": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
+    {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true},
     {
      "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
      "id": "venezia-non-e-nata-sull-acqua-it",
@@ -999,6 +1013,24 @@
      "at": "20:30",
      "highlight": true
     }
+   ]
+  },
+  "2026-12-22": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
+    {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
+   ]
+  },
+  "2026-12-23": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
+    {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
+   ]
+  },
+  "2026-12-24": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
+    {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
    ]
   },
   "2026-12-10": { "endOnTime": true },
@@ -1101,6 +1133,36 @@
     "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
     "width": 1024,
     "height": 1447
+   },
+   "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.",
+   "onAir": ["ladro-di-cuori-podcast-it~1", "ladro-di-cuori-podcast-it~2", "ladro-di-cuori-podcast-it~3"],
+   "kicker": "Ora in onda · Ladro di cuori · Il podcast",
+   "title": "«Ladro di cuori» di Roberto Fader",
+   "text": "Un'introduzione e due puntate di analisi sul romanzo di Roberto Fader. Il romanzo è gratis su LitFader, con il lessico e le attività per chi studia l'italiano.",
+   "image": {
+    "src": "art/locandine/ladro-di-cuori.jpg",
+    "alt": "Ladro di cuori · Il podcast. Un medaglione a cuore e una chiave posati su una lettera chiusa, con una città notturna sullo sfondo.",
+    "width": 1200,
+    "height": 800
+   },
+   "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo. Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+   "from": "2026-12-20",
+   "until": "2026-12-24",
+   "title": "«Ladro di cuori» · ogni giorno alle 12:00 e alle 17:30",
+   "text": "Da domenica 20 a giovedì 24 dicembre (ora di Mosca): alle 12:00 «Leggiamo in italiano», la lettura lenta dei capitoli 1–5 di «Ladro di cuori», con canzoni italiane tra un capitolo e l'altro; alle 17:30 «Ladro di cuori · Il podcast», l'introduzione e due puntate di analisi sul romanzo di Roberto Fader. Ascolta, leggi e pensa.",
+   "image": {
+    "src": "art/locandine/ladro-di-cuori.jpg",
+    "alt": "Ladro di cuori · Il podcast. Un medaglione a cuore e una chiave posati su una lettera chiusa, con una città notturna sullo sfondo.",
+    "width": 1200,
+    "height": 800
    },
    "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
    "linkText": "Leggi il romanzo su LitFader"

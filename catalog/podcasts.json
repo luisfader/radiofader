@@ -7,7 +7,7 @@
    "lang": "it",
    "series": "Leggiamo in italiano",
    "title": "Leggiamo in italiano · «Ladro di cuori», capitoli 1–5",
-   "issue": "Lettura lenta dei romanzi di Roberto Fader · 15–19 dicembre 2026",
+   "issue": "Lettura lenta dei romanzi di Roberto Fader · 15–19 e 20–24 dicembre 2026",
    "novel": "ladro-di-cuori",
    "duration": 1060.08,
    "desc": "Lettura lenta dei primi cinque capitoli di «Ladro di cuori» di Roberto Fader, con canzoni italiane tra un capitolo e l'altro.",
@@ -737,6 +737,17 @@
    "duration": 820.74,
    "desc": "A podcast in simple English about Luis Fader's novel «A Man from the Future»: Moscow in the year 3024, a world without women, and Alex's red time machine. With the songs of the novel between the parts.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future-simple/a-man-from-the-future-simple-en-1.mp3"
+  },
+  {
+   "id": "ladro-di-cuori-podcast-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "Ladro di cuori · Il podcast",
+   "issue": "Pagine in onda · Ladro di cuori · 20–24 dicembre 2026",
+   "novel": "ladro-di-cuori",
+   "duration": 768.55,
+   "desc": "Un'introduzione e due puntate di analisi sul romanzo «Ladro di cuori» di Roberto Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/ladro-di-cuori-1-introduzione-it.mp3"
   }
  ]
 }
