@@ -3,13 +3,14 @@
  * Opciones por escena:
  *   at: ["19:30", "22:00"]  → sale SOLO en esos turnos (no entra en la rotación normal).
  *   tracks: ["es-new-lucecita"] → sale mientras suena ese tema (manda sobre todo lo demás).
+ *     Una escena con tracks y sin at sale SOLO con esos temas (no entra en la rotación normal).
  * player.js avisa qué suena con el evento "radiofader:track" (y window.RadioFaderTrack).
  */
 export function rotateIllustrations(timeZone, scenes, { minutes = 15 } = {}) {
   const illustration = document.querySelector(".studio-art");
   const studio = { src: illustration.getAttribute("src"), alt: illustration.alt };
   const all = [studio, ...scenes];
-  const gallery = all.filter(scene => !scene.at);
+  const gallery = all.filter(scene => !scene.at && !scene.tracks);
   const pinned = new Map();
   for (const scene of all) for (const at of scene.at || []) {
     const [h, m] = at.split(":").map(Number);
