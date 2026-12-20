@@ -868,6 +868,16 @@
    "duration": 1456.25,
    "desc": "Разговор о романе «Волны любви»: карта чувств города Синеи.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/karta-chuvstv/karta-chuvstv-sinei-ru.mp3"
+  },
+  {
+   "id": "notas-argentinas-01-ru",
+   "lang": "ru",
+   "series": "Notas argentinas",
+   "title": "Дом Астерия и символы одиночества · Бандонеон: немецкий голос аргентинского танго",
+   "issue": "Notas argentinas · Выпуск 1 · 21 декабря 2026",
+   "duration": 1710.76,
+   "desc": "Первая часть — «Дом Астерия и символы одиночества». Вторая — «Бандонеон: немецкий голос аргентинского танго». Между частями — «Misterio argentino» Луиса Фадера.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-1.mp3"
   }
  ]
 }

@@ -11196,6 +11196,23 @@
    "mood": "M",
    "duration": 207,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/la-dama-di-velluto.mp3"
+  },
+  {
+   "id": "notas-argentinas-misterio-argentino",
+   "title": "Misterio argentino",
+   "artist": "Luis Fader",
+   "series": "Notas argentinas",
+   "issue": "Инструментал программы",
+   "desc": "Инструментальная пьеса Луиса Фадера для программы «Notas argentinas».",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Notas argentinas",
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "fixed-time",
+   "duration": 171.34,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/misterio-argentino.mp3"
   }
  ]
 }
