@@ -193,7 +193,9 @@
    "notte-di-mistero-04-egitto-intro-it",
    "notte-di-mistero-05-piramidi-giza-it",
    "venezia-non-e-nata-sull-acqua-it",
-   "radioromanzo-antonio-it"
+   "radioromanzo-antonio-it",
+   "radioromanzo-marcella-1-it",
+   "radioromanzo-marcella-2-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -270,6 +272,34 @@
    }
   ],
   "split": {
+   "radioromanzo-marcella-1-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.",
+    "partLabel": "capitolo",
+    "partStart": 1,
+    "partTotal": 10,
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-01.mp3", "duration": 192.74},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-02.mp3", "duration": 312.7},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-03.mp3", "duration": 307.51},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-04.mp3", "duration": 419.52},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-05.mp3", "duration": 342.6}
+    ],
+    "between": ["it-new-canzone-di-francesca", "it-new-citta-segreta", "it-new-la-gioia-vincera", "momento-1-03-sorrido-senza-paura"]
+   },
+   "radioromanzo-marcella-2-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.",
+    "partLabel": "capitolo",
+    "partStart": 6,
+    "partTotal": 10,
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-06.mp3", "duration": 289.9},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-07.mp3", "duration": 476.47},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-08.mp3", "duration": 343.75},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-09.mp3", "duration": 400.34},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-10.mp3", "duration": 480.07}
+    ],
+    "between": ["animaitaliana-donna-misteriosa", "it-new-l-estate-nel-tuo-cuore", "momento-1-06-se-si-spegne-canta", "it-new-pizza-al-salmone"]
+   },
    "radioromanzo-antonio-it": {
     "partLabel": "capitolo",
     "_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.",
@@ -663,6 +693,8 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, prima puntata (capitoli 1–5). A Roma è finita la pasta, e un messaggio misterioso porta Marcella al Colosseo a mezzanotte, con una candela rossa. Domani la seconda puntata.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, seconda puntata (capitoli 6–10): la Contessa Granita, la sfida del gelato, il Professor Bullone e la sfida della pizza.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30", "2027-01-02", "2027-01-05", "2027-01-08", "2027-01-11", "2027-01-14", "2027-01-17"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Ora in onda: «Antonio e il segreto di Roma» di Roberto Fader, un giallo tra i Musei Vaticani e Trastevere. Ogni tre giorni alle 19:00.", "moods": "AM", "instrumental": 0.5, "podcasts": 0},
   {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "days": [3, 5], "from": "11:00", "to": "12:00", "name": "Filosofia in onda", "desc": "Domande grandi, parole semplici. Questa settimana: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo. Il mercoledì alle 11:00, replica il venerdì.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-19: prima assoluta di «Filosofia in onda», solo sabato 19 dicembre alle 17:00 MSK.", "days": [6], "dates": ["2026-12-19"], "from": "17:00", "to": "18:00", "name": "Filosofia in onda", "desc": "Prima assoluta! Il nuovo programma di filosofia di Onda alla Fader: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
@@ -808,6 +840,86 @@
   }
  },
  "datedOverrides": {
+  "2027-01-16": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-13": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-10": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-07": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-04": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-01": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-29": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-26": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-15": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-12": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-09": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-06": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-03": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-31": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-28": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-25": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
+   ]
+  },
   "2027-01-17": {
    "podcastsAdd": [
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
@@ -1083,12 +1195,14 @@
   },
   "2026-12-22": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
    ]
   },
   "2026-12-23": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
    ]
@@ -1121,6 +1235,8 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "20:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«L'incubo di Marcella» in due puntate", "text": "Dopo «Antonio e il segreto di Roma», «Radioromanzo» porta in onda «L'incubo di Marcella» di Roberto Fader: a Roma è finita la pasta! Due puntate alle 19:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda puntata (capitoli 6–10): il giorno dopo, 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-marcella-1-it~1", "radioromanzo-marcella-1-it~2", "radioromanzo-marcella-1-it~3", "radioromanzo-marcella-1-it~4", "radioromanzo-marcella-1-it~5", "radioromanzo-marcella-2-it~1", "radioromanzo-marcella-2-it~2", "radioromanzo-marcella-2-it~3", "radioromanzo-marcella-2-it~4", "radioromanzo-marcella-2-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«L'incubo di Marcella» di Roberto Fader", "text": "Marcella ama la pasta. Ma un giovedì, a Roma, la pasta non c'è più: è l'inizio di un incubo, tra candele colorate, sfide in cucina e un gatto nero di nome Nerone. Una storia semplice e divertente per chi studia l'italiano (livello A1). Il romanzo è gratis su LitFader, con gli esercizi e le ricette di Lucrezia.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "from": "2026-12-20", "until": "2027-01-17", "untilTime": "20:00", "kicker": "Nuovo programma · Radioromanzo", "title": "«Antonio e il segreto di Roma» in un'ora", "text": "Arriva «Radioromanzo»: un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Si comincia con «Antonio e il segreto di Roma» di Roberto Fader: Antonio, Larissa e il Calice d'Oro dei Papi sparito dai Musei Vaticani. Ogni tre giorni alle 19:00 (ora di Mosca): 21, 24, 27 e 30 dicembre, poi 2, 5, 8, 11, 14 e 17 gennaio.", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-antonio-it~1", "radioromanzo-antonio-it~2", "radioromanzo-antonio-it~3", "radioromanzo-antonio-it~4", "radioromanzo-antonio-it~5", "radioromanzo-antonio-it~6", "radioromanzo-antonio-it~7", "radioromanzo-antonio-it~8", "radioromanzo-antonio-it~9", "radioromanzo-antonio-it~10", "radioromanzo-antonio-it~11"], "kicker": "Ora in onda · Radioromanzo", "title": "«Antonio e il segreto di Roma» di Roberto Fader", "text": "Il romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Antonio fa le pizze più buone di Trastevere, ma quando dai Musei Vaticani sparisce il Calice d'Oro dei Papi, la polizia cerca proprio lui. Il romanzo è gratis su LitFader, con il lessico e gli esercizi per chi studia l'italiano (livello A1–A2).", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-19: annuncio della prima assoluta di «Il giorno più lungo dell'inverno». Solo oggi, fino all'ultimo passaggio.", "kicker": "Prima assoluta · oggi, 19 dicembre", "title": "«Il giorno più lungo dell'inverno» — Luis Fader", "text": "La nuova canzone di Luis Fader per la prima volta in onda! La neve che cade piano, il giorno più lungo dell'inverno e un amore che fa già primavera. Oggi quattro volte: alle 15:45, 19:48, 21:05 e 22:02, ora di Mosca. ❄️", "from": "2026-12-19", "until": "2026-12-19", "untilTime": "22:06"},
