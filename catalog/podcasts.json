@@ -3,6 +3,28 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-onde-1-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Onde d'amore»",
+   "issue": "La prima parte del romanzo di Roberto Fader · dal 22 dicembre 2026",
+   "novel": "onde-d-amore",
+   "duration": 1914.16,
+   "desc": "«Onde d'amore» di Roberto Fader, prima parte, prima puntata (capitoli 1–5), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/onde-d-amore/onde-d-amore-capitolo-01.mp3"
+  },
+  {
+   "id": "radioromanzo-onde-2-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Onde d'amore»",
+   "issue": "La prima parte del romanzo di Roberto Fader · dal 22 dicembre 2026",
+   "novel": "onde-d-amore",
+   "duration": 2208.34,
+   "desc": "«Onde d'amore» di Roberto Fader, prima parte, seconda puntata (capitoli 6–10), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/onde-d-amore/onde-d-amore-capitolo-06.mp3"
+  },
+  {
    "id": "radioromanzo-macchina-1-it",
    "lang": "it",
    "series": "Radioromanzo",
