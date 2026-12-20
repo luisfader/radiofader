@@ -2908,6 +2908,23 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/audioroman-volny-lyubvi-09.mp3"
   },
   {
+   "id": "audioroman-volny-lyubvi-10",
+   "title": "Глава 10",
+   "artist": "Luis Fader",
+   "series": "Аудиороман «Волны любви»",
+   "issue": "Глава 10",
+   "desc": "Роман Луиса Фадера «Волны любви» вслух, глава за главой. Каждый вечер в 20:00 по времени Вердеграда.",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Аудиороман «Волны любви»",
+   "worldLang": "ru",
+   "voice": "talk",
+   "mood": "A",
+   "program": "audioroman-volny-lyubvi",
+   "duration": 476,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/audioroman-volny-lyubvi-10.mp3"
+  },
+  {
    "id": "it-new-amore-d-inverno",
    "title": "Amore d'inverno",
    "artist": "Luis Fader",
