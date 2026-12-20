@@ -60,6 +60,8 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico", "tango-electrotango", "tango-argentino"],
   "excludeTracks": [
+   "predchuvstvie-2-3-tu-regreso",
+   "predchuvstvie-2-3-ausente-y-presente",
    "nostalgia-misterio-triste",
    "maschera-1-i-tuoi-occhi",
    "ru-new-begi-so-mnoj",

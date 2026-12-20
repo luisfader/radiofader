@@ -66,6 +66,8 @@
    "tango-argentino"
   ],
   "excludeTracks": [
+   "predchuvstvie-2-3-tu-regreso",
+   "predchuvstvie-2-3-ausente-y-presente",
    "ru-new-padenie"
   ],
   "minDuration": 90,
