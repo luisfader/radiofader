@@ -6275,6 +6275,44 @@
    "mood": "M",
    "duration": 207,
    "src": "https://luisfader.github.io/radiofader/audio/music/it/la-dama-di-velluto.mp3"
+  },
+  {
+   "id": "predchuvstvie-2-3-tu-regreso",
+   "title": "Tu regreso",
+   "artist": "Luis Fader",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие 2.3",
+   "discNames": {
+    "es": "Предчувствие 2.3",
+    "ru": "Предчувствие 2.3",
+    "en": "Предчувствие 2.3",
+    "it": "Предчувствие 2.3"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 200,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-regreso.mp3"
+  },
+  {
+   "id": "predchuvstvie-2-3-ausente-y-presente",
+   "title": "Ausente y presente",
+   "artist": "Luis Fader",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие 2.3",
+   "discNames": {
+    "es": "Предчувствие 2.3",
+    "ru": "Предчувствие 2.3",
+    "en": "Предчувствие 2.3",
+    "it": "Предчувствие 2.3"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 235,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/ausente-y-presente.mp3"
   }
  ],
  "blocked": [
