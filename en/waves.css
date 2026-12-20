@@ -136,3 +136,16 @@ body.fw {
 .fw-top { flex-wrap: wrap; row-gap: 6px; }
 .fw .live, .fw .listeners { white-space: nowrap; overflow-wrap: normal; }
 .fw .fw-eq { margin-left: auto; }
+
+/* afiche del musical «Hamlet» (Luis, 2026-12-20): todas las noches en Fader Waves */
+.fw .fw-poster { margin-top: 20px; display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 28px; align-items: center;
+  border-color: rgba(226, 170, 90, .45);
+  background: radial-gradient(500px 300px at 20% 0%, rgba(255, 214, 140, .12), transparent 70%),
+              linear-gradient(120deg, rgba(70, 14, 18, .9), rgba(20, 10, 14, .9) 55%, rgba(9, 32, 52, .85)); }
+.fw-poster-art { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .55), 0 0 0 1px rgba(226, 170, 90, .35); }
+.fw-poster-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #f0c27a; }
+.fw-poster h2 { margin: 0 0 10px; font-size: clamp(34px, 5vw, 56px); letter-spacing: .02em; line-height: 1;
+  background: linear-gradient(180deg, #ffe7b0, #d99a4a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.fw-poster h2 span { font-size: .45em; letter-spacing: .04em; }
+.fw-poster-text { margin: 0; color: #ead9c6; font-size: 17px; max-width: 520px; }
+@media (max-width: 640px) { .fw .fw-poster { grid-template-columns: 1fr; } .fw-poster-art { max-width: 320px; margin: 0 auto; } }
