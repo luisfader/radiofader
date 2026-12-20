@@ -1,6 +1,8 @@
 {
- "_note": "Títulos por id de pista para la radio rusa (Luis, 2026-12-16: «Las tres Marías» en ruso).",
+ "_note": "Títulos por id de pista para la radio rusa (Luis, 2026-12-16: «Las tres Marías» en ruso; 2026-12-20: «Manifiesto musical de amor» I y II).",
  "ids": {
-  "es-new-las-tres-marias": "Три Марии"
+  "es-new-las-tres-marias": "Три Марии",
+  "es-new-manifiesto-musical-de-amor": "Музыкальный манифест любви",
+  "es-new-manifiesto-musical-de-amor-ii": "Музыкальный манифест любви II"
  }
 }

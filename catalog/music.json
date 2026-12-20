@@ -11322,6 +11322,42 @@
    "style": "tango",
    "duration": 160,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/la-tragedia.mp3"
+  },
+  {
+   "id": "es-new-manifiesto-musical-de-amor",
+   "title": "Manifiesto musical de amor",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 230,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/manifiesto-musical-de-amor.mp3"
+  },
+  {
+   "id": "es-new-manifiesto-musical-de-amor-ii",
+   "title": "Manifiesto musical de amor II",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 180,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/manifiesto-musical-de-amor-ii.mp3"
   }
  ]
 }
