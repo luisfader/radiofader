@@ -60,6 +60,7 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico", "tango-electrotango", "tango-argentino"],
   "excludeTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "predchuvstvie-pasiones-presentimiento",
    "predchuvstvie-2-3-tu-regreso",
    "predchuvstvie-2-3-ausente-y-presente",

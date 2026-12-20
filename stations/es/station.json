@@ -189,6 +189,7 @@
    "tango-argentino"
   ],
   "excludeTracks": [
+   "corazonada-2-12-pasiones-turquesas",
    "nostalgia-misterio-triste",
    "ru-new-begi-so-mnoj",
    "es-new-insistente",
@@ -201,6 +202,7 @@
    "es-new-tiernos-sentimientos"
   ],
   "minDuration": 90,
+  "_notePasionesTurquesas": "Luis, 2026-12-21: «Pasiones turquesas» (Proyecto R, instrumental) — solo en Faderok y Radio Tango.",
   "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
   "allowShort": [
    "severnaya-2-melodiya-nebesnaya",
