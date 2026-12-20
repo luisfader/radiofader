@@ -568,10 +568,26 @@
   },
   "fixed": [
    {
-    "_note": "«Notas argentinas» (Луис, 2026-12-20): каждый понедельник в 10:00 МСК. Выпуск 1 — Астерий + бандонеон. Для нового выпуска поменять id здесь и в split.",
+    "_note": "«Аргентинские ноты» (Луис, 2026-12-20): каждый понедельник в 10:00 МСК, повторы в 17:00 и 23:00. Выпуск 1 — Астерий + бандонеон. Для нового выпуска поменять id здесь и в split.",
     "id": "notas-argentinas-01-ru",
     "days": [1],
     "at": "10:00:21",
+    "highlight": true,
+    "before": [{"type": "spot", "id": "spot-ru-argentinskie-noty-intro"}]
+   },
+   {
+    "_note": "«Аргентинские ноты» — повтор днём (Луис, 2026-12-21: две повторы, днём и ночью).",
+    "id": "notas-argentinas-01-ru",
+    "days": [1],
+    "at": "17:00:21",
+    "highlight": true,
+    "before": [{"type": "spot", "id": "spot-ru-argentinskie-noty-intro"}]
+   },
+   {
+    "_note": "«Аргентинские ноты» — повтор ночью (Луис, 2026-12-21).",
+    "id": "notas-argentinas-01-ru",
+    "days": [1],
+    "at": "23:00:21",
     "highlight": true,
     "before": [{"type": "spot", "id": "spot-ru-argentinskie-noty-intro"}]
    },
