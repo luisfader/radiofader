@@ -192,8 +192,10 @@
    "notte-di-mistero-02-cerchi-it",
    "notte-di-mistero-04-egitto-intro-it",
    "notte-di-mistero-05-piramidi-giza-it",
-   "venezia-non-e-nata-sull-acqua-it"
+   "venezia-non-e-nata-sull-acqua-it",
+   "radioromanzo-antonio-it"
   ],
+  "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
@@ -268,6 +270,24 @@
    }
   ],
   "split": {
+   "radioromanzo-antonio-it": {
+    "partLabel": "capitolo",
+    "_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-01.mp3", "duration": 188.04},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-02.mp3", "duration": 122.98},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-03.mp3", "duration": 165.29},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-04.mp3", "duration": 157.25},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-05.mp3", "duration": 162.22},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-06.mp3", "duration": 162.65},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-07.mp3", "duration": 158.78},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-08.mp3", "duration": 155.06},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-09.mp3", "duration": 179.14},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-10.mp3", "duration": 182.3},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-11.mp3", "duration": 505.34}
+    ],
+    "between": ["onde-1-07-il-segreto-verde", "animaitaliana-tu-sei-mio-segreto", "misterio-1-14-susurros-de-mujer", "maschera-1-05-notte-di-insonnia", "it-new-non-piangere", "misterio-1-05-las-zemlianikas", "severnaya-1-07", "maschera-1-15-maschera-di-venezia-alessio", "misterio-1-13-soy-feliz-con-vos", "predchuvstvie-1-02-prostye-smertnye"]
+   },
    "filosofia-01-oltre-i-muri-it": {
     "_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».",
     "parts": [
@@ -643,6 +663,7 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30", "2027-01-02", "2027-01-05", "2027-01-08", "2027-01-11", "2027-01-14", "2027-01-17"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Ora in onda: «Antonio e il segreto di Roma» di Roberto Fader, un giallo tra i Musei Vaticani e Trastevere. Ogni tre giorni alle 19:00.", "moods": "AM", "instrumental": 0.5, "podcasts": 0},
   {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "days": [3, 5], "from": "11:00", "to": "12:00", "name": "Filosofia in onda", "desc": "Domande grandi, parole semplici. Questa settimana: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo. Il mercoledì alle 11:00, replica il venerdì.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-19: prima assoluta di «Filosofia in onda», solo sabato 19 dicembre alle 17:00 MSK.", "days": [6], "dates": ["2026-12-19"], "from": "17:00", "to": "18:00", "name": "Filosofia in onda", "desc": "Prima assoluta! Il nuovo programma di filosofia di Onda alla Fader: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).", "days": [6, 0], "dates": ["2026-12-19", "2026-12-20"], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica dello speciale sulle piramidi d'Egitto con Alice: l'introduzione con «Nel deserto», poi «Le piramidi di Giza, tra prove e misteri» con «Miraggi». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
@@ -714,6 +735,10 @@
   }
  ],
  "sections": {
+  "Radioromanzo": {
+   "19:00": "Il romanzo comincia",
+   "19:30": "Verso l'ultimo capitolo"
+  },
   "Filosofia in onda": {
    "11:00": "La domanda della settimana",
    "11:15": "Pensieri in musica",
@@ -783,6 +808,46 @@
   }
  },
  "datedOverrides": {
+  "2027-01-17": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-14": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-11": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-08": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-05": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2027-01-02": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-30": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
+  "2026-12-27": {
+   "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
+   ]
+  },
   "2026-12-15": {
    "songs": [
     {
@@ -1000,6 +1065,7 @@
   },
   "2026-12-21": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true},
     {
@@ -1029,6 +1095,7 @@
   },
   "2026-12-24": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
    ]
@@ -1054,6 +1121,8 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "from": "2026-12-20", "until": "2027-01-17", "untilTime": "20:00", "kicker": "Nuovo programma · Radioromanzo", "title": "«Antonio e il segreto di Roma» in un'ora", "text": "Arriva «Radioromanzo»: un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Si comincia con «Antonio e il segreto di Roma» di Roberto Fader: Antonio, Larissa e il Calice d'Oro dei Papi sparito dai Musei Vaticani. Ogni tre giorni alle 19:00 (ora di Mosca): 21, 24, 27 e 30 dicembre, poi 2, 5, 8, 11, 14 e 17 gennaio.", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
+  {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-antonio-it~1", "radioromanzo-antonio-it~2", "radioromanzo-antonio-it~3", "radioromanzo-antonio-it~4", "radioromanzo-antonio-it~5", "radioromanzo-antonio-it~6", "radioromanzo-antonio-it~7", "radioromanzo-antonio-it~8", "radioromanzo-antonio-it~9", "radioromanzo-antonio-it~10", "radioromanzo-antonio-it~11"], "kicker": "Ora in onda · Radioromanzo", "title": "«Antonio e il segreto di Roma» di Roberto Fader", "text": "Il romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Antonio fa le pizze più buone di Trastevere, ma quando dai Musei Vaticani sparisce il Calice d'Oro dei Papi, la polizia cerca proprio lui. Il romanzo è gratis su LitFader, con il lessico e gli esercizi per chi studia l'italiano (livello A1–A2).", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-19: annuncio della prima assoluta di «Il giorno più lungo dell'inverno». Solo oggi, fino all'ultimo passaggio.", "kicker": "Prima assoluta · oggi, 19 dicembre", "title": "«Il giorno più lungo dell'inverno» — Luis Fader", "text": "La nuova canzone di Luis Fader per la prima volta in onda! La neve che cade piano, il giorno più lungo dell'inverno e un amore che fa già primavera. Oggi quattro volte: alle 15:45, 19:48, 21:05 e 22:02, ora di Mosca. ❄️", "from": "2026-12-19", "until": "2026-12-19", "untilTime": "22:06"},
   {
    "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",

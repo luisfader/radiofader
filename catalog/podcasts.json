@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-antonio-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Antonio e il segreto di Roma»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · ogni tre giorni dal 21 dicembre 2026",
+   "novel": "antonio-e-il-segreto-di-roma",
+   "duration": 2139.05,
+   "desc": "«Antonio e il segreto di Roma» di Roberto Fader, letto per intero: 11 capitoli con la musica tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/antonio-e-il-segreto-di-roma/antonio-capitolo-01.mp3"
+  },
+  {
    "id": "leggiamo-in-italiano-ladro-di-cuori-it",
    "lang": "it",
    "series": "Leggiamo in italiano",
