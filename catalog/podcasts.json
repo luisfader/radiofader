@@ -3,6 +3,39 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-macchina-1-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «La macchina dei sogni»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 23 dicembre 2026",
+   "novel": "la-macchina-dei-sogni",
+   "duration": 2381.54,
+   "desc": "«La macchina dei sogni» di Roberto Fader, prima puntata (capitoli 1–6), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-01.mp3"
+  },
+  {
+   "id": "radioromanzo-macchina-2-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «La macchina dei sogni»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 23 dicembre 2026",
+   "novel": "la-macchina-dei-sogni",
+   "duration": 2732.77,
+   "desc": "«La macchina dei sogni» di Roberto Fader, seconda puntata (capitoli 7–12), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-07.mp3"
+  },
+  {
+   "id": "radioromanzo-macchina-3-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «La macchina dei sogni»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 23 dicembre 2026",
+   "novel": "la-macchina-dei-sogni",
+   "duration": 2908.32,
+   "desc": "«La macchina dei sogni» di Roberto Fader, terza puntata (capitoli 13–18), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-13.mp3"
+  },
+  {
    "id": "radioromanzo-citta-triste-it",
    "lang": "it",
    "series": "Radioromanzo",
