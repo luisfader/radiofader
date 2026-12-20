@@ -759,6 +759,16 @@
    "duration": 768.55,
    "desc": "Un'introduzione e due puntate di analisi sul romanzo «Ladro di cuori» di Roberto Fader.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/ladro-di-cuori/ladro-di-cuori-1-introduzione-it.mp3"
+  },
+  {
+   "id": "karta-chuvstv-sinei-ru",
+   "lang": "ru",
+   "series": "Час размышлений",
+   "title": "Волны любви: карта чувств города Синеи",
+   "issue": "Час размышлений · 20 декабря 2026",
+   "duration": 1456.25,
+   "desc": "Разговор о романе «Волны любви»: карта чувств города Синеи.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/karta-chuvstv/karta-chuvstv-sinei-ru.mp3"
   }
  ]
 }
