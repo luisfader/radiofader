@@ -494,7 +494,7 @@ for (let wd = 0; wd < 7; wd++) {
       // после блока передачи — всегда песня (не инструментал)
       let s = chooseSong(afterProg ? { ...part, instrumental: 0, pattern: null } : part, abs, slot++);
       const ft = !part.intl && ftToday.find(f => t >= f.a - 60 && t < f.b && f.q.length);
-      if (ft && (!beforeSoundtrack || ft.q[0].duration + GAP <= rem) && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
+      if (ft && (!(beforeSoundtrack || (pend && remPend === rem)) || ft.q[0].duration + GAP <= rem) && !ft.prevFt && (!ft.spread || t >= ft.a + (ft.b - ft.a) * ft.done / ft.n - 60)) {
         const x = ft.q.shift(); ft.prevFt = true; ft.done++;
         lastPlayed.set(x.id, abs); plays.set(x.id, (plays.get(x.id) || 0) + 1);
         items.push({ t, type: "song", id: x.id, part: part.name });

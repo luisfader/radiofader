@@ -98,7 +98,7 @@ for (const [lang, sec_] of Object.entries(PODCASTS)) {
       duration: sec(it.duration),
       desc: it.desc,
       credit: it.credit,
-      src: BASE + "podcasts/" + it.file,
+      src: /^https?:/.test(it.file) ? it.file : BASE + "podcasts/" + it.file, // file puede ser una URL completa (2026-12-20: audio en radiofader/audio/podcasts)
     });
   }
 }
