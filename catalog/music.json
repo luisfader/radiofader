@@ -2444,6 +2444,25 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/es/ausente-y-presente.mp3"
   },
   {
+   "id": "predchuvstvie-pasiones-presentimiento",
+   "title": "Pasiones (Presentimiento)",
+   "artist": "Luis Fader",
+   "world": "predchuvstvie",
+   "worldTitle": "Предчувствие",
+   "disc": "Предчувствие",
+   "discNames": {
+    "es": "Предчувствие",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 218,
+   "src": "https://luisfader.github.io/radiofader/audio/music/es/pasiones-presentimiento.mp3"
+  },
+  {
    "id": "onde-1-01-ciao-amore",
    "title": "Ciao, amore",
    "world": "onde",
