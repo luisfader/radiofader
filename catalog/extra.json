@@ -6385,6 +6385,24 @@
    "mood": "A",
    "duration": 218,
    "src": "https://luisfader.github.io/radiofader/audio/music/es/pasiones-presentimiento.mp3"
+  },
+  {
+   "id": "it-new-amore-celeste",
+   "title": "Amore celeste",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-it",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "it": "Nuove canzoni",
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 183,
+   "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-celeste.mp3"
   }
  ],
  "blocked": [

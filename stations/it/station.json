@@ -213,6 +213,24 @@
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
+   {
+    "_note": "Luis, 2026-12-20: torna in onda la puntata sugli angeli («L'origine degli angeli»): ogni martedì alle 23:00 MSK, replica mercoledì alle 03:00. Prima la sigla di Alice, in due parti con «Penombra misteriosa» nel mezzo, poi «Amore celeste».",
+    "id": "notte-di-mistero-03-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
+    "days": [2],
+    "at": "23:00",
+    "highlight": true,
+    "after": [{"type": "song", "id": "it-new-amore-celeste"}]
+   },
+   {
+    "id": "notte-di-mistero-03-it",
+    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
+    "days": [3],
+    "at": "03:00",
+    "highlight": true,
+    "after": [{"type": "song", "id": "it-new-amore-celeste"}],
+    "rerun": true
+   },
    {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "id": "filosofia-01-oltre-i-muri-it", "days": [3], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
    {"id": "filosofia-01-oltre-i-muri-it", "days": [5], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}], "rerun": true},
    {
@@ -551,7 +569,7 @@
   }
  },
  "rules": {
-  "dailyTracks": ["it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias", "it-new-il-volo-dell-angelo", "it-new-terremoto", "it-new-credimi", "it-new-il-silenzio-dei-tuoi-labbri", "it-new-la-nostra-occasione", "it-new-donna-misteriosa", "it-new-amore-di-notte", "it-new-finestre-preziose", "it-new-la-dama-di-velluto"],
+  "dailyTracks": ["it-new-amore-celeste", "it-new-vinceremo-tutti-per-uno", "es-new-las-tres-marias", "it-new-il-volo-dell-angelo", "it-new-terremoto", "it-new-credimi", "it-new-il-silenzio-dei-tuoi-labbri", "it-new-la-nostra-occasione", "it-new-donna-misteriosa", "it-new-amore-di-notte", "it-new-finestre-preziose", "it-new-la-dama-di-velluto"],
   "_noteAmoreDiNotte": "Luis, 2026-12-20: «Amore di notte» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteFinestrePreziose": "Luis, 2026-12-20: «Finestre preziose» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteDamaDiVelluto": "Luis, 2026-12-20: «La Dama di Velluto» (Luis Fader), nuova canzone: almeno una volta al giorno.",
@@ -806,6 +824,27 @@
   }
  ],
  "specials": [
+  {
+   "_note": "Luis, 2026-12-20: «Notte di Mistero» anche il martedì alle 23:00 MSK (replica mercoledì alle 03:00) con la puntata sugli angeli e «Amore celeste».",
+   "days": [2],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Notte di Mistero",
+   "desc": "Ogni martedì alle 23:00 Alice racconta «L'origine degli angeli», in due parti con «Penombra misteriosa» nel mezzo, poi «Amore celeste». Poi musica misteriosa fino a mezzanotte.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [3],
+   "from": "03:00",
+   "to": "04:00",
+   "name": "Notte di Mistero",
+   "desc": "Replica con Alice: «L'origine degli angeli», poi «Amore celeste» e musica misteriosa.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "20:00", "to": "21:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Onde d'amore» di Roberto Fader, prima parte, prima puntata (capitoli 1–5). A Sinea, in un piccolo caffè, Luis disegna e Natalia canta sottovoce. Da un foglio esce una volpe che parla, e sulla città cade una pioggia nera che risveglia la rabbia nei cuori. Domani la seconda puntata.", "moods": "AL", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "20:00", "to": "21:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Onde d'amore» di Roberto Fader, prima parte, seconda puntata (capitoli 6–10): la Torre Esperanza, il silenzio di vetro, le voci che non tacciono e la sfida a David, fino alla Torre dell'Amore.", "moods": "AL", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13"], "from": "14:00", "to": "15:10", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «La macchina dei sogni» di Roberto Fader, prima puntata (capitoli 1–6). Irina, psicologa a Bologna, sogna i quattro cavalieri dell'apocalisse, come il suo paziente. Poi alla sua porta bussa Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Domani la seconda puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},

@@ -250,6 +250,7 @@
    {"_note": "Луис, 2026-12-12: премьера «Mañana de invierno» — каждое утро дважды, в 07:30 и 10:30 МСК, только тогда (на Radio Fader и Radio Fader en español).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],
   "includeTracks": [
+   "it-new-amore-celeste",
    "it-new-amore-di-notte",
    "es-new-tiernos-abrazos",
    "es-new-perdido-en-tu-mirada",
@@ -568,6 +569,24 @@
   },
   "fixed": [
    {
+    "_note": "Луис, 2026-12-20: «Таинственная ночь» снова с выпуском об ангелах («Как месопотамские чудовища превратились в ангелов») — каждый четверг в 23:00 МСК, повтор в пятницу в 03:00. С заставкой Алисии; после выпуска — «Amore celeste» и «Il volo dell'angelo».",
+    "id": "kak-chudovishcha-stali-angelami-ru",
+    "days": [4],
+    "at": "23:00",
+    "before": [{"type": "spot", "id": "spot-ru-tainstvennaya-noch"}],
+    "after": [{"type": "song", "id": "it-new-amore-celeste"}, {"type": "song", "id": "it-new-il-volo-dell-angelo"}],
+    "highlight": true
+   },
+   {
+    "id": "kak-chudovishcha-stali-angelami-ru",
+    "days": [5],
+    "at": "03:00",
+    "before": [{"type": "spot", "id": "spot-ru-tainstvennaya-noch"}],
+    "after": [{"type": "song", "id": "it-new-amore-celeste"}, {"type": "song", "id": "it-new-il-volo-dell-angelo"}],
+    "highlight": true,
+    "rerun": true
+   },
+   {
     "_note": "«Аргентинские ноты» (Луис, 2026-12-20): каждый понедельник в 10:00 МСК, повторы в 17:00 и 23:00. Выпуск 1 — Астерий + бандонеон. Для нового выпуска поменять id здесь и в split.",
     "id": "notas-argentinas-01-ru",
     "days": [1],
@@ -799,8 +818,14 @@
   "_noteDailyMin": "Луис, 2026-12-17: «Ты — моя волна» — хотя бы два раза в день.",
   "_noteDailyMin2": "Луис, 2026-12-18: «Эхо двух сердец» (Резонанс любви) — три раза в день.",
   "dailyMin": {"ru-new-ty-moya-volna": 2, "rezonans-1-ekho-dvukh-serdec": 3},
-  "dailyTracks": ["predchuvstvie-pasiones-presentimiento", "predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias", "it-new-terremoto", "ru-new-nezhnye-chuvstva", "ru-new-vzryvnaya-lyubov", "en-new-paper-fox", "en-new-the-rain-that-remembers", "en-new-two-staircases", "en-new-glass-silence", "en-new-waves-of-love", "ru-new-volny-nad-sineej", "it-new-amore-di-notte"],
+  "dailyTracks": ["it-new-amore-celeste", "predchuvstvie-pasiones-presentimiento", "predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias", "it-new-terremoto", "ru-new-nezhnye-chuvstva", "ru-new-vzryvnaya-lyubov", "en-new-paper-fox", "en-new-the-rain-that-remembers", "en-new-two-staircases", "en-new-glass-silence", "en-new-waves-of-love", "ru-new-volny-nad-sineej", "it-new-amore-di-notte"],
   "trackRules": [
+   {
+    "_note": "Луис, 2026-12-20: «Amore celeste» (Luis Fader, на итальянском) — каждую ночь, в любое время с 22:00 до 05:00 МСК (также в dailyTracks).",
+    "ids": ["it-new-amore-celeste"],
+    "from": "22:00",
+    "to": "05:00"
+   },
    {
     "_note": "Луис, 2026-12-20: «Tu regreso» и «Ausente y presente» (инструменталы, саундтрек «Предчувствие 2.3») — каждую ночь, в любое время с 22:00 до 05:00 МСК (также в dailyTracks).",
     "ids": ["predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente"],
@@ -1603,6 +1628,27 @@
   }
  ],
  "specials": [
+  {
+   "_note": "Луис, 2026-12-20: «Таинственная ночь» по четвергам — выпуск об ангелах в 23:00 (повтор в пятницу в 03:00), потом таинственная музыка до конца часа.",
+   "days": [4],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Таинственная ночь",
+   "desc": "По четвергам в 23:00 (повтор в пятницу в 03:00): как месопотамские чудовища превратились в ангелов. Ведёт Алисия, между рассказами — музыка Луиса Фадера о небе, а потом — «Amore celeste». Потом таинственная музыка до конца часа.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [5],
+   "from": "03:00",
+   "to": "04:00",
+   "name": "Таинственная ночь",
+   "desc": "Повтор: как месопотамские чудовища превратились в ангелов. Ведёт Алисия, потом «Amore celeste» и таинственная музыка.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
   {
    "_note": "Понедельник 10:00–11:00: «Notas argentinas» (Луис, 2026-12-20) — выпуск в 10:00 (podcasts.fixed), потом танго Луиса Фадера («Аргентинское танго»).",
    "days": [1],
