@@ -103,7 +103,22 @@
    "es-new-tango-de-piedra",
    "ru-new-prelest-odinochestva"
   ],
-  "fixed": [],
+  "fixed": [
+   {
+    "_note": "Luis, 2026-12-20: «La tragedia» (instrumental) todos los días a las 12:00 MSK, abriendo «Tango instrumental».",
+    "id": "es-new-la-tragedia",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "12:00"
+   }
+  ],
   "_noteTangoArgentino": "Luis, 2026-12-20: «Аргентинское танго» (11 temas, mundo tango-argentino) entra en la rotación general de Radio Tango; «Electrotango» (10 temas, mundo tango-electrotango) suena solo en su programa «Electrotango» (specials). Los dos mundos están excluidos de las demás radios (excludeWorlds en ru, es, it, en)."
  },
  "podcasts": {
@@ -425,6 +440,53 @@
    "from": "01:00",
    "to": "01:30",
    "desc": "La repetición de la trasnoche: media hora de electrotango."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Tango instrumental",
+   "freshToday": true,
+   "moods": "LMAFE",
+   "instrumental": 1,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-la-tragedia",
+    "tango-dp-el-choclo-banda",
+    "tango-dp-don-juan",
+    "tango-dp-la-gaucha-manuela",
+    "tango-dp-la-sonambula",
+    "tango-dp-el-entrerriano",
+    "tango-dp-adios-buenos-aires",
+    "tango-dp-una-noche-de-garufa",
+    "tango-dp-maria-angelica",
+    "tango-dp-la-rezongona",
+    "tango-dp-ca-ra-ca-fu",
+    "tango-dp-y-que-hay",
+    "tango-dp-cielito",
+    "tango-dp-el-apache-argentino",
+    "tango-dp-rodriguez-pena",
+    "tango-dp-de-raza",
+    "tango-dp-el-fogonazo",
+    "tango-dp-prendete-del-brazo-nena",
+    "tango-dp-maldito-tango",
+    "tango-dp-derecho-viejo-de-caro",
+    "tango-dp-picardia",
+    "tango-dp-pico-blanco",
+    "tango-dp-la-morocha-canaro",
+    "tango-dp-don-juan-canaro",
+    "tango-dp-la-cumparsita",
+    "tango-dp-nueve-de-julio"
+   ],
+   "from": "12:00",
+   "to": "12:30",
+   "desc": "Media hora sin voces: abre «La tragedia» de Luis Fader y siguen las orquestas de antes, de «La cumparsita» a «Rodríguez Peña»."
   }
  ],
  "_noteTradicion": "Luis, 2026-12-17: «Tradición», programa de folklore argentino, todos los días 18:00 MSK (hora elegida por Claude). Abre con la pista del programa (track.program = \"tradicion\"; hoy «Ay, Mendoza», «La sangre tiene un río» , «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata», folklore cuyano, audio/music/programs/, suenan seguidas), que no suena en la rotación; después vuelve el tango. Tema nuevo: otra pista con program \"tradicion\" en catalog/extra.json + music.json y cambiar desc.",
