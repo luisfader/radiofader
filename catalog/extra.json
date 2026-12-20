@@ -5539,6 +5539,291 @@
    "src": "https://luisfader.github.io/radiofader/audio/music/ru/i-poshli-volny-lyubvi.mp3"
   },
   {
+   "id": "en-new-its-hard-to-lose-somebody",
+   "title": "It's Hard to Lose Somebody",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "L",
+   "duration": 163,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/its-hard-to-lose-somebody.mp3"
+  },
+  {
+   "id": "en-new-its-hard-to-lose-somebody-2",
+   "title": "It's Hard to Lose Somebody",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "L",
+   "duration": 181,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/its-hard-to-lose-somebody-2.mp3"
+  },
+  {
+   "id": "en-new-winter-in-denmark",
+   "title": "Winter in Denmark",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 128,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/winter-in-denmark.mp3"
+  },
+  {
+   "id": "en-new-winter-in-denmark-2",
+   "title": "Winter in Denmark",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "M",
+   "duration": 127,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/winter-in-denmark-2.mp3"
+  },
+  {
+   "id": "en-new-what-love-can-do",
+   "title": "What Love Can Do",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "duration": 179,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/what-love-can-do.mp3"
+  },
+  {
+   "id": "en-new-what-love-can-do-2",
+   "title": "What Love Can Do",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "duration": 167,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/what-love-can-do-2.mp3"
+  },
+  {
+   "id": "en-new-revenge",
+   "title": "Revenge",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "F",
+   "duration": 184,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/revenge.mp3"
+  },
+  {
+   "id": "en-new-revenge-2",
+   "title": "Revenge",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "F",
+   "duration": 142,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/revenge-2.mp3"
+  },
+  {
+   "id": "en-new-true-friends",
+   "title": "True Friends",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "E",
+   "duration": 102,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/true-friends.mp3"
+  },
+  {
+   "id": "en-new-true-friends-2",
+   "title": "True Friends",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "E",
+   "duration": 157,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/true-friends-2.mp3"
+  },
+  {
+   "id": "en-new-two-wrongs-dont-make-a-right",
+   "title": "Two Wrongs Don't Make a Right",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "F",
+   "duration": 125,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/two-wrongs-dont-make-a-right.mp3"
+  },
+  {
+   "id": "en-new-two-wrongs-dont-make-a-right-2",
+   "title": "Two Wrongs Don't Make a Right",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "F",
+   "duration": 157,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/two-wrongs-dont-make-a-right-2.mp3"
+  },
+  {
+   "id": "en-new-forgive-and-forget",
+   "title": "Forgive and Forget",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "E",
+   "duration": 180,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/forgive-and-forget.mp3"
+  },
+  {
+   "id": "en-new-always-say-i-love-you",
+   "title": "Always Say I Love You",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "duration": 175,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/always-say-i-love-you.mp3"
+  },
+  {
+   "id": "en-new-always-say-i-love-you-2",
+   "title": "Always Say I Love You",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-en",
+   "worldTitle": "Luis Fader",
+   "disc": "New songs",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni",
+    "en": "New songs"
+   },
+   "worldLang": "en",
+   "voice": "song",
+   "mood": "A",
+   "duration": 147,
+   "src": "https://luisfader.github.io/radiofader/audio/music/en/always-say-i-love-you-2.mp3"
+  },
+  {
    "id": "es-new-ano-dificil",
    "title": "Año difícil",
    "artist": "Luis Fader",
