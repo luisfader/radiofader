@@ -6330,6 +6330,23 @@
    "program": "fixed-time",
    "duration": 171.34,
    "src": "https://luisfader.github.io/radiofader/audio/music/programs/misterio-argentino.mp3"
+  },
+  {
+   "id": "notas-argentinas-malambo",
+   "title": "Malambo",
+   "artist": "Luis Fader",
+   "series": "Notas argentinas",
+   "issue": "Инструментал программы",
+   "desc": "Маламбо в музыкальной паузе программы «Notas argentinas».",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Notas argentinas",
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "F",
+   "program": "fixed-time",
+   "duration": 97.88,
+   "src": "https://luisfader.github.io/radiofader/audio/music/programs/malambo.mp3"
   }
  ],
  "blocked": [

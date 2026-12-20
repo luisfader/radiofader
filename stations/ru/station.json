@@ -318,7 +318,7 @@
    "notas-argentinas-01-ru": {
     "_note": "Луис, 2026-12-20: «Notas argentinas», выпуск 1. Первая часть — «Дом Астерия и символы одиночества», вторая — «Бандонеон: немецкий голос аргентинского танго»; между ними инструментал «Misterio argentino».",
     "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-1.mp3", "duration": 835.81}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-2.mp3", "duration": 874.95}],
-    "between": ["notas-argentinas-misterio-argentino"]
+    "between": [["notas-argentinas-misterio-argentino", "notas-argentinas-malambo"]]
    },
    "biryuzovye-steny-ru": {
     "_note": "Луис, 2026-12-18: второй подкаст о «Предчувствии» — «Бирюзовые стены Нашей Утопии» (31:47), по воскресеньям в 10:00 МСК в «Страницах в эфире», премьера вс 20.12. Начало — 24 с «Страстей», потом подкаст. Там, где у ведущих не было музыкального фона, подложена музыка романа (больше всего «Предчувствие», а также «Облака на горизонте», «В пустыне», «Объятия душ», «Обещание любви»). 3 части (разрез по паузам: 10:49, 23:33 оригинала), между ними «Простые смертные» и «Мы вернёмся». Первый подкаст («Почему бирюзовая утопия…», сб/ср 11:00) не трогаем.",
