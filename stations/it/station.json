@@ -58,7 +58,7 @@
    "maska"
   ],
   "instrumentalsFromAllWorlds": true,
-  "excludeWorlds": ["tango-dominio-publico"],
+  "excludeWorlds": ["tango-dominio-publico", "tango-electrotango", "tango-argentino"],
   "excludeTracks": [
    "nostalgia-misterio-triste",
    "maschera-1-i-tuoi-occhi",

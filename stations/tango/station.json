@@ -90,9 +90,21 @@
    "es-new-amanecer-de-invierno",
    "it-new-il-mondo-senza-te",
    "es-new-el-tango-de-la-confusion-diciembre-2026",
-   "it-new-terremoto"
+   "it-new-terremoto",
+   "es-new-abuelo-roberto",
+   "es-new-alma-de-natalia",
+   "es-new-danzando-en-las-estrellas",
+   "es-new-desde-afuera",
+   "it-new-formaggio-e-vino-rosso",
+   "it-new-ladra-di-cuori",
+   "es-new-mujer-misteriosa",
+   "es-new-natalia-la-rusa",
+   "es-new-regreso-a-buenos-aires",
+   "es-new-tango-de-piedra",
+   "ru-new-prelest-odinochestva"
   ],
-  "fixed": []
+  "fixed": [],
+  "_noteTangoArgentino": "Luis, 2026-12-20: «Аргентинское танго» (11 temas, mundo tango-argentino) entra en la rotación general de Radio Tango; «Electrotango» (10 temas, mundo tango-electrotango) suena solo en su programa «Electrotango» (specials). Los dos mundos están excluidos de las demás radios (excludeWorlds en ru, es, it, en)."
  },
  "podcasts": {
   "langs": [],
@@ -351,6 +363,68 @@
    "from": "02:00",
    "to": "02:25",
    "desc": "La repetición de la noche: los clásicos de siempre en sus grabaciones de época."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Electrotango",
+   "freshToday": true,
+   "moods": "FMAEL",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-ano-dificil",
+    "es-new-bailamos-en-la-niebla",
+    "es-new-control-de-tu-universo",
+    "es-new-la-fiesta-de-la-vendimia",
+    "es-new-la-vieja-pirata",
+    "es-new-me-gusta-el-tango",
+    "ru-new-vspominaj-menya",
+    "ru-new-sudba-neizbezhna",
+    "ru-new-tanec-v-tumane",
+    "ru-new-tvoya-ulybka-vdali"
+   ],
+   "from": "20:00",
+   "to": "20:30",
+   "desc": "Media hora de electrotango: el bandoneón se cruza con los beats. «Bailamos en la niebla», «La vieja pirata», «Control de tu universo», «Танец в тумане» y más."
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "name": "Electrotango",
+   "freshToday": true,
+   "moods": "FMAEL",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-ano-dificil",
+    "es-new-bailamos-en-la-niebla",
+    "es-new-control-de-tu-universo",
+    "es-new-la-fiesta-de-la-vendimia",
+    "es-new-la-vieja-pirata",
+    "es-new-me-gusta-el-tango",
+    "ru-new-vspominaj-menya",
+    "ru-new-sudba-neizbezhna",
+    "ru-new-tanec-v-tumane",
+    "ru-new-tvoya-ulybka-vdali"
+   ],
+   "from": "01:00",
+   "to": "01:30",
+   "desc": "La repetición de la trasnoche: media hora de electrotango."
   }
  ],
  "_noteTradicion": "Luis, 2026-12-17: «Tradición», programa de folklore argentino, todos los días 18:00 MSK (hora elegida por Claude). Abre con la pista del programa (track.program = \"tradicion\"; hoy «Ay, Mendoza», «La sangre tiene un río» , «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata», folklore cuyano, audio/music/programs/, suenan seguidas), que no suena en la rotación; después vuelve el tango. Tema nuevo: otra pista con program \"tradicion\" en catalog/extra.json + music.json y cambiar desc."
