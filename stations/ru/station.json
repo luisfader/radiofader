@@ -294,9 +294,7 @@
    "ru"
   ],
   "bigEpisodeMin": 600,
-  "_noteExcludeNotas": "Луис, 2026-12-20: «Notas argentinas» (выпуск 1) снят с эфира — ошибки в ударениях; его переозвучат в ElevenLabs. Вернуть: fixed пн 10:00 + special 10–11 (см. PR #254/#256) и убрать отсюда.",
   "exclude": [
-   "notas-argentinas-01-ru",
    "ot-portovyh-bordelej-ru",
    "borhes-internet-ru",
    "la-squadra-invincibile-01-ru",
@@ -318,8 +316,8 @@
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
    "notas-argentinas-01-ru": {
-    "_note": "Луис, 2026-12-20: «Notas argentinas», выпуск 1. Первая часть — «Дом Астерия и символы одиночества», вторая — «Бандонеон: немецкий голос аргентинского танго»; между ними инструментал «Misterio argentino».",
-    "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-1.mp3", "duration": 835.81}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-2.mp3", "duration": 874.95}],
+    "_note": "Луис, 2026-12-20/21: «Notas argentinas», выпуск 1 (переозвучен в ElevenLabs, с музыкой Луиса на фоне). Часть 1 — «Дом Астерия» Борхеса (с фоном «Instantes de eternidad»/«Susurros vespertinos»), между частями — «Misterio argentino» и «Malambo», часть 2 — история бандонеона (две половины подряд, вступление — Хуан Мальо «Пачо», «La sonámbula»).",
+    "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-1.mp3", "duration": 238.47}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-2.mp3", "duration": 610.87}],
     "between": [["notas-argentinas-misterio-argentino", "notas-argentinas-malambo"]]
    },
    "biryuzovye-steny-ru": {
@@ -569,6 +567,14 @@
    }
   },
   "fixed": [
+   {
+    "_note": "«Notas argentinas» (Луис, 2026-12-20): каждый понедельник в 10:00 МСК. Выпуск 1 — Астерий + бандонеон. Для нового выпуска поменять id здесь и в split.",
+    "id": "notas-argentinas-01-ru",
+    "days": [1],
+    "at": "10:00:21",
+    "highlight": true,
+    "before": [{"type": "spot", "id": "spot-ru-argentinskie-noty-intro"}]
+   },
    {
     "_note": "Луис, 2026-12-18: второй подкаст о «Предчувствии» — «Бирюзовые стены Нашей Утопии» (31:47), по воскресеньям в 10:00 МСК в «Страницах в эфире», премьера вс 20.12. Начало — 24 с «Страстей», потом подкаст. Там, где у ведущих не было музыкального фона, подложена музыка романа (больше всего «Предчувствие», а также «Облака на горизонте», «В пустыне», «Объятия душ», «Обещание любви»). 3 части (разрез по паузам: 10:49, 23:33 оригинала), между ними «Простые смертные» и «Мы вернёмся». Первый подкаст («Почему бирюзовая утопия…», сб/ср 11:00) не трогаем.",
     "id": "biryuzovye-steny-ru",
@@ -1582,6 +1588,18 @@
  ],
  "specials": [
   {
+   "_note": "Понедельник 10:00–11:00: «Notas argentinas» (Луис, 2026-12-20) — выпуск в 10:00 (podcasts.fixed), потом танго Луиса Фадера («Аргентинское танго»).",
+   "days": [1],
+   "from": "10:00",
+   "to": "11:00",
+   "name": "Аргентинские ноты",
+   "desc": "Каждый понедельник в 10:00 — чтобы узнать чуть больше о том, о чём обычно не рассказывают о далёкой Аргентине. Потом — танго Луиса Фадера.",
+   "moods": "ALM",
+   "instrumental": 0,
+   "podcasts": 0,
+   "tracks": ["es-new-abuelo-roberto", "es-new-alma-de-natalia", "es-new-danzando-en-las-estrellas", "es-new-desde-afuera", "it-new-formaggio-e-vino-rosso", "it-new-ladra-di-cuori", "es-new-mujer-misteriosa", "es-new-natalia-la-rusa", "es-new-regreso-a-buenos-aires", "es-new-tango-de-piedra", "ru-new-prelest-odinochestva", "es-new-la-tragedia"]
+  },
+  {
    "_note": "Луис, 2026-12-18: «Ночные страницы» — литературная передача о книгах Роберта Фадера, по вторникам и пятницам ночью, сразу после «Города на паузе» (22:00). Выпуск 1 — «Как дождь разлада обнажает внутреннюю тень», премьера пт 18.12. Для нового выпуска поменять id.",
    "days": [2, 5],
    "from": "22:00",
@@ -1896,6 +1914,13 @@
   }
  },
  "programSpots": [
+  {
+   "_note": "Луис, 2026-12-21: заставка «Аргентинских нот» (ElevenLabs): начинается и заканчивается новым танго, под голосом танго звучит тихо. Звучит перед каждым выпуском (before).",
+   "id": "spot-ru-argentinskie-noty-intro",
+   "music": "Аргентинские ноты · заставка",
+   "duration": 37.59,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-argentinskie-noty-intro.mp3"
+  },
   {
    "_note": "Луис, 2026-12-18: вступление Алисии к выпуску 3 «Таинственной ночи» («Инженерные секреты ацтеков, майя и инков»): тайны древних империй, в конце «передаю микрофон нашим экспертам». Звучит вместо общей заставки прямо перед частью 1.",
    "id": "spot-ru-tainstvennaya-noch-03-intro",
