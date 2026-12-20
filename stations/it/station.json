@@ -196,7 +196,10 @@
    "radioromanzo-antonio-it",
    "radioromanzo-marcella-1-it",
    "radioromanzo-marcella-2-it",
-   "radioromanzo-citta-triste-it"
+   "radioromanzo-citta-triste-it",
+   "radioromanzo-macchina-1-it",
+   "radioromanzo-macchina-2-it",
+   "radioromanzo-macchina-3-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -273,6 +276,45 @@
    }
   ],
   "split": {
+   "radioromanzo-macchina-1-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).",
+    "partLabel": "capitolo",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-01.mp3", "duration": 390.62},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-02.mp3", "duration": 349.61},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-03.mp3", "duration": 431.81},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-04.mp3", "duration": 476.4},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-05.mp3", "duration": 381.02},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-06.mp3", "duration": 352.08}
+    ],
+    "between": ["it-new-sotto-le-stelle", "it-new-nella-nebbia", "maschera-1-02-la-donna-nelle-ombre", "maska-1-04-notte-di-mistero", "onde-1-05-il-destino"]
+   },
+   "radioromanzo-macchina-2-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).",
+    "partLabel": "capitolo",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-07.mp3", "duration": 439.68},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-08.mp3", "duration": 411.58},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-09.mp3", "duration": 464.35},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-10.mp3", "duration": 519.72},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-11.mp3", "duration": 528.94},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-12.mp3", "duration": 368.5}
+    ],
+    "between": ["it-new-dove-sei-amore-mio", "maschera-1-14-manoscritto-d-acqua", "it-new-quasi-amore", "it-new-il-mondo-senza-te", "momento-1-05-corsa-nella-notte-ii"]
+   },
+   "radioromanzo-macchina-3-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).",
+    "partLabel": "capitolo",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-13.mp3", "duration": 443.14},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-14.mp3", "duration": 472.97},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-15.mp3", "duration": 479.78},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-16.mp3", "duration": 629.71},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-17.mp3", "duration": 426.91},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-macchina-dei-sogni/macchina-sogni-capitolo-18.mp3", "duration": 455.81}
+    ],
+    "between": ["it-new-il-gioco-inumano", "it-new-una-citta-per-te", "it-new-l-unica", "it-new-comincia-il-bene", "animaitaliana-amore-mio"]
+   },
    "radioromanzo-citta-triste-it": {
     "_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).",
     "partLabel": "capitolo",
@@ -711,6 +753,9 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13"], "from": "14:00", "to": "15:10", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «La macchina dei sogni» di Roberto Fader, prima puntata (capitoli 1–6). Irina, psicologa a Bologna, sogna i quattro cavalieri dell'apocalisse, come il suo paziente. Poi alla sua porta bussa Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Domani la seconda puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-24", "2026-12-27", "2026-12-30", "2027-01-02", "2027-01-05", "2027-01-08", "2027-01-11", "2027-01-14"], "from": "14:00", "to": "15:10", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «La macchina dei sogni» di Roberto Fader, seconda puntata (capitoli 7–12): il segreto di Pietro, il piano per fermare il re, la battaglia di piazza Maggiore e il portico di San Luca. Domani l'ultima puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "14:00", "to": "15:10", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «La macchina dei sogni» di Roberto Fader, terza e ultima puntata (capitoli 13–18): il re nello specchio, la vigilia di Natale, il limbo e il risveglio.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "16:00", "to": "17:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi pomeriggio: «La città triste» di Roberto Fader. A Sinea il nuovo presidente vieta i sorrisi, e Franco e Chiara decidono di restituire la felicità alla gente. Ogni tre giorni alle 16:00.", "moods": "EF", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, prima puntata (capitoli 1–5). A Roma è finita la pasta, e un messaggio misterioso porta Marcella al Colosseo a mezzanotte, con una candela rossa. Domani la seconda puntata.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, seconda puntata (capitoli 6–10): la Contessa Granita, la sfida del gelato, il Professor Bullone e la sfida della pizza.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
@@ -787,6 +832,8 @@
  ],
  "sections": {
   "Radioromanzo": {
+   "14:00": "Il romanzo comincia",
+   "14:30": "Verso l'ultimo capitolo",
    "16:00": "Il romanzo comincia",
    "16:30": "Verso l'ultimo capitolo",
    "19:00": "Il romanzo comincia",
@@ -868,83 +915,98 @@
   },
   "2027-01-13": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-10": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-07": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-04": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-01": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-29": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-26": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-15": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-12": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-09": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-06": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-03": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-31": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-28": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-25": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-3-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
@@ -956,36 +1018,43 @@
   },
   "2027-01-14": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-11": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-08": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-05": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-02": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-30": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-27": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true}
    ]
   },
@@ -1232,6 +1301,7 @@
   },
   "2026-12-23": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-1-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-2-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
@@ -1239,6 +1309,7 @@
   },
   "2026-12-24": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "id": "radioromanzo-macchina-2-it", "at": "14:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "id": "radioromanzo-antonio-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
@@ -1265,6 +1336,8 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "15:10", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«La macchina dei sogni» in tre puntate", "text": "Irina non crede alla magia. Ma una notte sogna i quattro cavalieri dell'apocalisse… «La macchina dei sogni» di Roberto Fader, il romanzo intero in tre puntate alle 14:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–6): 23, 26 e 29 dicembre, 1, 4, 7, 10 e 13 gennaio. Seconda (capitoli 7–12): 24, 27 e 30 dicembre, 2, 5, 8, 11 e 14 gennaio. Terza (capitoli 13–18): 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-macchina-dei-sogni.jpg", "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni", "linkText": "Leggi il romanzo su LitFader"},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-macchina-1-it~1", "radioromanzo-macchina-1-it~2", "radioromanzo-macchina-1-it~3", "radioromanzo-macchina-1-it~4", "radioromanzo-macchina-1-it~5", "radioromanzo-macchina-1-it~6", "radioromanzo-macchina-2-it~1", "radioromanzo-macchina-2-it~2", "radioromanzo-macchina-2-it~3", "radioromanzo-macchina-2-it~4", "radioromanzo-macchina-2-it~5", "radioromanzo-macchina-2-it~6", "radioromanzo-macchina-3-it~1", "radioromanzo-macchina-3-it~2", "radioromanzo-macchina-3-it~3", "radioromanzo-macchina-3-it~4", "radioromanzo-macchina-3-it~5", "radioromanzo-macchina-3-it~6"], "kicker": "Ora in onda · Radioromanzo", "title": "«La macchina dei sogni» di Roberto Fader", "text": "Irina è una psicologa a Bologna, razionale e sola. Un paziente le racconta un sogno terribile, e quella notte lei sogna la stessa cosa. Poi arriva Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Il romanzo è gratis su LitFader, con approfondimenti, grammatica ed esercizi per chi studia l'italiano (livello A2).", "image": {"src": "art/locandine/la-macchina-dei-sogni.jpg", "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "17:00", "kicker": "Radioromanzo · Il pomeriggio", "title": "«La città triste» in un'ora", "text": "Un sorriso è vietato? Non per Franco e Chiara! «La città triste» di Roberto Fader, il romanzo intero con le canzoni tra un capitolo e l'altro, alle 16:00 (ora di Mosca) ogni tre giorni: 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-citta-triste-it~1", "radioromanzo-citta-triste-it~2", "radioromanzo-citta-triste-it~3", "radioromanzo-citta-triste-it~4", "radioromanzo-citta-triste-it~5", "radioromanzo-citta-triste-it~6", "radioromanzo-citta-triste-it~7", "radioromanzo-citta-triste-it~8", "radioromanzo-citta-triste-it~9", "radioromanzo-citta-triste-it~10"], "kicker": "Ora in onda · Radioromanzo", "title": "«La città triste» di Roberto Fader", "text": "Nella città di Sinea il nuovo presidente vieta i sorrisi. Franco e Chiara decidono di restituire la felicità alla gente. Il romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. È gratis su LitFader, con gli esercizi per chi studia l'italiano (livello A1).", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "20:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«L'incubo di Marcella» in due puntate", "text": "Dopo «Antonio e il segreto di Roma», «Radioromanzo» porta in onda «L'incubo di Marcella» di Roberto Fader: a Roma è finita la pasta! Due puntate alle 19:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda puntata (capitoli 6–10): il giorno dopo, 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
