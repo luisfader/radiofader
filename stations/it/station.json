@@ -195,7 +195,8 @@
    "venezia-non-e-nata-sull-acqua-it",
    "radioromanzo-antonio-it",
    "radioromanzo-marcella-1-it",
-   "radioromanzo-marcella-2-it"
+   "radioromanzo-marcella-2-it",
+   "radioromanzo-citta-triste-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -272,6 +273,23 @@
    }
   ],
   "split": {
+   "radioromanzo-citta-triste-it": {
+    "_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).",
+    "partLabel": "capitolo",
+    "parts": [
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-01.mp3", "duration": 73.78},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-02.mp3", "duration": 66.89},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-03.mp3", "duration": 98.57},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-04.mp3", "duration": 132.31},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-05.mp3", "duration": 215.71},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-06.mp3", "duration": 302.33},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-07.mp3", "duration": 269.21},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-08.mp3", "duration": 262.73},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-09.mp3", "duration": 256.94},
+     {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-10.mp3", "duration": 250.85}
+    ],
+    "between": ["it-new-treno-dell-illusione", "onde-1-19-pioggia-segreta", "onde-1-16-due-parole-potenti", "it-new-aspettavo-te", "momento-1-04-corsa-nella-notte", "onde-1-13-controcorrente", "momento-1-02-l-amore-e-sorridere", "maska-2-13-io-il-sindaco", "it-new-il-volo-del-mio-bacio"]
+   },
    "radioromanzo-marcella-1-it": {
     "_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.",
     "partLabel": "capitolo",
@@ -693,6 +711,7 @@
   }
  ],
  "specials": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "16:00", "to": "17:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi pomeriggio: «La città triste» di Roberto Fader. A Sinea il nuovo presidente vieta i sorrisi, e Franco e Chiara decidono di restituire la felicità alla gente. Ogni tre giorni alle 16:00.", "moods": "EF", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, prima puntata (capitoli 1–5). A Roma è finita la pasta, e un messaggio misterioso porta Marcella al Colosseo a mezzanotte, con una candela rossa. Domani la seconda puntata.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, seconda puntata (capitoli 6–10): la Contessa Granita, la sfida del gelato, il Professor Bullone e la sfida della pizza.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30", "2027-01-02", "2027-01-05", "2027-01-08", "2027-01-11", "2027-01-14", "2027-01-17"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Ora in onda: «Antonio e il segreto di Roma» di Roberto Fader, un giallo tra i Musei Vaticani e Trastevere. Ogni tre giorni alle 19:00.", "moods": "AM", "instrumental": 0.5, "podcasts": 0},
@@ -768,6 +787,8 @@
  ],
  "sections": {
   "Radioromanzo": {
+   "16:00": "Il romanzo comincia",
+   "16:30": "Verso l'ultimo capitolo",
    "19:00": "Il romanzo comincia",
    "19:30": "Verso l'ultimo capitolo"
   },
@@ -882,41 +903,49 @@
   },
   "2027-01-15": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-12": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-09": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-06": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2027-01-03": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-31": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-28": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
   "2026-12-25": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true}
    ]
   },
@@ -1195,6 +1224,7 @@
   },
   "2026-12-22": {
    "podcastsAdd": [
+    {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "id": "radioromanzo-marcella-1-it", "at": "19:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.", "id": "leggiamo-in-italiano-ladro-di-cuori-it", "at": "12:00", "highlight": true},
     {"_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.", "id": "ladro-di-cuori-podcast-it", "at": "17:30", "highlight": true}
@@ -1235,6 +1265,8 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "17:00", "kicker": "Radioromanzo · Il pomeriggio", "title": "«La città triste» in un'ora", "text": "Un sorriso è vietato? Non per Franco e Chiara! «La città triste» di Roberto Fader, il romanzo intero con le canzoni tra un capitolo e l'altro, alle 16:00 (ora di Mosca) ogni tre giorni: 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
+  {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-citta-triste-it~1", "radioromanzo-citta-triste-it~2", "radioromanzo-citta-triste-it~3", "radioromanzo-citta-triste-it~4", "radioromanzo-citta-triste-it~5", "radioromanzo-citta-triste-it~6", "radioromanzo-citta-triste-it~7", "radioromanzo-citta-triste-it~8", "radioromanzo-citta-triste-it~9", "radioromanzo-citta-triste-it~10"], "kicker": "Ora in onda · Radioromanzo", "title": "«La città triste» di Roberto Fader", "text": "Nella città di Sinea il nuovo presidente vieta i sorrisi. Franco e Chiara decidono di restituire la felicità alla gente. Il romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. È gratis su LitFader, con gli esercizi per chi studia l'italiano (livello A1).", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "20:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«L'incubo di Marcella» in due puntate", "text": "Dopo «Antonio e il segreto di Roma», «Radioromanzo» porta in onda «L'incubo di Marcella» di Roberto Fader: a Roma è finita la pasta! Due puntate alle 19:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda puntata (capitoli 6–10): il giorno dopo, 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-marcella-1-it~1", "radioromanzo-marcella-1-it~2", "radioromanzo-marcella-1-it~3", "radioromanzo-marcella-1-it~4", "radioromanzo-marcella-1-it~5", "radioromanzo-marcella-2-it~1", "radioromanzo-marcella-2-it~2", "radioromanzo-marcella-2-it~3", "radioromanzo-marcella-2-it~4", "radioromanzo-marcella-2-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«L'incubo di Marcella» di Roberto Fader", "text": "Marcella ama la pasta. Ma un giovedì, a Roma, la pasta non c'è più: è l'inizio di un incubo, tra candele colorate, sfide in cucina e un gatto nero di nome Nerone. Una storia semplice e divertente per chi studia l'italiano (livello A1). Il romanzo è gratis su LitFader, con gli esercizi e le ricette di Lucrezia.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "from": "2026-12-20", "until": "2027-01-17", "untilTime": "20:00", "kicker": "Nuovo programma · Radioromanzo", "title": "«Antonio e il segreto di Roma» in un'ora", "text": "Arriva «Radioromanzo»: un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Si comincia con «Antonio e il segreto di Roma» di Roberto Fader: Antonio, Larissa e il Calice d'Oro dei Papi sparito dai Musei Vaticani. Ogni tre giorni alle 19:00 (ora di Mosca): 21, 24, 27 e 30 dicembre, poi 2, 5, 8, 11, 14 e 17 gennaio.", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},

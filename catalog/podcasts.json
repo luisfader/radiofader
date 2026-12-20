@@ -3,6 +3,17 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-citta-triste-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «La città triste»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · ogni tre giorni dal 22 dicembre 2026",
+   "novel": "la-citta-triste",
+   "duration": 1929.32,
+   "desc": "«La città triste» di Roberto Fader, letto per intero: 10 capitoli con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/la-citta-triste/citta-triste-capitolo-01.mp3"
+  },
+  {
    "id": "radioromanzo-marcella-1-it",
    "lang": "it",
    "series": "Radioromanzo",
