@@ -77,6 +77,7 @@ const FIX = [
 ].map(f => ({ ...f, at: hm(f.at) })).filter(f => f.p);
 // S.podcasts.split: длинный выпуск разрезан на части (свои MP3), между частями — песни по списку between
 //   { "<id выпуска>": { "parts": [{ "src": "...", "duration": 255.5 }, …], "between": ["<id трека>", …] } }
+//   partStart/partTotal: нумерация частей, когда роман разбит на несколько выпусков (Луис, 2026-12-20: «L'incubo di Marcella», главы 6–10 из 10)
 //   partLabel: как называть части в программе вместо strings.part (Луис, 2026-12-20: «capitolo» в «Radioromanzo»)
 // в эфире: часть 1, песня, часть 2, песня, … — выпуск занимает одно место, как обычно
 const SPLIT = S.podcasts.split || {};
@@ -84,7 +85,7 @@ const splitEp = p => {
   const sp = SPLIT[p.id]; if (!sp) return p;
   const n = sp.parts.length, seq = [];
   sp.parts.forEach((pt, k) => {
-    seq.push({ type: "podcast", p: { ...p, id: `${p.id}~${k + 1}`, title: `${p.title} · ${sp.partLabel || S.strings.part || "часть"} ${k + 1} ${S.strings.partOf || "из"} ${n}`, duration: pt.duration, src: pt.src } });
+    seq.push({ type: "podcast", p: { ...p, id: `${p.id}~${k + 1}`, title: `${p.title} · ${sp.partLabel || S.strings.part || "часть"} ${(sp.partStart || 1) + k} ${S.strings.partOf || "из"} ${sp.partTotal || n}`, duration: pt.duration, src: pt.src } });
     const sid = sp.between[k % sp.between.length], song = k < n - 1 && music.find(t => t.id === sid);
     if (k < n - 1 && !song) throw new Error(`split ${p.id}: нет трека ${sid}`);
     if (song) seq.push({ type: "song", p: song });

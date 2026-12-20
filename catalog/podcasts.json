@@ -3,6 +3,28 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-marcella-1-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «L'incubo di Marcella»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 22 dicembre 2026",
+   "novel": "l-incubo-di-marcella",
+   "duration": 1575.07,
+   "desc": "«L'incubo di Marcella» di Roberto Fader, prima puntata (capitoli 1–5), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-01.mp3"
+  },
+  {
+   "id": "radioromanzo-marcella-2-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «L'incubo di Marcella»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 22 dicembre 2026",
+   "novel": "l-incubo-di-marcella",
+   "duration": 1990.53,
+   "desc": "«L'incubo di Marcella» di Roberto Fader, seconda puntata (capitoli 6–10), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/l-incubo-di-marcella/marcella-capitolo-06.mp3"
+  },
+  {
    "id": "radioromanzo-antonio-it",
    "lang": "it",
    "series": "Radioromanzo",
