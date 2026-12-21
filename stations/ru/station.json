@@ -306,8 +306,10 @@
    "tajna-chyornyh-piramid-ru",
    "anglijskij-skvoz-vremya-ru",
    "karta-chuvstv-sinei-ru",
-   "pochemu-drakony-ru"
+   "pochemu-drakony-ru",
+   "malenkij-princ-ru"
   ],
+  "_noteExcludePrinc": "Луис, 2026-12-22: выпуск 2 «Литературного понедельника» («Маленький принц») заменён выпуском 3 («Мартин Фьерро») и в ротацию не идёт.",
   "_noteExcludeKarta": "Луис, 2026-12-20: «Волны любви: карта чувств города Синеи» — только вечером с 20 по 27.12 (datedOverrides), в ротацию не идёт.",
   "_noteExcludeAnglijskij": "Луис, 2026-12-20: подкаст «Английский сквозь время» — только вс 20, пн 21, вт 22 и ср 23.12 в 15:00 МСК (datedOverrides), в ротацию не идёт.",
   "_noteExcludePiramidy": "Луис, 2026-12-18: выпуск 1 «Таинственной ночи» («Тайна чёрных пирамид») заменён выпуском 3 («Инженерные секреты ацтеков, майя и инков») и в ротацию не идёт.",
@@ -319,6 +321,32 @@
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "martin-fierro-simvol-ru": {
+    "_note": "Луис, 2026-12-22: «Как дезертир Мартин Фьерро стал символом Аргентины» — 4 части (разрез по паузам: 4:25, 10:29, 14:54), под голосом тихо (~22 дБ ниже) «Misterio argentino», «Otoño mendocino», «Susurros vespertinos» Луиса Фадера; между частями «Malambo», «Zorito, Zorito», «Corazón de hojalata».",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/martin-fierro/martin-fierro-simvol-ru-1.mp3",
+      "duration": 275.83
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/martin-fierro/martin-fierro-simvol-ru-2.mp3",
+      "duration": 375.07
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/martin-fierro/martin-fierro-simvol-ru-3.mp3",
+      "duration": 275.93
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/martin-fierro/martin-fierro-simvol-ru-4.mp3",
+      "duration": 224.31
+     }
+    ],
+    "between": [
+     "notas-argentinas-malambo",
+     "tango-tradicion-zorito-zorito",
+     "tango-tradicion-corazon-de-hojalata"
+    ]
+   },
    "bluzhdayushchie-kontinenty-ru": {
     "_note": "Луис, 2026-12-21: «Блуждающие континенты и затонувшие острова» («Таинственная ночь») — 3 части (разрез по паузам: 7:34 и 16:30), под голосом тихо (~22 дБ ниже) таинственная музыка Луиса Фадера: 1 — «Таинственный полумрак», «Зелёная тайна», «Крепость в полумраке»; 2 — «Облака на горизонте», «Мелодия-призрак», «La ciudad acechada»; 3 — «Misterio en tus lágrimas», «Зов», «Хрустальные сны».",
     "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/kontinenty/bluzhdayushchie-kontinenty-ru-1.mp3", "duration": 459.89}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/kontinenty/bluzhdayushchie-kontinenty-ru-2.mp3", "duration": 542.25}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/kontinenty/bluzhdayushchie-kontinenty-ru-3.mp3", "duration": 432.04}],
@@ -696,12 +724,19 @@
     "highlight": true
    },
    {
-    "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес (7.12), выпуск 2 — «Маленький принц» (с 14.12). Для нового выпуска поменять id здесь и в split.",
-    "id": "malenkij-princ-ru",
+    "_note": "«Литературный понедельник» (Луис, 2026-12-06): каждый понедельник в 11:00 МСК. Выпуск 1 — Борхес (7.12), выпуск 2 — «Маленький принц» (14 и 21.12), выпуск 3 — «Мартин Фьерро» (с 28.12, в конце «Ay, Mendoza»). Для нового выпуска поменять id здесь и в split.",
+    "id": "martin-fierro-simvol-ru",
     "days": [
      1
     ],
-    "at": "11:00"
+    "at": "11:00",
+    "after": [
+     {
+      "type": "song",
+      "id": "tango-tradicion-ay-mendoza"
+     }
+    ],
+    "highlight": true
    },
    {
     "_note": "Интервью Франко: вт 8.12 и ср 9.12 в 18:00 МСК, и больше нет (Луис). Убрать в четверг.",
@@ -1320,7 +1355,19 @@
    "podcastsAdd": [
     {"_note": "Луис, 2026-12-21: «Таинственная ночь» — выпуск о драконах («Почему драконы есть в мифологии каждого народа»), разово, вт 22.12 в 00:00 МСК: заставка Алисии, выпуск (под голосом тихо музыка из «Сердца дракона»), потом «Ностальгия».", "id": "pochemu-drakony-ru", "at": "00:00:44", "highlight": true},
     {"_note": "Луис, 2026-12-20: подкаст «Английский сквозь время» — вс 20, пн 21, вт 22 и ср 23.12 в 15:00 МСК.", "id": "anglijskij-skvoz-vremya-ru", "at": "15:00", "highlight": true},
-    {"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:25:30", "highlight": true}
+    {"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:25:30", "highlight": true},
+    {
+     "_note": "Луис, 2026-12-22: премьера «Мартина Фьерро» — разово, вт 22.12 в 13:03 МСК (потом по понедельникам в 11:00).",
+     "id": "martin-fierro-simvol-ru",
+     "at": "13:03:11",
+     "after": [
+      {
+       "type": "song",
+       "id": "tango-tradicion-ay-mendoza"
+      }
+     ],
+     "highlight": true
+    }
    ]
   },
   "2026-12-23": {
@@ -2081,6 +2128,15 @@
    "from": "2026-12-21",
    "until": "2026-12-22",
    "untilTime": "23:35"
+  },
+  {
+   "_note": "Луис, 2026-12-22: анонс «Мартина Фьерро». Показывается до конца эфира в понедельник 28.12.",
+   "kicker": "Литературный понедельник · новый выпуск",
+   "title": "Как дезертир Мартин Фьерро стал символом Аргентины",
+   "text": "Премьера во вторник, 22 декабря, в 13:03 по Москве, а потом — в «Литературный понедельник», 28 декабря, в 11:00. Разговор о гаучо из поэмы Хосе Эрнандеса, а между частями — песни Луиса Фадера. 🐎🎸",
+   "from": "2026-12-22",
+   "until": "2026-12-28",
+   "untilTime": "11:35"
   },
   {"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» — каждый вечер с 20 по 27.12. Показывается до 27.12 включительно.", "kicker": "Новый подкаст · вся неделя", "title": "«Волны любви: карта чувств города Синеи»", "text": "Разговор о романе «Волны любви» и о чувствах, которыми живёт город Синея. С 20 по 27 декабря каждый вечер: в 22:04 (вт и пт — в 22:25 после «Ночных страниц», вс — в 21:00) МСК.", "from": "2026-12-20", "until": "2026-12-27"},
   {
