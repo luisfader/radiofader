@@ -158,6 +158,56 @@
    }
   ]
  },
+ "hourSpots": {
+  "_note": "Luis, 2026-12-21: spot de Radio Tango grabado por Luis, en tres variantes (la 1 arranca con bandoneón solo), SOLO de noche: al inicio de cada hora de 18 a 23 MSK, por turno. Para el día (06–18) Luis grabará otro spot: sumarlo acá con sus propias horas.",
+  "items": [
+   {
+    "id": "spot-tango-noche-1-bandoneon",
+    "music": "bandoneón de «La sonámbula» (Juan Maglio «Pacho», 1912)",
+    "mood": "night",
+    "duration": 30.85,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/tango/spot-tango-noche-1-bandoneon.mp3",
+    "hours": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "id": "spot-tango-noche-2-pasiones-turquesas",
+    "music": "Pasiones turquesas",
+    "mood": "night",
+    "duration": 28.84,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/tango/spot-tango-noche-2-pasiones-turquesas.mp3",
+    "hours": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "id": "spot-tango-noche-3-presentimiento",
+    "music": "Pasiones (Presentimiento)",
+    "mood": "night",
+    "duration": 28.84,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/tango/spot-tango-noche-3-presentimiento.mp3",
+    "hours": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   }
+  ]
+ },
  "dayparts": [
   {
    "from": "00:00",
