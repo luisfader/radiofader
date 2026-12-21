@@ -33,32 +33,6 @@
     }
    ]
   },
-  "2026-12-20": {
-   "_note": "Luis, 2026-12-19: «pasalo mañana también» — repetición puntual de «Tradición» (Martín Fierro) el domingo 20-dic a las 17:00 MSK, antes de «Aroma a tango» (18–19). Zorito (17:15) y Corazón de hojalata (16:45) ese día no suenan en su hora fija: van dentro del programa.",
-   "podcastsAdd": [
-    {
-     "id": "martin-fierro-es",
-     "at": "17:00",
-     "after": [
-      {
-       "type": "song",
-       "id": "tango-tradicion-ay-mendoza"
-      }
-     ],
-     "highlight": true
-    }
-   ],
-   "musicSkip": [
-    {
-     "id": "tango-tradicion-zorito-zorito",
-     "at": "17:15"
-    },
-    {
-     "id": "tango-tradicion-corazon-de-hojalata",
-     "at": "16:45"
-    }
-   ]
-  },
   "2026-12-21": {
    "_note": "Luis, 2026-12-18: el lunes 21-dic todavía se repite Tolstói (anunciado); el Quijote entra en los lunes desde el 28-dic.",
    "podcasts": [
@@ -399,13 +373,6 @@
     "at": "16:15"
    },
    {
-    "id": "tango-tradicion-zorito-zorito",
-    "days": [
-     0
-    ],
-    "at": "17:15"
-   },
-   {
     "id": "tango-tradicion-ay-mendoza",
     "days": [
      0
@@ -492,7 +459,8 @@
    "tolstoi-guerra-y-paz-es",
    "mitos-eslavos-taiga-es",
    "quijote-cordura-es",
-   "martin-fierro-es"
+   "martin-fierro-es",
+   "martin-fierro-matrero-es"
   ],
   "fixed": [
    {
@@ -537,13 +505,32 @@
     "highlight": true
    },
    {
-    "_note": "Luis, 2026-12-19: «Tradición» en Radio Fader (es) — «Martín Fierro: del cuchillo al canto», 4 partes cortadas en pausas (3:09, 6:27, 9:43), entre partes folklore cuyano de Luis Fader. Estreno sáb 19-dic 18:00 MSK; sábados y miércoles 18:00 (días y hora elegidos por Claude). Para un episodio nuevo cambiar el id acá y en split.",
-    "id": "martin-fierro-es",
+    "_note": "Luis, 2026-12-21: «Tradición» — «Martín Fierro: del matrero al símbolo patrio» reemplaza a «Martín Fierro: del cuchillo al canto» y sale todos los días (desde el 22-dic). 2 partes, entre partes «Zorito, Zorito», al final «Ay, Mendoza». Lunes a sábado 18:00 MSK; domingo 17:00, para no pisar «Aroma a tango» (18–19) (horas elegidas por Claude). Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "martin-fierro-matrero-es",
     "days": [
+     1,
+     2,
      3,
+     4,
+     5,
      6
     ],
     "at": "18:00",
+    "after": [
+     {
+      "type": "song",
+      "id": "tango-tradicion-ay-mendoza"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "_note": "Luis, 2026-12-21: «Tradición» — «Martín Fierro: del matrero al símbolo patrio» reemplaza a «Martín Fierro: del cuchillo al canto» y sale todos los días (desde el 22-dic). 2 partes, entre partes «Zorito, Zorito», al final «Ay, Mendoza». Lunes a sábado 18:00 MSK; domingo 17:00, para no pisar «Aroma a tango» (18–19) (horas elegidas por Claude). Para un episodio nuevo cambiar el id acá y en split.",
+    "id": "martin-fierro-matrero-es",
+    "days": [
+     0
+    ],
+    "at": "17:00",
     "after": [
      {
       "type": "song",
@@ -677,6 +664,22 @@
      "tango-tradicion-zorito-zorito",
      "tango-tradicion-las-dos-reinas",
      "tango-tradicion-corazon-de-hojalata"
+    ]
+   },
+   "martin-fierro-matrero-es": {
+    "_note": "Luis, 2026-12-21: «Martín Fierro: del matrero al símbolo patrio» — 2 partes cortadas en una pausa (3:57); entre partes «Zorito, Zorito».",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/martin-fierro-matrero/martin-fierro-matrero-es-1.mp3",
+      "duration": 236.64
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/martin-fierro-matrero/martin-fierro-matrero-es-2.mp3",
+      "duration": 254.75
+     }
+    ],
+    "between": [
+     "tango-tradicion-zorito-zorito"
     ]
    },
    "natasha-hora-salvaje-es": {
@@ -1146,30 +1149,31 @@
    "instrumental": 0.5
   },
   {
-   "_note": "Luis, 2026-12-19: «Tradición» en Radio Fader (es) — «Martín Fierro: del cuchillo al canto», 4 partes cortadas en pausas (3:09, 6:27, 9:43), entre partes folklore cuyano de Luis Fader. Estreno sáb 19-dic 18:00 MSK; sábados y miércoles 18:00 (días y hora elegidos por Claude). Para un episodio nuevo cambiar el id acá y en split.",
+   "_note": "Luis, 2026-12-21: «Tradición» — «Martín Fierro: del matrero al símbolo patrio» reemplaza a «Martín Fierro: del cuchillo al canto» y sale todos los días (desde el 22-dic). 2 partes, entre partes «Zorito, Zorito», al final «Ay, Mendoza». Lunes a sábado 18:00 MSK; domingo 17:00, para no pisar «Aroma a tango» (18–19) (horas elegidas por Claude). Para un episodio nuevo cambiar el id acá y en split.",
    "days": [
+    1,
+    2,
     3,
+    4,
+    5,
     6
    ],
    "from": "18:00",
-   "to": "18:30",
+   "to": "18:20",
    "name": "Tradición",
-   "desc": "Folklore y tradición argentina: hoy, Martín Fierro, del cuchillo al canto — el gaucho de José Hernández. Entre partes, tonadas cuyanas de Luis Fader.",
+   "desc": "Folklore y tradición argentina, todos los días: Martín Fierro, del matrero al símbolo patrio — el gaucho de José Hernández. Con tonadas cuyanas de Luis Fader.",
    "moods": "L",
    "instrumental": 0.3
   },
   {
-   "_note": "Luis, 2026-12-19: repetición puntual de «Tradición» el domingo 20-dic 17:00 MSK (por dates).",
+   "_note": "Luis, 2026-12-21: «Tradición» — «Martín Fierro: del matrero al símbolo patrio» reemplaza a «Martín Fierro: del cuchillo al canto» y sale todos los días (desde el 22-dic). 2 partes, entre partes «Zorito, Zorito», al final «Ay, Mendoza». Lunes a sábado 18:00 MSK; domingo 17:00, para no pisar «Aroma a tango» (18–19) (horas elegidas por Claude). Para un episodio nuevo cambiar el id acá y en split.",
    "days": [
     0
    ],
-   "dates": [
-    "2026-12-20"
-   ],
    "from": "17:00",
-   "to": "17:30",
+   "to": "17:20",
    "name": "Tradición",
-   "desc": "Repetición: Martín Fierro, del cuchillo al canto — el gaucho de José Hernández. Entre partes, tonadas cuyanas de Luis Fader. Después, la hora del tango.",
+   "desc": "Folklore y tradición argentina, todos los días: Martín Fierro, del matrero al símbolo patrio — el gaucho de José Hernández. Con tonadas cuyanas de Luis Fader.",
    "moods": "L",
    "instrumental": 0.3
   }
@@ -1355,13 +1359,12 @@
    "untilTime": "21:30"
   },
   {
-   "_note": "Luis, 2026-12-19: estreno de «Tradición» en Radio Fader (sáb 19-dic 18:00 MSK). Hasta el miércoles 23 después de la repetición.",
-   "kicker": "Estreno · Tradición",
-   "title": "Martín Fierro: del cuchillo al canto",
-   "text": "Nuevo programa de folklore en Radio Fader: la historia del gaucho Martín Fierro, con tonadas cuyanas de Luis Fader entre parte y parte. Estreno hoy sábado a las 18:00 (hora de Vinogrado); se repite los miércoles y sábados a las 18:00.",
-   "from": "2026-12-19",
-   "until": "2026-12-23",
-   "untilTime": "18:30"
+   "_note": "Luis, 2026-12-21: «Tradición» con el episodio nuevo de Martín Fierro, todos los días desde el martes 22-dic. Se muestra una semana.",
+   "kicker": "Tradición · todos los días",
+   "title": "Martín Fierro: del matrero al símbolo patrio",
+   "text": "Nuevo episodio de «Tradición»: el gaucho Martín Fierro, con tonadas cuyanas de Luis Fader. De lunes a sábado a las 18:00 y los domingos a las 17:00 (hora de Vinogrado).",
+   "from": "2026-12-22",
+   "until": "2026-12-28"
   }
  ],
  "programSpots": [
