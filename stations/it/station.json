@@ -305,7 +305,7 @@
     "rerun": true
    },
    {
-    "_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 19:45), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.",
+    "_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 18:56 — finale tagliato su richiesta di Luis il 2026-12-21), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.",
     "id": "notte-di-mistero-07-draghi-it",
     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [1],
@@ -522,10 +522,10 @@
     "between": ["onde-1-09-la-fortezza-nella-penombra"]
    },
    "notte-di-mistero-07-draghi-it": {
-    "_note": "Luis, 2026-12-21: «Notte di Mistero», «Che fine hanno fatto i draghi?» (NotebookLM, 19:45, portato a −18 LUFS), in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale di «Сердце дракона») nel mezzo.",
+    "_note": "Luis, 2026-12-21: «Notte di Mistero», «Che fine hanno fatto i draghi?» (NotebookLM, 18:56 — finale tagliato su richiesta di Luis il 2026-12-21, portato a −18 LUFS), in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale di «Сердце дракона») nel mezzo.",
     "parts": [
      {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-07-draghi-it-1.mp3", "duration": 624.25},
-     {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-07-draghi-it-2.mp3", "duration": 560.93}
+     {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-07-draghi-it-2.mp3", "duration": 511.79}
     ],
     "between": ["drakon-1-01-serdce-drakona"]
    },
@@ -892,7 +892,7 @@
  "specials": [
   {"_note": "Luis, 2026-12-21: «Notte di Mistero», sesta puntata: «La Torre di Babele: mito, storia e lingue» (NotebookLM, 10:48), ogni mercoledì alle 23:00 MSK (prima assoluta mercoledì 23 dicembre), replica giovedì alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 6:07) con «La fortezza nella penombra» nel mezzo, poi «Istanti di eternità» e musica misteriosa fino a mezzanotte. Così «Notte di Mistero» va in onda dal lunedì al venerdì.", "days": [3], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni mercoledì alle 23:00 Alice ci porta nei misteri: «La Torre di Babele: mito, storia e lingue», in due parti con «La fortezza nella penombra» nel mezzo, poi «Istanti di eternità». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [4], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «La Torre di Babele: mito, storia e lingue», poi «Istanti di eternità» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
-  {"_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 19:45), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.", "days": [1], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni lunedì alle 23:00 Alice ci porta nei misteri: «Che fine hanno fatto i draghi?», in due parti con «Cuore di drago» nel mezzo, poi «Vola». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
+  {"_note": "Luis, 2026-12-21: «Notte di Mistero», quinta puntata: «Che fine hanno fatto i draghi?» (NotebookLM, 18:56 — finale tagliato su richiesta di Luis il 2026-12-21), ogni lunedì alle 23:00 MSK (prima assoluta lunedì 21 dicembre), repliche martedì alle 03:00 e sabato alle 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 10:24) con «Cuore di drago» (strumentale) nel mezzo, poi «Vola» e musica misteriosa fino a mezzanotte.", "days": [1], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni lunedì alle 23:00 Alice ci porta nei misteri: «Che fine hanno fatto i draghi?», in due parti con «Cuore di drago» nel mezzo, poi «Vola». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [2], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «Che fine hanno fatto i draghi?», poi «Vola» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [6], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «Che fine hanno fatto i draghi?», in due parti con «Cuore di drago» nel mezzo, poi «Vola». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {

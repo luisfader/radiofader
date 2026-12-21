@@ -516,17 +516,17 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (10:24)
 - 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (9:21)
-- 23:22 𝄞 Vola · _Cuore di drago_ (2:39)
+- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (8:32)
+- 23:21 𝄞 Vola · _Cuore di drago_ (2:39)
 
 **Notte di Mistero**
 
-- 23:25 📻 _Sigla · Onde d'amore (tema)_
-- 23:25 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 23:29 ♪ Il destino · _Onde d'amore_ (3:17)
-- 23:32 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-- 23:35 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 23:38 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 23:24 📻 _Sigla · Onde d'amore (tema)_
+- 23:24 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 23:28 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:31 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
+- 23:34 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 23:37 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
 - 23:42 📻 _Sigla · La profondità dell'amore_
 - 23:43 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
 - 23:46 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
@@ -600,16 +600,16 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 03:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (replica) (10:24)
 - 03:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 03:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (9:21)
-- 03:22 𝄞 Vola · _Cuore di drago_ (2:39)
+- 03:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
+- 03:21 𝄞 Vola · _Cuore di drago_ (2:39)
 
 **Notte di Mistero**
 
-- 03:25 📻 _Sigla · La profondità dell'amore_
-- 03:25 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 03:24 📻 _Sigla · La profondità dell'amore_
+- 03:24 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
 - 03:28 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
 - 03:31 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 03:34 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 03:34 ♪ Il destino · _Onde d'amore_ (3:17)
 - 03:37 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
 - 03:40 📻 _Sigla · La pioggia_
 - 03:41 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
@@ -3145,13 +3145,13 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (replica) (10:24)
 - 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (9:21)
-- 23:22 𝄞 Vola · _Cuore di drago_ (2:39)
+- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
+- 23:21 𝄞 Vola · _Cuore di drago_ (2:39)
 
 **Notte di Mistero**
 
-- 23:25 📻 _Sigla · La profondità dell'amore_
-- 23:25 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 23:24 📻 _Sigla · La profondità dell'amore_
+- 23:24 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
 - 23:28 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 23:31 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
 - 23:35 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
