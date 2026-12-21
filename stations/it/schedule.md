@@ -35,9 +35,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 00:24 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
 - 00:27 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
 - 00:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 00:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 00:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 00:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 00:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 00:35 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 00:38 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 - 00:41 📻 _Sigla · Onde d'amore (tema)_
 - 00:42 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
 - 00:46 𝄞 Amore · _El misterio de los Fader_ (3:07)
@@ -218,9 +218,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 08:47 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
 - 08:51 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
 - 08:59 📻 _Sigla · Artefatti · sigla · Roberto_
-- 09:00 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 09:04 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 09:08 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 09:00 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 09:05 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 09:08 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
 - 09:11 📻 _Sigla · Maschera di Venezia (II)_
 - 09:12 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
 - 09:15 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
@@ -1483,9 +1483,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 18:21 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
 - 18:25 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
 - 18:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 18:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (4:53)
-- 18:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 18:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (3:42)
+- 18:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (5:23)
+- 18:35 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 18:39 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
 - 18:41 📻 _Sigla · Il segreto verde_
 - 18:42 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
 - 18:45 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
@@ -1622,9 +1622,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 00:22 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
 - 00:25 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
 - 00:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 00:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 00:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 00:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 00:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 00:35 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 00:38 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 00:41 📻 _Sigla · La profondità dell'amore_
 - 00:42 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
 - 00:45 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
@@ -1802,9 +1802,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 08:54 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
 - 08:57 𝄞 Semplici mortali · _Presentimento_ (2:17)
 - 08:59 📻 _Sigla · Artefatti · sigla · Roberto_
-- 09:00 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 09:04 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 09:08 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 09:00 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 09:05 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+- 09:09 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
 - 09:11 📻 _Sigla · Il segreto verde_
 - 09:12 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
 - 09:16 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
@@ -2536,9 +2536,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 18:24 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
 - 18:27 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 18:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 18:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (4:53)
-- 18:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 18:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (3:42)
+- 18:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (5:23)
+- 18:35 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:38 𝄞 Nel deserto · _Presentimento_ (3:07)
 - 18:41 📻 _Sigla · La pioggia_
 - 18:42 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
 - 18:45 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
@@ -2677,9 +2677,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 00:24 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
 - 00:27 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 00:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 00:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 00:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 00:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 00:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 00:35 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 00:38 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
 - 00:41 📻 _Sigla · La pioggia_
 - 00:42 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
 - 00:46 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
@@ -2856,9 +2856,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 08:51 ♪ Il giorno più lungo dell'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:24)
 - 08:54 ♪ Mi senti? · _Onde d'amore_ (4:37)
 - 08:59 📻 _Sigla · Artefatti · sigla · Roberto_
-- 09:00 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (replica) (4:53)
-- 09:04 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 09:08 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (replica) (3:42)
+- 09:00 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (replica) (5:23)
+- 09:05 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
+- 09:08 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
 - 09:11 📻 _Sigla · La pioggia_
 - 09:12 ♪ Mattino — Luis Fader · _Nuove canzoni_ (3:20)
 - 09:15 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
@@ -3574,9 +3574,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 18:26 📻 _Sigla · Inno di Verdegrado_
 - 18:26 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
 - 18:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 18:30 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 1 di 2»** (4:53)
-- 18:34 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 18:38 🎙 **Artefatti: «La Stele di Rosetta e Tutankhamon · parte 2 di 2»** (3:42)
+- 18:30 🎙 **Artefatti: «La Sacra Sindone: storia, scienza e fede»** (5:23)
+- 18:35 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:38 𝄞 Amore · _El misterio de los Fader_ (3:07)
 - 18:41 📻 _Sigla · Maschera di Venezia (II)_
 - 18:42 ♪ Due parole potenti · _Onde d'amore_ (2:31)
 - 18:44 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
