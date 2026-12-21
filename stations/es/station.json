@@ -716,6 +716,7 @@
   }
  },
  "rules": {
+  "dailyMin": {"es-new-manana-con-vos-en-mis-suenos": 3},
   "dailyTracks": [
    "es-new-baila-sin-parar",
    "predchuvstvie-pasiones-presentimiento",
@@ -750,6 +751,14 @@
    "tango-tradicion-corazon-de-hojalata"
   ],
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-21: «Mañana con vos en mis sueños» (Luis Fader) tres veces al día (dailyMin), entre las 07:00 y la medianoche MSK, con al menos 2,5 h entre pasadas.",
+    "ids": ["es-new-manana-con-vos-en-mis-suenos"],
+    "from": "07:00",
+    "to": "24:00",
+    "maxPerDay": 3,
+    "selfMin": 150
+   },
    {
     "_note": "Luis, 2026-12-20: «Tu regreso» y «Ausente y presente» (instrumentales, banda sonora de «Предчувствие 2.3») todas las noches, en cualquier momento entre las 22:00 y las 05:00 MSK (también en dailyTracks).",
     "ids": [
