@@ -140,14 +140,21 @@
   "exclude": []
  },
  "spots": {
-  "_note": "Луис, 2026-12-21: спот Faderok (голос — запись Луиса, музыка — «Беги со мной») каждые 10 минут: между треками, сразу после :00, :10, :20, :30, :40 и :50.",
+  "_note": "Луис, 2026-12-21: два спота Faderok (голос — запись Луиса) по очереди, каждые 10 минут: между треками, сразу после :00, :10, :20, :30, :40 и :50. calmFrom: 2 — одна общая очередь днём и ночью, чтобы споты строго чередовались.",
   "everyMin": 10,
+  "calmFrom": 2,
   "items": [
    {
     "id": "spot-faderok-1-begi-so-mnoj",
     "music": "Беги со мной",
     "duration": 41.04,
     "src": "https://luisfader.github.io/radiofader/audio/spots/faderok/spot-faderok-1-begi-so-mnoj-v2.mp3"
+   },
+   {
+    "id": "spot-faderok-2-romanticheskij-haos",
+    "music": "Романтический хаос",
+    "duration": 41.04,
+    "src": "https://luisfader.github.io/radiofader/audio/spots/faderok/spot-faderok-2-romanticheskij-haos.mp3"
    }
   ]
  },
