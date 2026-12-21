@@ -522,6 +522,23 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/destruyesuenos.mp3"
   },
   {
+   "id": "es-new-manana-con-vos-en-mis-suenos",
+   "title": "Mañana con vos en mis sueños",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 191,
+   "src": "https://luisfader31.github.io/romantika/audio/21-manana-con-vos-en-mis-suenos.mp3"
+  },
+  {
    "id": "es-new-hay-todo-un-mundo-por-descubrir",
    "title": "Hay todo un mundo por descubrir",
    "artist": "Jennifer",

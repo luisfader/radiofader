@@ -234,7 +234,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 08:12 ♪ Madrugada de ensueño — Luis Fader · _Nuevos temas_ (3:36)
 - 08:16 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 - 08:20 📻 _Identificación · Noche sin calma_
-- 08:20 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 08:20 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 08:23 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
 - 08:26 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
 - 08:29 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
@@ -413,7 +413,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 15:31 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 15:34 ♪ Revenge — Luis Fader · _Nuevos temas_ (2:22)
 - 15:36 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:59)
-- 15:39 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 15:39 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 15:42 📻 _Identificación · Los Andes_
 - 15:43 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
 - 15:45 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
@@ -523,7 +523,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 20:41 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 20:45 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
 - 20:49 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
-- 20:53 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
+- 20:53 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 20:56 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
 - 20:59 📻 _Identificación · Mundo Literario_
 - 21:00 🎙 **Mundo Literario: «Por qué la cordura mató al Quijote · parte 1 de 3»** (8:39)
@@ -819,7 +819,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 08:31 📻 _Identificación · Un rincón en tu corazón_
 - 08:32 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
 - 08:34 𝄞 Sentimientos estelares · _Romance estelar_ (3:32)
-- 08:38 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
+- 08:38 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 08:41 📻 _Identificación · Empezar de nuevo_
 - 08:41 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:59)
 - 08:44 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
@@ -910,7 +910,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 12:19 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 12:22 📻 _Identificación · Los Andes_
 - 12:22 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
-- 12:26 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 12:26 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 12:29 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
 - 12:33 📻 _Identificación · Un rincón en tu corazón_
 - 12:34 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
@@ -1084,7 +1084,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 20:21 📻 _Identificación · Motivación 38_
 - 20:21 ♪ Distanciamiento — Luis Fader · _Nuevos temas_ (4:10)
 - 20:25 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
-- 20:29 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 20:29 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 20:32 📻 _Identificación · Un rincón en tu corazón_
 - 20:33 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
 - 20:37 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
@@ -1369,7 +1369,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 07:36 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
-- 07:39 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 07:39 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 07:42 📻 _Identificación · Motivación 38_
 - 07:43 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
 - 07:46 ♪ Imperfección · _Proyecto R: Nuestra Utopía_ (3:55)
@@ -1505,7 +1505,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 13:25 ♪ Kralica · _La hora salvaje_ (2:42)
 - 13:28 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
 - 13:31 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
-- 13:34 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:34 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 13:37 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 13:40 📻 _Identificación · Noche sin calma_
 - 13:40 𝄞 Volá · _Corazón de dragón_ (2:39)
@@ -1589,7 +1589,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 17:07 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 17:10 ♪ Baila sin parar — Luis Fader · _Nuevos temas_ (2:56)
 - 17:13 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 17:15 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
+- 17:15 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 17:19 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:37)
 - 17:21 📻 _Identificación · Otoño mendocino_
 - 17:22 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
@@ -1922,7 +1922,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 07:01 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 07:05 📻 _Identificación · Noche sin calma_
 - 07:05 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 07:08 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 07:08 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 07:11 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 - 07:14 ♪ Madrugada de ensueño — Luis Fader · _Nuevos temas_ (3:36)
 - 07:18 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
@@ -2057,7 +2057,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 13:06 📻 _Identificación · Otoño mendocino_
 - 13:06 ♪ Máscara de Venecia — Gallina Blanca · _Nuevos temas_ (2:42)
 - 13:09 ♪ Idioma inexistente — Proyecto R · _Nuevos temas_ (3:27)
-- 13:13 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 13:13 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 13:16 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
 - 13:19 ♪ True Friends — Luis Fader · _Nuevos temas_ (2:37)
 - 13:22 📻 _Identificación · Los Andes_
@@ -2155,7 +2155,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 17:09 ♪ Explorarte · _Nuevos temas_ (2:10)
 - 17:11 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
 - 17:14 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 17:17 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 17:17 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 17:21 📻 _Identificación · Motivación 38_
 - 17:21 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
 - 17:24 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
@@ -2555,7 +2555,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 09:49 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 09:51 📻 _Identificación · Los justos_
 - 09:51 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
-- 09:56 ♪ Alba solitaria — Proyecto R · _Nuevos temas_ (3:11)
+- 09:56 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 09:59 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 
 **Páginas al aire**
@@ -2622,7 +2622,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 12:40 📻 _Identificación · Almas rebeldes_
 - 12:40 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 12:43 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
-- 12:46 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 12:46 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 12:50 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 12:53 𝄞 Дорога единорогов · _Llanto del norte_ (0:31)
 - 12:54 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
@@ -2789,7 +2789,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 20:03 📻 _Identificación · Buen despertar_
 - 20:04 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
 - 20:07 📻 _Identificación · Los justos_
-- 20:08 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 20:08 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 20:11 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 20:14 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
 - 20:17 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
@@ -3119,7 +3119,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 09:20 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 09:23 ♪ Two Staircases — Waves of Love · _Nuevos temas_ (3:21)
 - 09:26 𝄞 Abrazos de las almas · _La Corazonada_ (4:51)
-- 09:31 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 09:31 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 09:34 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
 - 09:37 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
 - 09:41 📻 _Identificación · Buen despertar_
@@ -3195,7 +3195,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 12:44 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 12:47 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
 - 12:50 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 12:54 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
+- 12:54 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 12:57 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
 
 **Mediodía**
@@ -3296,7 +3296,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 17:01 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
 - 17:04 📻 _Identificación · Noche sin calma_
 - 17:05 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
-- 17:08 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 17:08 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 17:11 ♪ Sudbina moja · _La hora salvaje_ (3:24)
 - 17:15 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 17:17 ♪ Explorarte · _Nuevos temas_ (2:10)
@@ -3724,7 +3724,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 10:37 ♪ Las almas de la Tierra — Jennifer · _Nuevos temas_ (3:12)
+- 10:37 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 10:40 📻 _Identificación · Empezar de nuevo_
 - 10:41 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
 - 10:43 ♪ Lucecita — Luis Fader · _★ ¡ESTRENO! Nuevo tema_ (3:28)
@@ -3821,7 +3821,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 14:40 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:37)
 - 14:43 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
 - 14:46 ♪ El castigo — Amorosa · _Nuevos temas_ (2:14)
-- 14:48 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
+- 14:48 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 14:51 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
 - 15:13 📻 _Identificación · Buen despertar_
 - 15:13 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
@@ -4000,7 +4000,7 @@ Fonoteca de la estación: 271 temas (174 canciones, 97 instrumentales), 14 h 8 m
 - 22:35 𝄞 Un rincón en tu corazón · _Amor del norte_ (4:19)
 - 22:40 ♪ Corazón de hojalata — Luis Fader · _Tradición · folklore cuyano_ (3:28)
 - 22:43 📻 _Identificación · Otoño mendocino_
-- 22:43 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 22:43 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 22:47 𝄞 Tu regreso — Luis Fader · _Предчувствие 2.3_ (3:20)
 - 22:50 𝄞 Amor del norte · _Amor del norte_ (3:16)
 - 22:53 𝄞 Caricias · _Ondas de amor_ (3:39)
