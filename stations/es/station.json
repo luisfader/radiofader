@@ -173,7 +173,8 @@
    "ondas-1-snova-osen",
    "tr-new-sen-benim-kalemsin",
    "ru-new-padenie",
-   "es-new-tiernos-sentimientos"
+   "es-new-tiernos-sentimientos",
+   "es-new-destruyesuenos"
   ],
   "minDuration": 90,
   "_notePasionesTurquesas": "Luis, 2026-12-21: «Pasiones turquesas» (Proyecto R, instrumental) — solo en Faderok y Radio Tango.",
@@ -427,6 +428,15 @@
      0
     ],
     "at": "22:40"
+   },
+   {
+    "_note": "Luis, 2026-12-21: «Destruyesueños» (Proyecto R) abre «La hora pesada» los sábados a las 20:00 MSK. En la radio en español suena SOLO ahí (excludeTracks).",
+    "id": "es-new-destruyesuenos",
+    "days": [
+     6
+    ],
+    "at": "20:00",
+    "highlight": true
    }
   ],
   "includeTracks": [
@@ -742,7 +752,10 @@
   "trackRules": [
    {
     "_note": "Luis, 2026-12-20: «Tu regreso» y «Ausente y presente» (instrumentales, banda sonora de «Предчувствие 2.3») todas las noches, en cualquier momento entre las 22:00 y las 05:00 MSK (también en dailyTracks).",
-    "ids": ["predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente"],
+    "ids": [
+     "predchuvstvie-2-3-tu-regreso",
+     "predchuvstvie-2-3-ausente-y-presente"
+    ],
     "from": "22:00",
     "to": "05:00"
    },
@@ -1176,6 +1189,39 @@
    "desc": "Folklore y tradición argentina, todos los días: Martín Fierro, del matrero al símbolo patrio — el gaucho de José Hernández. Con tonadas cuyanas de Luis Fader.",
    "moods": "L",
    "instrumental": 0.3
+  },
+  {
+   "_note": "Luis, 2026-12-21: «La hora pesada», sábados 20:00–21:00 MSK (justo después del Soundtrack). Rock y lo más pesado de la radio: rock en castellano de Faderok + instrumentales de combate. Abre con «Destruyesueños» (music.fixed). Temas nuevos de rock pesado: sumar los ids acá.",
+   "days": [
+    6
+   ],
+   "from": "20:00",
+   "to": "21:00",
+   "name": "La hora pesada",
+   "desc": "Los sábados, una hora de rock y de lo más pesado de Radio Fader: guitarras al frente, distorsión y nada de baladas. Abre con «Destruyesueños» de Proyecto R.",
+   "moods": "FME",
+   "instrumental": 0.25,
+   "podcasts": 0,
+   "tracks": [
+    "es-new-idioma-inexistente",
+    "es-new-epidemia-de-rechazos",
+    "es-new-el-misterio-del-retrato",
+    "corazonada-2-03-mi-corazonada",
+    "corazonada-2-07-humanidad",
+    "retrato-1-el-espejo",
+    "es-new-la-aurora",
+    "corazonada-2-05-rutas",
+    "es-new-lamento-de-un-dragon-olvidado",
+    "es-new-alba-solitaria",
+    "es-new-greda-y-cardon",
+    "es-new-cancion-criogenica",
+    "es-new-manana-va-a-llover",
+    "predchuvstvie-1-06-spravedlivye",
+    "predchuvstvie-1-09-almas-rebeldes",
+    "predchuvstvie-1-strasti-version-de-combate",
+    "misterio-1-12-noche-sin-calma",
+    "predchuvstvie-1-10-motivacion-38"
+   ]
   }
  ],
  "featured": [
@@ -1312,10 +1358,31 @@
   "Aroma a tango": {
    "18:00": "Bandoneón y arrabal",
    "18:30": "Milonga de domingo"
+  },
+  "La hora pesada": {
+   "20:00": "Subí el volumen",
+   "20:30": "Distorsión de sábado"
   }
  },
  "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú.",
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-21: estreno de «Destruyesueños» y de «La hora pesada» el sáb 26-dic 20:00 MSK. Se muestra del 22-dic al 2-ene; desde el 27 cambia el texto.",
+   "kicker": "Estreno · sábado 20:00",
+   "title": "«Destruyesueños» — Proyecto R",
+   "text": "El tema más pesado de Proyecto R se estrena este sábado 26 a las 20:00 (hora de Vinogrado) y abre la primera «La hora pesada»: una hora de rock con guitarras al frente y nada de baladas, todos los sábados.",
+   "from": "2026-12-22",
+   "until": "2026-12-26",
+   "untilTime": "21:00"
+  },
+  {
+   "_note": "Luis, 2026-12-21: «La hora pesada» sábados 20:00 MSK. Del 27-dic al 9-ene.",
+   "kicker": "Todos los sábados · 20:00",
+   "title": "La hora pesada",
+   "text": "Una hora de rock y de lo más pesado de Radio Fader, después del Soundtrack. Abre siempre con «Destruyesueños» de Proyecto R (hora de Vinogrado).",
+   "from": "2026-12-27",
+   "until": "2027-01-09"
+  },
   {
    "_note": "Luis, 2026-12-12: anuncio del estreno de «Mañana de invierno» (todas las mañanas a las 07:30 y 10:30 MSK). Se muestra del 13 al 19-dic inclusive.",
    "kicker": "Estreno · todas las mañanas",
