@@ -189,6 +189,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "segreti-dei-reperti-01-stele-tutankhamon-it",
    "notte-di-mistero-07-draghi-it",
    "notte-di-mistero-08-babele-it",
    "notte-di-mistero-03-it",
@@ -218,6 +219,9 @@
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
+   {"_note": "Luis, 2026-12-21: primo programma di Roberto, «I segreti dei reperti» (storie e misteri dell'archeologia): «La Stele di Rosetta e Tutankhamon» (8:34), ogni giorno alle 18:30 MSK, repliche alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 4:52) con «Nel deserto» (strumentale misterioso) nel mezzo. Prima assoluta martedì 22 dicembre alle 18:30.", "id": "segreti-dei-reperti-01-stele-tutankhamon-it", "days": [0, 1, 2, 3, 4, 5, 6], "at": "18:30", "highlight": true},
+   {"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "days": [0, 1, 2, 3, 4, 5, 6], "at": "00:30", "highlight": true, "rerun": true},
+   {"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "days": [0, 1, 2, 3, 4, 5, 6], "at": "09:00", "highlight": true, "rerun": true},
    {
     "_note": "Luis, 2026-12-20: torna in onda la puntata sugli angeli («L'origine degli angeli»): ogni martedì alle 23:00 MSK, replica mercoledì alle 03:00. Prima la sigla di Alice, in due parti con «Penombra misteriosa» nel mezzo, poi «Amore celeste».",
     "id": "notte-di-mistero-03-it",
@@ -351,6 +355,7 @@
    }
   ],
   "split": {
+   "segreti-dei-reperti-01-stele-tutankhamon-it": {"_note": "Luis, 2026-12-21: «I segreti dei reperti» con Roberto (portato a −18 LUFS), in due parti (taglio nella pausa a 4:52) con «Nel deserto» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-1.mp3", "duration": 292.55}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-2.mp3", "duration": 221.88}], "between": ["predchuvstvie-1-01-v-pustyne"]},
    "radioromanzo-onde-1-it": {
     "_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).",
     "partLabel": "capitolo",
@@ -1475,6 +1480,7 @@
    ]
   },
   "2026-12-22": {
+   "podcasts": [{"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "at": "00:30", "_note": "Prima assoluta alle 18:30: niente replica prima."}, {"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "at": "09:00"}],
    "podcastsAdd": [
     {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "id": "radioromanzo-onde-1-it", "at": "20:00", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "highlight": true},
     {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "id": "radioromanzo-citta-triste-it", "at": "16:00", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "highlight": true},
@@ -1521,6 +1527,7 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-21: primo programma di Roberto negli Annunci.", "from": "2026-12-22", "until": "2026-12-28", "kicker": "Nuovo programma · con Roberto", "title": "I segreti dei reperti", "text": "Roberto, archeologo, apre il suo programma con «La Stele di Rosetta e Tutankhamon». Prima assoluta martedì 22 dicembre alle 18:30, poi ogni giorno alle 18:30, con repliche alle 00:30 e alle 09:00. Orari di Mosca. 🏺", "image": {"src": "art/locandine/i-segreti-dei-reperti-ogni-giorno.jpg", "alt": "I segreti dei reperti. Roberto, archeologo, presenta un antico reperto accanto al microfono.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla Torre di Babele negli Annunci, fino alla replica di giovedì.", "from": "2026-12-21", "until": "2026-12-24", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La Torre di Babele: mito, storia e lingue", "text": "La nuova puntata di Alice: «La Torre di Babele: mito, storia e lingue». Prima assoluta mercoledì 23 dicembre alle 23:00, replica giovedì 24 alle 03:00, poi ogni mercoledì alle 23:00. Da ora «Notte di Mistero» va in onda dal lunedì al venerdì alle 23:00. Orari di Mosca. 🗼", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sui draghi negli Annunci, dalla prima fino alla replica di sabato.", "from": "2026-12-21", "until": "2026-12-26", "untilTime": "23:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Che fine hanno fatto i draghi?", "text": "La nuova puntata di Alice: «Che fine hanno fatto i draghi?». Prima assoluta lunedì 21 dicembre alle 23:00. Repliche martedì 22 dicembre alle 03:00 e sabato 26 dicembre alle 23:00, poi ogni lunedì alle 23:00. Orari di Mosca. 🐉", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {
