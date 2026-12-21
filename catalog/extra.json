@@ -505,6 +505,23 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/cancion-criogenica.mp3"
   },
   {
+   "id": "es-new-destruyesuenos",
+   "title": "Destruyesueños",
+   "artist": "Proyecto R",
+   "world": "extra-proyecto-r",
+   "worldTitle": "Proyecto R",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "F",
+   "duration": 251,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/destruyesuenos.mp3"
+  },
+  {
    "id": "es-new-hay-todo-un-mundo-por-descubrir",
    "title": "Hay todo un mundo por descubrir",
    "artist": "Jennifer",
