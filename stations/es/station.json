@@ -34,69 +34,10 @@
    ]
   },
   "2026-12-21": {
-   "_note": "Luis, 2026-12-18: el lunes 21-dic todavía se repite Tolstói (anunciado); el Quijote entra en los lunes desde el 28-dic.",
-   "podcasts": [
-    {
-     "id": "quijote-cordura-es",
-     "at": "11:00"
-    },
-    {
-     "id": "quijote-cordura-es",
-     "at": "21:00"
-    }
-   ],
-   "podcastsAdd": [
-    {
-     "id": "tolstoi-guerra-y-paz-es",
-     "at": "11:00",
-     "before": [
-      {
-       "type": "spot",
-       "id": "spot-es-mundo-literario"
-      }
-     ],
-     "highlight": true
-    },
-    {
-     "id": "tolstoi-guerra-y-paz-es",
-     "at": "21:00",
-     "before": [
-      {
-       "type": "spot",
-       "id": "spot-es-mundo-literario"
-      }
-     ],
-     "highlight": true
-    }
-   ]
+   "_note": "«Mundo Literario»: Tolstói a las 11:00 y a las 21:00 (podcasts.rotations → dates)."
   },
   "2026-12-24": {
-   "_note": "Luis, 2026-12-18: estreno de «Por qué la cordura mató al Quijote» (Mundo Literario, episodio 2) a las 21:00 MSK; la clase de español de las 21:03 pasa a sonar justo después del programa.",
-   "podcastsAdd": [
-    {
-     "id": "quijote-cordura-es",
-     "at": "21:00",
-     "before": [
-      {
-       "type": "spot",
-       "id": "spot-es-mundo-literario"
-      }
-     ],
-     "after": [
-      {
-       "type": "song",
-       "id": "es-clase-de-espanol-01"
-      }
-     ],
-     "highlight": true
-    }
-   ],
-   "musicSkip": [
-    {
-     "id": "es-clase-de-espanol-01",
-     "at": "21:03"
-    }
-   ]
+   "_note": "«Mundo Literario»: Tolstói a las 11:00 y estreno del Quijote a las 21:00 (podcasts.rotations → dates)."
   }
  },
  "soundtrack": "Cada día, la banda sonora de una novela.",
@@ -292,16 +233,6 @@
     "highlight": true
    },
    {
-    "_note": "Luis, 2026-12-09: repetición de «La clase de español» hoy miércoles 9 a las 21:03 MSK.  Luis 9-dic: también el jueves 10 (mismos horarios).",
-    "id": "es-clase-de-espanol-01",
-    "days": [
-     3,
-     4
-    ],
-    "at": "21:03",
-    "highlight": true
-   },
-   {
     "_note": "Luis, 2026-12-12: estreno de «Mañana de invierno», todas las mañanas dos veces, a las 07:30 y a las 10:30 MSK, solo entonces (en Radio Fader en español y en ruso).",
     "id": "es-new-manana-de-invierno",
     "days": [
@@ -469,6 +400,7 @@
    "tolstoi-guerra-y-paz-es",
    "mitos-eslavos-taiga-es",
    "quijote-cordura-es",
+   "el-cid-ley-y-mesura-es",
    "martin-fierro-es",
    "martin-fierro-matrero-es"
   ],
@@ -488,36 +420,6 @@
      5
     ],
     "at": "23:00",
-    "highlight": true
-   },
-   {
-    "_note": "«Mundo Literario» (Luis, 2026-12-18): episodio 2, «Por qué la cordura mató al Quijote». Estreno jue 24-dic 21:00 MSK (datedOverrides); desde el lun 28-dic, lunes 11:00 y repetición 21:00. El lun 21-dic sigue Tolstói (datedOverrides). Para un episodio nuevo cambiar el id acá y en split.",
-    "id": "quijote-cordura-es",
-    "days": [
-     1
-    ],
-    "at": "11:00",
-    "before": [
-     {
-      "type": "spot",
-      "id": "spot-es-mundo-literario"
-     }
-    ],
-    "highlight": true
-   },
-   {
-    "_note": "«Mundo Literario» (Luis, 2026-12-18): episodio 2, «Por qué la cordura mató al Quijote». Estreno jue 24-dic 21:00 MSK (datedOverrides); desde el lun 28-dic, lunes 11:00 y repetición 21:00. El lun 21-dic sigue Tolstói (datedOverrides). Para un episodio nuevo cambiar el id acá y en split.",
-    "id": "quijote-cordura-es",
-    "days": [
-     1
-    ],
-    "at": "21:00",
-    "before": [
-     {
-      "type": "spot",
-      "id": "spot-es-mundo-literario"
-     }
-    ],
     "highlight": true
    },
    {
@@ -1085,8 +987,98 @@
      "dikij-1-03-divlji-chas",
      "dikij-1-01-moja-tajna"
     ]
+   },
+   "el-cid-ley-y-mesura-es": {
+    "_note": "Luis, 2026-12-23: «El Cid del poema: ley y mesura» — 2 partes cortadas en una pausa (2:12); entre partes «La fortaleza en la penumbra».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-cid/el-cid-es-1.mp3",
+      "duration": 132.34
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-cid/el-cid-es-2.mp3",
+      "duration": 171.83
+     }
+    ],
+    "between": [
+     "volny-2-03-krepost-v-polumrake"
+    ]
    }
-  }
+  },
+  "rotations": [
+   {
+    "_note": "Luis, 2026-12-23: «Mundo Literario» sale todos los días a las 11:00 y a las 21:00 MSK y los episodios rotan: van uno detrás del otro, emisión por emisión, sin sacar ninguno; el episodio de la noche no se repite a la mañana siguiente y cada uno va cambiando de hora (step 3 con 4 episodios). Martín Fierro sigue además en «Tradición» (Luis). EPISODIO NUEVO: sumar su id al final de `episodes`, con su línea en `shows` (min = minutos en la grilla), podcasts.split, exclude y catalog/podcasts.json. Miércoles y jueves «La clase de español» de las 21:03 suena justo después del programa. El Quijote se estrena el jueves 24 a las 21:00 (dates).",
+    "series": "Mundo Literario",
+    "startDate": "2026-12-21",
+    "step": 3,
+    "at": [
+     "11:00",
+     "21:00"
+    ],
+    "highlight": true,
+    "episodes": [
+     "quijote-cordura-es",
+     "tolstoi-guerra-y-paz-es",
+     "martin-fierro-matrero-es",
+     "el-cid-ley-y-mesura-es"
+    ],
+    "dates": {
+     "2026-12-17": [],
+     "2026-12-21": [
+      "tolstoi-guerra-y-paz-es",
+      "tolstoi-guerra-y-paz-es"
+     ],
+     "2026-12-24": [
+      "tolstoi-guerra-y-paz-es",
+      "quijote-cordura-es"
+     ]
+    },
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-es-mundo-literario"
+     }
+    ],
+    "afterByDay": {
+     "3": [
+      {
+       "type": "song",
+       "id": "es-clase-de-espanol-01"
+      }
+     ],
+     "4": [
+      {
+       "type": "song",
+       "id": "es-clase-de-espanol-01"
+      }
+     ]
+    },
+    "part": {
+     "name": "Mundo Literario",
+     "desc": "Literatura todos los días, a las 11:00 y a las 21:00. Hoy: {show}. Entre partes, música instrumental de Luis Fader.",
+     "moods": "L",
+     "instrumental": 0.5
+    },
+    "shows": {
+     "quijote-cordura-es": {
+      "min": 35,
+      "desc": "por qué la cordura mató al Quijote — Cervantes, el caballero y su locura"
+     },
+     "tolstoi-guerra-y-paz-es": {
+      "min": 45,
+      "desc": "Tolstói detrás de «Guerra y paz»"
+     },
+     "martin-fierro-matrero-es": {
+      "min": 15,
+      "desc": "Martín Fierro, del matrero al símbolo patrio"
+     },
+     "el-cid-ley-y-mesura-es": {
+      "min": 10,
+      "desc": "el Cid del poema, ley y mesura"
+     }
+    }
+   }
+  ]
  },
  "rules": {
   "dailyMin": {"es-new-fuerte-amor": 2, "es-new-pasion-en-el-frio": 2, "es-new-recuerdos-en-la-niebla": 2, "es-new-mirada-de-mujer": 2, "ru-new-gody-bez-tebya": 2, "es-new-invierno-timido": 2, "es-new-manana-con-vos-en-mis-suenos": 3},
@@ -1126,7 +1118,13 @@
   "trackRules": [
    {
     "_note": "Luis, 2026-12-22: «Mirada de mujer», «Годы без тебя», «Pasión en el frío», «Recuerdos en la niebla» y «Fuerte amor» (Luis Fader, instrumentales) por la noche, entre las 20:00 y las 05:00 MSK, dos veces al día (dailyMin), con al menos 3 h entre pasadas.",
-    "ids": ["es-new-mirada-de-mujer", "ru-new-gody-bez-tebya", "es-new-pasion-en-el-frio", "es-new-recuerdos-en-la-niebla", "es-new-fuerte-amor"],
+    "ids": [
+     "es-new-mirada-de-mujer",
+     "ru-new-gody-bez-tebya",
+     "es-new-pasion-en-el-frio",
+     "es-new-recuerdos-en-la-niebla",
+     "es-new-fuerte-amor"
+    ],
     "from": "20:00",
     "to": "05:00",
     "maxPerDay": 2,
@@ -1134,7 +1132,9 @@
    },
    {
     "_note": "Luis, 2026-12-22: «Invierno tímido» (Luis Fader, instrumental) dos veces al día (dailyMin), por la mañana y por la tarde, entre las 08:00 y las 18:30 MSK, con al menos 4 h entre pasadas.",
-    "ids": ["es-new-invierno-timido"],
+    "ids": [
+     "es-new-invierno-timido"
+    ],
     "from": "08:00",
     "to": "18:30",
     "maxPerDay": 2,
@@ -1142,7 +1142,9 @@
    },
    {
     "_note": "Luis, 2026-12-21: «Mañana con vos en mis sueños» (Luis Fader) tres veces al día (dailyMin), entre las 07:00 y la medianoche MSK, con al menos 2,5 h entre pasadas.",
-    "ids": ["es-new-manana-con-vos-en-mis-suenos"],
+    "ids": [
+     "es-new-manana-con-vos-en-mis-suenos"
+    ],
     "from": "07:00",
     "to": "24:00",
     "maxPerDay": 3,
@@ -1482,30 +1484,6 @@
    ]
   },
   {
-   "_note": "«Mundo Literario» (Luis, 2026-12-18): episodio 2, «Por qué la cordura mató al Quijote». Estreno jue 24-dic 21:00 MSK (datedOverrides); desde el lun 28-dic, lunes 11:00 y repetición 21:00. El lun 21-dic sigue Tolstói (datedOverrides). Para un episodio nuevo cambiar el id acá y en split.",
-   "days": [
-    1
-   ],
-   "from": "11:00",
-   "to": "12:00",
-   "name": "Mundo Literario",
-   "desc": "Literatura en castellano: hoy, por qué la cordura mató al Quijote — Cervantes, el caballero y su locura. Entre partes, música instrumental de Luis Fader.",
-   "moods": "L",
-   "instrumental": 0.5
-  },
-  {
-   "_note": "«Mundo Literario» (Luis, 2026-12-18): episodio 2, «Por qué la cordura mató al Quijote». Estreno jue 24-dic 21:00 MSK (datedOverrides); desde el lun 28-dic, lunes 11:00 y repetición 21:00. El lun 21-dic sigue Tolstói (datedOverrides). Para un episodio nuevo cambiar el id acá y en split.",
-   "days": [
-    1
-   ],
-   "from": "21:00",
-   "to": "22:00",
-   "name": "Mundo Literario",
-   "desc": "Literatura en castellano: hoy, por qué la cordura mató al Quijote — Cervantes, el caballero y su locura. Entre partes, música instrumental de Luis Fader.",
-   "moods": "L",
-   "instrumental": 0.5
-  },
-  {
    "_note": "Luis, 2026-12-17: estreno de «Mundo Literario» hoy jueves 21:00 MSK (por dates).",
    "days": [
     4
@@ -1517,51 +1495,6 @@
    "to": "22:00",
    "name": "Mundo Literario",
    "desc": "Estreno: Tolstói detrás de «Guerra y paz». Se repite el lunes a las 11:00 y a las 21:00.",
-   "moods": "L",
-   "instrumental": 0.5
-  },
-  {
-   "_note": "Luis, 2026-12-18: el lunes 21-dic sigue Tolstói (por dates).",
-   "days": [
-    1
-   ],
-   "dates": [
-    "2026-12-21"
-   ],
-   "from": "11:00",
-   "to": "12:00",
-   "name": "Mundo Literario",
-   "desc": "Literatura en castellano: hoy, Tolstói detrás de «Guerra y paz» — quién era el hombre que escribió la novela. Entre partes, música instrumental de Luis Fader.",
-   "moods": "L",
-   "instrumental": 0.5
-  },
-  {
-   "_note": "Luis, 2026-12-18: el lunes 21-dic sigue Tolstói (por dates).",
-   "days": [
-    1
-   ],
-   "dates": [
-    "2026-12-21"
-   ],
-   "from": "21:00",
-   "to": "22:00",
-   "name": "Mundo Literario",
-   "desc": "Literatura en castellano: hoy, Tolstói detrás de «Guerra y paz» — quién era el hombre que escribió la novela. Entre partes, música instrumental de Luis Fader.",
-   "moods": "L",
-   "instrumental": 0.5
-  },
-  {
-   "_note": "Luis, 2026-12-18: estreno del episodio 2 de «Mundo Literario», jueves 24-dic 21:00 MSK (por dates).",
-   "days": [
-    4
-   ],
-   "dates": [
-    "2026-12-24"
-   ],
-   "from": "21:00",
-   "to": "22:00",
-   "name": "Mundo Literario",
-   "desc": "Estreno: por qué la cordura mató al Quijote. Se repite el lunes 28 a las 11:00 y a las 21:00.",
    "moods": "L",
    "instrumental": 0.5
   },
@@ -1824,10 +1757,18 @@
    "untilTime": "21:40"
   },
   {
-   "_note": "Luis, 2026-12-18: estreno del episodio 2 de «Mundo Literario» (jue 24 21:00, se repite lun 28-dic 11:00 y 21:00 MSK). Desde el lunes 21, después de la última emisión de Tolstói, hasta la última emisión del lunes 28.",
+   "_note": "Luis, 2026-12-23: estreno del episodio 3 de «Mundo Literario» (mié 23 21:00 MSK) y programa diario.",
+   "kicker": "Mundo Literario · ahora todos los días",
+   "title": "El Cid del poema: ley y mesura",
+   "text": "El héroe del «Cantar de mio Cid» llega al programa de literatura de Radio Fader. Estreno el miércoles 23 a las 21:00 (hora de Vinogrado). Desde ahora, Mundo Literario sale todos los días a las 11:00 y a las 21:00, y se turnan el Cid, Tolstói, el Quijote y Martín Fierro.",
+   "from": "2026-12-23",
+   "until": "2026-12-30"
+  },
+  {
+   "_note": "Luis, 2026-12-18: estreno del episodio 2 de «Mundo Literario» (jue 24 21:00 MSK). Luis, 2026-12-23: desde entonces rota todos los días.",
    "kicker": "Estreno · Mundo Literario",
    "title": "Por qué la cordura mató al Quijote",
-   "text": "El nuevo episodio del programa de literatura de Radio Fader: Cervantes, Alonso Quijano y por qué el caballero muere cuando recupera la razón. Estreno el jueves 24 a las 21:00 (hora de Vinogrado); se repite el lunes 28 a las 11:00 y a las 21:00. Entre partes, música instrumental de Luis Fader.",
+   "text": "Cervantes, Alonso Quijano y por qué el caballero muere cuando recupera la razón. Estreno el jueves 24 a las 21:00 (hora de Vinogrado); después sigue en la rotación diaria del programa, a las 11:00 y a las 21:00. Entre partes, música instrumental de Luis Fader.",
    "from": "2026-12-22",
    "until": "2026-12-28",
    "untilTime": "21:30"
