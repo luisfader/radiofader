@@ -4433,6 +4433,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/16-il-mistero-piu-grande-lei.mp3"
   },
   {
+   "id": "maska-2-18-tu-sai-amare",
+   "title": "Tu sai amare",
+   "world": "maska",
+   "worldTitle": "Венецианская маска",
+   "disc": "Песнь сирен",
+   "discNames": {
+    "es": "Песнь сирен",
+    "ru": "Песнь сирен",
+    "en": "Песнь сирен",
+    "it": "Песнь сирен"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/18-tu-sai-amare.mp3"
+  },
+  {
    "id": "golos-1-01-la-ciudad-acechada",
    "title": "La ciudad acechada",
    "world": "golos",
