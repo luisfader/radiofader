@@ -525,23 +525,24 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 
 **Notte di Mistero**
 
-- 23:00 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 1 di 2»** (2:44)
-- 23:02 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
-- 23:07 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 2 di 2»** (3:46)
-- 23:10 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 23:14 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 23:17 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 23:20 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 23:24 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 23:27 📻 _Sigla · Onde d'amore (tema)_
-- 23:27 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 23:31 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 23:34 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
-- 23:37 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 23:42 📻 _Sigla · La profondità dell'amore_
-- 23:42 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:46 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
-- 23:50 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:00 🎙 **Notte di Mistero: «La Llorona tra leggenda, storia e acqua · parte 1 di 2»** (3:12)
+- 23:03 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:06 🎙 **Notte di Mistero: «La Llorona tra leggenda, storia e acqua · parte 2 di 2»** (2:00)
+- 23:08 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:12 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
+- 23:14 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:19 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 23:22 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 23:25 📻 _Sigla · Onde d'amore (tema)_
+- 23:26 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 23:29 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 23:33 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 23:36 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 23:39 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 23:43 📻 _Sigla · La profondità dell'amore_
+- 23:44 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 23:48 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 23:51 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
 - 23:55 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
 
 ## Martedì
@@ -609,25 +610,26 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:53 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
 - 02:56 𝄞 Semplici mortali · _Presentimento_ (2:17)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 1 di 2»** (replica) (2:44)
-- 03:02 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
-- 03:07 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 2 di 2»** (replica) (3:46)
-- 03:10 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 03:14 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 03:18 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
-- 03:21 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 03:26 📻 _Sigla · La profondità dell'amore_
-- 03:26 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
-- 03:28 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
-- 03:33 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 03:36 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
-- 03:39 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 03:42 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 03:46 📻 _Sigla · La pioggia_
-- 03:46 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 03:49 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 03:52 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
-- 03:56 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 03:00 🎙 **Notte di Mistero: «La Llorona tra leggenda, storia e acqua · parte 1 di 2»** (replica) (3:12)
+- 03:03 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 03:06 🎙 **Notte di Mistero: «La Llorona tra leggenda, storia e acqua · parte 2 di 2»** (replica) (2:00)
+- 03:08 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 03:12 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 03:16 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
+- 03:19 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 03:22 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
+- 03:25 📻 _Sigla · La profondità dell'amore_
+- 03:25 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 03:30 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 03:33 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 03:36 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 03:40 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
+- 03:43 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 03:48 📻 _Sigla · La pioggia_
+- 03:48 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
+- 03:50 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 03:54 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 03:57 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
 
 **Notte di Mistero**
 
@@ -1050,17 +1052,17 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 23:15 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (8:32)
 - 23:23 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
 - 23:26 📻 _Sigla · Onde d'amore (tema)_
-- 23:26 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 23:29 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 23:34 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
-- 23:38 📻 _Sigla · La profondità dell'amore_
-- 23:38 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
-- 23:43 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 23:46 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
-- 23:48 📻 _Sigla · La pioggia_
-- 23:48 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 23:52 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:55 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 23:26 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
+- 23:30 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:33 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
+- 23:36 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:40 📻 _Sigla · La profondità dell'amore_
+- 23:41 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 23:44 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:48 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 23:53 📻 _Sigla · La pioggia_
+- 23:53 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
+- 23:56 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
 
 ## Mercoledì
 
@@ -1134,18 +1136,18 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 03:15 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
 - 03:23 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
 - 03:26 📻 _Sigla · La pioggia_
-- 03:26 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 03:30 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
-- 03:33 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
-- 03:35 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
-- 03:38 📻 _Sigla · Onde d'amore (tema)_
-- 03:39 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
-- 03:42 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 03:46 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 03:49 📻 _Sigla · La profondità dell'amore_
-- 03:49 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 03:52 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
-- 03:56 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 03:26 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
+- 03:30 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
+- 03:33 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 03:36 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 03:39 📻 _Sigla · Onde d'amore (tema)_
+- 03:40 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 03:43 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
+- 03:45 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
+- 03:49 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 03:52 📻 _Sigla · La profondità dell'amore_
+- 03:52 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 03:56 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
 
 **Notte di Mistero**
 
@@ -1573,20 +1575,19 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 23:10 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
 - 23:14 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
 - 23:18 📻 _Sigla · La pioggia_
-- 23:18 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 23:21 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 23:25 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:28 📻 _Sigla · Onde d'amore (tema)_
-- 23:28 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
-- 23:33 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 23:36 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
-- 23:39 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
-- 23:42 📻 _Sigla · La profondità dell'amore_
-- 23:42 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 23:47 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
-- 23:49 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:18 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
+- 23:22 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:26 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 23:29 📻 _Sigla · Onde d'amore (tema)_
+- 23:29 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
+- 23:33 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 23:37 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:40 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 23:45 📻 _Sigla · La profondità dell'amore_
+- 23:45 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 23:48 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
 - 23:52 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 23:56 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 23:56 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
 
 ## Giovedì
 
@@ -1660,21 +1661,21 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 03:03 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
 - 03:07 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 2 di 2»** (replica) (3:07)
 - 03:10 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 03:14 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
-- 03:17 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
-- 03:21 📻 _Sigla · La profondità dell'amore_
-- 03:21 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 03:24 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 03:28 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 03:33 📻 _Sigla · La pioggia_
-- 03:33 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 03:38 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
-- 03:42 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 03:14 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 03:17 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
+- 03:20 📻 _Sigla · La profondità dell'amore_
+- 03:20 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
+- 03:25 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 03:28 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 03:32 📻 _Sigla · La pioggia_
+- 03:32 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 03:37 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 03:42 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 03:45 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
 - 03:47 📻 _Sigla · Onde d'amore (tema)_
-- 03:48 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 03:51 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 03:54 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 03:57 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 03:48 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 03:52 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 03:57 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
 
 **Notte di Mistero**
 
@@ -2099,20 +2100,20 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 23:06 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
 - 23:08 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (4:41)
 - 23:13 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:16 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 23:16 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
 - 23:21 📻 _Sigla · La profondità dell'amore_
-- 23:21 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 23:24 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
-- 23:28 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 23:32 📻 _Sigla · La pioggia_
-- 23:33 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 23:37 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 23:40 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 23:45 📻 _Sigla · Onde d'amore (tema)_
-- 23:45 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 23:48 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 23:51 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
-- 23:56 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 23:21 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:26 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:30 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
+- 23:33 📻 _Sigla · La pioggia_
+- 23:34 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
+- 23:36 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 23:40 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 23:44 📻 _Sigla · Onde d'amore (tema)_
+- 23:45 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:48 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
+- 23:51 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
+- 23:55 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
 
 ## Venerdì
 
@@ -2184,22 +2185,22 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 03:06 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
 - 03:08 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (replica) (4:41)
 - 03:13 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 03:16 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 03:16 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
 - 03:20 📻 _Sigla · Onde d'amore (tema)_
-- 03:21 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 03:24 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 03:27 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
-- 03:31 📻 _Sigla · La profondità dell'amore_
-- 03:31 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
-- 03:34 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 03:39 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
-- 03:42 📻 _Sigla · La pioggia_
-- 03:43 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
-- 03:46 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 03:49 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
-- 03:52 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
-- 03:56 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
-- 03:58 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 03:20 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
+- 03:23 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
+- 03:27 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 03:30 📻 _Sigla · La profondità dell'amore_
+- 03:30 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
+- 03:33 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 03:38 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
+- 03:41 📻 _Sigla · La pioggia_
+- 03:41 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
+- 03:43 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 03:48 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 03:51 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 03:56 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
+- 04:00 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
 
 **Notte di Mistero**
 
@@ -2617,20 +2618,20 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 23:04 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
 - 23:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (6:15)
 - 23:13 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 23:16 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 23:20 📻 _Sigla · La profondità dell'amore_
-- 23:20 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
-- 23:25 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 23:28 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:32 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 23:36 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
-- 23:38 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 23:16 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
+- 23:19 📻 _Sigla · La profondità dell'amore_
+- 23:19 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:24 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 23:27 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
+- 23:30 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:33 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 23:36 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
 - 23:41 📻 _Sigla · La pioggia_
-- 23:42 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
-- 23:45 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
-- 23:48 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
-- 23:52 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 23:56 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
+- 23:41 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
+- 23:44 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 23:47 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:52 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 23:55 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
 
 ## Sabato
 
@@ -2705,21 +2706,21 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 03:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (replica) (6:15)
 - 03:13 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
 - 03:16 📻 _Sigla · La pioggia_
-- 03:17 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
-- 03:20 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 03:23 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
-- 03:26 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
-- 03:30 📻 _Sigla · Onde d'amore (tema)_
-- 03:31 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 03:34 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
-- 03:38 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
-- 03:41 📻 _Sigla · La profondità dell'amore_
-- 03:42 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
-- 03:45 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 03:49 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 03:54 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
-- 03:56 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
-- 04:00 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 03:17 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 03:21 𝄞 L’energia della fenice — Luis Fader · _Tarocchi_ (2:55)
+- 03:24 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 03:28 𝄞 L’energia del bambino — Luis Fader · _Tarocchi_ (3:03)
+- 03:31 📻 _Sigla · Onde d'amore (tema)_
+- 03:31 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 03:35 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 03:40 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
+- 03:42 📻 _Sigla · La profondità dell'amore_
+- 03:42 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
+- 03:45 𝄞 L’Appeso (Arcano XII) — Luis Fader · _Tarocchi_ (3:17)
+- 03:49 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 03:52 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 03:57 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
+- 04:00 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
 
 **Notte fonda**
 
@@ -3131,21 +3132,21 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 23:03 𝄞 Il Diavolo (Arcano XV) — Luis Fader · _Tarocchi_ (1:55)
 - 23:05 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (2:29)
 - 23:08 𝄞 Gli Amanti (Arcano VI) — Luis Fader · _Tarocchi_ (3:28)
-- 23:11 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
-- 23:16 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
-- 23:19 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
-- 23:21 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
-- 23:25 📻 _Sigla · La profondità dell'amore_
-- 23:25 𝄞 Il Carro (Arcano VII) — Luis Fader · _Tarocchi_ (3:59)
-- 23:29 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
-- 23:33 𝄞 L’Eremita (Arcano IX) — Luis Fader · _Tarocchi_ (3:16)
-- 23:36 𝄞 Armonia — Luis Fader · _Tarocchi_ (3:19)
-- 23:39 📻 _Sigla · La pioggia_
-- 23:39 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
-- 23:44 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
-- 23:47 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
-- 23:50 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
-- 23:55 𝄞 L’Imperatrice (Arcano III) — Luis Fader · _Tarocchi_ (4:20)
+- 23:11 𝄞 Il Mago (Arcano I) — Luis Fader · _Tarocchi_ (3:13)
+- 23:15 𝄞 Il Sole (Arcano XIX) — Luis Fader · _Tarocchi_ (2:56)
+- 23:17 𝄞 La Stella (Arcano XVII) — Luis Fader · _Tarocchi_ (3:25)
+- 23:21 𝄞 La Forza (Arcano XI) — Luis Fader · _Tarocchi_ (4:32)
+- 23:26 📻 _Sigla · La profondità dell'amore_
+- 23:26 𝄞 Il Papa (Arcano V) — Luis Fader · _Tarocchi_ (2:48)
+- 23:29 𝄞 La Papessa (Arcano II) — Luis Fader · _Tarocchi_ (4:54)
+- 23:34 𝄞 L’Imperatore (Arcano IV) — Luis Fader · _Tarocchi_ (4:46)
+- 23:38 📻 _Sigla · La pioggia_
+- 23:39 𝄞 La Luna (Arcano XVIII) — Luis Fader · _Tarocchi_ (3:04)
+- 23:42 𝄞 La Giustizia (Arcano VIII) — Luis Fader · _Tarocchi_ (3:60)
+- 23:46 𝄞 La Ruota della Fortuna (Arcano X) — Luis Fader · _Tarocchi_ (4:17)
+- 23:50 𝄞 La Torre (Arcano XVI) — Luis Fader · _Tarocchi_ (2:29)
+- 23:53 𝄞 L’energia del mondo — Luis Fader · _Tarocchi_ (3:31)
+- 23:56 𝄞 La Morte (Arcano XIII) — Luis Fader · _Tarocchi_ (3:13)
 
 ## Domenica
 
