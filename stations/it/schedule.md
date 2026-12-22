@@ -2639,14 +2639,15 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 22:53 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
 - 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (replica) (4:01)
-- 23:04 𝄞 La città insidiata · _La voce_ (3:28)
-- 23:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (replica) (6:15)
-- 23:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 23:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (3:39)
 
 **Notte di Mistero**
 
-- 23:17 📻 _Sigla · Onde d'amore (tema)_
+- 23:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 23:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (2:29)
+- 23:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 23:12 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:15 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
 - 23:17 𝄞 L'isola del nord · _Amore del nord_ (2:34)
 - 23:20 📻 _Sigla · La profondità dell'amore_
 - 23:20 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
@@ -2725,17 +2726,20 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 02:43 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
 - 02:47 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
 - 02:49 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 02:52 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 02:55 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 02:58 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:00 📻 _Sigla · La pioggia_
-- 03:01 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 03:04 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 03:08 𝄞 Amore · _El misterio de los Fader_ (3:07)
-- 03:11 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 03:14 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 03:16 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 03:18 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 02:52 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 02:55 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
+
+**Notte di Mistero**
+
+- 03:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (replica) (3:39)
+- 03:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (replica) (2:29)
+- 03:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 03:12 📻 _Sigla · La pioggia_
+- 03:12 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 03:15 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 03:18 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
 - 03:21 📻 _Sigla · Onde d'amore (tema)_
 - 03:21 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
 - 03:24 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
@@ -2749,6 +2753,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 03:51 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
 - 03:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
 - 03:59 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+
+**Notte fonda**
+
 - 04:03 📻 _Sigla · La pioggia_
 - 04:04 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
 - 04:06 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
