@@ -3,6 +3,83 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "a-man-from-the-future-novel-1-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 418.24,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 1–2. Alex, a computer repairman from New Berlin, finds a red time machine and lands in Moscow in 2024, where he cannot even pay for breakfast.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-01.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-2-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 339.07,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 3–4. Alex learns the hard way that one line from an old movie is not a conversation, and Nina's café needs a computer repaired.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-03.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-3-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 390.86,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 5–6. Alex asks Olga for a date and gives her the exact date. Then a second Olga walks into the restaurant.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-05.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-4-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 400.92,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 7–8. Alex explains his documents to a very patient police officer, and Olga opens the door of the time machine.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-07.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-5-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 478.88,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 9–10. Two Olgas, two machines, one evening. And the end of the story.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-09.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-6-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 937.41,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 1–5. The first half of the novel in one go: from the red machine in New Berlin to a dinner invitation in Moscow.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-01.mp3"
+  },
+  {
+   "id": "a-man-from-the-future-novel-7-en",
+   "lang": "en",
+   "series": "Novels",
+   "title": "A Man from the Future",
+   "issue": "Audio novel by Luis Fader",
+   "novel": "a-man-from-the-future",
+   "duration": 1090.56,
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, chapters 6–10. The second half of the novel in one go: the dinner, the police station, the trip to 3024 and the end of the story.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-06.mp3"
+  },
+  {
    "id": "misterio-fader-novela-1-es",
    "lang": "es",
    "series": "Audionovela",

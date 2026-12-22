@@ -134,33 +134,6 @@
     "at": "20:00"
    },
    {
-    "id": "a-man-from-the-future-01-en",
-    "days": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "at": "19:00",
-    "highlight": true
-   },
-   {
-    "id": "a-man-from-the-future-01-en",
-    "days": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "at": "09:00"
-   },
-   {
     "id": "the-date-frank-en",
     "days": [
      0,
@@ -173,9 +146,210 @@
     ],
     "at": "16:00",
     "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-1-en",
+    "days": [
+     3
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-1-en",
+    "days": [
+     4
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-2-en",
+    "days": [
+     4
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-2-en",
+    "days": [
+     5
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-3-en",
+    "days": [
+     5
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-3-en",
+    "days": [
+     6
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-4-en",
+    "days": [
+     6
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-4-en",
+    "days": [
+     0
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-5-en",
+    "days": [
+     0
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-5-en",
+    "days": [
+     1
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-6-en",
+    "days": [
+     1
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "after": [
+     {
+      "type": "song",
+      "id": "future-1-are-you-available"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-6-en",
+    "days": [
+     2
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "after": [
+     {
+      "type": "song",
+      "id": "future-1-are-you-available"
+     }
+    ]
+   },
+   {
+    "id": "a-man-from-the-future-novel-7-en",
+    "days": [
+     2
+    ],
+    "at": "19:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ],
+    "highlight": true
+   },
+   {
+    "id": "a-man-from-the-future-novel-7-en",
+    "days": [
+     3
+    ],
+    "at": "09:00",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-en-a-man-from-the-future-intro"
+     }
+    ]
    }
   ],
-  "_noteNovels": "Luis, 2026-12-19: programa fijo «Novelas» (Novels): su novela «A Man from the Future» en inglés, un capítulo por episodio. Todos los días 19:00 MSK y repetición 09:00 (horas elegidas por Claude). Capítulo nuevo: cambiar el id en los dos fixed (audio en audio/podcasts/en/, entrada en catalog/podcasts.json).",
+  "_noteNovels": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude. Antes: capítulo 1 suelto (a-man-from-the-future-01-en) todos los días 09:00 y 19:00, desde el 19-dic.",
   "split": {
    "the-date-frank-en": {
     "_note": "Luis, 2026-12-19: podcast «The Date: Frank's Secret Mystery» cortado en 4 partes (pausas) con música relacionada: «Are You Available?» (citas), «The Moon Goes On and On» (la mujer que le habla a la luna) y «Mysterious Twilight» (misterio).",
@@ -227,6 +401,175 @@
      "future-1-come-with-me-to-the-future-baby",
      "predchuvstvie-1-03-my-vernyomsya",
      "future-1-are-you-available"
+    ]
+   },
+   "a-man-from-the-future-novel-1-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 1,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-01.mp3",
+      "duration": 211.87
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-02.mp3",
+      "duration": 206.37
+     }
+    ],
+    "between": [
+     []
+    ]
+   },
+   "a-man-from-the-future-novel-2-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 3,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-03.mp3",
+      "duration": 160.82
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-04.mp3",
+      "duration": 178.25
+     }
+    ],
+    "between": [
+     [
+      "future-1-come-with-me-to-the-future-baby"
+     ]
+    ]
+   },
+   "a-man-from-the-future-novel-3-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 5,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-05.mp3",
+      "duration": 180.1
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-06.mp3",
+      "duration": 210.76
+     }
+    ],
+    "between": [
+     [
+      "future-1-are-you-available"
+     ]
+    ]
+   },
+   "a-man-from-the-future-novel-4-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 7,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-07.mp3",
+      "duration": 173.08
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-08.mp3",
+      "duration": 227.84
+     }
+    ],
+    "between": [
+     []
+    ]
+   },
+   "a-man-from-the-future-novel-5-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 9,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-09.mp3",
+      "duration": 228.1
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-10.mp3",
+      "duration": 250.78
+     }
+    ],
+    "between": [
+     []
+    ]
+   },
+   "a-man-from-the-future-novel-6-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 1,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-01.mp3",
+      "duration": 211.87
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-02.mp3",
+      "duration": 206.37
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-03.mp3",
+      "duration": 160.82
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-04.mp3",
+      "duration": 178.25
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-05.mp3",
+      "duration": 180.1
+     }
+    ],
+    "between": [
+     [],
+     [],
+     [
+      "future-1-come-with-me-to-the-future-baby"
+     ],
+     []
+    ]
+   },
+   "a-man-from-the-future-novel-7-en": {
+    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+    "partLabel": "chapter",
+    "partStart": 6,
+    "partTotal": 10,
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-06.mp3",
+      "duration": 210.76
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-07.mp3",
+      "duration": 173.08
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-08.mp3",
+      "duration": 227.84
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-09.mp3",
+      "duration": 228.1
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/a-man-from-the-future/a-man-from-the-future-10.mp3",
+      "duration": 250.78
+     }
+    ],
+    "between": [
+     [],
+     [],
+     [],
+     []
     ]
    }
   },
@@ -281,7 +624,8 @@
     "from": "20:00",
     "to": "05:00"
    }
-  ]
+  ],
+  "closeGaps": 5
  },
  "dayparts": [
   {
@@ -368,6 +712,59 @@
  "timeNote": "Moscow time",
  "announcements": [
   {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude. En Anuncios mientras está al aire.",
+   "onAir": [
+    "spot-en-a-man-from-the-future-intro",
+    "a-man-from-the-future-novel-1-en~1",
+    "a-man-from-the-future-novel-1-en~2",
+    "a-man-from-the-future-novel-2-en~1",
+    "a-man-from-the-future-novel-2-en~2",
+    "a-man-from-the-future-novel-3-en~1",
+    "a-man-from-the-future-novel-3-en~2",
+    "a-man-from-the-future-novel-4-en~1",
+    "a-man-from-the-future-novel-4-en~2",
+    "a-man-from-the-future-novel-5-en~1",
+    "a-man-from-the-future-novel-5-en~2",
+    "a-man-from-the-future-novel-6-en~1",
+    "a-man-from-the-future-novel-6-en~2",
+    "a-man-from-the-future-novel-6-en~3",
+    "a-man-from-the-future-novel-6-en~4",
+    "a-man-from-the-future-novel-6-en~5",
+    "a-man-from-the-future-novel-7-en~1",
+    "a-man-from-the-future-novel-7-en~2",
+    "a-man-from-the-future-novel-7-en~3",
+    "a-man-from-the-future-novel-7-en~4",
+    "a-man-from-the-future-novel-7-en~5"
+   ],
+   "kicker": "Audio novel · A Man from the Future",
+   "title": "«A Man from the Future» by Luis Fader",
+   "text": "Alex lives in 3024, in a world without women. One day he finds a red time machine and travels to Moscow, 2024, to look for love. Every chapter is on LitFader too, free to listen to and read.",
+   "image": {
+    "src": "art/a-man-from-the-future.webp",
+    "alt": "Book cover: «A Man from the Future» by Luis Fader. Alex and Olga embrace inside a glowing time tunnel, with a city behind them.",
+    "width": 640,
+    "height": 905
+   },
+   "link": "https://luisfader.github.io/litmir/?lang=en#/audionovelas",
+   "linkText": "Listen to every chapter on LitFader →"
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "from": "2026-12-22",
+   "until": "2027-01-17",
+   "kicker": "New · Audio novel · every day at 19:00",
+   "title": "«A Man from the Future», the complete audio novel",
+   "text": "A red time machine, a breakfast nobody can pay for, and two Olgas in one restaurant. Luis Fader's novel, all ten chapters, read aloud in easy English with music. It starts on Wednesday 23 December at 19:00 Moscow time: two chapters a day until Sunday, then the whole story again on Monday and Tuesday. Repeats at 09:00 the next morning.",
+   "image": {
+    "src": "art/a-man-from-the-future.webp",
+    "alt": "Book cover: «A Man from the Future» by Luis Fader. Alex and Olga embrace inside a glowing time tunnel, with a city behind them.",
+    "width": 640,
+    "height": 905
+   },
+   "link": "https://luisfader.github.io/litmir/?lang=en#/audionovelas",
+   "linkText": "Listen to every chapter on LitFader →"
+  },
+  {
    "_note": "Mientras suena la clase: link al PDF de la lección.",
    "onAir": [
     "english-on-radio-fader-02-ru"
@@ -394,6 +791,195 @@
  ],
  "_noteNightsToDream": "Luis, 2026-12-19: programa «Noches para soñar» (Nights to Dream), jazz para la noche: todos los días 22:00–23:00 MSK (hora elegida por Claude). Abre con la pista del programa (program \"nights-to-dream\"): «The Moon Goes On and On», «Rich in Love» e «In the Night of My Insomnia», que además suena en la rotación (rotateProgramTracks). Jazz nuevo: otra pista con program \"nights-to-dream\" en catalog/extra.json + music.json (y en rotateProgramTracks si también va en rotación).",
  "specials": [
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    3
+   ],
+   "from": "19:00",
+   "to": "19:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 1–2: Alex, a computer repairman from New Berlin, finds a red time machine and lands in Moscow in 2024, where he cannot even pay for breakfast.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    4
+   ],
+   "from": "09:00",
+   "to": "09:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 1–2: Alex, a computer repairman from New Berlin, finds a red time machine and lands in Moscow in 2024, where he cannot even pay for breakfast. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    4
+   ],
+   "from": "19:00",
+   "to": "19:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 3–4: Alex learns the hard way that one line from an old movie is not a conversation, and Nina's café needs a computer repaired.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    5
+   ],
+   "from": "09:00",
+   "to": "09:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 3–4: Alex learns the hard way that one line from an old movie is not a conversation, and Nina's café needs a computer repaired. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    5
+   ],
+   "from": "19:00",
+   "to": "19:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 5–6: Alex asks Olga for a date and gives her the exact date. Then a second Olga walks into the restaurant.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    6
+   ],
+   "from": "09:00",
+   "to": "09:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 5–6: Alex asks Olga for a date and gives her the exact date. Then a second Olga walks into the restaurant. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    6
+   ],
+   "from": "19:00",
+   "to": "19:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 7–8: Alex explains his documents to a very patient police officer, and Olga opens the door of the time machine.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0
+   ],
+   "from": "09:00",
+   "to": "09:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 7–8: Alex explains his documents to a very patient police officer, and Olga opens the door of the time machine. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    0
+   ],
+   "from": "19:00",
+   "to": "19:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 9–10: Two Olgas, two machines, one evening. And the end of the story.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    1
+   ],
+   "from": "09:00",
+   "to": "09:15",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 9–10: Two Olgas, two machines, one evening. And the end of the story. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    1
+   ],
+   "from": "19:00",
+   "to": "19:45",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 1–5: The first half of the novel in one go: from the red machine in New Berlin to a dinner invitation in Moscow.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    2
+   ],
+   "from": "09:00",
+   "to": "09:45",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 1–5: The first half of the novel in one go: from the red machine in New Berlin to a dinner invitation in Moscow. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "days": [
+    2
+   ],
+   "from": "19:00",
+   "to": "19:45",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 6–10: The second half of the novel in one go: the dinner, the police station, the trip to 3024 and the end of the story.",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    3
+   ],
+   "from": "09:00",
+   "to": "09:45",
+   "name": "Novels",
+   "desc": "The audio novel «A Man from the Future» by Luis Fader, read aloud in easy English with music. Chapters 6–10: The second half of the novel in one go: the dinner, the police station, the trip to 3024 and the end of the story. (Repeat of last night's episode.)",
+   "moods": "AM",
+   "pattern": "SSI",
+   "instrumental": 0.33,
+   "podcasts": 0
+  },
   {
    "days": [
     0,
@@ -482,5 +1068,52 @@
     }
    ]
   }
- }
+ },
+ "programSpots": [
+  {
+   "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude. Presentación antes de cada entrega.",
+   "id": "spot-en-a-man-from-the-future-intro",
+   "music": "We Will Return",
+   "duration": 8.36,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/en/spot-en-a-man-from-the-future-intro.mp3"
+  }
+ ],
+ "fixedSpots": [
+  {
+   "_note": "Luis, 2026-12-22: anuncio hablado de la audionovela «A Man from the Future», 4 veces por día (horas elegidas por Claude, ±10 min).",
+   "id": "spot-en-a-man-from-the-future-promo",
+   "at": "08:15",
+   "approx": 10,
+   "title": "A Man from the Future: every evening at 19:00",
+   "duration": 28.2,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/en/spot-en-a-man-from-the-future-promo.mp3"
+  },
+  {
+   "_note": "Luis, 2026-12-22: anuncio hablado de la audionovela «A Man from the Future», 4 veces por día (horas elegidas por Claude, ±10 min).",
+   "id": "spot-en-a-man-from-the-future-promo",
+   "at": "11:15",
+   "approx": 10,
+   "title": "A Man from the Future: every evening at 19:00",
+   "duration": 28.2,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/en/spot-en-a-man-from-the-future-promo.mp3"
+  },
+  {
+   "_note": "Luis, 2026-12-22: anuncio hablado de la audionovela «A Man from the Future», 4 veces por día (horas elegidas por Claude, ±10 min).",
+   "id": "spot-en-a-man-from-the-future-promo",
+   "at": "14:15",
+   "approx": 10,
+   "title": "A Man from the Future: every evening at 19:00",
+   "duration": 28.2,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/en/spot-en-a-man-from-the-future-promo.mp3"
+  },
+  {
+   "_note": "Luis, 2026-12-22: anuncio hablado de la audionovela «A Man from the Future», 4 veces por día (horas elegidas por Claude, ±10 min).",
+   "id": "spot-en-a-man-from-the-future-promo",
+   "at": "17:30",
+   "approx": 10,
+   "title": "A Man from the Future: every evening at 19:00",
+   "duration": 28.2,
+   "src": "https://luisfader.github.io/radiofader/audio/spots/en/spot-en-a-man-from-the-future-promo.mp3"
+  }
+ ]
 }

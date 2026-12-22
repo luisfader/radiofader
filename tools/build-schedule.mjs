@@ -584,6 +584,31 @@ for (const w of (S.music.swaps || [])) {
   for (let k = i + 1; k < (stop < 0 ? d.items.length : stop); k++) d.items[k].t += delta;
 }
 
+// rules.closeGaps: N — пауза перед фиксированным элементом не длиннее N секунд (Luis, 2026-12-22: Fader Waves):
+// одна из шести предыдущих песен меняется на чуть более длинную того же типа, песни после неё сдвигаются
+if (S.rules.closeGaps) for (const d of days) {
+  const I = d.items, dur = new Map(pool.map(x => [x.id, x])), ruled = new Set(TRULES.flatMap(r => r.ids));
+  const len = x => (dur.get(x.id) || music.find(m => m.id === x.id))?.duration;
+  for (let j = 1; j < I.length; j++) {
+    const prev = I[j - 1], L = len(prev); if (prev.type !== "song" || !L) continue;
+    const extra = I[j].t - prev.t - L - GAP0; if (extra + GAP0 <= S.rules.closeGaps) continue;
+    let done = false;
+    for (let k = j - 1; k >= Math.max(1, j - 6) && I[k].type === "song" && !done; k--) {
+      const old = dur.get(I[k].id); if (!old || ruled.has(old.id) || FIX.some(f => (f.seq || []).some(q => q.p.id === old.id) && Math.abs(f.at + f.p.duration - I[k].t) < 1800 && I[k].t < f.at + f.p.duration)) continue;
+      if (I.filter(x => x.id === old.id).length < 2) continue; // песня дня не пропадает
+      const near = (id, min) => I.some((x, n) => n !== k && x.id === id && Math.abs(x.t - I[k].t) < min * 60);
+      const c = pool.filter(x => x.voice === old.voice && !ruled.has(x.id) && x.duration > old.duration && x.duration - old.duration <= extra + .01
+        && x.duration - old.duration >= extra + GAP0 - S.rules.closeGaps && !near(x.id, x.voice === "song" ? 45 : 60)
+        && I.filter(y => y.id === x.id).length < (S.rules.maxPerDay || 99) && I[k - 1].id !== x.id);
+      if (!c.length) continue;
+      const to = c.sort((a, b) => I.filter(y => y.id === a.id).length - I.filter(y => y.id === b.id).length)[0], delta = to.duration - old.duration;
+      I[k].id = to.id; for (let n = k + 1; n < j; n++) I[n].t += delta;
+      done = true;
+    }
+    if (!done) console.warn(`closeGaps: день ${d.weekday}, ${clock(I[j].t)} — пауза ${Math.round(extra + GAP0)} с осталась`);
+  }
+}
+
 // ---------- запись ----------
 // если подкастов для части нет (пока не записаны), берём описание без них: descNoPodcasts
 for (const p of parts) if (p.descNoPodcasts && !days.some(d => d.items.some(i => i.part === p.name && i.type === "podcast"))) p.desc = p.descNoPodcasts;
