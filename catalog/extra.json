@@ -540,6 +540,42 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/mirada-de-mujer.mp3"
   },
   {
+   "id": "es-new-pasion-en-el-frio",
+   "title": "Pasión en el frío",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 252,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/pasion-en-el-frio.mp3"
+  },
+  {
+   "id": "es-new-recuerdos-en-la-niebla",
+   "title": "Recuerdos en la niebla",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 179,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/recuerdos-en-la-niebla.mp3"
+  },
+  {
    "id": "es-new-invierno-timido",
    "title": "Invierno tímido",
    "artist": "Luis Fader",
