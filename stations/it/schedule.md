@@ -1551,19 +1551,19 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:44 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
 - 21:46 ♪ Sudbina moja · _L'ora selvaggia_ (3:24)
 - 21:50 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:52 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:47)
-- 21:55 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:59 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:52 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
+
+**Momenti della storia**
+
+- 22:00 🎙 **Momenti della storia: «L'assedio di Costantinopoli del 1453 · parte 1 di 2»** (7:40)
+- 22:07 𝄞 La città insidiata · _La voce_ (3:28)
+- 22:11 🎙 **Momenti della storia: «L'assedio di Costantinopoli del 1453 · parte 2 di 2»** (4:34)
+- 22:15 𝄞 Sotto la luna · _Amore del nord_ (3:20)
 
 **Notte di insonnia**
 
-- 22:03 📻 _Sigla · La pioggia_
-- 22:03 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 22:06 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 22:09 𝄞 Manifesto musicale d'amore II — Luis Fader · _Nuovi brani_ (3:00)
-- 22:12 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 22:16 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 22:19 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 22:19 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
 - 22:22 📻 _Sigla · Onde d'amore (tema)_
 - 22:22 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
 - 22:25 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
@@ -3655,19 +3655,19 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:45 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:48 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:52 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:56 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:59 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:56 ♪ Paper Fox — Waves of Love · _Nuove canzoni_ (3:43)
+
+**Momenti della storia**
+
+- 22:00 🎙 **Momenti della storia: «L'assedio di Costantinopoli del 1453 · parte 1 di 2»** (replica) (7:40)
+- 22:07 𝄞 La città insidiata · _La voce_ (3:28)
+- 22:11 🎙 **Momenti della storia: «L'assedio di Costantinopoli del 1453 · parte 2 di 2»** (replica) (4:34)
+- 22:15 𝄞 Sotto la luna · _Amore del nord_ (3:20)
 
 **Notte di insonnia**
 
-- 22:04 📻 _Sigla · La profondità dell'amore_
-- 22:04 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
-- 22:07 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 22:09 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 22:14 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 22:16 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 22:20 📻 _Sigla · La pioggia_
-- 22:20 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 22:19 📻 _Sigla · La pioggia_
+- 22:19 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
 - 22:23 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
 - 22:27 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
 - 22:29 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
