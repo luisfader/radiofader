@@ -47,6 +47,7 @@
    "tango-argentino"
   ],
   "excludeTracks": [
+   "es-new-invierno-timido",
    "corazonada-2-12-pasiones-turquesas",
    "ru-new-i-poshli-volny-lyubvi",
    "ru-new-begi-so-mnoj",
@@ -247,6 +248,8 @@
      }
     ]
    },
+   {"_note": "Луис, 2026-12-22: «Invierno tímido» (Luis Fader, инструментал) — два раза в день, утром и днём; в ротации не звучит (excludeTracks).", "id": "es-new-invierno-timido", "days": [0, 1, 2, 3, 4, 5, 6], "at": "08:20"},
+   {"id": "es-new-invierno-timido", "days": [0, 1, 2, 3, 4, 5, 6], "at": "16:20"},
    {"_note": "Луис, 2026-12-12: премьера «Mañana de invierno» — каждое утро дважды, в 07:30 и 10:30 МСК, только тогда (на Radio Fader и Radio Fader en español).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "07:30", "highlight": true},
    {"_note": "Луис, 2026-12-12: премьера «Mañana de invierno» — каждое утро дважды, в 07:30 и 10:30 МСК, только тогда (на Radio Fader и Radio Fader en español).", "id": "es-new-manana-de-invierno", "days": [0, 1, 2, 3, 4, 5, 6], "at": "10:30", "highlight": true}
   ],

@@ -5480,6 +5480,24 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/destruyesuenos.mp3"
   },
   {
+   "id": "es-new-invierno-timido",
+   "title": "Invierno tímido",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "E",
+   "duration": 290,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/invierno-timido.mp3"
+  },
+  {
    "id": "es-new-manana-con-vos-en-mis-suenos",
    "title": "Mañana con vos en mis sueños",
    "artist": "Luis Fader",

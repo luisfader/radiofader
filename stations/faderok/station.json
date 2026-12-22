@@ -48,6 +48,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "es-new-invierno-timido",
    "corazonada-2-12-pasiones-turquesas",
    "predchuvstvie-2-3-tu-regreso",
    "predchuvstvie-2-3-ausente-y-presente",
@@ -160,7 +161,16 @@
   ]
  },
  "rules": {
+  "dailyMin": {"es-new-invierno-timido": 2},
   "trackRules": [
+   {
+    "_note": "Луис, 2026-12-22: «Invierno tímido» (Luis Fader, инструментал) — два раза в день (dailyMin), утром и днём, с 08:00 до 18:30, между эфирами не меньше 4 часов.",
+    "ids": ["es-new-invierno-timido"],
+    "from": "08:00",
+    "to": "18:30",
+    "maxPerDay": 2,
+    "selfMin": 240
+   },
    {
     "_note": "Луис, 2026-12-20: «Tu regreso» и «Ausente y presente» (инструменталы, «Предчувствие 2.3») — в «Часе инструментала» (23:00–24:00 МСК).",
     "ids": ["predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "corazonada-2-12-pasiones-turquesas"],
