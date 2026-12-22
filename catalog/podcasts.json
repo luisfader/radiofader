@@ -3,6 +3,72 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "misterio-fader-novela-1-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 1985.76,
+   "desc": "«El misterio de los Fader» de Roberto Fader, primera entrega (prólogo y capítulos 1–7), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-01.mp3"
+  },
+  {
+   "id": "misterio-fader-novela-2-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 2978.24,
+   "desc": "«El misterio de los Fader» de Roberto Fader, segunda entrega (capítulos 8–16), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-09.mp3"
+  },
+  {
+   "id": "misterio-fader-novela-3-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 2973.27,
+   "desc": "«El misterio de los Fader» de Roberto Fader, tercera entrega (capítulos 17–24), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-18.mp3"
+  },
+  {
+   "id": "misterio-fader-novela-4-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 3513.61,
+   "desc": "«El misterio de los Fader» de Roberto Fader, cuarta entrega (capítulos 25–35), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-26.mp3"
+  },
+  {
+   "id": "misterio-fader-novela-5-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 2817.88,
+   "desc": "«El misterio de los Fader» de Roberto Fader, quinta entrega (capítulos 36–46), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-37.mp3"
+  },
+  {
+   "id": "misterio-fader-novela-6-es",
+   "lang": "es",
+   "series": "Audionovela",
+   "title": "Audionovela · «El misterio de los Fader»",
+   "issue": "La novela de Roberto Fader leída completa · desde el 23 de diciembre de 2026",
+   "novel": "el-misterio-de-los-fader",
+   "duration": 2601.91,
+   "desc": "«El misterio de los Fader» de Roberto Fader, sexta y última entrega (capítulos 47–51, final y entrevistas), con las canciones de la novela entre capítulos.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-misterio-de-los-fader/el-misterio-de-los-fader-48.mp3"
+  },
+  {
    "id": "radioromanzo-maschera-1-it",
    "lang": "it",
    "series": "Radioromanzo",
