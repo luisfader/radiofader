@@ -11589,6 +11589,446 @@
    "mood": "A",
    "duration": 180,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/manifiesto-musical-de-amor-ii.mp3"
+  },
+  {
+   "id": "tarot-01-mag",
+   "title": "Маг, I Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 193.03,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/01-mag.mp3"
+  },
+  {
+   "id": "tarot-02-verhovnaya-zhritsa",
+   "title": "Верховная жрица, II Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 294.05,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/02-verhovnaya-zhritsa.mp3"
+  },
+  {
+   "id": "tarot-03-imperatritsa",
+   "title": "Императрица, III Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 259.8,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/03-imperatritsa.mp3"
+  },
+  {
+   "id": "tarot-04-imperator",
+   "title": "Император, IV Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 286.08,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/04-imperator.mp3"
+  },
+  {
+   "id": "tarot-05-verhovnyj-zhrets",
+   "title": "Верховный жрец, V Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 168.19,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/05-verhovnyj-zhrets.mp3"
+  },
+  {
+   "id": "tarot-06-vlyublyonnye",
+   "title": "Влюблённые, VI Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 208.39,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/06-vlyublyonnye.mp3"
+  },
+  {
+   "id": "tarot-07-kolesnitsa",
+   "title": "Колесница, VII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 239.04,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/07-kolesnitsa.mp3"
+  },
+  {
+   "id": "tarot-08-spravedlivost",
+   "title": "Справедливость, VIII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 239.64,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/08-spravedlivost.mp3"
+  },
+  {
+   "id": "tarot-09-otshelnik",
+   "title": "Отшельник, IX Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 196.46,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/09-otshelnik.mp3"
+  },
+  {
+   "id": "tarot-10-koleso-fortuny",
+   "title": "Колесо Фортуны, X Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 256.63,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/10-koleso-fortuny.mp3"
+  },
+  {
+   "id": "tarot-11-sila",
+   "title": "Сила, XI Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 272.04,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/11-sila.mp3"
+  },
+  {
+   "id": "tarot-12-poveshennyj",
+   "title": "Повешенный, XII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 196.97,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/12-poveshennyj.mp3"
+  },
+  {
+   "id": "tarot-13-smert",
+   "title": "Смерть, XIII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 192.96,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/13-smert.mp3"
+  },
+  {
+   "id": "tarot-14-garmoniya",
+   "title": "Гармония",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 198.84,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/14-garmoniya.mp3"
+  },
+  {
+   "id": "tarot-15-dyavol",
+   "title": "Дьявол, XV Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 115.06,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/15-dyavol.mp3"
+  },
+  {
+   "id": "tarot-16-bashnya",
+   "title": "Башня, XVI Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 148.7,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/16-bashnya.mp3"
+  },
+  {
+   "id": "tarot-17-zvezda",
+   "title": "Звезда, XVII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 205.27,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/17-zvezda.mp3"
+  },
+  {
+   "id": "tarot-18-luna",
+   "title": "Луна, XVIII Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 183.84,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/18-luna.mp3"
+  },
+  {
+   "id": "tarot-19-solntse",
+   "title": "Солнце, XIX Аркан",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 175.73,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/19-solntse.mp3"
+  },
+  {
+   "id": "tarot-20-energiya-feniksa",
+   "title": "Энергия феникса",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 174.91,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/20-energiya-feniksa.mp3"
+  },
+  {
+   "id": "tarot-21-energiya-mira",
+   "title": "Энергия мира",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 210.55,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/21-energiya-mira.mp3"
+  },
+  {
+   "id": "tarot-22-energiya-rebyonka",
+   "title": "Энергия ребёнка",
+   "artist": "Luis Fader",
+   "world": "extra-tarot",
+   "worldTitle": "Таро",
+   "disc": "Таро",
+   "discNames": {
+    "es": "Tarot",
+    "ru": "Таро",
+    "it": "Tarocchi",
+    "en": "Tarot"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "M",
+   "program": "notte-di-mistero",
+   "duration": 183.36,
+   "src": "https://luisfader.github.io/radiofader/audio/music/tarot/22-energiya-rebyonka.mp3"
   }
  ]
 }
