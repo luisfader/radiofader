@@ -161,7 +161,7 @@
   ]
  },
  "rules": {
-  "dailyMin": {"es-new-invierno-timido": 2},
+  "dailyMin": {"es-new-invierno-timido": 2, "predchuvstvie-1-obyatiya-dush": 4},
   "trackRules": [
    {
     "_note": "Луис, 2026-12-22: «Invierno tímido» (Luis Fader, инструментал) — два раза в день (dailyMin), утром и днём, с 08:00 до 18:30, между эфирами не меньше 4 часов.",
@@ -178,17 +178,24 @@
     "to": "24:00"
    },
    {
-    "_note": "Луис, 2026-12-14: «Беги со мной», «Insistente», «Побег в небо» (Escape al cielo), «Любовь в небе» (Amor en el cielo) «Incomprensión de amor» и «Объятия душ» (Abrazos de las almas, Предчувствие) звучат только в «Часе инструментала» (23:00–24:00 МСК).",
+    "_note": "Луис, 2026-12-14: «Беги со мной», «Insistente», «Побег в небо» (Escape al cielo), «Любовь в небе» (Amor en el cielo) и «Incomprensión de amor» звучат только в «Часе инструментала» (23:00–24:00 МСК).",
     "ids": [
      "ru-new-begi-so-mnoj",
      "es-new-insistente",
      "ru-new-pobeg-v-nebo",
      "ru-new-lyubov-v-nebe",
-     "es-new-incomprension-de-amor",
-     "predchuvstvie-1-obyatiya-dush"
+     "es-new-incomprension-de-amor"
     ],
     "from": "23:00",
     "to": "24:00"
+   },
+   {
+    "_note": "Луис, 2026-12-22: «Объятия душ» звучит и днём, не только в «Часе инструментала»: четыре раза в день (dailyMin) с 08:00 до 24:00, между эфирами не меньше 3 часов.",
+    "ids": ["predchuvstvie-1-obyatiya-dush"],
+    "from": "08:00",
+    "to": "24:00",
+    "maxPerDay": 4,
+    "selfMin": 180
    }
   ],
   "songSeparationMin": 100,
