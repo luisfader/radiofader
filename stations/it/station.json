@@ -842,7 +842,10 @@
   "_noteAmoreDiNotte": "Luis, 2026-12-20: «Amore di notte» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteFinestrePreziose": "Luis, 2026-12-20: «Finestre preziose» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteDamaDiVelluto": "Luis, 2026-12-20: «La Dama di Velluto» (Luis Fader), nuova canzone: almeno una volta al giorno.",
+  "dailyMin": {"it-new-sinea-di-notte": 2, "it-new-i-lupi-saltarini": 2, "it-new-diecimila-libri": 2, "it-new-la-porta-aperta": 2},
+  "_noteLoScrittore": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): due volte al giorno ciascuna, di giorno e di sera, ad almeno 4 ore dalla propria replica. Frequenza e orari scelti da Claude.",
   "trackRules": [
+   {"_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): dalle 10:00 a mezzanotte, massimo due volte al giorno.", "ids": ["it-new-sinea-di-notte", "it-new-i-lupi-saltarini", "it-new-diecimila-libri", "it-new-la-porta-aperta"], "from": "10:00", "to": "24:00", "maxPerDay": 2, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
     "ids": [
@@ -1709,6 +1712,74 @@
   }
  },
  "announcements": [
+    {
+      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+      "onAir": [
+        "it-new-sinea-di-notte"
+      ],
+      "kicker": "Ora in onda · La canzone del romanzo",
+      "title": "«Sinea di notte»: una strega sui tetti?",
+      "text": "Streghe nei forni, draghi nei cortili, luci verdi nel lago: a Sinea tutti hanno visto qualcosa. La giornalista Carla Sabatini bussa a ogni porta, e ogni testimone le lascia una sola parola. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+      "image": {
+        "src": "art/lo-scrittore-sinea-di-notte.jpg",
+        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Il panettiere Bruno accanto al forno, di notte, con il fantasma di una strega.",
+        "width": 1200,
+        "height": 600
+      },
+      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+      "linkText": "Leggi «Lo scrittore» su LitFader"
+    },
+    {
+      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+      "onAir": [
+        "it-new-i-lupi-saltarini"
+      ],
+      "kicker": "Ora in onda · La canzone del romanzo",
+      "title": "«I lupi saltarini»: non ti voltare!",
+      "text": "Una strada nel bosco, la luna piena e due lupi che inseguono la macchina. Ernesto li ha scritti lui, eppure sono lì. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+      "image": {
+        "src": "art/lo-scrittore-i-lupi-saltarini.jpg",
+        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Due lupi inseguono un’auto nel bosco, sotto la luna piena.",
+        "width": 1200,
+        "height": 600
+      },
+      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+      "linkText": "Leggi «Lo scrittore» su LitFader"
+    },
+    {
+      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+      "onAir": [
+        "it-new-diecimila-libri"
+      ],
+      "kicker": "Ora in onda · La canzone del romanzo",
+      "title": "«Diecimila libri»: la canzone di Morwenna",
+      "text": "Ottocento anni in una torre, diecimila libri e un anello blu. La strega Morwenna conosce il finale di ogni storia, tranne la sua. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+      "image": {
+        "src": "art/lo-scrittore-diecimila-libri.jpg",
+        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Aurelio Vadi davanti alla strega Morwenna, sotto la luna.",
+        "width": 1200,
+        "height": 600
+      },
+      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+      "linkText": "Leggi «Lo scrittore» su LitFader"
+    },
+    {
+      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+      "onAir": [
+        "it-new-la-porta-aperta"
+      ],
+      "kicker": "Ora in onda · La canzone del romanzo",
+      "title": "«La porta aperta»: Carla ed Ernesto",
+      "text": "Lei cerca la verità, lui non riesce più a scrivere storie belle. Poi una porta azzurra si apre. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+      "image": {
+        "src": "art/lo-scrittore-la-porta-aperta.jpg",
+        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Carla ed Ernesto si baciano davanti al castello, sotto la luna.",
+        "width": 1200,
+        "height": 600
+      },
+      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+      "linkText": "Leggi «Lo scrittore» su LitFader"
+    },
   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "from": "2026-12-22", "until": "2027-01-17", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Maschera di Venezia» in cinque puntate, alle 22:00", "text": "Una notte di Carnevale, una donna dagli occhi azzurri e una città sotto le acque. «Maschera di Venezia» di Roberto Fader, il romanzo intero letto da Isabella e Diego, con le canzoni tra un capitolo e l'altro. Da giovedì 24 dicembre alle 22:00 (ora di Mosca), ogni settimana: giovedì capitoli 1–5, venerdì 6–11, sabato 12–18, lunedì 19–25, martedì 26–30.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-maschera-1-it~1", "radioromanzo-maschera-1-it~2", "radioromanzo-maschera-1-it~3", "radioromanzo-maschera-1-it~4", "radioromanzo-maschera-1-it~5", "radioromanzo-maschera-2-it~1", "radioromanzo-maschera-2-it~2", "radioromanzo-maschera-2-it~3", "radioromanzo-maschera-2-it~4", "radioromanzo-maschera-2-it~5", "radioromanzo-maschera-2-it~6", "radioromanzo-maschera-3-it~1", "radioromanzo-maschera-3-it~2", "radioromanzo-maschera-3-it~3", "radioromanzo-maschera-3-it~4", "radioromanzo-maschera-3-it~5", "radioromanzo-maschera-3-it~6", "radioromanzo-maschera-3-it~7", "radioromanzo-maschera-4-it~1", "radioromanzo-maschera-4-it~2", "radioromanzo-maschera-4-it~3", "radioromanzo-maschera-4-it~4", "radioromanzo-maschera-4-it~5", "radioromanzo-maschera-4-it~6", "radioromanzo-maschera-4-it~7", "radioromanzo-maschera-5-it~1", "radioromanzo-maschera-5-it~2", "radioromanzo-maschera-5-it~3", "radioromanzo-maschera-5-it~4", "radioromanzo-maschera-5-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«Maschera di Venezia» di Roberto Fader", "text": "Roberto arriva a Venezia per il Carnevale e per una teoria: la città un tempo era sulla terraferma. Poi incontra Natalia, e la Loggia comincia a cercarlo. Il romanzo intero, capitolo dopo capitolo, letto da Isabella e Diego. È gratis su LitFader.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sulla strega negli Annunci, fino alla replica di domenica.", "from": "2026-12-22", "until": "2026-12-27", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La strega, la notte e la paura", "text": "La nuova puntata di Alice: «La strega, la notte e la paura». Prima assoluta sabato 26 dicembre alle 23:00, replica domenica 27 alle 03:00, poi ogni sabato alle 23:00. Orari di Mosca. 🧙‍♀️", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
