@@ -501,30 +501,28 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:44 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
 - 21:47 ♪ Forgive and Forget — Luis Fader · _Nuove canzoni_ (3:00)
 - 21:50 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:53 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
-- 21:57 ♪ Let me dream — The Robert Project · _Nuove canzoni_ (2:58)
+- 21:53 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
+- 21:56 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (2:43)
 
-**Notte di insonnia**
+**Radioromanzo**
 
-- 22:00 📻 _Sigla · Onde d'amore (tema)_
-- 22:00 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 22:03 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 22:07 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 22:11 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 22:14 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 22:18 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 22:21 📻 _Sigla · La profondità dell'amore_
-- 22:21 𝄞 Passioni · _Presentimento_ (2:53)
-- 22:24 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 22:27 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 22:30 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 22:34 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 22:39 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 22:43 📻 _Sigla · La pioggia_
-- 22:43 ♪ Il giorno più lungo dell'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:24)
-- 22:47 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
-- 22:50 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 22:55 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (4:18)
+- 22:04 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 22:08 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (3:31)
+- 22:12 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 22:16 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (3:59)
+- 22:20 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (3:27)
+- 22:27 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 22:30 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (5:46)
+- 22:36 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (6:05)
+- 22:46 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 22:48 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (5:01)
+- 22:54 📻 _Sigla · La pioggia_
+- 22:54 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 22:56 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (10:24)
 - 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
@@ -1020,32 +1018,28 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:41 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
 - 21:45 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
 - 21:48 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:51 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:55 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:58 ♪ Forgive and Forget — Luis Fader · _Nuove canzoni_ (3:00)
+- 21:51 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:07)
+- 21:53 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
+- 21:56 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
 
-**Notte di insonnia**
+**Radioromanzo**
 
-- 22:01 📻 _Sigla · Onde d'amore (tema)_
-- 22:02 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 22:05 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 22:07 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 22:10 ♪ Amore mio · _Anima italiana_ (2:53)
-- 22:13 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 22:17 𝄞 Divino incanto · _Presentimento_ (3:33)
-- 22:21 📻 _Sigla · La profondità dell'amore_
-- 22:21 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 22:25 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 22:28 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 22:30 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 22:34 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 22:37 𝄞 Amore · _El misterio de los Fader_ (3:07)
+- 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (6:10)
+- 22:06 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 22:10 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (4:44)
+- 22:15 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 22:18 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:34)
+- 22:23 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 22:26 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (5:41)
+- 22:32 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 22:34 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (7:03)
 - 22:41 📻 _Sigla · La pioggia_
-- 22:41 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 22:45 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 22:48 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 22:51 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 22:55 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 22:42 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
+- 22:44 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
+- 22:47 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 22:51 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 22:56 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 1 di 2»** (3:15)
 - 23:03 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
@@ -2086,32 +2080,26 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:43 ♪ Waves of Love — Waves of Love · _Nuove canzoni_ (3:53)
 - 21:47 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:47)
 - 21:50 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:54 ♪ Kralica · _L'ora selvaggia_ (2:42)
-- 21:56 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:59 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:54 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
+- 21:57 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:07)
 
-**Notte di insonnia**
+**Radioromanzo**
 
-- 22:01 📻 _Sigla · La profondità dell'amore_
-- 22:02 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 22:05 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:08 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 22:12 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
-- 22:15 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 22:18 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
-- 22:22 📻 _Sigla · La pioggia_
-- 22:22 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 22:24 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 22:27 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 22:30 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 22:34 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
-- 22:37 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
-- 22:40 📻 _Sigla · Onde d'amore (tema)_
-- 22:41 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 22:44 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 22:48 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 22:52 𝄞 Il regalo · _La città senza sorrisi_ (2:45)
-- 22:54 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (3:47)
+- 22:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (8:40)
+- 22:16 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 22:19 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:17)
+- 22:24 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 22:28 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (6:35)
+- 22:34 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (5:25)
+- 22:44 📻 _Sigla · Onde d'amore (tema)_
+- 22:44 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 22:47 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 22:51 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 22:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (4:01)
 - 23:04 𝄞 La città insidiata · _La voce_ (3:28)
@@ -2128,7 +2116,7 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 23:28 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
 - 23:31 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
 - 23:35 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:38 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 23:38 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
 - 23:42 📻 _Sigla · Onde d'amore (tema)_
 - 23:42 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 23:44 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
@@ -2616,31 +2604,27 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:43 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:55)
 - 21:45 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:49 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:59)
-- 21:52 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
-- 21:56 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
+- 21:52 ♪ Forgive and Forget — Luis Fader · _Nuove canzoni_ (3:00)
+- 21:55 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
 
-**Notte di insonnia**
+**Radioromanzo**
 
-- 22:01 📻 _Sigla · Onde d'amore (tema)_
-- 22:01 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 22:05 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 22:08 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 22:11 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 22:14 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 22:18 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 22:22 📻 _Sigla · La profondità dell'amore_
-- 22:23 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 22:25 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 22:28 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 22:32 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
-- 22:35 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 22:39 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 22:43 📻 _Sigla · La pioggia_
-- 22:43 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
-- 22:46 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 22:50 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 22:53 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
-- 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
+- 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 6»** (4:24)
+- 22:04 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 6»** (5:30)
+- 22:13 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 6»** (3:47)
+- 22:19 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 22:23 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 6»** (7:47)
+- 22:30 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 6»** (3:52)
+- 22:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 22:41 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 6»** (4:10)
+- 22:45 📻 _Sigla · La pioggia_
+- 22:46 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+- 22:50 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 22:55 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 - 23:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (3:39)
 
@@ -2653,7 +2637,7 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 23:15 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
 - 23:17 𝄞 L'isola del nord · _Amore del nord_ (2:34)
 - 23:20 📻 _Sigla · La profondità dell'amore_
-- 23:20 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 23:20 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
 - 23:23 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 23:26 𝄞 Pace · _El misterio de los Fader_ (4:04)
 - 23:30 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
@@ -3137,31 +3121,28 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 21:43 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:46 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:55)
 - 21:49 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
-- 21:52 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:08)
-- 21:55 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:57 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:52 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
+- 21:56 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
 
-**Notte di insonnia**
+**Radioromanzo**
 
-- 22:01 📻 _Sigla · La profondità dell'amore_
-- 22:01 ♪ Accanto a te — Luis Fader · _Nuove canzoni_ (3:29)
-- 22:05 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 22:08 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 22:12 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 22:17 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
-- 22:19 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 22:22 📻 _Sigla · La pioggia_
-- 22:22 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 22:27 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 22:30 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 22:33 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
-- 22:36 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 22:39 ♪ Balla con me · _Maschera di Venezia_ (4:10)
-- 22:43 📻 _Sigla · Onde d'amore (tema)_
-- 22:43 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 22:47 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
-- 22:50 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 22:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (3:34)
+- 22:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (4:00)
+- 22:12 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (4:57)
+- 22:20 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (4:52)
+- 22:28 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (3:45)
+- 22:37 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 22:40 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (2:59)
+- 22:44 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 22:47 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (2:54)
+- 22:50 📻 _Sigla · Onde d'amore (tema)_
+- 22:50 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 22:54 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
