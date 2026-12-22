@@ -716,7 +716,7 @@
   }
  },
  "rules": {
-  "dailyMin": {"es-new-invierno-timido": 2, "es-new-manana-con-vos-en-mis-suenos": 3},
+  "dailyMin": {"es-new-mirada-de-mujer": 2, "ru-new-gody-bez-tebya": 2, "es-new-invierno-timido": 2, "es-new-manana-con-vos-en-mis-suenos": 3},
   "dailyTracks": [
    "es-new-baila-sin-parar",
    "predchuvstvie-pasiones-presentimiento",
@@ -751,6 +751,14 @@
    "tango-tradicion-corazon-de-hojalata"
   ],
   "trackRules": [
+   {
+    "_note": "Luis, 2026-12-22: «Mirada de mujer» y «Годы без тебя» (Luis Fader, instrumentales) por la noche, entre las 20:00 y las 05:00 MSK, dos veces al día (dailyMin), con al menos 3 h entre pasadas.",
+    "ids": ["es-new-mirada-de-mujer", "ru-new-gody-bez-tebya"],
+    "from": "20:00",
+    "to": "05:00",
+    "maxPerDay": 2,
+    "selfMin": 180
+   },
    {
     "_note": "Luis, 2026-12-22: «Invierno tímido» (Luis Fader, instrumental) dos veces al día (dailyMin), por la mañana y por la tarde, entre las 08:00 y las 18:30 MSK, con al menos 4 h entre pasadas.",
     "ids": ["es-new-invierno-timido"],

@@ -2,7 +2,7 @@
 
 La música y las historias de Luis Fader, las 24 horas. Desde Mendoza, con amor para todo el mundo · hora de Vinogrado.
 
-Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 min de música; podcasts: 3.
+Fonoteca de la estación: 275 temas (175 canciones, 100 instrumentales), 14 h 24 min de música; podcasts: 3.
 
 ## Grilla
 
@@ -73,8 +73,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 01:38 𝄞 La estatua llora · _Amor del norte_ (2:29)
 - 01:40 📻 _Identificación · Los Andes_
 - 01:41 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 01:44 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 01:47 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
+- 01:44 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 01:48 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
 - 01:50 📻 _Identificación · Los justos_
 - 01:51 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
 - 01:54 ♪ Sirena de hielo — Luis Fader · _Nuevos temas_ (3:04)
@@ -91,7 +91,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:21 📻 _Identificación · Los Andes_
 - 02:22 𝄞 Espejismos · _El mundo pintado_ (2:58)
 - 02:25 ♪ Olvidar · _Ondas de amor_ (3:51)
-- 02:29 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 02:29 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 02:32 📻 _Identificación · Un rincón en tu corazón_
 - 02:33 𝄞 Melodía fantasma · _Amor del norte_ (3:29)
 - 02:36 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
@@ -521,8 +521,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:38 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 - 20:41 📻 _Identificación · Almas rebeldes_
 - 20:41 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
-- 20:45 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 20:49 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 20:45 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 20:50 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
 - 20:53 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 20:56 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
 - 20:59 📻 _Identificación · Mundo Literario_
@@ -555,8 +555,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:02 ♪ Amor doloroso — Sofía · _Nuevos temas_ (2:28)
 - 22:04 📻 _Identificación · Otoño mendocino_
 - 22:04 ♪ La dueña de la noche — Luis Fader · _Nuevos temas_ (4:11)
-- 22:09 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 22:12 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 22:09 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:12 ♪ Красивое пробуждение · _Дикий час: Духи гор_ (3:08)
 - 22:15 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
 - 22:19 ♪ La provocadora — Luis Fader · _Nuevos temas_ (2:37)
 - 22:21 📻 _Identificación · Los Andes_
@@ -643,8 +643,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 01:18 𝄞 La mujer que espera · _Amor del norte_ (4:20)
 - 01:23 📻 _Identificación · Otoño mendocino_
 - 01:23 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 01:26 𝄞 Abrazos de las almas · _La Corazonada_ (4:51)
-- 01:31 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
+- 01:26 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 01:30 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
 - 01:33 𝄞 Instantes de eternidad · _El misterio de los Fader_ (4:27)
 - 01:37 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
 - 01:40 📻 _Identificación · Los Andes_
@@ -674,8 +674,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:40 📻 _Identificación · Otoño mendocino_
 - 02:40 𝄞 Дорога единорогов · _Llanto del norte_ (0:31)
 - 02:41 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 02:44 𝄞 Manifiesto musical de amor — Luis Fader · _Nuevos temas_ (3:50)
-- 02:48 ♪ Two Staircases — Waves of Love · _Nuevos temas_ (3:21)
+- 02:44 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 02:47 𝄞 Manifiesto musical de amor — Luis Fader · _Nuevos temas_ (3:50)
 - 02:51 𝄞 La estatua llora · _Amor del norte_ (2:29)
 - 02:54 𝄞 Llanto del norte (para piano) · _Llanto del norte_ (2:56)
 - 02:57 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
@@ -1089,7 +1089,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:33 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
 - 20:37 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 20:40 📻 _Identificación · Otoño mendocino_
-- 20:41 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 20:41 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 20:44 ♪ Pálpitos — Luis Fader · _Nuevos temas_ (2:42)
 - 20:47 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:47)
 - 20:50 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
@@ -1134,7 +1134,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:16 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 22:19 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
 - 22:22 📻 _Identificación · Los Andes_
-- 22:23 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 22:23 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
 - 22:27 𝄞 Divino encanto · _La Corazonada_ (3:33)
 - 22:31 📻 _Identificación · Un rincón en tu corazón_
 - 22:31 ♪ Красивое пробуждение · _Дикий час: Духи гор_ (3:08)
@@ -1226,8 +1226,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 01:38 𝄞 En el desierto · _La Corazonada_ (3:07)
 - 01:41 📻 _Identificación · Los Andes_
 - 01:41 𝄞 Невидимая волна · _Llanto del norte_ (0:18)
-- 01:42 𝄞 Otoño mendocino · _El misterio de los Fader_ (3:13)
-- 01:45 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
+- 01:42 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 01:46 ♪ Perdóname — Luis Fader · _Nuevos temas_ (2:28)
 - 01:49 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
 - 01:53 📻 _Identificación · Los justos_
 - 01:54 ♪ El espejo · _La chica del retrato_ (3:38)
@@ -1259,7 +1259,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 03:00 ♪ Distanciamiento — Luis Fader · _Nuevos temas_ (4:10)
 - 03:05 📻 _Identificación · Los Andes_
 - 03:05 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 03:08 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 03:08 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 03:11 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
 - 03:15 𝄞 Хранительница мелодии · _Llanto del norte_ (0:54)
 - 03:15 ♪ Glass Silence — Waves of Love · _Nuevos temas_ (2:52)
@@ -1647,7 +1647,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:03 📻 _Identificación · Empezar de nuevo_
 - 20:03 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
 - 20:07 📻 _Identificación · Los justos_
-- 20:07 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 20:07 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
 - 20:12 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 - 20:15 ♪ Perdido en tu mirada — Luis Fader · _Nuevos temas_ (2:29)
 - 20:17 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
@@ -1659,8 +1659,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:33 ♪ Danza con las estrellas (versión 2) — Luis Fader · _Nuevos temas_ (3:36)
 - 20:36 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
 - 20:40 📻 _Identificación · Motivación 38_
-- 20:40 𝄞 Abrazos de las almas · _La Corazonada_ (4:51)
-- 20:45 𝄞 Soy feliz con vos · _El misterio de los Fader_ (1:59)
+- 20:40 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:43 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
 - 20:47 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
 - 20:50 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
 - 20:52 ♪ La lucha de a dos · _Proyecto R: Nuestra Utopía_ (3:18)
@@ -1801,8 +1801,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:03 𝄞 Pasiones · _La Corazonada_ (2:53)
 - 02:06 📻 _Identificación · Otoño mendocino_
 - 02:07 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 02:09 𝄞 El toque de la verdad · _La fortaleza en la penumbra_ (3:07)
-- 02:13 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 02:09 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 02:14 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:07)
 - 02:16 𝄞 Nubes en el horizonte · _La Corazonada_ (3:05)
 - 02:19 𝄞 Espejismos · _El mundo pintado_ (2:58)
 - 02:22 📻 _Identificación · Los Andes_
@@ -1861,7 +1861,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 04:31 📻 _Identificación · Un rincón en tu corazón_
 - 04:31 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 04:34 𝄞 Колыбельная Софии · _Llanto del norte_ (0:46)
-- 04:35 𝄞 Bajo la luna · _Amor del norte_ (3:20)
+- 04:35 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 04:38 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
 - 04:40 📻 _Identificación · Otoño mendocino_
 - 04:41 𝄞 Danza del amor — Luis Fader · _Nuevos temas_ (3:05)
@@ -2213,7 +2213,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:07 📻 _Identificación · Los justos_
 - 20:08 ♪ Besos secretos — Luis Fader · _Nuevos temas_ (3:14)
 - 20:11 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 20:14 ♪ Besos sigilosos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:14 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 20:17 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
 - 20:21 📻 _Identificación · Empezar de nuevo_
 - 20:21 ♪ Abrazos nocturnos II — Luis Fader · _Nuevos temas_ (3:07)
@@ -2299,7 +2299,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 23:38 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
 - 23:40 📻 _Identificación · Los Andes_
 - 23:40 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 23:44 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 23:44 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
 - 23:49 𝄞 Noche profunda · _Ondas de amor_ (4:25)
 - 23:53 📻 _Identificación · Los justos_
 - 23:54 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
@@ -2353,8 +2353,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 01:23 ♪ Besos sabor a miel — Luis Fader · _Nuevos temas_ (2:37)
 - 01:25 𝄞 Света · _Llanto del norte_ (0:49)
 - 01:26 𝄞 Хранительница мелодии · _Llanto del norte_ (0:54)
-- 01:27 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 01:31 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 01:27 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 01:32 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
 - 01:34 ♪ Tiernos abrazos — Luis Fader · _Nuevos temas_ (3:08)
 - 01:37 𝄞 Pasiones (Presentimiento) — Luis Fader · _La Corazonada_ (3:38)
 - 01:41 📻 _Identificación · Los Andes_
@@ -2377,7 +2377,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:25 𝄞 El secreto verde · _La fortaleza en la penumbra_ (2:26)
 - 02:28 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
 - 02:31 📻 _Identificación · Un rincón en tu corazón_
-- 02:31 ♪ Two Staircases — Waves of Love · _Nuevos temas_ (3:21)
+- 02:31 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 02:35 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
 - 02:38 𝄞 La mujer que espera · _Amor del norte_ (4:20)
 - 02:42 📻 _Identificación · Otoño mendocino_
@@ -2794,7 +2794,7 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:14 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
 - 20:17 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
 - 20:20 📻 _Identificación · Noche sin calma_
-- 20:20 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
+- 20:20 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
 - 20:25 ♪ Distanciamiento — Luis Fader · _Nuevos temas_ (4:10)
 - 20:29 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
 - 20:32 📻 _Identificación · Un rincón en tu corazón_
@@ -2847,8 +2847,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:15 𝄞 Tu llamado · _Amor del norte_ (3:01)
 - 22:18 𝄞 Ausente y presente — Luis Fader · _Предчувствие 2.3_ (3:55)
 - 22:22 📻 _Identificación · Los Andes_
-- 22:23 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 22:26 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
+- 22:23 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:26 ♪ Красивое пробуждение · _Дикий час: Духи гор_ (3:08)
 - 22:29 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
 - 22:31 📻 _Identificación · Un rincón en tu corazón_
 - 22:32 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
@@ -2941,8 +2941,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:03 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
 - 02:06 📻 _Identificación · Otoño mendocino_
 - 02:07 𝄞 Скрипка и щит · _Llanto del norte_ (0:38)
-- 02:07 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 02:11 𝄞 Espejismos · _El mundo pintado_ (2:58)
+- 02:07 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 02:11 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
 - 02:14 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
 - 02:17 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
 - 02:20 📻 _Identificación · Los Andes_
@@ -3007,8 +3007,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 04:41 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
 - 04:44 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
 - 04:47 ♪ Ataque de nieve — Luis Fader · _Nuevos temas_ (2:10)
-- 04:49 𝄞 Resonancia de amor · _Resonancia de amor_ (2:57)
-- 04:52 𝄞 Manifiesto musical de amor — Luis Fader · _Nuevos temas_ (3:50)
+- 04:49 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 04:54 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 04:56 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 04:59 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
 
@@ -3415,8 +3415,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:14 ♪ La dueña de la noche — Luis Fader · _Nuevos temas_ (4:11)
 - 22:18 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
 - 22:21 📻 _Identificación · Los Andes_
-- 22:22 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 22:26 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
+- 22:22 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 22:25 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
 - 22:29 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 22:33 📻 _Identificación · Un rincón en tu corazón_
 - 22:33 ♪ Lágrimas de miel — Luis Fader · _Nuevos temas_ (3:06)
@@ -3425,8 +3425,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:40 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 22:44 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
 - 22:47 ♪ Pálpitos — Luis Fader · _Nuevos temas_ (2:42)
-- 22:50 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 22:53 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
+- 22:50 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 22:55 𝄞 Beso de fuego · _Corazón de dragón_ (2:07)
 - 22:57 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
 - 23:01 📻 _Identificación · Buen despertar_
 - 23:01 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
@@ -3517,8 +3517,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 02:03 𝄞 La isla del norte · _Amor del norte_ (2:34)
 - 02:06 📻 _Identificación · Otoño mendocino_
 - 02:06 𝄞 Misterio en tus lágrimas · _Ondas de amor_ (3:09)
-- 02:10 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
-- 02:12 ♪ Two Staircases — Waves of Love · _Nuevos temas_ (3:21)
+- 02:10 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 02:13 𝄞 Abrazos de hielo · _Amor del norte_ (2:15)
 - 02:15 𝄞 Simples mortales · _La Corazonada_ (2:17)
 - 02:18 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
 - 02:20 📻 _Identificación · Los Andes_
@@ -3544,8 +3544,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 03:01 𝄞 Ondas de amor · _Ondas de amor_ (2:34)
 - 03:03 📻 _Identificación · Los Andes_
 - 03:04 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
-- 03:07 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 03:12 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
+- 03:07 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 03:12 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
 - 03:15 𝄞 La lluvia · _Ondas de amor_ (2:56)
 - 03:18 𝄞 La ciudad acechada · _La voz_ (3:28)
 - 03:21 📻 _Identificación · Otoño mendocino_
@@ -3950,8 +3950,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 20:42 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
 - 20:45 ♪ Las dos reinas — Luis Fader · _Tradición · folklore cuyano_ (2:20)
 - 20:47 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 20:49 𝄞 Manifiesto musical de amor II — Luis Fader · _Nuevos temas_ (3:00)
-- 20:53 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 20:49 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:53 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 20:56 𝄞 Pasiones · _La Corazonada_ (2:53)
 - 20:59 🎙 **Páginas al aire: «Nátasha y la Hora Salvaje de Belgrado · parte 1 de 3»** (3:52)
 - 21:03 ♪ Divlji čas · _La hora salvaje_ (2:28)
@@ -4002,8 +4002,8 @@ Fonoteca de la estación: 273 temas (175 canciones, 98 instrumentales), 14 h 16 
 - 22:43 📻 _Identificación · Otoño mendocino_
 - 22:43 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 22:47 𝄞 Tu regreso — Luis Fader · _Предчувствие 2.3_ (3:20)
-- 22:50 𝄞 Amor del norte · _Amor del norte_ (3:16)
-- 22:53 𝄞 Caricias · _Ondas de amor_ (3:39)
+- 22:50 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
+- 22:54 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
 - 22:57 ♪ Divlji čas · _La hora salvaje_ (2:28)
 - 23:00 🎙 **Noche misteriosa: «La batalla entre Perún y Veles · parte 1 de 4»** (6:39)
 - 23:06 𝄞 Camino de hielo · _Amor del norte_ (3:12)
