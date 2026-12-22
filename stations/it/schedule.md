@@ -2414,7 +2414,7 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 13:22 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
 - 13:25 ♪ Tu sai amare · _Il canto delle sirene_ (2:58)
 - 13:28 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 13:32 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 13:32 𝄞 Verdegrado · _Onde d'amore_ (3:38)
 - 13:35 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
 - 13:39 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
 - 13:43 📻 _Sigla · Il segreto verde_
