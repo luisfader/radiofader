@@ -522,6 +522,24 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/destruyesuenos.mp3"
   },
   {
+   "id": "es-new-mirada-de-mujer",
+   "title": "Mirada de mujer",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "es",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 263,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/mirada-de-mujer.mp3"
+  },
+  {
    "id": "es-new-invierno-timido",
    "title": "Invierno tímido",
    "artist": "Luis Fader",
@@ -5197,6 +5215,24 @@
    "mood": "A",
    "duration": 186,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/medovye-slyozy.mp3"
+  },
+  {
+   "id": "ru-new-gody-bez-tebya",
+   "title": "Годы без тебя",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuovi brani"
+   },
+   "worldLang": "ru",
+   "voice": "instrumental",
+   "mood": "A",
+   "duration": 201,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/gody-bez-tebya.mp3"
   },
   {
    "id": "ru-new-otdalenie",
