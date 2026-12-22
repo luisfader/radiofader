@@ -279,7 +279,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 11:24 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
 - 11:28 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
 - 11:31 ♪ Il quaderno · _Onde d'amore_ (4:22)
-- 11:35 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 11:35 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
 - 11:39 ♪ Donna misteriosa · _Anima italiana_ (2:40)
 - 11:42 📻 _Sigla · Maschera di Venezia (II)_
 - 11:42 ♪ Ciao, amore · _Onde d'amore_ (4:15)
@@ -300,18 +300,18 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:26 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
 - 12:29 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
 - 12:33 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 12:37 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 12:40 📻 _Sigla · La pioggia_
-- 12:40 ♪ Il gioco inumano — Donna Crudele · _Nuove canzoni_ (2:35)
-- 12:43 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 12:45 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 12:49 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 12:54 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 12:57 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 12:37 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · La pioggia_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
 
 **Mezzogiorno**
 
-- 13:00 📻 _Sigla · Il segreto verde_
 - 13:01 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
 - 13:05 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
 - 13:09 ♪ Sinea di notte — Luis Fader · _Lo scrittore_ (2:22)
@@ -494,18 +494,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:23 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:27)
 - 21:26 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:30 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:33 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:36 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:41 📻 _Sigla · Penombra misteriosa_
-- 21:41 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:44 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
-- 21:47 ♪ Forgive and Forget — Luis Fader · _Nuove canzoni_ (3:00)
-- 21:50 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:53 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
-- 21:56 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (2:43)
+- 21:33 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
+- 21:36 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
 
-**Radioromanzo**
+**Filosofia in onda**
 
+- 21:39 📻 _Sigla · Penombra misteriosa_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (4:18)
 - 22:04 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
@@ -819,13 +817,18 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:24 ♪ Balla con me · _Maschera di Venezia_ (4:10)
 - 12:28 ♪ Amore celeste — Luis Fader · _Nuove canzoni_ (3:03)
 - 12:31 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 12:35 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 12:39 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 12:43 📻 _Sigla · Maschera di Venezia (II)_
-- 12:43 ♪ Primavera · _Anima italiana_ (3:27)
-- 12:47 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 12:51 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
-- 12:54 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 12:35 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · Maschera di Venezia (II)_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
+
+**Mezzogiorno**
+
 - 13:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
 
 **Mezzogiorno**
@@ -1011,19 +1014,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:23 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:59)
 - 21:26 ♪ Lune dorée — Jennifer · _Chansons_ (3:28)
 - 21:30 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
-- 21:33 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
-- 21:35 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:55)
-- 21:38 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:27)
-- 21:40 📻 _Sigla · La pioggia_
-- 21:41 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:45 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:48 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:51 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:07)
-- 21:53 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
-- 21:56 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
+- 21:33 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:37 ♪ True Friends — Luis Fader · _Nuove canzoni_ (2:37)
 
-**Radioromanzo**
+**Filosofia in onda**
 
+- 21:39 📻 _Sigla · La pioggia_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (6:10)
 - 22:06 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
@@ -1348,14 +1348,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:22 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
 - 12:26 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
 - 12:31 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:34 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 12:38 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 12:41 📻 _Sigla · La profondità dell'amore_
-- 12:41 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 12:46 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
-- 12:50 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
-- 12:53 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 12:56 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
+- 12:34 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 12:36 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · La profondità dell'amore_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
 
 **Mezzogiorno**
 
@@ -1539,15 +1541,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:25 ♪ Kralica · _L'ora selvaggia_ (2:42)
 - 21:28 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 21:30 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:33 ♪ Kötü sultan — Yanan Gül · _Şarkılar_ (3:13)
-- 21:36 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:41 📻 _Sigla · Il tocco della verità_
-- 21:41 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
-- 21:44 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
-- 21:46 ♪ Sudbina moja · _L'ora selvaggia_ (3:24)
-- 21:50 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:52 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
+- 21:33 ♪ The Rain That Remembers — Waves of Love · _Nuove canzoni_ (3:20)
+- 21:36 ♪ Ljubav i bol · _L'ora selvaggia_ (2:42)
+
+**Filosofia in onda**
+
+- 21:39 📻 _Sigla · Il tocco della verità_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
 
 **Momenti della storia**
 
@@ -1878,14 +1881,15 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:25 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
 - 12:28 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
 - 12:32 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 12:35 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 12:39 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 12:42 📻 _Sigla · Inno di Verdegrado_
-- 12:42 ♪ Aspettavo te — Atmosfera italiana · _Nuove canzoni_ (2:51)
-- 12:45 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 12:49 ♪ Onde d'amore · _Anima italiana_ (3:08)
-- 12:52 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 12:56 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 12:35 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · Inno di Verdegrado_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 - 12:59 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
 
 **Mezzogiorno**
@@ -1893,7 +1897,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 13:02 📻 _Sigla · Maschera di Venezia (II)_
 - 13:02 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
 - 13:05 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 13:10 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 13:10 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
 - 13:13 ♪ Primavera · _Anima italiana_ (3:27)
 - 13:17 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
 - 13:21 📻 _Sigla · Onde d'amore (tema)_
@@ -2073,18 +2077,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:22 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
 - 21:26 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
 - 21:28 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:32 ♪ L'Ombre de toi — Jennifer · _Chansons_ (4:37)
-- 21:37 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:40 📻 _Sigla · La profondità dell'amore_
-- 21:40 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
-- 21:43 ♪ Waves of Love — Waves of Love · _Nuove canzoni_ (3:53)
-- 21:47 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:47)
-- 21:50 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:54 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
-- 21:57 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:07)
+- 21:32 ♪ Two Staircases — Waves of Love · _Nuove canzoni_ (3:21)
+- 21:35 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 
-**Radioromanzo**
+**Filosofia in onda**
 
+- 21:39 📻 _Sigla · La profondità dell'amore_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (3:47)
 - 22:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
@@ -2406,13 +2408,15 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:27 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
 - 12:30 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
 - 12:34 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 12:37 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
-- 12:40 📻 _Sigla · Onde d'amore (tema)_
-- 12:41 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 12:44 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 12:47 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 12:51 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
-- 12:54 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 12:37 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · Onde d'amore (tema)_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
 - 12:58 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
 
 **Mezzogiorno**
@@ -2599,17 +2603,15 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:27 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
 - 21:30 ♪ Are You Available? · _A Man from the Future_ (3:33)
 - 21:33 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:05)
-- 21:35 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
-- 21:39 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
-- 21:42 📻 _Sigla · Il segreto verde_
-- 21:43 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:55)
-- 21:45 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:49 ♪ What Love Can Do — Luis Fader · _Nuove canzoni_ (2:59)
-- 21:52 ♪ Forgive and Forget — Luis Fader · _Nuove canzoni_ (3:00)
-- 21:55 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:35 ♪ Paper Fox — Waves of Love · _Nuove canzoni_ (3:43)
 
-**Radioromanzo**
+**Filosofia in onda**
 
+- 21:39 📻 _Sigla · Il segreto verde_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 6»** (4:24)
 - 22:04 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
@@ -2923,16 +2925,17 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:20 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
 - 12:24 ♪ I lupi saltarini — Luis Fader · _Lo scrittore_ (2:30)
 - 12:26 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:29 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:32 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 12:29 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 12:33 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
 - 12:36 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
-- 12:39 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 12:43 📻 _Sigla · La pioggia_
-- 12:43 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
-- 12:46 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 12:49 ♪ Primavera · _Anima italiana_ (3:27)
-- 12:53 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 12:57 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · La pioggia_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
 
 **Mezzogiorno**
 
@@ -3115,18 +3118,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:27 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:05)
 - 21:29 ♪ Divlji čas · _L'ora selvaggia_ (2:28)
 - 21:31 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:27)
-- 21:34 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuove canzoni_ (2:37)
-- 21:37 ♪ True Friends — Luis Fader · _Nuove canzoni_ (2:37)
-- 21:39 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
-- 21:43 📻 _Sigla · Penombra misteriosa_
-- 21:43 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:46 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:55)
-- 21:49 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
-- 21:52 ♪ In the moonlight — Jennifer · _Nuove canzoni_ (3:50)
-- 21:56 ♪ Ti si moj vetar · _L'ora selvaggia_ (2:26)
+- 21:34 ♪ Winter in Denmark — Luis Fader · _Nuove canzoni_ (2:07)
+- 21:36 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (3:01)
 
-**Radioromanzo**
+**Filosofia in onda**
 
+- 21:39 📻 _Sigla · Penombra misteriosa_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:56 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (3:34)
 - 22:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
@@ -3443,15 +3444,16 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 12:24 ♪ Primavera · _Anima italiana_ (3:27)
 - 12:28 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
 - 12:32 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 12:35 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 12:38 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 12:43 📻 _Sigla · Inno di Verdegrado_
-- 12:43 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 12:46 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 12:48 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 12:51 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 12:55 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:58 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 12:35 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+
+**Filosofia in onda**
+
+- 12:39 📻 _Sigla · Inno di Verdegrado_
+- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
+- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
+- 12:56 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 12:58 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
 
 **Mezzogiorno**
 
@@ -3643,13 +3645,14 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 21:27 ♪ Hladnoća na planini · _L'ora selvaggia_ (3:22)
 - 21:30 ♪ Tu es mon étoile — Luis Fader · _Chansons_ (3:38)
 - 21:34 ♪ Moja tajna · _L'ora selvaggia_ (2:40)
-- 21:36 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (3:01)
-- 21:40 📻 _Sigla · Onde d'amore (tema)_
-- 21:40 ♪ Always Say I Love You — Luis Fader · _Nuove canzoni_ (2:27)
-- 21:42 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (2:43)
-- 21:45 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
-- 21:48 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:52 ♪ Kad me pogledaš · _L'ora selvaggia_ (3:16)
+- 21:36 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuove canzoni_ (2:43)
+
+**Filosofia in onda**
+
+- 21:39 📻 _Sigla · Onde d'amore (tema)_
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
 - 21:56 ♪ Paper Fox — Waves of Love · _Nuove canzoni_ (3:43)
 
 **Momenti della storia**

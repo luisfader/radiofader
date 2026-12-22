@@ -197,6 +197,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "filosofia-02-occidente-it",
     "momenti-della-storia-01-costantinopoli-it",
    "segreti-dei-reperti-01-stele-tutankhamon-it",
    "artefatti-02-sacra-sindone-it",
@@ -243,6 +244,36 @@
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
+   {
+    "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+    "id": "filosofia-02-occidente-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "12:40",
+    "highlight": true
+   },
+   {
+    "id": "filosofia-02-occidente-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "21:40",
+    "highlight": true,
+    "rerun": true
+   },
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-1-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [4], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-2-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [5], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-3-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [6], "at": "22:00", "highlight": true},
@@ -362,6 +393,22 @@
    }
   ],
   "split": {
+   "filosofia-02-occidente-it": {
+    "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/che-cos-e-l-occidente-it-1.mp3",
+      "duration": 394.58
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/che-cos-e-l-occidente-it-2.mp3",
+      "duration": 345.08
+     }
+    ],
+    "between": [
+     "misterio-1-04-los-andes"
+    ]
+   },
    "artefatti-03-san-giorgio-it": {"_note": "Luis, 2026-12-22: «Artefatti», terza puntata (portata a −18 LUFS), in due parti con «Cuore di drago» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/artefatti/artefatti-03-san-giorgio-it-1.mp3", "duration": 198.4}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/artefatti/artefatti-03-san-giorgio-it-2.mp3", "duration": 262.4}], "between": ["drakon-1-01-serdce-drakona"]},
    "momenti-della-storia-01-costantinopoli-it": {"_note": "Luis, 2026-12-22: «Momenti della storia» (portato a −18 LUFS), in due parti (taglio nella pausa a 7:40) con «La città insidiata» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/momenti-della-storia/momenti-della-storia-01-costantinopoli-it-1.mp3", "duration": 459.95}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/momenti-della-storia/momenti-della-storia-01-costantinopoli-it-2.mp3", "duration": 274.35}], "between": ["golos-1-01-la-ciudad-acechada"]},
    "notte-di-mistero-12-strega-it": {"_note": "Luis, 2026-12-22: «Notte di Mistero», «La strega, la notte e la paura» (NotebookLM, portato a −18 LUFS), in due parti (taglio nella pausa a 3:19) con «Notte senza quiete» (strumentale) nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-12-strega-it-1.mp3", "duration": 199.39}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-12-strega-it-2.mp3", "duration": 195.79}], "between": ["misterio-1-12-noche-sin-calma"]},
@@ -1097,6 +1144,43 @@
   }
  ],
  "specials": [
+  {
+   "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "12:40",
+   "to": "13:00",
+   "name": "Filosofia in onda",
+   "desc": "Domande grandi, parole semplici: «Che cos'è davvero l'Occidente?», in due parti con «Le Ande» nel mezzo. Ogni giorno alle 12:40, replica alle 21:40.",
+   "moods": "EAF",
+   "instrumental": 0.4,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "21:40",
+   "to": "22:00",
+   "name": "Filosofia in onda",
+   "desc": "Replica. Domande grandi, parole semplici: «Che cos'è davvero l'Occidente?», in due parti con «Le Ande» nel mezzo. Ogni giorno alle 12:40 e alle 21:40.",
+   "moods": "AEF",
+   "instrumental": 0.4,
+   "podcasts": 0
+  },
   {"_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia». Prima puntata «L'assedio di Costantinopoli del 1453» (NotebookLM, 12:14), ogni mercoledì alle 22:00 MSK (prima assoluta mercoledì 23 dicembre), replica la domenica alle 22:00. In due parti (taglio nella pausa a 7:40) con «La città insidiata» (strumentale) nel mezzo, poi «Sotto la luna». Dura circa 20 minuti, non un'ora.", "days": [3], "from": "22:00", "to": "22:20", "name": "Momenti della storia", "desc": "Ogni mercoledì alle 22:00 un momento che ha cambiato il mondo: «L'assedio di Costantinopoli del 1453», in due parti con «La città insidiata» nel mezzo, poi «Sotto la luna».", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [0], "from": "22:00", "to": "22:20", "name": "Momenti della storia", "desc": "Replica: «L'assedio di Costantinopoli del 1453», in due parti con «La città insidiata» nel mezzo, poi «Sotto la luna».", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"_note": "Luis, 2026-12-21: «Notte di Mistero», settima puntata: «La piaga del ballo di Strasburgo» (NotebookLM, 5:56), ogni domenica alle 23:00 MSK (prima assoluta domenica 27 dicembre), replica lunedì alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:03) con «Notte senza quiete» e «Miraggi» (strumentali) nel mezzo, poi «Balla con me sotto la Luna» e musica misteriosa fino a mezzanotte. Così «Notte di Mistero» va in onda tutte le sere.", "days": [0], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni domenica alle 23:00 Alice ci porta nei misteri: «La piaga del ballo di Strasburgo», in due parti con «Notte senza quiete» e «Miraggi» nel mezzo, poi «Balla con me sotto la Luna». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
@@ -1712,6 +1796,14 @@
   }
  },
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+   "from": "2026-12-22",
+   "until": "2026-12-31",
+   "kicker": "Filosofia in onda · Nuova puntata",
+   "title": "Che cos'è davvero l'Occidente?",
+   "text": "La seconda puntata di «Filosofia in onda»: una parola che usiamo tutti, ma che cosa vuol dire davvero? Ogni giorno alle 12:40 e alle 21:40, dal 23 dicembre. Orari di Mosca."
+  },
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
       "onAir": [
