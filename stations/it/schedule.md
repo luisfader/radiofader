@@ -3160,13 +3160,16 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 22:50 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
 - 22:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (replica) (10:24)
-- 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
-- 23:21 𝄞 Vola · _Cuore di drago_ (2:39)
 
 **Notte di Mistero**
 
+- 23:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (3:19)
+- 23:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 23:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (3:16)
+- 23:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 23:12 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 23:17 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 23:20 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
 - 23:24 📻 _Sigla · La profondità dell'amore_
 - 23:24 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
 - 23:27 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
@@ -3246,16 +3249,19 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 02:44 𝄞 Pace · _El misterio de los Fader_ (4:04)
 - 02:48 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
 - 02:51 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 02:54 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 02:57 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
-- 02:59 𝄞 Caos romantico · _Presentimento_ (3:14)
-- 03:03 📻 _Sigla · La pioggia_
-- 03:03 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 03:06 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 03:08 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:12 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
-- 03:15 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 03:18 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 02:54 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
+
+**Notte di Mistero**
+
+- 03:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (replica) (3:19)
+- 03:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 03:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (replica) (3:16)
+- 03:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 03:12 📻 _Sigla · La pioggia_
+- 03:13 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 03:16 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 03:18 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
 - 03:21 📻 _Sigla · Onde d'amore (tema)_
 - 03:22 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
 - 03:25 𝄞 Notte profonda · _Onde d'amore_ (4:25)
@@ -3269,6 +3275,9 @@ Discoteca della stazione: 210 brani (126 canzoni, 84 strumentali), 11 h 36 min d
 - 03:52 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 03:55 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
 - 03:57 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+
+**Notte fonda**
+
 - 04:00 📻 _Sigla · La pioggia_
 - 04:00 𝄞 Nel deserto · _Presentimento_ (3:07)
 - 04:03 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
