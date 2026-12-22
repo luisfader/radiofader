@@ -84,30 +84,29 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:53 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
 - 02:56 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «La piaga del ballo di Strasburgo · parte 1 di 2»** (replica) (3:03)
+- 03:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (replica) (3:19)
 - 03:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 03:06 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:09 🎙 **Notte di Mistero: «La piaga del ballo di Strasburgo · parte 2 di 2»** (replica) (2:53)
-- 03:12 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
+- 03:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (replica) (3:16)
+- 03:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 03:12 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
+- 03:17 📻 _Sigla · Onde d'amore (tema)_
+- 03:17 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 03:20 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 03:22 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
+- 03:25 𝄞 Vola · _Cuore di drago_ (2:39)
+- 03:28 📻 _Sigla · La profondità dell'amore_
+- 03:28 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 03:33 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 03:36 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:40 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 03:44 📻 _Sigla · La pioggia_
+- 03:44 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 03:48 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 03:52 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 03:56 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
 
 **Notte di Mistero**
 
-- 03:15 📻 _Sigla · Onde d'amore (tema)_
-- 03:15 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:19 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 03:21 📻 _Sigla · La profondità dell'amore_
-- 03:22 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 03:25 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
-- 03:28 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 03:31 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:36 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 03:39 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 03:44 📻 _Sigla · La pioggia_
-- 03:44 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 03:47 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 03:50 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 03:54 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:57 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 
 **Notte fonda**
 
@@ -523,27 +522,29 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:54 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
 - 22:56 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (10:24)
-- 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (8:32)
-- 23:21 𝄞 Vola · _Cuore di drago_ (2:39)
 
 **Notte di Mistero**
 
-- 23:24 📻 _Sigla · Onde d'amore (tema)_
-- 23:24 𝄞 La pioggia · _Onde d'amore_ (2:56)
-- 23:27 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 23:31 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 23:34 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 23:37 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
-- 23:39 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 23:00 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 1 di 2»** (2:44)
+- 23:02 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 23:05 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 2 di 2»** (3:46)
+- 23:09 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 23:13 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 23:15 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
+- 23:19 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 23:22 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 23:26 📻 _Sigla · Onde d'amore (tema)_
+- 23:26 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 23:28 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 23:32 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 23:35 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:38 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
 - 23:42 📻 _Sigla · La profondità dell'amore_
-- 23:42 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 23:45 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 23:49 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:52 𝄞 La statua piange · _Amore del nord_ (2:29)
-- 23:55 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
-- 23:58 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 23:42 𝄞 La città insidiata · _La voce_ (3:28)
+- 23:45 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:49 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 23:52 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:57 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
 
 ## Martedì
 
@@ -584,7 +585,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 01:34 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
 - 01:38 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
 - 01:42 📻 _Sigla · Onde d'amore (tema)_
-- 01:42 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 01:42 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
 - 01:45 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
 - 01:49 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
 - 01:52 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
@@ -610,25 +611,29 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:53 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
 - 02:56 𝄞 Semplici mortali · _Presentimento_ (2:17)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (replica) (10:24)
-- 03:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 03:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
-- 03:21 𝄞 Vola · _Cuore di drago_ (2:39)
+- 03:00 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 1 di 2»** (replica) (2:44)
+- 03:02 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 03:05 🎙 **Notte di Mistero: «Lilith ed Eva: mito, storia e Luna Nera · parte 2 di 2»** (replica) (3:46)
+- 03:09 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 03:13 𝄞 Il tuo richiamo · _Amore del nord_ (3:01)
+- 03:16 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 03:21 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 03:24 📻 _Sigla · La profondità dell'amore_
+- 03:24 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 03:27 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 03:30 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:34 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
+- 03:36 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 03:39 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 03:44 📻 _Sigla · La pioggia_
+- 03:44 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
+- 03:47 𝄞 Divino incanto · _Presentimento_ (3:33)
+- 03:50 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 03:53 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
+- 03:57 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
 
 **Notte di Mistero**
 
-- 03:24 📻 _Sigla · La profondità dell'amore_
-- 03:24 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 03:28 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:33 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:36 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 03:39 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 03:42 📻 _Sigla · La pioggia_
-- 03:43 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
-- 03:46 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 03:50 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 03:52 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 03:55 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
 
 **Notte fonda**
 
@@ -1040,31 +1045,26 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:51 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
 - 22:56 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 1 di 2»** (3:15)
-- 23:03 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 23:06 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 2 di 2»** (3:07)
-- 23:09 ♪ Il destino · _Onde d'amore_ (3:17)
 
 **Notte di Mistero**
 
-- 23:13 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 23:16 📻 _Sigla · Onde d'amore (tema)_
-- 23:16 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 23:18 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 23:22 📻 _Sigla · La profondità dell'amore_
-- 23:22 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 23:26 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 23:29 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 23:32 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 23:35 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:38 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:41 📻 _Sigla · La pioggia_
-- 23:41 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 23:45 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 23:48 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 23:51 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:53 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 23:57 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (10:24)
+- 23:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 23:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (8:32)
+- 23:21 𝄞 Vola · _Cuore di drago_ (2:39)
+- 23:24 📻 _Sigla · Onde d'amore (tema)_
+- 23:24 𝄞 Anime ribelli · _Presentimento_ (4:17)
+- 23:29 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 23:32 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 23:34 📻 _Sigla · La profondità dell'amore_
+- 23:35 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:38 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:40 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 23:45 📻 _Sigla · La pioggia_
+- 23:45 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:50 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 23:53 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 23:56 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
 
 ## Mercoledì
 
@@ -1122,7 +1122,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:20 𝄞 Nel deserto · _Presentimento_ (3:07)
 - 02:23 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
 - 02:26 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 02:31 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 02:31 ♪ Amore mio · _Anima italiana_ (2:53)
 - 02:34 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
 - 02:36 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
 - 02:39 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
@@ -1133,34 +1133,32 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:52 ♪ Ciao, amore · _Onde d'amore_ (4:15)
 - 02:56 𝄞 L'isola del nord · _Amore del nord_ (2:34)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 1 di 2»** (replica) (3:15)
-- 03:03 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:06 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 2 di 2»** (replica) (3:07)
-- 03:09 ♪ Il destino · _Onde d'amore_ (3:17)
+- 03:00 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 1 di 2»** (replica) (10:24)
+- 03:10 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 03:13 🎙 **Notte di Mistero: «Che fine hanno fatto i draghi? · parte 2 di 2»** (replica) (8:32)
+- 03:21 𝄞 Vola · _Cuore di drago_ (2:39)
+- 03:24 📻 _Sigla · La pioggia_
+- 03:24 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 03:28 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:32 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 03:35 📻 _Sigla · Onde d'amore (tema)_
+- 03:35 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 03:39 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 03:42 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 03:46 📻 _Sigla · La profondità dell'amore_
+- 03:46 𝄞 I giusti · _Presentimento_ (3:24)
+- 03:50 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 03:53 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 03:56 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
 
 **Notte di Mistero**
 
-- 03:13 📻 _Sigla · La pioggia_
-- 03:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 03:16 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 03:21 📻 _Sigla · Onde d'amore (tema)_
-- 03:21 𝄞 Divino incanto · _Presentimento_ (3:33)
-- 03:24 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:28 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:31 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:34 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 03:38 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 03:43 📻 _Sigla · La profondità dell'amore_
-- 03:43 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
-- 03:51 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:54 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 03:56 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
 
 **Notte fonda**
 
 - 04:00 📻 _Sigla · La pioggia_
 - 04:00 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
-- 04:04 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 04:04 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
 - 04:07 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
 - 04:10 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
 - 04:12 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
@@ -1570,29 +1568,31 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:53 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
 - 22:56 𝄞 Passioni · _Presentimento_ (2:53)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 1 di 2»** (6:07)
-- 23:06 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 23:09 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (4:41)
-- 23:13 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
 
 **Notte di Mistero**
 
-- 23:18 📻 _Sigla · La pioggia_
-- 23:18 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 23:20 📻 _Sigla · Onde d'amore (tema)_
-- 23:21 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 23:24 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 23:28 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 23:31 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
-- 23:34 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 23:37 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 23:00 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 1 di 2»** (3:15)
+- 23:03 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 23:06 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 2 di 2»** (3:07)
+- 23:09 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:13 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 23:17 📻 _Sigla · La pioggia_
+- 23:17 𝄞 La pioggia · _Onde d'amore_ (2:56)
+- 23:20 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
+- 23:24 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 23:26 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 23:29 📻 _Sigla · Onde d'amore (tema)_
+- 23:30 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
+- 23:33 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 23:36 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 23:38 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
 - 23:41 📻 _Sigla · La profondità dell'amore_
-- 23:41 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 23:45 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:47 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 23:50 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 23:53 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 23:56 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:42 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 23:45 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 23:48 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 23:50 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 23:54 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 23:58 𝄞 Semplici mortali · _Presentimento_ (2:17)
 
 ## Giovedì
 
@@ -1629,7 +1629,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Notte fonda**
 
 - 01:33 📻 _Sigla · La pioggia_
-- 01:34 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 01:34 𝄞 Amore · _El misterio de los Fader_ (3:07)
 - 01:37 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
 - 01:39 𝄞 Pace · _El misterio de los Fader_ (4:04)
 - 01:44 📻 _Sigla · Onde d'amore (tema)_
@@ -1662,28 +1662,29 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:52 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
 - 02:55 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 1 di 2»** (replica) (6:07)
-- 03:06 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 03:09 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (replica) (4:41)
-- 03:13 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:00 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 1 di 2»** (replica) (3:15)
+- 03:03 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 03:06 🎙 **Notte di Mistero: «Settantotto carte nella notte · parte 2 di 2»** (replica) (3:07)
+- 03:09 ♪ Il destino · _Onde d'amore_ (3:17)
+- 03:13 𝄞 Carezze · _Ondas de amor_ (3:39)
+- 03:16 𝄞 Notte profonda · _Onde d'amore_ (4:25)
+- 03:21 📻 _Sigla · La profondità dell'amore_
+- 03:21 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 03:24 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 03:28 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
+- 03:31 📻 _Sigla · La pioggia_
+- 03:32 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 03:36 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 03:39 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 03:43 📻 _Sigla · Onde d'amore (tema)_
+- 03:43 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
+- 03:47 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+- 03:50 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 03:53 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 03:57 𝄞 Nel deserto · _Presentimento_ (3:07)
 
 **Notte di Mistero**
 
-- 03:18 📻 _Sigla · La profondità dell'amore_
-- 03:18 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 03:23 📻 _Sigla · La pioggia_
-- 03:23 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 03:26 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 03:29 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:31 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 03:36 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:40 📻 _Sigla · Onde d'amore (tema)_
-- 03:40 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 03:43 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 03:46 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:49 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
-- 03:53 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 03:56 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
 
 **Notte fonda**
 
@@ -2098,29 +2099,28 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:51 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
 - 22:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (4:01)
-- 23:04 𝄞 La città insidiata · _La voce_ (3:28)
-- 23:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (6:15)
-- 23:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
 
 **Notte di Mistero**
 
-- 23:17 📻 _Sigla · La profondità dell'amore_
-- 23:17 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 23:20 📻 _Sigla · La pioggia_
-- 23:21 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 23:24 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 23:28 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
-- 23:31 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
-- 23:35 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:38 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 23:42 📻 _Sigla · Onde d'amore (tema)_
-- 23:42 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 23:44 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 23:48 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 23:52 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 23:55 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 23:57 ♪ Mi senti? · _Onde d'amore_ (4:37)
+- 23:00 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 1 di 2»** (6:07)
+- 23:06 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:09 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (4:41)
+- 23:13 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:18 📻 _Sigla · La profondità dell'amore_
+- 23:18 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 23:21 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 23:25 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 23:27 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 23:32 📻 _Sigla · La pioggia_
+- 23:32 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
+- 23:35 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:38 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 23:41 𝄞 Pace · _El misterio de los Fader_ (4:04)
+- 23:45 📻 _Sigla · Onde d'amore (tema)_
+- 23:45 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 23:49 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 23:53 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 23:56 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
 
 ## Venerdì
 
@@ -2188,29 +2188,29 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:48 𝄞 Nel deserto · _Presentimento_ (3:07)
 - 02:51 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
 - 02:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 03:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (replica) (4:01)
-- 03:04 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (replica) (6:15)
-- 03:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:00 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 1 di 2»** (replica) (6:07)
+- 03:06 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 03:09 🎙 **Notte di Mistero: «La Torre di Babele: mito, storia e lingue · parte 2 di 2»** (replica) (4:41)
+- 03:13 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:18 📻 _Sigla · Onde d'amore (tema)_
+- 03:18 ♪ Amore celeste — Luis Fader · _Nuove canzoni_ (3:03)
+- 03:21 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 03:25 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 03:28 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
+- 03:32 📻 _Sigla · La profondità dell'amore_
+- 03:32 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
+- 03:36 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 03:40 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:43 📻 _Sigla · La pioggia_
+- 03:44 𝄞 Caos romantico · _Presentimento_ (3:14)
+- 03:47 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 03:50 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 03:54 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 03:56 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
 
 **Notte di Mistero**
 
-- 03:17 📻 _Sigla · Onde d'amore (tema)_
-- 03:17 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 03:20 📻 _Sigla · La profondità dell'amore_
-- 03:21 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 03:24 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 03:26 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 03:29 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 03:32 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 03:37 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
-- 03:41 📻 _Sigla · La pioggia_
-- 03:41 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:45 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
-- 03:48 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
-- 03:52 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
-- 03:55 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 03:59 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 03:59 𝄞 Motivazione 38 · _Presentimento_ (2:57)
 
 **Notte fonda**
 
@@ -2618,30 +2618,28 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:50 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
 - 22:55 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (3:39)
 
 **Notte di Mistero**
 
-- 23:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 23:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (2:29)
-- 23:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 23:12 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 23:15 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 23:17 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 23:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (4:01)
+- 23:04 𝄞 La città insidiata · _La voce_ (3:28)
+- 23:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (6:15)
+- 23:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 23:17 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
 - 23:20 📻 _Sigla · La profondità dell'amore_
-- 23:20 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 23:23 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 23:26 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 23:30 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 23:33 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 23:36 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
-- 23:39 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 23:43 📻 _Sigla · La pioggia_
-- 23:43 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 23:47 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
-- 23:51 𝄞 Sotto la luna · _Amore del nord_ (3:20)
-- 23:55 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
-- 23:58 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 23:20 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 23:23 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:26 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
+- 23:29 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 23:32 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 23:35 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 23:38 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
+- 23:42 📻 _Sigla · La pioggia_
+- 23:42 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
+- 23:46 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 23:49 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 23:52 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 23:56 𝄞 Verdegrado · _Onde d'amore_ (3:38)
 
 ## Sabato
 
@@ -2692,12 +2690,12 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 02:06 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
 - 02:09 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
 - 02:12 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 02:15 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 02:15 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
 - 02:19 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
 - 02:23 📻 _Sigla · Onde d'amore (tema)_
 - 02:24 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
 - 02:28 𝄞 L'isola del nord · _Amore del nord_ (2:34)
-- 02:30 𝄞 La città insidiata · _La voce_ (3:28)
+- 02:30 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
 - 02:34 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
 - 02:37 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
 - 02:40 📻 _Sigla · La profondità dell'amore_
@@ -2711,27 +2709,27 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 
 **Notte di Mistero**
 
-- 03:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (replica) (3:39)
-- 03:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 03:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (replica) (2:29)
-- 03:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 03:12 📻 _Sigla · La pioggia_
-- 03:12 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 03:15 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 03:18 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 03:21 📻 _Sigla · Onde d'amore (tema)_
-- 03:21 𝄞 Promessa d'amore (Magia della sera) · _Presentimento_ (2:30)
-- 03:24 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 03:28 𝄞 Carezze · _Ondas de amor_ (3:39)
-- 03:32 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
-- 03:35 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 03:37 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 03:41 📻 _Sigla · La profondità dell'amore_
-- 03:42 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 03:47 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 03:51 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
-- 03:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 03:59 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 03:00 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 1 di 2»** (replica) (4:01)
+- 03:04 𝄞 La città insidiata · _La voce_ (3:28)
+- 03:07 🎙 **Notte di Mistero: «Dalle lapidi d'Asia alla nascita della quarantena · parte 2 di 2»** (replica) (6:15)
+- 03:13 𝄞 Melodia fantasma · _Amore del nord_ (3:29)
+- 03:17 📻 _Sigla · La pioggia_
+- 03:17 𝄞 A quattro mani (pianoforte) · _A quattro mani_ (2:41)
+- 03:20 ♪ Contro il muro — Atmosfera italiana · _Nuove canzoni_ (3:35)
+- 03:24 𝄞 Sentimenti stellari · _Romanzo stellare_ (3:32)
+- 03:27 📻 _Sigla · Onde d'amore (tema)_
+- 03:27 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
+- 03:30 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 03:33 𝄞 La donna di petali · _La donna di petali_ (2:43)
+- 03:36 ♪ Il destino · _Onde d'amore_ (3:17)
+- 03:39 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
+- 03:42 📻 _Sigla · La profondità dell'amore_
+- 03:42 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 03:44 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+- 03:49 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 03:53 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 03:55 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 03:59 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
 
 **Notte fonda**
 
@@ -3139,27 +3137,27 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 
 **Notte di Mistero**
 
-- 23:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (3:19)
-- 23:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 23:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (3:16)
-- 23:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
-- 23:12 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
-- 23:17 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:20 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 23:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (3:39)
+- 23:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 23:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (2:29)
+- 23:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 23:12 𝄞 Sentiero di ghiaccio · _Amore del nord_ (3:12)
+- 23:15 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
+- 23:17 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
+- 23:21 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
 - 23:24 📻 _Sigla · La profondità dell'amore_
-- 23:24 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 23:27 ♪ Le mani e le lettere — Luis Fader · _Nuove canzoni_ (3:13)
-- 23:30 𝄞 Nel deserto · _Presentimento_ (3:07)
-- 23:33 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 23:36 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 23:40 📻 _Sigla · La pioggia_
-- 23:40 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 23:43 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 23:46 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
-- 23:50 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 23:52 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
-- 23:54 𝄞 Pace · _El misterio de los Fader_ (4:04)
-- 23:59 𝄞 Istanti di eternità · _El misterio de los Fader_ (4:27)
+- 23:25 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 23:29 ♪ Città segreta — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 23:32 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
+- 23:35 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 23:38 📻 _Sigla · La pioggia_
+- 23:39 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 23:42 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 23:45 𝄞 Mistero nelle tue lacrime · _Onde d'amore_ (3:09)
+- 23:48 ♪ Il destino · _Onde d'amore_ (3:17)
+- 23:51 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 23:53 𝄞 Amore del nord · _Amore del nord_ (3:16)
+- 23:57 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 
 ## Domenica
 
@@ -3207,7 +3205,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 01:55 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
 - 02:00 ♪ Teneri sentimenti — Luis Fader e Natalia de Arte · _Nuove canzoni_ (3:37)
 - 02:03 📻 _Sigla · La pioggia_
-- 02:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 02:03 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
 - 02:06 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 02:09 ♪ La Dama di Velluto — Luis Fader · _Nuove canzoni_ (3:27)
 - 02:13 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
@@ -3230,27 +3228,27 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 
 **Notte di Mistero**
 
-- 03:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (replica) (3:19)
-- 03:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 03:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (replica) (3:16)
-- 03:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 03:00 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 1 di 2»** (replica) (3:39)
+- 03:03 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
+- 03:06 🎙 **Notte di Mistero: «I vampiri: storia, decomposizione e simbolo · parte 2 di 2»** (replica) (2:29)
+- 03:08 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
 - 03:12 📻 _Sigla · La pioggia_
-- 03:13 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
-- 03:16 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 03:18 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 03:21 📻 _Sigla · Onde d'amore (tema)_
-- 03:22 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 03:25 𝄞 Notte profonda · _Onde d'amore_ (4:25)
-- 03:30 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 03:34 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-- 03:37 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
-- 03:40 📻 _Sigla · La profondità dell'amore_
-- 03:41 𝄞 Abbracci di cristallo · _Onde d'amore_ (2:50)
-- 03:43 𝄞 La città insidiata · _La voce_ (3:28)
-- 03:47 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 03:52 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
-- 03:55 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 03:57 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 03:12 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 03:15 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 03:18 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 03:21 ♪ Treno dell'illusione — Atmosfera italiana · _Nuove canzoni_ (2:52)
+- 03:24 📻 _Sigla · Onde d'amore (tema)_
+- 03:24 𝄞 Sotto la luna · _Amore del nord_ (3:20)
+- 03:28 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 03:31 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
+- 03:35 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
+- 03:38 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 03:41 📻 _Sigla · La profondità dell'amore_
+- 03:42 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 03:45 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
+- 03:48 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 03:52 𝄞 Sussurri della sera · _El misterio de los Fader_ (2:53)
+- 03:55 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
 
 **Notte fonda**
 
@@ -3669,28 +3667,28 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 22:52 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
 - 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
-- 23:00 🎙 **Notte di Mistero: «La piaga del ballo di Strasburgo · parte 1 di 2»** (3:03)
-- 23:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
-- 23:06 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
-- 23:09 🎙 **Notte di Mistero: «La piaga del ballo di Strasburgo · parte 2 di 2»** (2:53)
-- 23:12 ♪ Balla con me sotto la Luna · _Onde d'amore_ (3:31)
 
 **Notte di Mistero**
 
-- 23:15 📻 _Sigla · La profondità dell'amore_
-- 23:15 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 23:19 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 23:21 📻 _Sigla · La pioggia_
-- 23:21 𝄞 Sogni di cristallo · _Romanzo stellare_ (3:49)
-- 23:25 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
-- 23:28 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 23:32 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
-- 23:37 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
-- 23:40 📻 _Sigla · Onde d'amore (tema)_
-- 23:40 𝄞 Il segreto verde · _Onde d'amore_ (2:26)
-- 23:43 ♪ Una città per te — Mio Fratello · _Nuove canzoni_ (3:15)
-- 23:46 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 23:49 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
-- 23:52 𝄞 Il tocco della verità · _Onde d'amore_ (3:07)
-- 23:55 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 23:59 𝄞 La città insidiata · _La voce_ (3:28)
+- 23:00 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 1 di 2»** (3:19)
+- 23:03 𝄞 Notte senza quiete · _El misterio de los Fader_ (2:54)
+- 23:06 🎙 **Notte di Mistero: «La strega, la notte e la paura · parte 2 di 2»** (3:16)
+- 23:09 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 23:12 𝄞 Lacrime del cielo — Luis Fader · _Trentatré_ (3:31)
+- 23:16 📻 _Sigla · La profondità dell'amore_
+- 23:16 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 23:19 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 23:22 𝄞 L'isola del nord · _Amore del nord_ (2:34)
+- 23:25 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
+- 23:28 📻 _Sigla · La pioggia_
+- 23:29 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
+- 23:32 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 23:35 ♪ Il re del mare — Atmosfera italiana · _Nuove canzoni_ (3:05)
+- 23:38 𝄞 Semplici mortali · _Presentimento_ (2:17)
+- 23:41 📻 _Sigla · Onde d'amore (tema)_
+- 23:41 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 23:44 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 23:47 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 23:51 𝄞 La fortezza nella penombra · _Onde d'amore_ (2:57)
+- 23:54 ♪ Il nome che non dirò mai — Luis Fader · _Nuove canzoni_ (3:52)
+- 23:57 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
