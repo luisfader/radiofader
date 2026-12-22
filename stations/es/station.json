@@ -1084,6 +1084,8 @@
  "rules": {
   "dailyMin": {"es-new-fuerte-amor": 2, "es-new-pasion-en-el-frio": 2, "es-new-recuerdos-en-la-niebla": 2, "es-new-mirada-de-mujer": 2, "ru-new-gody-bez-tebya": 2, "es-new-invierno-timido": 2, "es-new-manana-con-vos-en-mis-suenos": 3},
   "dailyTracks": [
+   "duhi-1-14-igram-i-ja",
+   "duhi-1-15-igram-i-ja-ii",
    "es-new-baila-sin-parar",
    "predchuvstvie-pasiones-presentimiento",
    "predchuvstvie-2-3-tu-regreso",
@@ -1117,6 +1119,8 @@
    "tango-tradicion-corazon-de-hojalata"
   ],
   "trackRules": [
+   {"_note": "Luis, 2026-12-23: «Igram i ja» (dos versiones, en serbio, «Дикий час: Духи гор») solo en «La hora internacional», cada una como mucho una vez por día y con al menos 15 minutos entre las dos.", "ids": ["duhi-1-14-igram-i-ja"], "maxPerDay": 1, "farFrom": ["duhi-1-15-igram-i-ja-ii"], "farMin": 15},
+   {"ids": ["duhi-1-15-igram-i-ja-ii"], "maxPerDay": 1},
    {
     "_note": "Luis, 2026-12-22: «Mirada de mujer», «Годы без тебя», «Pasión en el frío», «Recuerdos en la niebla» y «Fuerte amor» (Luis Fader, instrumentales) por la noche, entre las 20:00 y las 05:00 MSK, dos veces al día (dailyMin), con al menos 3 h entre pasadas.",
     "ids": [

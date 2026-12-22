@@ -498,17 +498,16 @@
 - 21:20 📻 _Позывной · Волны любви_
 - 21:21 ♪ In the moonlight — Jennifer · _Новые песни_ (3:50)
 - 21:25 ♪ Моја тајна · _Дикий час_ (2:40)
-- 21:27 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:59)
-- 21:30 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:34 ♪ Sen Benim Kalemsin — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:08)
+- 21:27 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:32 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:36 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:05)
 - 21:39 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:37)
 - 21:41 📻 _Позывной · Гимн Вердеграда_
 - 21:42 ♪ The Rain That Remembers — Waves of Love · _Новые песни_ (3:20)
 - 21:45 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:48 ♪ Дивљи час · _Дикий час_ (2:28)
-- 21:51 ♪ Kötü sultan — Yanan Gül · _Песни на турецком_ (3:13)
-- 21:54 ♪ Lune dorée — Jennifer · _Песни на французском_ (3:28)
-- 21:58 ♪ True Friends — Luis Fader · _Новые песни_ (1:42)
+- 21:48 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:53 ♪ Lune dorée — Jennifer · _Песни на французском_ (3:28)
+- 21:57 ♪ Љубав и бол · _Дикий час_ (2:42)
 - 22:00 ♪ Город на паузе — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:02)
 
 **Таинственная ночь**
@@ -1018,9 +1017,8 @@
 - 21:02 ♪ Моја тајна · _Дикий час_ (2:40)
 - 21:04 📻 _Позывной · Motivación 38_
 - 21:05 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:08)
-- 21:07 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
-- 21:10 ♪ Ти си мој ветар · _Дикий час_ (2:26)
-- 21:12 ♪ True Friends — Luis Fader · _Новые песни_ (1:42)
+- 21:07 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:12 ♪ Revenge — Luis Fader · _Новые песни_ (2:22)
 - 21:14 📻 _Позывной · София · Северная любовь_
 - 21:15 𝄞 Статуя плачет · _Северная любовь_ (2:29)
 - 21:17 📻 _Позывной · Nevada justiciera_
@@ -1029,9 +1027,8 @@
 - 21:20 ♪ Always Say I Love You — Luis Fader · _Новые песни_ (2:55)
 - 21:23 ♪ Écoute la voix — Luis Fader · _Песни на французском_ (3:22)
 - 21:27 ♪ Хладноћа на планини · _Дикий час_ (3:22)
-- 21:30 ♪ Kötü sultan — Yanan Gül · _Песни на турецком_ (3:13)
-- 21:33 ♪ Моја тајна · _Дикий час_ (2:40)
-- 21:36 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:59)
+- 21:30 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:35 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:39 ♪ Судбина моја · _Дикий час_ (3:24)
 - 21:43 📻 _Позывной · Бури сердца_
 - 21:43 ♪ Waves of Love — Waves of Love · _Новые песни_ (3:53)
@@ -1546,9 +1543,9 @@
 
 - 21:02 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:08)
 - 21:04 📻 _Позывной · Вердеград_
-- 21:04 ♪ Waves of Love — Waves of Love · _Новые песни_ (3:53)
-- 21:08 ♪ Судбина моја · _Дикий час_ (3:24)
-- 21:12 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:07)
+- 21:04 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:09 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:07)
+- 21:12 ♪ Дивљи час · _Дикий час_ (2:28)
 - 21:14 📻 _Позывной · София · Северная любовь_
 - 21:15 𝄞 Статуя плачет · _Северная любовь_ (2:29)
 - 21:17 📻 _Позывной · Corazón de invierno_
@@ -1566,8 +1563,8 @@
 - 21:44 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:05)
 - 21:46 ♪ Two Staircases — Waves of Love · _Новые песни_ (3:21)
 - 21:49 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:37)
-- 21:52 ♪ Sen Benim Kalemsin — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:08)
-- 21:56 ♪ Kad me pogledaš · _Дикий час_ (3:16)
+- 21:52 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:57 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
 - 22:00 ♪ Город на паузе — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:02)
 
 **Тихий час**
@@ -2081,15 +2078,14 @@
 - 21:17 ♪ Always Say I Love You — Luis Fader · _Новые песни_ (2:27)
 - 21:20 📻 _Позывной · Страсти (Versión de combate)_
 - 21:20 ♪ Хладноћа на планини · _Дикий час_ (3:22)
-- 21:24 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:47)
-- 21:27 ♪ Tu es mon étoile — Luis Fader · _Песни на французском_ (3:38)
-- 21:30 ♪ Always Say I Love You — Luis Fader · _Новые песни_ (2:55)
-- 21:33 ♪ Ти си мој ветар · _Дикий час_ (2:26)
+- 21:24 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:29 ♪ Tu es mon étoile — Luis Fader · _Песни на французском_ (3:38)
+- 21:32 ♪ Судбина моја · _Дикий час_ (3:24)
 - 21:36 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
 - 21:38 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:07)
 - 21:41 📻 _Позывной · Бури сердца_
-- 21:41 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:45 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:41 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:46 ♪ Revenge — Luis Fader · _Новые песни_ (2:22)
 - 21:48 ♪ L'Ombre de toi — Jennifer · _Песни на французском_ (4:37)
 - 21:53 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:37)
 - 21:56 ♪ Lune dorée — Jennifer · _Песни на французском_ (3:28)
@@ -2607,9 +2603,9 @@
 - 21:17 ♪ Always Say I Love You — Luis Fader · _Новые песни_ (2:55)
 - 21:20 📻 _Позывной · Бури сердца_
 - 21:21 ♪ Lune dorée — Jennifer · _Песни на французском_ (3:28)
-- 21:24 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:59)
-- 21:27 ♪ Хладноћа на планини · _Дикий час_ (3:22)
-- 21:31 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:24 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:29 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
+- 21:32 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:08)
 - 21:34 ♪ Дивљи час · _Дикий час_ (2:28)
 - 21:37 ♪ Always Say I Love You — Luis Fader · _Новые песни_ (2:27)
 - 21:39 ♪ Glass Silence — Waves of Love · _Новые песни_ (2:52)
@@ -2617,9 +2613,8 @@
 - 21:43 ♪ Revenge — Luis Fader · _Новые песни_ (3:04)
 - 21:46 ♪ True Friends — Luis Fader · _Новые песни_ (2:37)
 - 21:48 ♪ Kötü sultan — Yanan Gül · _Песни на турецком_ (3:13)
-- 21:52 ♪ The Rain That Remembers — Waves of Love · _Новые песни_ (3:20)
-- 21:55 ♪ True Friends — Luis Fader · _Новые песни_ (1:42)
-- 21:57 ♪ Моја тајна · _Дикий час_ (2:40)
+- 21:52 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:56 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:59)
 - 22:00 ♪ Город на паузе — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:02)
 
 **Ночные страницы**
@@ -3129,9 +3124,9 @@
 - 21:17 📻 _Позывной · Nevada justiciera_
 - 21:17 ♪ L'Ombre de toi — Jennifer · _Песни на французском_ (4:37)
 - 21:22 📻 _Позывной · Motivación 38_
-- 21:22 ♪ Sen Benim Kalemsin — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:08)
+- 21:22 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
 - 21:27 ♪ Моја тајна · _Дикий час_ (2:40)
-- 21:29 ♪ Хладноћа на планини · _Дикий час_ (3:22)
+- 21:30 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
 - 21:33 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 - 21:36 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:47)
 - 21:39 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
@@ -3139,9 +3134,8 @@
 - 21:43 ♪ Кралица · _Дикий час_ (2:42)
 - 21:46 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Новые песни_ (2:05)
 - 21:48 ♪ Glass Silence — Waves of Love · _Новые песни_ (2:52)
-- 21:51 ♪ Љубав и бол · _Дикий час_ (2:42)
-- 21:54 ♪ Revenge — Luis Fader · _Новые песни_ (2:22)
-- 21:56 ♪ Forgive and Forget — Luis Fader · _Новые песни_ (3:00)
+- 21:51 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:56 ♪ Kötü sultan — Yanan Gül · _Песни на турецком_ (3:13)
 - 22:00 ♪ Город на паузе — Luis Fader · _★ ПРЕМЬЕРА! Новая песня_ (4:02)
 
 **Тихий час**
@@ -3644,16 +3638,16 @@
 - 21:20 📻 _Позывной · Almas rebeldes_
 - 21:21 ♪ Lune dorée — Jennifer · _Песни на французском_ (3:28)
 - 21:24 ♪ L'Ombre de toi — Jennifer · _Песни на французском_ (4:37)
-- 21:29 ♪ Forgive and Forget — Luis Fader · _Новые песни_ (3:00)
-- 21:32 ♪ Waves of Love — Waves of Love · _Новые песни_ (3:53)
+- 21:29 ♪ Играм и ја (II) · _Дикий час: Духи гор_ (4:47)
+- 21:34 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:07)
 - 21:36 ♪ Paper Fox — Waves of Love · _Новые песни_ (3:43)
 - 21:40 📻 _Позывной · Вердеград_
 - 21:40 ♪ What Love Can Do — Luis Fader · _Новые песни_ (2:47)
 - 21:43 ♪ Winter in Denmark — Luis Fader · _Новые песни_ (2:08)
 - 21:45 ♪ Two Staircases — Waves of Love · _Новые песни_ (3:21)
 - 21:48 ♪ Revenge — Luis Fader · _Новые песни_ (2:22)
-- 21:51 ♪ It's Hard to Lose Somebody — Luis Fader · _Новые песни_ (2:43)
-- 21:54 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
+- 21:51 ♪ Играм и ја · _Дикий час: Духи гор_ (5:03)
+- 21:56 ♪ True Friends — Luis Fader · _Новые песни_ (1:42)
 - 21:58 📻 _Позывной · Таинственная ночь · Алисия · Тайны древних империй_
 - 22:00 🎙 **Таинственная ночь: «Инженерные секреты ацтеков, майя и инков · часть 1 из 4»** (7:27)
 - 22:07 𝄞 Los Andes · _El misterio de los Fader_ (3:41)

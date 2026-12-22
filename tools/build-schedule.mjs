@@ -40,6 +40,7 @@ const pool = music.filter(t => (!t.program || (M.rotateProgramTracks || []).incl
   (t.duration >= (M.minDuration || 0) || (M.allowShort || []).includes(t.id)) &&
   !(M.excludeWorlds || []).includes(t.world) &&
   !(M.excludeTracks || []).includes(t.id) &&
+  !(t.intlOnly && S.dayparts.some(p => p.intl)) && // intlOnly: не в общей ротации, даже если мир песни разрешён (includeWorlds)
   (M.worldLangs.includes(t.worldLang) || (M.includeWorlds || []).includes(t.world) || (M.includeTracks || []).includes(t.id) || (M.instrumentalsFromAllWorlds && t.voice === "instrumental")));
 // «Международный час»: песни на языках, которых нет ни на одной станции (не es/it/ru)
 const HOME = M.homeLangs || ["es", "it", "ru"];
@@ -263,7 +264,7 @@ function chooseSong(part, absT, slot) {
     let c = todays.filter(t => capOk(t) && (absT - (lastPlayed.get(t.id) ?? -1e9)) >= sep);
     if (!c.length) c = todays.filter(capOk);
     if (!c.length) c = todays;
-    return pickWeighted(c, t => moodW(part, t.mood) * freshW(t));
+    return pickWeighted(c, t => moodW(part, t.mood) * freshW(t) * (t.intlOnly ? dailyBoost(t) ** 2 : 1)); // песни только для этого часа из rules.dailyTracks — каждый день (Луис, 2026-12-23: «Играм и ја»)
   }
   const wantInstr = part.pattern ? part.pattern[slot % part.pattern.length] === "I" : rnd() < part.instrumental;
   const blockedWorld = recentWorlds.length >= S.rules.maxSameWorldInRow &&
@@ -374,6 +375,8 @@ for (let wd = 0; wd < 7; wd++) {
       const cand = capped.length >= 6 ? capped : cand0; // лимит в день (rules.maxPerDay), если песен хватает
       const fresh = x => (wd * DAY + t0 - (lastPlayed.get(x.id) ?? -1e9)) >= sep;
       const order = cand.map(x => ({ x, r: rnd() })).sort((u, v) => (fresh(v.x) - fresh(u.x)) || (u.r - v.r)).map(u => u.x);
+      const due = order.findIndex(x => x.intlOnly && fresh(x) && capOk(x) && dailyBoost(x) > 1); // песню только для этого часа, которая сегодня ещё не звучала, пробуем первой
+      if (due > 0) order.unshift(...order.splice(due, 1));
       let best = null, steps = 0;
       const go = (tt, seq, used, spotDone, stale) => {
         if (++steps > 200000) return false;

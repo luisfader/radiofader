@@ -77,6 +77,8 @@ const isBlocked = t => blocked.some(b => b.id === t.id || (b.title && norm(b.tit
 for (let i = music.length - 1; i >= 0; i--) if (isBlocked(music[i])) music.splice(i, 1);
 // catalog/extra.json → intlOnly: [{id, title, why}] — песни, которые звучат ТОЛЬКО в «Международном часе» (по решению Луиса)
 for (const t of music) if ((extra.intlOnly || []).some(x => x.id === t.id)) t.intlOnly = true;
+// catalog/extra.json → trackLang: {id: язык} — песня не на языке своего мира (например, сербская песня в русском романе)
+for (const t of music) if ((extra.trackLang || {})[t.id]) t.worldLang = extra.trackLang[t.id];
 
 // ---------- подкасты ----------
 const litmir = await load(litmirArg, BASE + "litmir/index.html");

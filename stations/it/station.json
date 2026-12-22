@@ -60,6 +60,8 @@
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico", "tango-electrotango", "tango-argentino"],
   "excludeTracks": [
+   "duhi-1-14-igram-i-ja",
+   "duhi-1-15-igram-i-ja-ii",
    "es-new-pasion-en-el-frio",
    "es-new-recuerdos-en-la-niebla",
    "es-new-fuerte-amor",
