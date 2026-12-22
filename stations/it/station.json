@@ -216,6 +216,11 @@
    "notte-di-mistero-04-egitto-intro-it",
    "notte-di-mistero-05-piramidi-giza-it",
    "venezia-non-e-nata-sull-acqua-it",
+   "radioromanzo-maschera-1-it",
+   "radioromanzo-maschera-2-it",
+   "radioromanzo-maschera-3-it",
+   "radioromanzo-maschera-4-it",
+   "radioromanzo-maschera-5-it",
    "radioromanzo-antonio-it",
    "radioromanzo-marcella-1-it",
    "radioromanzo-marcella-2-it",
@@ -238,6 +243,11 @@
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
   "fixed": [
+   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-1-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [4], "at": "22:00", "highlight": true},
+   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-2-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [5], "at": "22:00", "highlight": true},
+   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-3-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [6], "at": "22:00", "highlight": true},
+   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-4-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [1], "at": "22:00", "highlight": true},
+   {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-5-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [2], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: terza puntata di «Artefatti», «L'arma di San Giorgio: lancia o spada?» (7:41): giovedì e domenica alle 18:30 MSK, repliche il giorno dopo alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 3:18) con «Cuore di drago» (strumentale) nel mezzo. Prima assoluta giovedì 24 dicembre.", "id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 4], "at": "18:30", "highlight": true},
    {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 5], "at": "00:30", "highlight": true, "rerun": true},
    {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 5], "at": "09:00", "highlight": true, "rerun": true},
@@ -359,6 +369,191 @@
    "notte-di-mistero-10-tarocchi-it": {"_note": "Luis, 2026-12-21: «Notte di Mistero», «Settantotto carte nella notte» (portato a −18 LUFS), in due parti (taglio nella pausa a 3:10) con musica misteriosa di Luis Fader in sottofondo («Penombra misteriosa», «La fortezza nella penombra», «Il segreto verde») e «Mistero nelle tue lacrime» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-10-tarocchi-it-1.mp3", "duration": 194.9}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-10-tarocchi-it-2.mp3", "duration": 187.3}], "between": ["volny-1-misterio-en-tus-lagrimas"]},
    "notte-di-mistero-09-piaga-del-ballo-it": {"_note": "Luis, 2026-12-21: «Notte di Mistero», «La piaga del ballo di Strasburgo» (NotebookLM, portato a −18 LUFS), in due parti (taglio nella pausa a 3:03) con due strumentali di fila nel mezzo: «Notte senza quiete» e «Miraggi».", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-09-piaga-del-ballo-it-1.mp3", "duration": 183.48}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-09-piaga-del-ballo-it-2.mp3", "duration": 172.98}], "between": [["misterio-1-12-noche-sin-calma", "volny-4-04-mirazhi"]]},
    "segreti-dei-reperti-01-stele-tutankhamon-it": {"_note": "Luis, 2026-12-21: «Artefatti» con Roberto (portato a −18 LUFS), in due parti (taglio nella pausa a 4:52) con «Nel deserto» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-1.mp3", "duration": 292.55}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-2.mp3", "duration": 221.88}], "between": ["predchuvstvie-1-01-v-pustyne"]},
+   "radioromanzo-maschera-1-it": {
+    "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+    "partLabel": "capitolo",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-01.mp3",
+      "duration": 226.58
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-02.mp3",
+      "duration": 519.96
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-03.mp3",
+      "duration": 317.26
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-04.mp3",
+      "duration": 394.63
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-05.mp3",
+      "duration": 325.15
+     }
+    ],
+    "between": [
+     "maschera-1-01-maschera-di-venezia",
+     "maschera-1-13-chi-sono-io",
+     "maschera-1-03-tra-le-acque-e-il-silenzio",
+     "maschera-1-04-balla-con-me"
+    ]
+   },
+   "radioromanzo-maschera-2-it": {
+    "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+    "partLabel": "capitolo",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-06.mp3",
+      "duration": 263.59
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-07.mp3",
+      "duration": 329.59
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-08.mp3",
+      "duration": 227.06
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-09.mp3",
+      "duration": 466.92
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-10.mp3",
+      "duration": 231.53
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-11.mp3",
+      "duration": 250.25
+     }
+    ],
+    "between": [
+     "maschera-1-12-sono-il-passato",
+     "maschera-1-05-notte-di-insonnia",
+     "maschera-1-06-baci-fantasma",
+     "maschera-1-14-manoscritto-d-acqua",
+     "maska-1-02-gondola-senza-gondoliere"
+    ]
+   },
+   "radioromanzo-maschera-3-it": {
+    "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+    "partLabel": "capitolo",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-12.mp3",
+      "duration": 213.6
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-13.mp3",
+      "duration": 299.66
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-14.mp3",
+      "duration": 297.29
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-15.mp3",
+      "duration": 291.84
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-16.mp3",
+      "duration": 225.31
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-17.mp3",
+      "duration": 179.28
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-18.mp3",
+      "duration": 174.14
+     }
+    ],
+    "between": [
+     "maska-2-09-il-canto-delle-sirene",
+     "maschera-1-08-cuore-puro",
+     "maska-1-01-maschera-di-venezia",
+     "maska-2-14-nessuno-ci-ha-visto",
+     "maska-1-07-le-donne-di-fuoco",
+     "maska-2-12-piu-veloce-del-vento"
+    ]
+   },
+   "radioromanzo-maschera-4-it": {
+    "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+    "partLabel": "capitolo",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-19.mp3",
+      "duration": 257.95
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-20.mp3",
+      "duration": 211.42
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-21.mp3",
+      "duration": 239.16
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-22.mp3",
+      "duration": 206.69
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-23.mp3",
+      "duration": 346.1
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-24.mp3",
+      "duration": 364.9
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-25.mp3",
+      "duration": 301.2
+     }
+    ],
+    "between": [
+     "maska-2-11-non-stanotte",
+     "maska-1-03-matevirus",
+     "maschera-1-10-duecento-anni",
+     "maschera-1-07-amore-lunare",
+     "maska-2-10-ti-ricordi",
+     "maschera-1-09-il-mate-farsa"
+    ]
+   },
+   "radioromanzo-maschera-5-it": {
+    "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+    "partLabel": "capitolo",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-26.mp3",
+      "duration": 369.74
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-27.mp3",
+      "duration": 284.11
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-28.mp3",
+      "duration": 333.89
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-29.mp3",
+      "duration": 340.7
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-30.mp3",
+      "duration": 423.22
+     }
+    ],
+    "between": [
+     "maska-2-15-il-mistero-piu-grande",
+     "maska-2-13-io-il-sindaco",
+     "maschera-1-15-maschera-di-venezia-alessio",
+     "maska-1-17-duecento-inverni"
+    ]
+   },
    "radioromanzo-onde-1-it": {
     "_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).",
     "partLabel": "capitolo",
@@ -911,6 +1106,11 @@
   {"days": [0], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «La strega, la notte e la paura», poi «Sì, sono una strega» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"_note": "Luis, 2026-12-21: «Notte di Mistero», ottava puntata: «Settantotto carte nella notte», sui tarocchi (6:14), ogni martedì alle 23:00 MSK (prima assoluta martedì 22 dicembre), replica mercoledì alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:10) con «Mistero nelle tue lacrime» nel mezzo, poi «Il destino» e musica misteriosa fino a mezzanotte. Prende il posto della puntata sugli angeli.", "days": [2], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni martedì alle 23:00 Alice ci porta nei misteri: «Settantotto carte nella notte», il mondo dei tarocchi, in due parti con «Mistero nelle tue lacrime» nel mezzo, poi «Il destino». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [3], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «Settantotto carte nella notte», poi «Il destino» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "days": [4], "from": "22:00", "to": "23:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Maschera di Venezia» di Roberto Fader, prima puntata (capitoli 1–5). Una notte di Carnevale un uomo fugge tra le calli con un medaglione. Roberto, argentino, segue una donna mascherata dagli occhi azzurri. Domani la seconda puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "days": [5], "from": "22:00", "to": "23:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Maschera di Venezia» di Roberto Fader, seconda puntata (capitoli 6–11): la Loggia, l'interrogatorio, un bacio in Piazza San Marco e il palazzo segreto sotto le acque. Domani la terza puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "days": [6], "from": "22:00", "to": "23:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Maschera di Venezia» di Roberto Fader, terza puntata (capitoli 12–18): la prova del cuore puro, la Maschera d'oro, il tradimento del sangue e il coprifuoco. Lunedì la quarta puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "days": [1], "from": "22:00", "to": "23:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Maschera di Venezia» di Roberto Fader, quarta puntata (capitoli 19–25): il ritorno di Nicolò, l'allarme Matevirus, il segreto del cuore, la fuga nella laguna e la caccia all'argentino. Domani l'ultima puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "days": [2], "from": "22:00", "to": "23:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Maschera di Venezia» di Roberto Fader, quinta e ultima puntata (capitoli 26–30): la caduta della Maschera, la rivolta del popolo, l'assalto e la chiamata di Roma. Giovedì il romanzo ricomincia.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "20:00", "to": "21:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Onde d'amore» di Roberto Fader, prima parte, prima puntata (capitoli 1–5). A Sinea, in un piccolo caffè, Luis disegna e Natalia canta sottovoce. Da un foglio esce una volpe che parla, e sulla città cade una pioggia nera che risveglia la rabbia nei cuori. Domani la seconda puntata.", "moods": "AL", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "20:00", "to": "21:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «Onde d'amore» di Roberto Fader, prima parte, seconda puntata (capitoli 6–10): la Torre Esperanza, il silenzio di vetro, le voci che non tacciono e la sfida a David, fino alla Torre dell'Amore.", "moods": "AL", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13"], "from": "14:00", "to": "15:10", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. Oggi: «La macchina dei sogni» di Roberto Fader, prima puntata (capitoli 1–6). Irina, psicologa a Bologna, sogna i quattro cavalieri dell'apocalisse, come il suo paziente. Poi alla sua porta bussa Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Domani la seconda puntata.", "moods": "MA", "instrumental": 0.1, "podcasts": 0},
@@ -989,7 +1189,9 @@
    "19:00": "Il romanzo comincia",
    "19:30": "Verso l'ultimo capitolo",
    "20:00": "Il romanzo comincia",
-   "20:30": "Verso l'ultimo capitolo"
+   "20:30": "Verso l'ultimo capitolo",
+   "22:00": "Il romanzo comincia",
+   "22:30": "Verso l'ultimo capitolo"
   },
   "Filosofia in onda": {
    "11:00": "La domanda della settimana",
@@ -1507,6 +1709,8 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "from": "2026-12-22", "until": "2027-01-17", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Maschera di Venezia» in cinque puntate, alle 22:00", "text": "Una notte di Carnevale, una donna dagli occhi azzurri e una città sotto le acque. «Maschera di Venezia» di Roberto Fader, il romanzo intero letto da Isabella e Diego, con le canzoni tra un capitolo e l'altro. Da giovedì 24 dicembre alle 22:00 (ora di Mosca), ogni settimana: giovedì capitoli 1–5, venerdì 6–11, sabato 12–18, lunedì 19–25, martedì 26–30.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
+  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-maschera-1-it~1", "radioromanzo-maschera-1-it~2", "radioromanzo-maschera-1-it~3", "radioromanzo-maschera-1-it~4", "radioromanzo-maschera-1-it~5", "radioromanzo-maschera-2-it~1", "radioromanzo-maschera-2-it~2", "radioromanzo-maschera-2-it~3", "radioromanzo-maschera-2-it~4", "radioromanzo-maschera-2-it~5", "radioromanzo-maschera-2-it~6", "radioromanzo-maschera-3-it~1", "radioromanzo-maschera-3-it~2", "radioromanzo-maschera-3-it~3", "radioromanzo-maschera-3-it~4", "radioromanzo-maschera-3-it~5", "radioromanzo-maschera-3-it~6", "radioromanzo-maschera-3-it~7", "radioromanzo-maschera-4-it~1", "radioromanzo-maschera-4-it~2", "radioromanzo-maschera-4-it~3", "radioromanzo-maschera-4-it~4", "radioromanzo-maschera-4-it~5", "radioromanzo-maschera-4-it~6", "radioromanzo-maschera-4-it~7", "radioromanzo-maschera-5-it~1", "radioromanzo-maschera-5-it~2", "radioromanzo-maschera-5-it~3", "radioromanzo-maschera-5-it~4", "radioromanzo-maschera-5-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«Maschera di Venezia» di Roberto Fader", "text": "Roberto arriva a Venezia per il Carnevale e per una teoria: la città un tempo era sulla terraferma. Poi incontra Natalia, e la Loggia comincia a cercarlo. Il romanzo intero, capitolo dopo capitolo, letto da Isabella e Diego. È gratis su LitFader.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
   {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sulla strega negli Annunci, fino alla replica di domenica.", "from": "2026-12-22", "until": "2026-12-27", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La strega, la notte e la paura", "text": "La nuova puntata di Alice: «La strega, la notte e la paura». Prima assoluta sabato 26 dicembre alle 23:00, replica domenica 27 alle 03:00, poi ogni sabato alle 23:00. Orari di Mosca. 🧙‍♀️", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia» negli Annunci, fino alla replica di domenica.", "from": "2026-12-22", "until": "2026-12-27", "untilTime": "22:20", "kicker": "Nuovo programma", "title": "Momenti della storia", "text": "Prima puntata: «L'assedio di Costantinopoli del 1453». Prima assoluta mercoledì 23 dicembre alle 22:00, replica domenica 27 alle 22:00, poi ogni mercoledì e domenica alle 22:00. Orari di Mosca."},
   {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sui vampiri negli Annunci, fino alla replica di sabato.", "from": "2026-12-22", "until": "2026-12-26", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "I vampiri: storia, decomposizione e simbolo", "text": "La nuova puntata di Alice, sui vampiri: «I vampiri: storia, decomposizione e simbolo». Prima assoluta venerdì 25 dicembre alle 23:00, replica sabato 26 alle 03:00, poi ogni venerdì alle 23:00. Orari di Mosca. 🦇", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},

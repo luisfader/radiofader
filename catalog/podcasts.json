@@ -3,6 +3,61 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "radioromanzo-maschera-1-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Maschera di Venezia»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 24 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 1783.58,
+   "desc": "«Maschera di Venezia» di Roberto Fader, prima puntata (capitoli 1–5), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-01.mp3"
+  },
+  {
+   "id": "radioromanzo-maschera-2-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Maschera di Venezia»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 24 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 1768.94,
+   "desc": "«Maschera di Venezia» di Roberto Fader, seconda puntata (capitoli 6–11), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-06.mp3"
+  },
+  {
+   "id": "radioromanzo-maschera-3-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Maschera di Venezia»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 24 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 1681.13,
+   "desc": "«Maschera di Venezia» di Roberto Fader, terza puntata (capitoli 12–18), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-12.mp3"
+  },
+  {
+   "id": "radioromanzo-maschera-4-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Maschera di Venezia»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 24 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 1927.42,
+   "desc": "«Maschera di Venezia» di Roberto Fader, quarta puntata (capitoli 19–25), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-19.mp3"
+  },
+  {
+   "id": "radioromanzo-maschera-5-it",
+   "lang": "it",
+   "series": "Radioromanzo",
+   "title": "Radioromanzo · «Maschera di Venezia»",
+   "issue": "Il romanzo di Roberto Fader letto per intero · dal 24 dicembre 2026",
+   "novel": "maschera-di-venezia",
+   "duration": 1751.66,
+   "desc": "«Maschera di Venezia» di Roberto Fader, quinta e ultima puntata (capitoli 26–30), con le canzoni tra un capitolo e l'altro.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-26.mp3"
+  },
+  {
    "id": "radioromanzo-onde-1-it",
    "lang": "it",
    "series": "Radioromanzo",
