@@ -842,10 +842,10 @@
   "_noteAmoreDiNotte": "Luis, 2026-12-20: «Amore di notte» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteFinestrePreziose": "Luis, 2026-12-20: «Finestre preziose» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "_noteDamaDiVelluto": "Luis, 2026-12-20: «La Dama di Velluto» (Luis Fader), nuova canzone: almeno una volta al giorno.",
-  "dailyMin": {"it-new-sinea-di-notte": 2, "it-new-i-lupi-saltarini": 2, "it-new-diecimila-libri": 2, "it-new-la-porta-aperta": 2},
+  "dailyMin": {"scrittore-1-sinea-di-notte": 2, "scrittore-1-i-lupi-saltarini": 2, "scrittore-1-diecimila-libri": 2, "scrittore-1-la-porta-aperta": 2},
   "_noteLoScrittore": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): due volte al giorno ciascuna, di giorno e di sera, ad almeno 4 ore dalla propria replica. Frequenza e orari scelti da Claude.",
   "trackRules": [
-   {"_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): dalle 10:00 a mezzanotte, massimo due volte al giorno.", "ids": ["it-new-sinea-di-notte", "it-new-i-lupi-saltarini", "it-new-diecimila-libri", "it-new-la-porta-aperta"], "from": "10:00", "to": "24:00", "maxPerDay": 2, "selfMin": 240},
+   {"_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): dalle 10:00 a mezzanotte, massimo due volte al giorno.", "ids": ["scrittore-1-sinea-di-notte", "scrittore-1-i-lupi-saltarini", "scrittore-1-diecimila-libri", "scrittore-1-la-porta-aperta"], "from": "10:00", "to": "24:00", "maxPerDay": 2, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-14: «Sogni di stella» — una volta al giorno la mattina (07:00–10:00 MSK), da lunedì a sabato; la domenica no.",
     "ids": [
@@ -1715,7 +1715,7 @@
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
       "onAir": [
-        "it-new-sinea-di-notte"
+        "scrittore-1-sinea-di-notte"
       ],
       "kicker": "Ora in onda · La canzone del romanzo",
       "title": "«Sinea di notte»: una strega sui tetti?",
@@ -1732,7 +1732,7 @@
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
       "onAir": [
-        "it-new-i-lupi-saltarini"
+        "scrittore-1-i-lupi-saltarini"
       ],
       "kicker": "Ora in onda · La canzone del romanzo",
       "title": "«I lupi saltarini»: non ti voltare!",
@@ -1749,7 +1749,7 @@
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
       "onAir": [
-        "it-new-diecimila-libri"
+        "scrittore-1-diecimila-libri"
       ],
       "kicker": "Ora in onda · La canzone del romanzo",
       "title": "«Diecimila libri»: la canzone di Morwenna",
@@ -1766,7 +1766,7 @@
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
       "onAir": [
-        "it-new-la-porta-aperta"
+        "scrittore-1-la-porta-aperta"
       ],
       "kicker": "Ora in onda · La canzone del romanzo",
       "title": "«La porta aperta»: Carla ed Ernesto",

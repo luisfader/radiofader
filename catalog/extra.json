@@ -5145,74 +5145,74 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/vinceremo-tutti-per-uno.mp3?v=2"
   },
   {
-   "id": "it-new-sinea-di-notte",
+   "id": "scrittore-1-sinea-di-notte",
    "title": "Sinea di notte",
    "artist": "Luis Fader",
-   "world": "extra-lo-scrittore",
+   "world": "scrittore",
    "worldTitle": "Lo scrittore",
-   "disc": "Nuove canzoni",
+   "disc": "Lo scrittore",
    "discNames": {
-    "it": "Nuove canzoni",
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
+    "it": "Lo scrittore",
+    "es": "Lo scrittore",
+    "ru": "Lo scrittore"
    },
    "worldLang": "it",
    "voice": "song",
-   "mood": "*",
+   "mood": "M",
    "duration": 142,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/sinea-di-notte.mp3"
   },
   {
-   "id": "it-new-i-lupi-saltarini",
+   "id": "scrittore-1-i-lupi-saltarini",
    "title": "I lupi saltarini",
    "artist": "Luis Fader",
-   "world": "extra-lo-scrittore",
+   "world": "scrittore",
    "worldTitle": "Lo scrittore",
-   "disc": "Nuove canzoni",
+   "disc": "Lo scrittore",
    "discNames": {
-    "it": "Nuove canzoni",
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
+    "it": "Lo scrittore",
+    "es": "Lo scrittore",
+    "ru": "Lo scrittore"
    },
    "worldLang": "it",
    "voice": "song",
-   "mood": "*",
+   "mood": "M",
    "duration": 150,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/i-lupi-saltarini.mp3"
   },
   {
-   "id": "it-new-diecimila-libri",
+   "id": "scrittore-1-diecimila-libri",
    "title": "Diecimila libri",
    "artist": "Luis Fader",
-   "world": "extra-lo-scrittore",
+   "world": "scrittore",
    "worldTitle": "Lo scrittore",
-   "disc": "Nuove canzoni",
+   "disc": "Lo scrittore",
    "discNames": {
-    "it": "Nuove canzoni",
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
+    "it": "Lo scrittore",
+    "es": "Lo scrittore",
+    "ru": "Lo scrittore"
    },
    "worldLang": "it",
    "voice": "song",
-   "mood": "*",
+   "mood": "L",
    "duration": 188,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/diecimila-libri.mp3"
   },
   {
-   "id": "it-new-la-porta-aperta",
+   "id": "scrittore-1-la-porta-aperta",
    "title": "La porta aperta",
    "artist": "Luis Fader",
-   "world": "extra-lo-scrittore",
+   "world": "scrittore",
    "worldTitle": "Lo scrittore",
-   "disc": "Nuove canzoni",
+   "disc": "Lo scrittore",
    "discNames": {
-    "it": "Nuove canzoni",
-    "es": "Nuevos temas",
-    "ru": "Новые песни"
+    "it": "Lo scrittore",
+    "es": "Lo scrittore",
+    "ru": "Lo scrittore"
    },
    "worldLang": "it",
    "voice": "song",
-   "mood": "*",
+   "mood": "A",
    "duration": 172,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/la-porta-aperta.mp3"
   },
