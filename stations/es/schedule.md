@@ -2,7 +2,7 @@
 - 20:29 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
 # Radio Fader — programación
 
-La música y las historias de Luis Fader, las 24 horas. Desde Mendoza, con amor para todo el mundo · hora de Vinogrado.
+Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35 min de música; podcasts: 3.
 
 Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35 min de música; podcasts: 3.
 
@@ -564,10 +564,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 **La hora internacional**
 
-- 21:45 ♪ El lienzo de dolor — Proyecto R · _Nuevos temas_ (3:31)
-- 21:49 𝄞 Невидимая волна · _Llanto del norte_ (0:18)
-- 21:49 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (2:43)
-- 21:52 ♪ Lluvia secreta · _Ondas de amor_ (4:22)
+- 21:45 ♪ Igram i ja (II) · _Дикий час: Духи гор_ (4:47)
+- 21:50 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (2:43)
+- 21:53 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 - 21:56 𝄞 Света · _Llanto del norte_ (0:49)
 - 21:57 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
 
@@ -1155,9 +1154,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 21:34 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 21:38 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
 - 21:43 📻 _Identificación · Los justos_
-- 21:43 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
-- 21:46 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:59)
-- 21:49 ♪ Are You Available? · _A Man from the Future_ (3:33)
+- 21:43 ♪ Igram i ja · _Дикий час: Духи гор_ (5:03)
+- 21:49 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
+- 21:51 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
 - 21:53 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
 - 21:56 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
 
@@ -1735,16 +1734,16 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 21:16 📻 _Identificación · Buen despertar_
 - 21:16 ♪ Divlji čas · _La hora salvaje_ (2:28)
 - 21:19 📻 _Identificación · Otoño mendocino_
-- 21:19 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:22 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
-- 21:25 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 21:19 ♪ Igram i ja (II) · _Дикий час: Духи гор_ (4:47)
+- 21:24 ♪ True Friends — Luis Fader · _Nuevos temas_ (2:37)
+- 21:27 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
 - 21:29 ♪ Kötü sultan — Yanan Gül · _Canciones en turco_ (3:13)
 - 21:32 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
 - 21:35 📻 _Identificación · Los Andes_
 - 21:35 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
-- 21:38 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
-- 21:42 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:44 ♪ Waves of Love — Waves of Love · _Nuevos temas_ (3:53)
+- 21:38 ♪ Igram i ja · _Дикий час: Духи гор_ (5:03)
+- 21:44 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
+- 21:46 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:07)
 - 21:48 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
 - 21:51 ♪ Are You Available? · _A Man from the Future_ (3:33)
 - 21:55 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
@@ -2317,16 +2316,15 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 21:19 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
 - 21:22 📻 _Identificación · Motivación 38_
 - 21:23 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:26 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:30 ♪ Moja tajna · _La hora salvaje_ (2:40)
-- 21:32 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
+- 21:26 ♪ Igram i ja · _Дикий час: Духи гор_ (5:03)
+- 21:31 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
+- 21:33 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
 - 21:36 📻 _Identificación · Otoño mendocino_
 - 21:36 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
 - 21:39 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 - 21:42 ♪ True Friends — Luis Fader · _Nuevos temas_ (2:37)
-- 21:45 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
-- 21:48 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:47)
-- 21:51 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:08)
+- 21:45 ♪ Igram i ja (II) · _Дикий час: Духи гор_ (4:47)
+- 21:50 ♪ Tu es mon étoile — Luis Fader · _Canciones en francés_ (3:38)
 - 21:53 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 21:57 ♪ Revenge — Luis Fader · _Nuevos temas_ (2:22)
 
@@ -2910,9 +2908,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 **La hora internacional**
 
-- 21:45 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
-- 21:47 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 21:51 ♪ Divlji čas · _La hora salvaje_ (2:28)
+- 21:45 ♪ Igram i ja (II) · _Дикий час: Духи гор_ (4:47)
+- 21:50 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
 - 21:53 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:59)
 - 21:56 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
 
@@ -3492,9 +3489,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 21:43 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 21:46 📻 _Identificación · Los justos_
 - 21:47 ♪ Lune dorée — Jennifer · _Canciones en francés_ (3:28)
-- 21:50 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:59)
-- 21:53 ♪ Hladnoća na planini · _La hora salvaje_ (3:22)
-- 21:57 ♪ Revenge — Luis Fader · _Nuevos temas_ (2:22)
+- 21:50 ♪ Igram i ja · _Дикий час: Духи гор_ (5:03)
+- 21:55 ♪ Paper Fox — Waves of Love · _Nuevos temas_ (3:43)
 
 **Audionovela**
 
@@ -4081,16 +4077,15 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 21:20 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
 - 21:23 ♪ Waves of Love — Waves of Love · _Nuevos temas_ (3:53)
 - 21:27 📻 _Identificación · Empezar de nuevo_
-- 21:27 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 21:31 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
-- 21:34 ♪ Écoute la voix — Luis Fader · _Canciones en francés_ (3:22)
+- 21:27 ♪ Igram i ja · _Дикий час: Духи гор_ (5:03)
+- 21:32 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
+- 21:35 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
 - 21:38 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
 - 21:41 📻 _Identificación · Almas rebeldes_
 - 21:41 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 - 21:45 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
-- 21:46 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
-- 21:50 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 21:52 ♪ True Friends — Luis Fader · _Nuevos temas_ (2:37)
+- 21:46 ♪ Igram i ja (II) · _Дикий час: Духи гор_ (4:47)
+- 21:51 ♪ The Rain That Remembers — Waves of Love · _Nuevos temas_ (3:20)
 - 21:55 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
 
 **Hora tranquila**

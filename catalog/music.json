@@ -4850,6 +4850,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/06-krasivoe-probuzhdenie.mp3"
   },
   {
+   "id": "duhi-1-14-igram-i-ja",
+   "title": "Играм и ја",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "sr",
+   "voice": "song",
+   "mood": "-",
+   "duration": 303,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/14-igram-i-ja.mp3",
+   "intlOnly": true
+  },
+  {
    "id": "duhi-1-07-kralica",
    "title": "Кралица",
    "world": "duhi",
@@ -4976,6 +4995,25 @@
    "mood": "-",
    "duration": 165,
    "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/13-furia-en-los-andes.mp3"
+  },
+  {
+   "id": "duhi-1-15-igram-i-ja-ii",
+   "title": "Играм и ја (II)",
+   "world": "duhi",
+   "worldTitle": "Дикий час: Духи гор",
+   "disc": "Дикий час: Духи гор",
+   "discNames": {
+    "es": "Дикий час: Духи гор",
+    "ru": "Дикий час: Духи гор",
+    "en": "Дикий час: Духи гор",
+    "it": "Дикий час: Духи гор"
+   },
+   "worldLang": "sr",
+   "voice": "song",
+   "mood": "-",
+   "duration": 287,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-duhi-gor/15-igram-i-ja-ii.mp3",
+   "intlOnly": true
   },
   {
    "id": "es-new-fuegos-artificiales",
