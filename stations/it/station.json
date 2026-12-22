@@ -196,6 +196,7 @@
   "exclude": [
    "segreti-dei-reperti-01-stele-tutankhamon-it",
    "artefatti-02-sacra-sindone-it",
+   "notte-di-mistero-11-vampiri-it",
    "notte-di-mistero-10-tarocchi-it",
    "notte-di-mistero-09-piaga-del-ballo-it",
    "notte-di-mistero-07-draghi-it",
@@ -221,6 +222,7 @@
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
+  "_noteExcludeVampiri": "Luis, 2026-12-22: «I vampiri: storia, decomposizione e simbolo» va in onda solo negli orari fissi di «Notte di Mistero» (venerdì 23:00, replica sabato 03:00), non in rotazione.",
   "_noteExcludeTarocchi": "Luis, 2026-12-21: «Settantotto carte nella notte» va in onda solo negli orari fissi di «Notte di Mistero» (martedì 23:00, replica mercoledì 03:00), non in rotazione.",
   "_noteExcludePiaga": "Luis, 2026-12-21: «La piaga del ballo di Strasburgo» va in onda solo negli orari fissi di «Notte di Mistero» (domenica 23:00, replica lunedì 03:00), non in rotazione.",
   "_noteExcludeBabele": "Luis, 2026-12-21: «La Torre di Babele» va in onda solo negli orari fissi di «Notte di Mistero» (mercoledì 23:00, replica giovedì 03:00), non in rotazione.",
@@ -237,12 +239,14 @@
    {"_note": "Luis, 2026-12-21: primo programma di Roberto, «Artefatti» (storie e misteri dell'archeologia): «La Stele di Rosetta e Tutankhamon» (8:34), ogni giorno alle 18:30 MSK, repliche alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 4:52) con «Nel deserto» (strumentale misterioso) nel mezzo. Prima assoluta martedì 22 dicembre alle 18:30.", "id": "segreti-dei-reperti-01-stele-tutankhamon-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 2, 4, 6], "at": "18:30", "highlight": true},
    {"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 2, 3, 5], "at": "00:30", "highlight": true, "rerun": true},
    {"id": "segreti-dei-reperti-01-stele-tutankhamon-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 2, 3, 5], "at": "09:00", "highlight": true, "rerun": true},
+   {"_note": "Luis, 2026-12-22: «Notte di Mistero», nona puntata: «I vampiri: storia, decomposizione e simbolo» (NotebookLM, 6:08), ogni venerdì alle 23:00 MSK (prima assoluta venerdì 25 dicembre), replica sabato alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:39) con «Il richiamo» (strumentale) nel mezzo, poi «La donna nelle ombre» e musica misteriosa fino a mezzanotte. Prende il posto della replica del venerdì sera sulla quarantena.", "id": "notte-di-mistero-11-vampiri-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [5], "at": "23:00", "highlight": true, "after": [{"type": "song", "id": "maschera-1-02-la-donna-nelle-ombre"}]},
+   {"id": "notte-di-mistero-11-vampiri-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [6], "at": "03:00", "highlight": true, "after": [{"type": "song", "id": "maschera-1-02-la-donna-nelle-ombre"}], "rerun": true},
    {"_note": "Luis, 2026-12-21: «Notte di Mistero», ottava puntata: «Settantotto carte nella notte», sui tarocchi (6:14), ogni martedì alle 23:00 MSK (prima assoluta martedì 22 dicembre), replica mercoledì alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:10) con «Mistero nelle tue lacrime» nel mezzo, poi «Il destino» e musica misteriosa fino a mezzanotte. Prende il posto della puntata sugli angeli.", "id": "notte-di-mistero-10-tarocchi-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [2], "at": "23:00", "highlight": true, "after": [{"type": "song", "id": "onde-1-05-il-destino"}]},
    {"id": "notte-di-mistero-10-tarocchi-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [3], "at": "03:00", "highlight": true, "after": [{"type": "song", "id": "onde-1-05-il-destino"}], "rerun": true},
    {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "id": "filosofia-01-oltre-i-muri-it", "days": [3], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
    {"id": "filosofia-01-oltre-i-muri-it", "days": [5], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}], "rerun": true},
    {
-    "_note": "Luis, 2026-12-20: «Notte di Mistero», quarta puntata (dal 24 dicembre): «Dalle lapidi d'Asia alla nascita della quarantena» (10:16), ogni giovedì alle 23:00 MSK, repliche venerdì 03:00 e 23:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 4:01) con «La città insidiata» nel mezzo, poi «Melodia fantasma» e musica misteriosa fino a mezzanotte. Sostituisce la puntata sugli angeli.",
+    "_note": "Luis, 2026-12-20: «Notte di Mistero», quarta puntata (dal 24 dicembre): «Dalle lapidi d'Asia alla nascita della quarantena» (10:16), ogni giovedì alle 23:00 MSK, replica venerdì 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 4:01) con «La città insidiata» nel mezzo, poi «Melodia fantasma» e musica misteriosa fino a mezzanotte. Sostituisce la puntata sugli angeli.",
     "id": "notte-di-mistero-06-quarantena-it",
     "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
     "days": [
@@ -274,17 +278,6 @@
      5
     ],
     "at": "03:00",
-    "highlight": true,
-    "after": [{"type": "song", "id": "severnaya-1-08"}],
-    "rerun": true
-   },
-   {
-    "id": "notte-di-mistero-06-quarantena-it",
-    "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}],
-    "days": [
-     5
-    ],
-    "at": "23:00",
     "highlight": true,
     "after": [{"type": "song", "id": "severnaya-1-08"}],
     "rerun": true
@@ -354,6 +347,7 @@
    }
   ],
   "split": {
+   "notte-di-mistero-11-vampiri-it": {"_note": "Luis, 2026-12-22: «Notte di Mistero», «I vampiri: storia, decomposizione e simbolo» (NotebookLM, portato a −18 LUFS), in due parti (taglio nella pausa a 3:39) con «Il richiamo» (strumentale) nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-11-vampiri-it-1.mp3", "duration": 219.04}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-11-vampiri-it-2.mp3", "duration": 149.34}], "between": ["volny-6-02-zov"]},
    "notte-di-mistero-10-tarocchi-it": {"_note": "Luis, 2026-12-21: «Notte di Mistero», «Settantotto carte nella notte» (portato a −18 LUFS), in due parti (taglio nella pausa a 3:10) con musica misteriosa di Luis Fader in sottofondo («Penombra misteriosa», «La fortezza nella penombra», «Il segreto verde») e «Mistero nelle tue lacrime» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-10-tarocchi-it-1.mp3", "duration": 194.9}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-10-tarocchi-it-2.mp3", "duration": 187.3}], "between": ["volny-1-misterio-en-tus-lagrimas"]},
    "notte-di-mistero-09-piaga-del-ballo-it": {"_note": "Luis, 2026-12-21: «Notte di Mistero», «La piaga del ballo di Strasburgo» (NotebookLM, portato a −18 LUFS), in due parti (taglio nella pausa a 3:03) con due strumentali di fila nel mezzo: «Notte senza quiete» e «Miraggi».", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-09-piaga-del-ballo-it-1.mp3", "duration": 183.48}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-09-piaga-del-ballo-it-2.mp3", "duration": 172.98}], "between": [["misterio-1-12-noche-sin-calma", "volny-4-04-mirazhi"]]},
    "segreti-dei-reperti-01-stele-tutankhamon-it": {"_note": "Luis, 2026-12-21: «Artefatti» con Roberto (portato a −18 LUFS), in due parti (taglio nella pausa a 4:52) con «Nel deserto» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-1.mp3", "duration": 292.55}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/i-segreti-dei-reperti/i-segreti-dei-reperti-01-stele-tutankhamon-it-2.mp3", "duration": 221.88}], "between": ["predchuvstvie-1-01-v-pustyne"]},
@@ -972,18 +966,8 @@
    "instrumental": 0.6,
    "podcasts": 0
   },
-  {
-   "days": [
-    5
-   ],
-   "from": "23:00",
-   "to": "24:00",
-   "name": "Notte di Mistero",
-   "desc": "Replica con Alice: «Dalle lapidi d'Asia alla nascita della quarantena», seguita da musica misteriosa.",
-   "moods": "M",
-   "instrumental": 0.6,
-   "podcasts": 0
-  }
+  {"_note": "Luis, 2026-12-22: «Notte di Mistero», nona puntata: «I vampiri: storia, decomposizione e simbolo» (NotebookLM, 6:08), ogni venerdì alle 23:00 MSK (prima assoluta venerdì 25 dicembre), replica sabato alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:39) con «Il richiamo» (strumentale) nel mezzo, poi «La donna nelle ombre» e musica misteriosa fino a mezzanotte. Prende il posto della replica del venerdì sera sulla quarantena.", "days": [5], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Ogni venerdì alle 23:00 Alice ci porta nei misteri: «I vampiri: storia, decomposizione e simbolo», in due parti con «Il richiamo» nel mezzo, poi «La donna nelle ombre». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
+  {"days": [6], "from": "03:00", "to": "04:00", "name": "Notte di Mistero", "desc": "Replica con Alice: «I vampiri: storia, decomposizione e simbolo», poi «La donna nelle ombre» e musica misteriosa.", "moods": "M", "instrumental": 0.6, "podcasts": 0}
  ],
  "sections": {
   "Radioromanzo": {
@@ -1512,6 +1496,7 @@
   }
  },
  "announcements": [
+  {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sui vampiri negli Annunci, fino alla replica di sabato.", "from": "2026-12-22", "until": "2026-12-26", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "I vampiri: storia, decomposizione e simbolo", "text": "La nuova puntata di Alice, sui vampiri: «I vampiri: storia, decomposizione e simbolo». Prima assoluta venerdì 25 dicembre alle 23:00, replica sabato 26 alle 03:00, poi ogni venerdì alle 23:00. Orari di Mosca. 🦇", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sui tarocchi negli Annunci, fino alla replica di mercoledì.", "from": "2026-12-21", "until": "2026-12-23", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Settantotto carte nella notte", "text": "La nuova puntata di Alice, sui tarocchi: «Settantotto carte nella notte». Prima assoluta martedì 22 dicembre alle 23:00, replica mercoledì 23 alle 03:00, poi ogni martedì alle 23:00. Orari di Mosca. 🃏", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla piaga del ballo negli Annunci, fino alla replica di lunedì.", "from": "2026-12-24", "until": "2026-12-28", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La piaga del ballo di Strasburgo", "text": "La nuova puntata di Alice: «La piaga del ballo di Strasburgo». Prima assoluta domenica 27 dicembre alle 23:00, replica lunedì 28 alle 03:00, poi ogni domenica alle 23:00. Da ora «Notte di Mistero» va in onda tutte le sere alle 23:00. Orari di Mosca. 💃", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
   {"_note": "Luis, 2026-12-21: primo programma di Roberto negli Annunci.", "from": "2026-12-22", "until": "2026-12-28", "kicker": "Nuovo programma · con Roberto", "title": "Artefatti", "text": "Roberto, archeologo, apre il suo programma con «La Stele di Rosetta e Tutankhamon». Prima assoluta martedì 22 dicembre alle 18:30, poi ogni giorno alle 18:30, con repliche alle 00:30 e alle 09:00. Orari di Mosca. 🏺", "image": {"src": "art/locandine/artefatti.jpg", "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.", "width": 1200, "height": 800}},
@@ -1522,10 +1507,10 @@
    "_note": "Luis, 2026-12-20: nuova puntata di «Notte di Mistero» negli Annunci, dal 21 dicembre fino all'ultima replica.",
    "from": "2026-12-21",
    "until": "2026-12-25",
-   "untilTime": "23:30",
+   "untilTime": "03:45",
    "kicker": "Notte di Mistero · Nuova puntata",
    "title": "Dalle lapidi d'Asia alla nascita della quarantena",
-   "text": "La nuova puntata di Alice: «Dalle lapidi d'Asia alla nascita della quarantena». In onda giovedì 24 dicembre alle 23:00. Repliche venerdì 25 dicembre alle 03:00 e alle 23:00. Orari di Mosca.",
+   "text": "La nuova puntata di Alice: «Dalle lapidi d'Asia alla nascita della quarantena». In onda giovedì 24 dicembre alle 23:00. Replica venerdì 25 dicembre alle 03:00. Orari di Mosca.",
    "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}
   },
   {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "21:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Onde d'amore», prima parte, alle 20:00", "text": "Uno sguardo in un piccolo caffè, un disegno, una mano sopra un tavolo. E il tempo si ferma. «Onde d'amore» di Roberto Fader, la prima parte del romanzo (capitoli 1–10, fino alla Torre dell'Amore) in due puntate alle 20:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda (capitoli 6–10): 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/onde-d-amore-romanzo.jpg", "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/onde-d-amore", "linkText": "Leggi il romanzo su LitFader"},
