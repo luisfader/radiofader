@@ -56,8 +56,20 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 const rotationFixed = (S.podcasts.rotations || []).flatMap(r => {
   const N = r.episodes.length, mod = n => ((n % N) + N) % N;
   const dayN = wd => dated && wd === datedWeekday ? Math.round((Date.parse(date) - Date.parse(r.startDate)) / 864e5) : (wd + 6) % 7;
-  return [0, 1, 2, 3, 4, 5, 6].flatMap(wd => r.at.map((at, k) => ({ id: r.episodes[mod(dayN(wd) + k)], days: [wd], at, highlight: r.highlight })));
+  // r.rerunAt — повтор той же ночью (после полуночи); r.before — заставка; r.shows[id].after — что звучит сразу после выпуска
+  // (Луис, 2026-12-23: «Notte di Mistero»). В базовой неделе повтор берётся от предыдущего дня недели.
+  const extra = id => ({ ...(r.before && { before: r.before }), ...(r.shows?.[id]?.after && { after: r.shows[id].after }) });
+  const nightEp = wd => r.episodes[mod(dated && wd === datedWeekday ? dayN(wd) - 1 : dayN((wd + 6) % 7))];
+  return [0, 1, 2, 3, 4, 5, 6].flatMap(wd => [
+    ...r.at.map((at, k) => { const id = r.episodes[mod(dayN(wd) + k)]; return { id, days: [wd], at, highlight: r.highlight, ...extra(id) }; }),
+    ...(r.rerunAt ? [{ id: nightEp(wd), days: [wd], at: r.rerunAt, highlight: r.highlight, rerun: true, ...extra(nightEp(wd)) }] : []),
+  ]);
 });
+// r.part — передача в сетке дня: {to, rerunTo, name, desc, rerunDesc, …}; {show} = shows[id].desc выпуска этого дня
+const rotationSpecials = (S.podcasts.rotations || []).filter(r => r.part).flatMap(r => rotationFixed.filter(f => r.episodes.includes(f.id)).map(f => {
+  const { to, rerunTo, desc, rerunDesc, ...part } = r.part;
+  return { ...part, days: f.days, from: f.at, to: f.rerun ? rerunTo : to, desc: (f.rerun ? rerunDesc : desc).replace("{show}", r.shows[f.id].desc) };
+}));
 const rotationIds = (S.podcasts.rotations || []).flatMap(r => r.episodes);
 const fixedPodcasts = [...(S.podcasts.fixed || []), ...rotationFixed].flatMap(f => {
   const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
@@ -297,7 +309,7 @@ for (let wd = 0; wd < 7; wd++) {
   // специальные передачи дня (S.specials: {days:[0], from, to, …}) вырезают кусок из обычной сетки
   let dayParts = parts;
   // special.dates: ["ГГГГ-ММ-ДД"] — передача только в эти дни (через datedOverrides той же даты; Луис, 2026-12-16: «Таинственная ночь» в чт 17.12)
-  const specials = (S.specials || []).filter(x => x.days.includes(wd) && (!x.dates || (dated && wd === datedWeekday && x.dates.includes(date))));
+  const specials = [...rotationSpecials, ...(S.specials || [])].filter(x => x.days.includes(wd) && (!x.dates || (dated && wd === datedWeekday && x.dates.includes(date))));
   if (soundtrack) specials.push(soundtrack.part);
   for (const sp of specials) {
     const a = hm(sp.from), b = hm(sp.to), out = [];
