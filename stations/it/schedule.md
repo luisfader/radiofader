@@ -305,10 +305,11 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 12:39 📻 _Sigla · La pioggia_
-- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
-- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
-- 12:56 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 12:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 12:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 12:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 12:54 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
+- 12:57 𝄞 Divino incanto · _Presentimento_ (3:33)
 
 **Mezzogiorno**
 
@@ -500,9 +501,9 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · Penombra misteriosa_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
 - 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (4:18)
@@ -830,9 +831,6 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Mezzogiorno**
 
 - 13:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-
-**Mezzogiorno**
-
 - 13:03 📻 _Sigla · Onde d'amore (tema)_
 - 13:03 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
 - 13:06 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
@@ -1020,10 +1018,11 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · La pioggia_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
-- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
-- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
+- 21:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 21:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 21:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 21:54 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
+- 21:57 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (6:10)
 - 22:06 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
@@ -1312,13 +1311,10 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 10:51 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
 - 10:54 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
 - 10:57 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 11:00 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
-- 11:05 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 11:09 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
-- 11:14 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-
-**Filosofia in onda**
-
+- 10:59 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
+- 11:03 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 11:06 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 11:09 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
 - 11:17 📻 _Sigla · La pioggia_
 - 11:17 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
 - 11:21 📻 _Sigla · Onde d'amore (tema)_
@@ -1334,9 +1330,6 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 11:50 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
 - 11:54 ♪ Il quaderno · _Onde d'amore_ (4:22)
 - 11:58 𝄞 Alba — Luis Fader · _Trentatré_ (2:19)
-
-**Pagine in onda**
-
 - 12:00 📻 _Sigla · Maschera di Venezia (II)_
 - 12:01 ♪ Sinea di notte — Luis Fader · _Lo scrittore_ (2:22)
 - 12:03 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
@@ -1354,10 +1347,11 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 12:39 📻 _Sigla · La profondità dell'amore_
-- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
-- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
-- 12:56 𝄞 Manifesto musicale d'amore — Luis Fader · _Nuovi brani_ (3:50)
+- 12:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 12:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 12:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 12:54 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+- 12:57 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
 
 **Mezzogiorno**
 
@@ -1547,9 +1541,9 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · Il tocco della verità_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
 - 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
 
 **Momenti della storia**
@@ -2083,10 +2077,11 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · La profondità dell'amore_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
-- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
-- 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
+- 21:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 21:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 21:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 21:54 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
+- 21:55 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (3:47)
 - 22:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
@@ -2369,13 +2364,10 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 10:50 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
 - 10:55 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
 - 10:57 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 11:00 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (replica) (5:22)
-- 11:05 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
-- 11:09 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (replica) (4:52)
-- 11:14 𝄞 Autunno mendocino · _El misterio de los Fader_ (3:13)
-
-**Filosofia in onda**
-
+- 10:59 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
+- 11:04 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 11:08 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 11:12 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
 - 11:17 📻 _Sigla · Onde d'amore (tema)_
 - 11:17 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
 - 11:20 📻 _Sigla · La profondità dell'amore_
@@ -2393,9 +2385,6 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 11:54 ♪ Il violoncello nella fortezza · _Anima italiana_ (2:50)
 - 11:57 𝄞 La statua piange · _Amore del nord_ (2:29)
 - 11:59 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
-
-**Pagine in onda**
-
 - 12:03 📻 _Sigla · Inno di Verdegrado_
 - 12:03 ♪ La porta aperta — Luis Fader · _Lo scrittore_ (2:52)
 - 12:06 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
@@ -2413,10 +2402,10 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 12:39 📻 _Sigla · Onde d'amore (tema)_
-- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
-- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
-- 12:56 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 12:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 12:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 12:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 12:54 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
 - 12:58 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
 
 **Mezzogiorno**
@@ -2441,7 +2430,7 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 - 13:48 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
 - 13:52 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
 - 13:55 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 13:58 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 13:58 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
 
 **Pomeriggio a tutto ritmo**
 
@@ -2608,9 +2597,9 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · Il segreto verde_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
 - 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 6»** (4:24)
@@ -3124,10 +3113,11 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · Penombra misteriosa_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
-- 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
-- 21:56 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 21:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 21:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 21:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 21:54 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
+- 21:55 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
 - 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (3:34)
 - 22:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
@@ -3449,10 +3439,10 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 12:39 📻 _Sigla · Inno di Verdegrado_
-- 12:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
-- 12:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 12:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
-- 12:56 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 12:40 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 1 di 2»** (5:22)
+- 12:45 𝄞 Cadono le foglie · _El misterio de los Fader_ (3:45)
+- 12:49 🎙 **Filosofia in onda: «Oltre i muri: come impariamo a riconoscerci · parte 2 di 2»** (4:52)
+- 12:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
 - 12:58 ♪ Amore di notte — Luis Fader · _Nuove canzoni_ (3:14)
 
 **Mezzogiorno**
@@ -3650,9 +3640,9 @@ Discoteca della stazione: 214 brani (130 canzoni, 84 strumentali), 11 h 47 min d
 **Filosofia in onda**
 
 - 21:39 📻 _Sigla · Onde d'amore (tema)_
-- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (replica) (6:35)
+- 21:40 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 1 di 2»** (6:35)
 - 21:46 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
-- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (replica) (5:45)
+- 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 ♪ Paper Fox — Waves of Love · _Nuove canzoni_ (3:43)
 
 **Momenti della storia**

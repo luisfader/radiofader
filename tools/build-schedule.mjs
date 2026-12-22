@@ -50,7 +50,16 @@ const intlPool = music.filter(t => !t.program && t.voice === "song" && !HOME.inc
 if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)) pool.push(t);
 // выпуски в фиксированное время (S.podcasts.fixed: [{id, days, at}]) — не в общей ротации
 // фиксированное время: выпуск (podcasts.fixed) или песня (music.fixed) — начинается ровно в срок
-const fixedPodcasts = (S.podcasts.fixed || []).flatMap(f => {
+// S.podcasts.rotations: [{at: ["12:40", "21:40"], episodes: [id…], startDate}] — выпуски передачи чередуются (Луис, 2026-12-23: «Filosofia in onda»).
+// В день n от startDate в час k звучит episodes[(n + k) % N]; в базовой неделе n — день недели (с понедельника).
+// Новый выпуск: добавить id в конец episodes.
+const rotationFixed = (S.podcasts.rotations || []).flatMap(r => {
+  const N = r.episodes.length, mod = n => ((n % N) + N) % N;
+  const dayN = wd => dated && wd === datedWeekday ? Math.round((Date.parse(date) - Date.parse(r.startDate)) / 864e5) : (wd + 6) % 7;
+  return [0, 1, 2, 3, 4, 5, 6].flatMap(wd => r.at.map((at, k) => ({ id: r.episodes[mod(dayN(wd) + k)], days: [wd], at, highlight: r.highlight })));
+});
+const rotationIds = (S.podcasts.rotations || []).flatMap(r => r.episodes);
+const fixedPodcasts = [...(S.podcasts.fixed || []), ...rotationFixed].flatMap(f => {
   const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
   if (!change) return [soundtrack && f.soundtrackAt ? { ...f, at: f.soundtrackAt } : f];
   // без moveTo — выпуск в этот день не звучит (Луис, 2026-12-18: в пт 23:00 вместо повтора «ангелов» — введение о Египте)
@@ -134,7 +143,7 @@ const pushFix = (items, fx, t, part, wd) => {
   }
   return t;
 };
-const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
+const eps = pods.filter(p => S.podcasts.langs.includes(p.lang) && !(S.podcasts.exclude || []).includes(p.id) && !rotationIds.includes(p.id) && !FIX.some(f => f.id === p.id)).map(splitEp);
 const bigMin = S.podcasts.bigEpisodeMin || 600;
 const bigEps = eps.filter(p => p.duration >= bigMin);
 const shortEps = eps.filter(p => p.duration < bigMin);

@@ -243,37 +243,23 @@
   "_noteExcludeAngeli": "Luis, 2026-12-20: dal 24 dicembre «Notte di Mistero» trasmette «Dalle lapidi d'Asia alla nascita della quarantena»; la puntata sugli angeli non entra in rotazione.",
   "_noteExcludeSquadra": "Luis, 2026-12-14: il podcast su «La squadra invincibile» va in onda solo ogni giorno alle 16:00 dal 15 al 20 dicembre (datedOverrides), non in rotazione.",
   "_noteExcludeVenezia": "Luis, 2026-12-18: «Venezia non è nata sull'acqua» va in onda solo nelle date di datedOverrides (18–21 dicembre), non in rotazione.",
-  "fixed": [
+  "rotations": [
    {
-    "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
-    "id": "filosofia-02-occidente-it",
-    "days": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
+    "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
+    "series": "Filosofia in onda",
+    "startDate": "2026-12-22",
+    "at": [
+     "12:40",
+     "21:40"
     ],
-    "at": "12:40",
-    "highlight": true
-   },
-   {
-    "id": "filosofia-02-occidente-it",
-    "days": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "at": "21:40",
     "highlight": true,
-    "rerun": true
-   },
+    "episodes": [
+     "filosofia-01-oltre-i-muri-it",
+     "filosofia-02-occidente-it"
+    ]
+   }
+  ],
+  "fixed": [
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-1-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [4], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-2-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [5], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-3-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [6], "at": "22:00", "highlight": true},
@@ -298,8 +284,6 @@
    {"id": "notte-di-mistero-11-vampiri-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [6], "at": "03:00", "highlight": true, "after": [{"type": "song", "id": "maschera-1-02-la-donna-nelle-ombre"}], "rerun": true},
    {"_note": "Luis, 2026-12-21: «Notte di Mistero», ottava puntata: «Settantotto carte nella notte», sui tarocchi (6:14), ogni martedì alle 23:00 MSK (prima assoluta martedì 22 dicembre), replica mercoledì alle 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 3:10) con «Mistero nelle tue lacrime» nel mezzo, poi «Il destino» e musica misteriosa fino a mezzanotte. Prende il posto della puntata sugli angeli.", "id": "notte-di-mistero-10-tarocchi-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [2], "at": "23:00", "highlight": true, "after": [{"type": "song", "id": "onde-1-05-il-destino"}]},
    {"id": "notte-di-mistero-10-tarocchi-it", "before": [{"type": "spot", "id": "spot-it-notte-di-mistero"}], "days": [3], "at": "03:00", "highlight": true, "after": [{"type": "song", "id": "onde-1-05-il-destino"}], "rerun": true},
-   {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "id": "filosofia-01-oltre-i-muri-it", "days": [3], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}]},
-   {"id": "filosofia-01-oltre-i-muri-it", "days": [5], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-01-otono-mendocino"}], "rerun": true},
    {
     "_note": "Luis, 2026-12-20: «Notte di Mistero», quarta puntata (dal 24 dicembre): «Dalle lapidi d'Asia alla nascita della quarantena» (10:16), ogni giovedì alle 23:00 MSK, replica venerdì 03:00. Prima la sigla di Alice; in due parti (taglio nella pausa a 4:01) con «La città insidiata» nel mezzo, poi «Melodia fantasma» e musica misteriosa fino a mezzanotte. Sostituisce la puntata sugli angeli.",
     "id": "notte-di-mistero-06-quarantena-it",
@@ -1145,7 +1129,7 @@
  ],
  "specials": [
   {
-   "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+   "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
    "days": [
     0,
     1,
@@ -1158,7 +1142,7 @@
    "from": "12:40",
    "to": "13:00",
    "name": "Filosofia in onda",
-   "desc": "Domande grandi, parole semplici: «Che cos'è davvero l'Occidente?», in due parti con «Le Ande» nel mezzo. Ogni giorno alle 12:40, replica alle 21:40.",
+   "desc": "Domande grandi, parole semplici. Ogni giorno alle 12:40 e alle 21:40 due puntate diverse, a rotazione, in due parti con la musica nel mezzo.",
    "moods": "EAF",
    "instrumental": 0.4,
    "podcasts": 0
@@ -1176,10 +1160,11 @@
    "from": "21:40",
    "to": "22:00",
    "name": "Filosofia in onda",
-   "desc": "Replica. Domande grandi, parole semplici: «Che cos'è davvero l'Occidente?», in due parti con «Le Ande» nel mezzo. Ogni giorno alle 12:40 e alle 21:40.",
+   "desc": "Domande grandi, parole semplici. Ogni giorno alle 12:40 e alle 21:40 due puntate diverse, a rotazione, in due parti con la musica nel mezzo.",
    "moods": "AEF",
    "instrumental": 0.4,
-   "podcasts": 0
+   "podcasts": 0,
+   "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00."
   },
   {"_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia». Prima puntata «L'assedio di Costantinopoli del 1453» (NotebookLM, 12:14), ogni mercoledì alle 22:00 MSK (prima assoluta mercoledì 23 dicembre), replica la domenica alle 22:00. In due parti (taglio nella pausa a 7:40) con «La città insidiata» (strumentale) nel mezzo, poi «Sotto la luna». Dura circa 20 minuti, non un'ora.", "days": [3], "from": "22:00", "to": "22:20", "name": "Momenti della storia", "desc": "Ogni mercoledì alle 22:00 un momento che ha cambiato il mondo: «L'assedio di Costantinopoli del 1453», in due parti con «La città insidiata» nel mezzo, poi «Sotto la luna».", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {"days": [0], "from": "22:00", "to": "22:20", "name": "Momenti della storia", "desc": "Replica: «L'assedio di Costantinopoli del 1453», in due parti con «La città insidiata» nel mezzo, poi «Sotto la luna».", "moods": "M", "instrumental": 0.6, "podcasts": 0},
@@ -1207,7 +1192,6 @@
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, prima puntata (capitoli 1–5). A Roma è finita la pasta, e un messaggio misterioso porta Marcella al Colosseo a mezzanotte, con una candela rossa. Domani la seconda puntata.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-23", "2026-12-26", "2026-12-29", "2027-01-01", "2027-01-04", "2027-01-07", "2027-01-10", "2027-01-13", "2027-01-16"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Oggi: «L'incubo di Marcella» di Roberto Fader, seconda puntata (capitoli 6–10): la Contessa Granita, la sfida del gelato, il Professor Bullone e la sfida della pizza.", "moods": "EA", "instrumental": 0.2, "podcasts": 0},
   {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "days": [0, 1, 2, 3, 4, 5, 6], "dates": ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30", "2027-01-02", "2027-01-05", "2027-01-08", "2027-01-11", "2027-01-14", "2027-01-17"], "from": "19:00", "to": "20:00", "name": "Radioromanzo", "desc": "Un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Ora in onda: «Antonio e il segreto di Roma» di Roberto Fader, un giallo tra i Musei Vaticani e Trastevere. Ogni tre giorni alle 19:00.", "moods": "AM", "instrumental": 0.5, "podcasts": 0},
-  {"_note": "Luis, 2026-12-19: nuovo programma «Filosofia in onda» (filosofia in italiano). Prima puntata «Oltre i muri: come impariamo a riconoscerci» (NotebookLM, 10:14): ogni mercoledì alle 11:00 MSK in «Pagine in onda», replica il venerdì alle 11:00; prima assoluta sabato 19 dicembre alle 17:00. In due parti (taglio nella pausa a 5:22) con «Cadono le foglie» nel mezzo, poi «Autunno mendocino».", "days": [3, 5], "from": "11:00", "to": "12:00", "name": "Filosofia in onda", "desc": "Domande grandi, parole semplici. Questa settimana: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo. Il mercoledì alle 11:00, replica il venerdì.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-19: prima assoluta di «Filosofia in onda», solo sabato 19 dicembre alle 17:00 MSK.", "days": [6], "dates": ["2026-12-19"], "from": "17:00", "to": "18:00", "name": "Filosofia in onda", "desc": "Prima assoluta! Il nuovo programma di filosofia di Onda alla Fader: «Oltre i muri: come impariamo a riconoscerci», in due parti con «Cadono le foglie» nel mezzo.", "moods": "L", "instrumental": 0.4, "podcasts": 0},
   {"_note": "Luis, 2026-12-18: «Notte di Mistero», speciale piramidi d'Egitto: repliche sabato 19 e domenica 20 dicembre alle 23:00 MSK (introduzione sull'Egitto con «Nel deserto», poi il podcast «Le piramidi di Giza» con «Miraggi»).", "days": [6, 0], "dates": ["2026-12-19", "2026-12-20"], "from": "23:00", "to": "24:00", "name": "Notte di Mistero", "desc": "Replica dello speciale sulle piramidi d'Egitto con Alice: l'introduzione con «Nel deserto», poi «Le piramidi di Giza, tra prove e misteri» con «Miraggi». Poi musica misteriosa fino a mezzanotte.", "moods": "M", "instrumental": 0.6, "podcasts": 0},
   {
@@ -1797,12 +1781,12 @@
  },
  "announcements": [
   {
-   "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
+   "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
    "from": "2026-12-22",
    "until": "2026-12-31",
    "kicker": "Filosofia in onda · Nuova puntata",
    "title": "Che cos'è davvero l'Occidente?",
-   "text": "La seconda puntata di «Filosofia in onda»: una parola che usiamo tutti, ma che cosa vuol dire davvero? Ogni giorno alle 12:40 e alle 21:40, dal 23 dicembre. Orari di Mosca."
+   "text": "La seconda puntata di «Filosofia in onda»: una parola che usiamo tutti, ma che cosa vuol dire davvero? Dal 23 dicembre «Filosofia in onda» torna ogni giorno alle 12:40 e alle 21:40, con le puntate a rotazione. Orari di Mosca."
   },
     {
       "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
