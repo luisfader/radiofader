@@ -1026,6 +1026,16 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/quijote-cordura/quijote-cordura-es-1.mp3"
   },
   {
+   "id": "el-cid-ley-y-mesura-es",
+   "lang": "es",
+   "series": "Mundo Literario",
+   "title": "El Cid del poema: ley y mesura",
+   "issue": "Mundo Literario · Episodio 3 · 23 de diciembre de 2026",
+   "duration": 304.17,
+   "desc": "El Cid Campeador del «Cantar de mio Cid»: un héroe de ley y mesura.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-cid/el-cid-es-1.mp3"
+  },
+  {
    "id": "mondo-letterario-01-guerra-e-pace-it",
    "lang": "it",
    "series": "Mondo letterario",

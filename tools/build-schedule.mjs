@@ -53,6 +53,9 @@ if (M.intlAllDay) for (const t of intlPool) if (!t.intlOnly && !pool.includes(t)
 // S.podcasts.rotations: [{at: ["12:40", "21:40"], episodes: [id…], startDate}] — выпуски передачи чередуются (Луис, 2026-12-23: «Filosofia in onda»).
 // В день n от startDate в час k звучит episodes[(n + k) % N]; в базовой неделе n — день недели (с понедельника).
 // Новый выпуск: добавить id в конец episodes.
+// r.step (по умолчанию 1) — на сколько выпусков сдвигается каждый день; step = at.length — выпуски идут строго подряд, эфир за эфиром.
+// r.dates: {"ГГГГ-ММ-ДД": [id…]} — выпуски этого дня вручную, по порядку r.at ([] — в этот день передачи нет).
+// r.afterByDay: {"3": [{type, id}]} — что звучит после последнего эфира дня в этот день недели. r.shows[id].min — длина передачи в сетке, мин (Луис, 2026-12-23: «Mundo Literario»).
 const rotationFixed = (S.podcasts.rotations || []).flatMap(r => {
   const N = r.episodes.length, mod = n => ((n % N) + N) % N;
   const dayN = wd => dated && wd === datedWeekday ? Math.round((Date.parse(date) - Date.parse(r.startDate)) / 864e5) : (wd + 6) % 7;
@@ -61,14 +64,21 @@ const rotationFixed = (S.podcasts.rotations || []).flatMap(r => {
   const extra = id => ({ ...(r.before && { before: r.before }), ...(r.shows?.[id]?.after && { after: r.shows[id].after }) });
   const nightEp = wd => r.episodes[mod(dated && wd === datedWeekday ? dayN(wd) - 1 : dayN((wd + 6) % 7))];
   return [0, 1, 2, 3, 4, 5, 6].flatMap(wd => [
-    ...r.at.map((at, k) => { const id = r.episodes[mod(dayN(wd) + k)]; return { id, days: [wd], at, highlight: r.highlight, ...extra(id) }; }),
+    ...r.at.flatMap((at, k) => {
+      const byDate = dated && wd === datedWeekday ? r.dates?.[date] : null;
+      const id = byDate ? byDate[k] : r.episodes[mod(dayN(wd) * (r.step || 1) + k)];
+      if (!id) return [];
+      const dayAfter = k === r.at.length - 1 ? r.afterByDay?.[wd] : null;
+      return [{ id, days: [wd], at, highlight: r.highlight, ...extra(id), ...(dayAfter && { after: [...(extra(id).after || []), ...dayAfter] }) }];
+    }),
     ...(r.rerunAt ? [{ id: nightEp(wd), days: [wd], at: r.rerunAt, highlight: r.highlight, rerun: true, ...extra(nightEp(wd)) }] : []),
   ]);
 });
 // r.part — передача в сетке дня: {to, rerunTo, name, desc, rerunDesc, …}; {show} = shows[id].desc выпуска этого дня
 const rotationSpecials = (S.podcasts.rotations || []).filter(r => r.part).flatMap(r => rotationFixed.filter(f => r.episodes.includes(f.id)).map(f => {
   const { to, rerunTo, desc, rerunDesc, ...part } = r.part;
-  return { ...part, days: f.days, from: f.at, to: f.rerun ? rerunTo : to, desc: (f.rerun ? rerunDesc : desc).replace("{show}", r.shows[f.id].desc) };
+  const min = r.shows[f.id].min, end = min && +f.at.slice(0, 2) * 60 + +f.at.slice(3) + min;
+  return { ...part, days: f.days, from: f.at, to: f.rerun ? rerunTo : end ? `${String(Math.floor(end / 60)).padStart(2, "0")}:${String(end % 60).padStart(2, "0")}` : to, desc: (f.rerun ? rerunDesc : desc).replace("{show}", r.shows[f.id].desc) };
 }));
 const rotationIds = (S.podcasts.rotations || []).flatMap(r => r.episodes);
 const fixedPodcasts = [...(S.podcasts.fixed || []), ...rotationFixed].flatMap(f => {
