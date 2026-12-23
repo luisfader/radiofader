@@ -3,6 +3,138 @@
  "source": "litmir/index.html (PODCASTS)",
  "episodes": [
   {
+   "id": "krepost-v-polumrake-audioroman-01-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 1 и 2",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 1372.18,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 1 «Станция „Облачко“» и глава 2 «Дорога в Вердеград». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-01-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-02-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 3 и 4",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 1619.08,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 3 «Ночная мелодия» и глава 4 «Утро Вердеграда». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-03-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-03-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 5 и 6",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 1875.02,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 5 «Крепость в полумраке» и глава 6 «Город под тенями». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-05-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-04-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 7 и 8",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 2064.56,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 7 «Волны любви» и глава 8 «Возвращение лиса». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-07-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-05-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 9 и 10",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 1907.19,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 9 «Книга, которой не было» и глава 10 «Королева Вердеграда». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-09-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-06-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 11 и 12",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 1782.84,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 11 «Свет за пределами Вердеграда» и глава 12 «Тишина, которая слишком похожа на счастье». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-11-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-07-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 13 и 14",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 2423.67,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 13 «Человек за рулём» и глава 14 «Первая трещина». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-13-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-08-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 15 и 16",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 2084.86,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 15 «Музыка в плену» и глава 16 «Автобус для спасения». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-15-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-09-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 17 и 18",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 2908.76,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 17 «Мелодия, которая нашла дорогу» и глава 18 «Душа, которая услышала музыку». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-17-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-10-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 19 и 20",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 2476.74,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 19 «Тревожное предупреждение» и глава 20 «Мелодия повиновения». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-19-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-11-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: главы 21 и 22",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 3471.95,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 21 «Город без сердца» и глава 22 «Последний план». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-21-1.mp3"
+  },
+  {
+   "id": "krepost-v-polumrake-audioroman-12-ru",
+   "lang": "ru",
+   "series": "Аудиороман",
+   "title": "Крепость в полумраке: глава 23 и эпилог",
+   "issue": "Роман Роберта Фадера из цикла «Волны любви», прочитанный целиком",
+   "novel": "volny-lyubvi-krepost",
+   "duration": 3642.82,
+   "desc": "«Волны любви. Крепость в полумраке» Роберта Фадера: глава 23 «Волны любви» и эпилог «Мелодия, которую нельзя забыть». Между частями — песни и инструменталы «Волн любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/krepost-v-polumrake/krepost-v-polumrake-23-1.mp3"
+  },
+  {
    "id": "a-man-from-the-future-novel-1-en",
    "lang": "en",
    "series": "Novels",
