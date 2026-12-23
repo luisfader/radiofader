@@ -1133,6 +1133,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/el-cid/el-cid-es-1.mp3"
   },
   {
+   "id": "mitos-origen-america-es",
+   "lang": "es",
+   "series": "Mundo Literario",
+   "title": "Los mitos de origen de América",
+   "issue": "Mundo Literario · Episodio 5 · 25 de diciembre de 2026",
+   "duration": 591.0,
+   "desc": "Los mitos de origen de América: cómo contaron los pueblos del continente el comienzo del mundo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-origen-america/mitos-origen-america-es-1.mp3"
+  },
+  {
    "id": "mondo-letterario-01-guerra-e-pace-it",
    "lang": "it",
    "series": "Mondo letterario",

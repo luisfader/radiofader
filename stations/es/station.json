@@ -402,6 +402,7 @@
    "mitos-eslavos-taiga-es",
    "quijote-cordura-es",
    "el-cid-ley-y-mesura-es",
+   "mitos-origen-america-es",
    "martin-fierro-es",
    "martin-fierro-matrero-es"
   ],
@@ -989,6 +990,22 @@
      "dikij-1-01-moja-tajna"
     ]
    },
+   "mitos-origen-america-es": {
+    "_note": "Luis, 2026-12-23: «Los mitos de origen de América» — 2 partes cortadas en una pausa (5:18); entre partes «Los Andes».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-origen-america/mitos-origen-america-es-1.mp3",
+      "duration": 317.65
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-origen-america/mitos-origen-america-es-2.mp3",
+      "duration": 273.35
+     }
+    ],
+    "between": [
+     "misterio-1-04-los-andes"
+    ]
+   },
    "el-cid-ley-y-mesura-es": {
     "_note": "Luis, 2026-12-23: «El Cid del poema: ley y mesura» — 2 partes cortadas en una pausa (2:12); entre partes «La fortaleza en la penumbra».",
     "parts": [
@@ -1008,7 +1025,7 @@
   },
   "rotations": [
    {
-    "_note": "Luis, 2026-12-23: «Mundo Literario» sale todos los días a las 11:00 y a las 21:00 MSK y los episodios rotan: van uno detrás del otro, emisión por emisión, sin sacar ninguno; el episodio de la noche no se repite a la mañana siguiente y cada uno va cambiando de hora (step 3 con 4 episodios). Martín Fierro sigue además en «Tradición» (Luis). EPISODIO NUEVO: sumar su id al final de `episodes`, con su línea en `shows` (min = minutos en la grilla), podcasts.split, exclude y catalog/podcasts.json. Miércoles y jueves «La clase de español» de las 21:03 suena justo después del programa. El Quijote se estrena el jueves 24 a las 21:00 (dates).",
+    "_note": "Luis, 2026-12-23: «Mundo Literario» sale todos los días a las 11:00 y a las 21:00 MSK y los episodios rotan: van uno detrás del otro, emisión por emisión, sin sacar ninguno; el episodio de la noche no se repite a la mañana siguiente y cada uno va cambiando de hora (step 3, revisado con 5 episodios). Martín Fierro sigue además en «Tradición» (Luis). EPISODIO NUEVO: sumar su id al final de `episodes`, con su línea en `shows` (min = minutos en la grilla), podcasts.split, exclude y catalog/podcasts.json. Miércoles y jueves «La clase de español» de las 21:03 suena justo después del programa. El Quijote se estrena el jueves 24 a las 21:00 (dates).",
     "series": "Mundo Literario",
     "startDate": "2026-12-21",
     "step": 3,
@@ -1019,9 +1036,10 @@
     "highlight": true,
     "episodes": [
      "quijote-cordura-es",
-     "tolstoi-guerra-y-paz-es",
      "martin-fierro-matrero-es",
-     "el-cid-ley-y-mesura-es"
+     "el-cid-ley-y-mesura-es",
+     "mitos-origen-america-es",
+     "tolstoi-guerra-y-paz-es"
     ],
     "dates": {
      "2026-12-17": [],
@@ -1072,6 +1090,10 @@
      "martin-fierro-matrero-es": {
       "min": 15,
       "desc": "Martín Fierro, del matrero al símbolo patrio"
+     },
+     "mitos-origen-america-es": {
+      "min": 15,
+      "desc": "los mitos de origen de América"
      },
      "el-cid-ley-y-mesura-es": {
       "min": 10,
@@ -1762,10 +1784,18 @@
    "untilTime": "21:40"
   },
   {
+   "_note": "Luis, 2026-12-23: estreno de «Los mitos de origen de América» en «Mundo Literario» (vie 25 21:00 MSK).",
+   "kicker": "Estreno · Mundo Literario",
+   "title": "Los mitos de origen de América",
+   "text": "Episodio nuevo del programa de literatura de Radio Fader. Estreno el viernes 25 a las 21:00 (hora de Vinogrado); después sigue en la rotación diaria, a las 11:00 y a las 21:00. Entre partes, «Los Andes».",
+   "from": "2026-12-24",
+   "until": "2026-12-30"
+  },
+  {
    "_note": "Luis, 2026-12-23: estreno del episodio 3 de «Mundo Literario» (mié 23 21:00 MSK) y programa diario.",
    "kicker": "Mundo Literario · ahora todos los días",
    "title": "El Cid del poema: ley y mesura",
-   "text": "El héroe del «Cantar de mio Cid» llega al programa de literatura de Radio Fader. Estreno el miércoles 23 a las 21:00 (hora de Vinogrado). Desde ahora, Mundo Literario sale todos los días a las 11:00 y a las 21:00, y se turnan el Cid, Tolstói, el Quijote y Martín Fierro.",
+   "text": "El héroe del «Cantar de mio Cid» llega al programa de literatura de Radio Fader. Estreno el miércoles 23 a las 21:00 (hora de Vinogrado). Desde ahora, Mundo Literario sale todos los días a las 11:00 y a las 21:00, y los episodios se van turnando.",
    "from": "2026-12-23",
    "until": "2026-12-30"
   },
