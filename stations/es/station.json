@@ -36,6 +36,12 @@
   "2026-12-21": {
    "_note": "«Mundo Literario»: Tolstói a las 11:00 y a las 21:00 (podcasts.rotations → dates)."
   },
+  "2026-12-23": {
+   "_note": "Luis, 2026-12-23: «Verbos reflexivos» (audio de Luis, 19 min, llevado a −18 LUFS), solo hoy a las 16:00 MSK, en cinco bloques cortados en pausas largas, con instrumentales de «El misterio de los Fader» entre bloques. Termina a las 16:31.",
+   "podcastsAdd": [
+    {"id": "verbos-reflexivos-es", "at": "16:00", "highlight": true}
+   ]
+  },
   "2026-12-24": {
    "_note": "«Mundo Literario»: Tolstói a las 11:00 y estreno del Quijote a las 21:00 (podcasts.rotations → dates)."
   }
@@ -398,6 +404,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "verbos-reflexivos-es",
    "tolstoi-guerra-y-paz-es",
    "mitos-eslavos-taiga-es",
    "quijote-cordura-es",
@@ -461,6 +468,7 @@
    }
   ],
   "split": {
+   "verbos-reflexivos-es": {"_note": "Luis, 2026-12-23: «Verbos reflexivos» (audio de Luis, 19 min, llevado a −18 LUFS), solo hoy a las 16:00 MSK, en cinco bloques cortados en pausas largas, con instrumentales de «El misterio de los Fader» entre bloques. Termina a las 16:31.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-1.mp3", "duration": 194.98}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-2.mp3", "duration": 312.92}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-3.mp3", "duration": 263.6}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-4.mp3", "duration": 195.24}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-5.mp3", "duration": 160.68}], "between": ["misterio-1-09-buen-despertar", "misterio-1-07-susurros-vespertinos", "misterio-1-18-al-dia-siguiente", "misterio-1-15-aquella-vez"]},
    "misterio-fader-novela-1-es": {
     "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.",
     "partLabel": "parte",
@@ -1449,6 +1457,7 @@
  },
  "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción.",
  "specials": [
+  {"_note": "Luis, 2026-12-23: «Verbos reflexivos» (audio de Luis, 19 min, llevado a −18 LUFS), solo hoy a las 16:00 MSK, en cinco bloques cortados en pausas largas, con instrumentales de «El misterio de los Fader» entre bloques. Termina a las 16:31.", "days": [3], "dates": ["2026-12-23"], "from": "16:00", "to": "16:32", "name": "La clase de español", "desc": "«Verbos reflexivos»: la clase en cinco bloques, con música instrumental de «El misterio de los Fader» entre bloque y bloque.", "moods": "E", "instrumental": 0.6, "podcasts": 0},
   {"_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.", "days": [3], "from": "22:00", "to": "23:00", "name": "Audionovela", "desc": "«El misterio de los Fader» de Roberto Fader, leída por Elena y Tomás con las canciones de la novela. Hoy, primera entrega (prólogo y capítulos 1–7): Luis se hizo rico y vuelve a Mendoza con Natalia. En el centro buscan una reina de la Vendimia, y por las acequias flota un maletín. Mañana, la segunda entrega.", "moods": "LA", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.", "days": [4], "from": "22:00", "to": "23:00", "name": "Audionovela", "desc": "«El misterio de los Fader» de Roberto Fader, leída por Elena y Tomás con las canciones de la novela. Hoy, segunda entrega (capítulos 8–16): La cena de los guantes negros, la finca de los sueños, Karl y su pesadilla, y una mañana en los viñedos. Mañana, la tercera entrega.", "moods": "LA", "instrumental": 0.1, "podcasts": 0},
   {"_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.", "days": [5], "from": "22:00", "to": "23:00", "name": "Audionovela", "desc": "«El misterio de los Fader» de Roberto Fader, leída por Elena y Tomás con las canciones de la novela. Hoy, tercera entrega (capítulos 17–24): La protesta en la finca, la ira de Karl, las uvas que brillan, las ruinas de Cacheuta y la entrevista en Canal 9. Mañana, la cuarta entrega.", "moods": "LA", "instrumental": 0.1, "podcasts": 0},

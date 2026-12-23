@@ -1581,6 +1581,16 @@
    "duration": 1434.17,
    "desc": "Блуждающие континенты и затонувшие острова. Под рассказ тихо звучит таинственная музыка Луиса Фадера, а между тремя частями — «Северный остров» и «Миражи».",
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/kontinenty/bluzhdayushchie-kontinenty-ru-1.mp3"
+  },
+  {
+   "id": "verbos-reflexivos-es",
+   "lang": "es",
+   "series": "La clase de español",
+   "title": "Verbos reflexivos",
+   "issue": "La clase de español · 23 de diciembre de 2026",
+   "duration": 1127.42,
+   "desc": "«Verbos reflexivos»: la clase en cinco bloques, con música instrumental de «El misterio de los Fader» entre bloque y bloque.",
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-1.mp3"
   }
  ]
 }
