@@ -7128,6 +7128,24 @@
    "program": "notte-di-mistero",
    "duration": 183.36,
    "src": "https://luisfader.github.io/radiofader/audio/music/tarot/22-energiya-rebyonka.mp3"
+  },
+  {
+   "id": "ru-new-ptitsa-na-bashne",
+   "title": "Птица на башне",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 168,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/ptitsa-na-bashne.mp3"
   }
  ],
  "blocked": [
