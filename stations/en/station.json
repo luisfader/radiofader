@@ -710,6 +710,7 @@
   }
  ],
  "timeNote": "Moscow time",
+ "announcementBoards": [{"id": "shows", "title": "Shows and stories"}],
  "announcements": [
   {
    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude. En Anuncios mientras está al aire.",
@@ -750,6 +751,7 @@
   },
   {
    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude.",
+   "board": "shows",
    "from": "2026-12-22",
    "until": "2027-01-17",
    "kicker": "New · Audio novel · every day at 19:00",
@@ -782,11 +784,18 @@
    "linkText": "Download the lesson materials (PDF) →"
   },
   {
+   "board": "shows",
    "kicker": "New station",
    "title": "Welcome to Fader Waves",
    "text": "Radio Fader in English: songs in English, instrumentals from all of Luis Fader's worlds, and Kate's English lesson every day at 12:00 and 20:00 Moscow time.",
    "from": "2026-12-19",
-   "until": "2026-12-31"
+   "until": "2026-12-31",
+   "image": {
+    "src": "art/fader-waves.webp",
+    "alt": "A traveller with a backpack looks at a time machine.",
+    "width": 960,
+    "height": 640
+   }
   }
  ],
  "_noteNightsToDream": "Luis, 2026-12-19: programa «Noches para soñar» (Nights to Dream), jazz para la noche: todos los días 22:00–23:00 MSK (hora elegida por Claude). Abre con la pista del programa (program \"nights-to-dream\"): «The Moon Goes On and On», «Rich in Love» e «In the Night of My Insomnia», que además suena en la rotación (rotateProgramTracks). Jazz nuevo: otra pista con program \"nights-to-dream\" en catalog/extra.json + music.json (y en rotateProgramTracks si también va en rotación).",

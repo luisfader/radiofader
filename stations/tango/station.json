@@ -549,8 +549,10 @@
  ],
  "_noteTradicion": "Luis, 2026-12-17: «Tradición», programa de folklore argentino, todos los días 18:00 MSK (hora elegida por Claude). Abre con la pista del programa (track.program = \"tradicion\"; hoy «Ay, Mendoza», «La sangre tiene un río» , «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata», folklore cuyano, audio/music/programs/, suenan seguidas), que no suena en la rotación; después vuelve el tango. Tema nuevo: otra pista con program \"tradicion\" en catalog/extra.json + music.json y cambiar desc.",
  "_noteAnnouncements": "Luis, 2026-12-20: anuncios con las ilustraciones de «Tradición» (tango/art/tradicion-*.webp), todos los días y todo el día. Las mismas imágenes salen en el estudio solo durante «Tradición» (tango/illustrations.js, por tema).",
+ "announcementBoards": [{"id": "programas", "title": "Programas"}, {"id": "tangos", "title": "Tangos nuevos"}],
  "announcements": [
   {
+   "board": "programas",
    "kicker": "Programa · todos los días · 18:00",
    "title": "Tradición",
    "text": "Folklore argentino en Radio Tango: todos los días a las 18:00, cinco canciones de Cuyo al calor del fogón. Después, vuelve el tango.",
@@ -562,6 +564,7 @@
    }
   },
   {
+   "board": "programas",
    "kicker": "Tradición · 18:00",
    "title": "Cinco canciones de Cuyo",
    "text": "«Ay, Mendoza», «La sangre tiene un río», «Zorito, Zorito», «Las dos reinas» y «Corazón de hojalata». La tonada se canta a dúo, con guitarras y requinto, y se despide con el cogollo.",
@@ -573,6 +576,7 @@
    }
   },
   {
+   "board": "tangos",
    "kicker": "Nuevo en Radio Tango",
    "title": "Tango argentino",
    "text": "Once tangos nuevos suenan todo el día: «Regreso a Buenos Aires», «Natalia la rusa», «Mujer misteriosa», «Tango de piedra», «Abuelo Roberto» y más.",
@@ -584,6 +588,7 @@
    }
   },
   {
+   "board": "programas",
    "kicker": "Programa · todos los días · 20:00 y 01:00",
    "title": "Electrotango",
    "text": "Media hora en la que el bandoneón se cruza con los beats: «Bailamos en la niebla», «La vieja pirata», «Control de tu universo» y más.",
