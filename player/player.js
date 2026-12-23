@@ -359,7 +359,7 @@
   // recuadro de anuncios rotativos debajo de «A continuación» (player/announcements.js)
   window.RadioFader = { S, get G() { return G; }, dayOf, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc };
   const an = document.createElement("script");
-  an.src = new URL("announcements.js?v=20261219faderwaves", here).href;
+  an.src = new URL("announcements.js?v=20261223contador", here).href;
   document.head.appendChild(an);
 
   // «Эта музыка из романа…»: enlaces a la novela cuando suena su música (player/novel-links.js)
