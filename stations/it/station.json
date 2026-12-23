@@ -154,7 +154,7 @@
     "days": [
      2
     ],
-    "at": "17:00"
+    "at": "16:55"
    },
    {
     "id": "it-new-amore-d-inverno",
@@ -300,6 +300,8 @@
   "fixed": [
    {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "id": "silenzi-bibbia-it", "days": [1, 2, 3, 4, 5], "at": "10:40", "highlight": true},
    {"id": "silenzi-bibbia-it", "days": [0, 6], "at": "10:35", "highlight": true},
+   {"_note": "Luis, 2026-12-23: «con repeticiones»: repliche ogni giorno alle 17:05 e alle 02:10 MSK (orari scelti da Claude in spazi liberi).", "id": "silenzi-bibbia-it", "days": [0, 1, 2, 3, 4, 5, 6], "at": "17:05", "highlight": true},
+   {"id": "silenzi-bibbia-it", "days": [0, 1, 2, 3, 4, 5, 6], "at": "02:10", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-1-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [4], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-2-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [5], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-3-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [6], "at": "22:00", "highlight": true},
@@ -1109,6 +1111,8 @@
  "specials": [
   {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "days": [1, 2, 3, 4, 5], "from": "10:40", "to": "11:05", "name": "I silenzi che tengono viva la Bibbia", "desc": "Un podcast sulla Bibbia, in tre parti con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo.", "moods": "EA", "instrumental": 0.4, "podcasts": 0},
   {"days": [0, 6], "from": "10:35", "to": "11:00", "name": "I silenzi che tengono viva la Bibbia", "desc": "Un podcast sulla Bibbia, in tre parti con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo.", "moods": "EA", "instrumental": 0.4, "podcasts": 0},
+  {"days": [0, 1, 2, 3, 4, 5, 6], "from": "17:05", "to": "17:30", "name": "I silenzi che tengono viva la Bibbia", "desc": "Replica: un podcast sulla Bibbia, in tre parti con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo.", "moods": "EA", "instrumental": 0.4, "podcasts": 0},
+  {"days": [0, 1, 2, 3, 4, 5, 6], "from": "02:10", "to": "02:35", "name": "I silenzi che tengono viva la Bibbia", "desc": "Replica: un podcast sulla Bibbia, in tre parti con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo.", "moods": "MLA", "instrumental": 0.4, "podcasts": 0},
   {
    "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
    "days": [
@@ -1724,7 +1728,7 @@
   }
  },
  "announcements": [
-  {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "from": "2026-12-23", "until": "2026-12-31", "kicker": "Ogni giorno alle 10:40 · Novità", "title": "I silenzi che tengono viva la Bibbia", "text": "Un nuovo podcast sulla Bibbia, in tre parti con la musica nel mezzo. Ogni giorno alle 10:40; sabato e domenica alle 10:35. Orari di Mosca."},
+  {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "from": "2026-12-23", "until": "2026-12-31", "kicker": "Ogni giorno alle 10:40 · Novità", "title": "I silenzi che tengono viva la Bibbia", "text": "Un nuovo podcast sulla Bibbia, in tre parti con la musica nel mezzo. Ogni giorno alle 10:40 (sabato e domenica alle 10:35), in replica alle 17:05 e, di notte, alle 02:10. Orari di Mosca."},
   {
    "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
    "from": "2026-12-22",
