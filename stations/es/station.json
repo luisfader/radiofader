@@ -1739,11 +1739,99 @@
   }
  },
  "_tzNote": "Luis, 2026-12-09: la radio usa la hora de Moscú (sus alumnos son rusos), que en la página se llama «hora de Vinogrado» (ciudad inventada por Luis; Vinogrado es SOLO para la hora). La radio sigue transmitiendo desde Mendoza: «Desde Mendoza, con amor para todo el mundo · hora de Vinogrado». Toda la grilla (franjas, specials, featured, fixed, spots) está en hora de Moscú.",
+ "announcementBoards": [{"id": "mundo", "title": "Mundo Literario"}, {"id": "programas", "title": "Programas"}, {"id": "pesada", "title": "La hora pesada"}],
  "announcements": [
-  {"_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.", "from": "2026-12-22", "until": "2027-01-17", "kicker": "Audionovela · Estreno miércoles 23", "title": "«El misterio de los Fader», completa, a las 22:00", "text": "Un maletín en las acequias, una reina que vino de Moscú, uvas que brillan y un zorro que sabe demasiado. La novela de Roberto Fader, leída por Elena y Tomás, con su banda sonora de fondo y las canciones entre capítulos. Desde el miércoles 23 de diciembre a las 22:00 (hora de Vinogrado), en seis entregas: miércoles, jueves, viernes, sábado, lunes y martes. Todas las semanas vuelve a empezar.", "image": {"src": "art/el-misterio-de-los-fader.jpg", "alt": "La tapa de «El misterio de los Fader» de Roberto Fader.", "width": 600, "height": 852}, "link": "https://luisfader.github.io/litmir/#/audionovelas", "linkText": "Escuchala también en LitFader"},
-  {"_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude. En Anuncios, el link mientras está al aire.", "onAir": ["misterio-fader-novela-1-es~1", "misterio-fader-novela-1-es~2", "misterio-fader-novela-1-es~3", "misterio-fader-novela-1-es~4", "misterio-fader-novela-1-es~5", "misterio-fader-novela-1-es~6", "misterio-fader-novela-1-es~7", "misterio-fader-novela-1-es~8", "misterio-fader-novela-2-es~1", "misterio-fader-novela-2-es~2", "misterio-fader-novela-2-es~3", "misterio-fader-novela-2-es~4", "misterio-fader-novela-2-es~5", "misterio-fader-novela-2-es~6", "misterio-fader-novela-2-es~7", "misterio-fader-novela-2-es~8", "misterio-fader-novela-2-es~9", "misterio-fader-novela-3-es~1", "misterio-fader-novela-3-es~2", "misterio-fader-novela-3-es~3", "misterio-fader-novela-3-es~4", "misterio-fader-novela-3-es~5", "misterio-fader-novela-3-es~6", "misterio-fader-novela-3-es~7", "misterio-fader-novela-3-es~8", "misterio-fader-novela-4-es~1", "misterio-fader-novela-4-es~2", "misterio-fader-novela-4-es~3", "misterio-fader-novela-4-es~4", "misterio-fader-novela-4-es~5", "misterio-fader-novela-4-es~6", "misterio-fader-novela-4-es~7", "misterio-fader-novela-4-es~8", "misterio-fader-novela-4-es~9", "misterio-fader-novela-4-es~10", "misterio-fader-novela-4-es~11", "misterio-fader-novela-5-es~1", "misterio-fader-novela-5-es~2", "misterio-fader-novela-5-es~3", "misterio-fader-novela-5-es~4", "misterio-fader-novela-5-es~5", "misterio-fader-novela-5-es~6", "misterio-fader-novela-5-es~7", "misterio-fader-novela-5-es~8", "misterio-fader-novela-5-es~9", "misterio-fader-novela-5-es~10", "misterio-fader-novela-5-es~11", "misterio-fader-novela-6-es~1", "misterio-fader-novela-6-es~2", "misterio-fader-novela-6-es~3", "misterio-fader-novela-6-es~4", "misterio-fader-novela-6-es~5", "misterio-fader-novela-6-es~6", "misterio-fader-novela-6-es~7", "misterio-fader-novela-6-es~8"], "kicker": "Está sonando · Audionovela", "title": "«El misterio de los Fader» de Roberto Fader", "text": "Luis y Natalia viajan de Moscú a Mendoza y se encuentran con un secreto de familia: un elixir, una maldición y un antepasado que no se murió. Todos los capítulos están también en LitFader, gratis.", "image": {"src": "art/el-misterio-de-los-fader.jpg", "alt": "La tapa de «El misterio de los Fader» de Roberto Fader.", "width": 600, "height": 852}, "link": "https://luisfader.github.io/litmir/#/audionovelas", "linkText": "Escuchala también en LitFader"},
+  {
+   "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.",
+   "board": "programas",
+   "from": "2026-12-22",
+   "until": "2027-01-17",
+   "kicker": "Audionovela · Estreno miércoles 23",
+   "title": "«El misterio de los Fader», completa, a las 22:00",
+   "text": "Un maletín en las acequias, una reina que vino de Moscú, uvas que brillan y un zorro que sabe demasiado. La novela de Roberto Fader, leída por Elena y Tomás, con su banda sonora de fondo y las canciones entre capítulos. Desde el miércoles 23 de diciembre a las 22:00 (hora de Vinogrado), en seis entregas: miércoles, jueves, viernes, sábado, lunes y martes. Todas las semanas vuelve a empezar.",
+   "image": {
+    "src": "art/el-misterio-de-los-fader.jpg",
+    "alt": "La tapa de «El misterio de los Fader» de Roberto Fader.",
+    "width": 600,
+    "height": 852
+   },
+   "link": "https://luisfader.github.io/litmir/#/audionovelas",
+   "linkText": "Escuchala también en LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude. En Anuncios, el link mientras está al aire.",
+   "onAir": [
+    "misterio-fader-novela-1-es~1",
+    "misterio-fader-novela-1-es~2",
+    "misterio-fader-novela-1-es~3",
+    "misterio-fader-novela-1-es~4",
+    "misterio-fader-novela-1-es~5",
+    "misterio-fader-novela-1-es~6",
+    "misterio-fader-novela-1-es~7",
+    "misterio-fader-novela-1-es~8",
+    "misterio-fader-novela-2-es~1",
+    "misterio-fader-novela-2-es~2",
+    "misterio-fader-novela-2-es~3",
+    "misterio-fader-novela-2-es~4",
+    "misterio-fader-novela-2-es~5",
+    "misterio-fader-novela-2-es~6",
+    "misterio-fader-novela-2-es~7",
+    "misterio-fader-novela-2-es~8",
+    "misterio-fader-novela-2-es~9",
+    "misterio-fader-novela-3-es~1",
+    "misterio-fader-novela-3-es~2",
+    "misterio-fader-novela-3-es~3",
+    "misterio-fader-novela-3-es~4",
+    "misterio-fader-novela-3-es~5",
+    "misterio-fader-novela-3-es~6",
+    "misterio-fader-novela-3-es~7",
+    "misterio-fader-novela-3-es~8",
+    "misterio-fader-novela-4-es~1",
+    "misterio-fader-novela-4-es~2",
+    "misterio-fader-novela-4-es~3",
+    "misterio-fader-novela-4-es~4",
+    "misterio-fader-novela-4-es~5",
+    "misterio-fader-novela-4-es~6",
+    "misterio-fader-novela-4-es~7",
+    "misterio-fader-novela-4-es~8",
+    "misterio-fader-novela-4-es~9",
+    "misterio-fader-novela-4-es~10",
+    "misterio-fader-novela-4-es~11",
+    "misterio-fader-novela-5-es~1",
+    "misterio-fader-novela-5-es~2",
+    "misterio-fader-novela-5-es~3",
+    "misterio-fader-novela-5-es~4",
+    "misterio-fader-novela-5-es~5",
+    "misterio-fader-novela-5-es~6",
+    "misterio-fader-novela-5-es~7",
+    "misterio-fader-novela-5-es~8",
+    "misterio-fader-novela-5-es~9",
+    "misterio-fader-novela-5-es~10",
+    "misterio-fader-novela-5-es~11",
+    "misterio-fader-novela-6-es~1",
+    "misterio-fader-novela-6-es~2",
+    "misterio-fader-novela-6-es~3",
+    "misterio-fader-novela-6-es~4",
+    "misterio-fader-novela-6-es~5",
+    "misterio-fader-novela-6-es~6",
+    "misterio-fader-novela-6-es~7",
+    "misterio-fader-novela-6-es~8"
+   ],
+   "kicker": "Está sonando · Audionovela",
+   "title": "«El misterio de los Fader» de Roberto Fader",
+   "text": "Luis y Natalia viajan de Moscú a Mendoza y se encuentran con un secreto de familia: un elixir, una maldición y un antepasado que no se murió. Todos los capítulos están también en LitFader, gratis.",
+   "image": {
+    "src": "art/el-misterio-de-los-fader.jpg",
+    "alt": "La tapa de «El misterio de los Fader» de Roberto Fader.",
+    "width": 600,
+    "height": 852
+   },
+   "link": "https://luisfader.github.io/litmir/#/audionovelas",
+   "linkText": "Escuchala también en LitFader"
+  },
   {
    "_note": "Luis, 2026-12-21: estreno de «Destruyesueños» y de «La hora pesada» el sáb 26-dic 20:00 MSK. Se muestra del 22-dic al 2-ene; desde el 27 cambia el texto.",
+   "board": "pesada",
    "kicker": "Estreno · sábado 20:00",
    "title": "«Destruyesueños» — Proyecto R",
    "text": "El tema más pesado de Proyecto R se estrena este sábado 26 a las 20:00 (hora de Vinogrado) y abre la primera «La hora pesada»: una hora de rock con guitarras al frente y nada de baladas, todos los sábados.",
@@ -1753,6 +1841,7 @@
   },
   {
    "_note": "Luis, 2026-12-21: «La hora pesada» sábados 20:00 MSK. Del 27-dic al 9-ene.",
+   "board": "pesada",
    "kicker": "Todos los sábados · 20:00",
    "title": "La hora pesada",
    "text": "Una hora de rock y de lo más pesado de Radio Fader, después del Soundtrack. Abre siempre con «Destruyesueños» de Proyecto R (hora de Vinogrado).",
@@ -1760,40 +1849,8 @@
    "until": "2027-01-09"
   },
   {
-   "_note": "Luis, 2026-12-12: anuncio del estreno de «Mañana de invierno» (todas las mañanas a las 07:30 y 10:30 MSK). Se muestra del 13 al 19-dic inclusive.",
-   "kicker": "Estreno · todas las mañanas",
-   "title": "«Mañana de invierno» — Frío diciembre",
-   "text": "Afuera nieva, adentro hay penumbra rosa y nadie tiene apuro. El tema nuevo de Frío diciembre se estrena este domingo 13 de diciembre: sonará todas las mañanas a las 07:30 y a las 10:30 (hora de Vinogrado).",
-   "from": "2026-12-13",
-   "until": "2026-12-19"
-  },
-  {
-   "_note": "Luis, 2026-12-12: anuncio de «La clase de español» de hoy sábado 12 a las 21:30 MSK (datedOverrides). Solo hoy.",
-   "kicker": "Hoy · 21:30",
-   "title": "La clase de español: «Un día normal de Natalia»",
-   "text": "Hoy a las 21:30 (hora de Vinogrado), Silvana explica las preposiciones (en casa, por la mañana, a veces, de… a…) y lee el texto párrafo por párrafo; Irina traduce al ruso. ¡No te la pierdas!",
-   "from": "2026-12-12",
-   "until": "2026-12-12"
-  },
-  {
-   "_note": "Luis, 2026-12-11: anuncio del tema nuevo «La cumbia de combate». Se muestra hasta el 18-dic inclusive.",
-   "kicker": "Tema nuevo",
-   "title": "«La cumbia de combate» — Los Salvajes de Las Heras",
-   "text": "Ya suena en Radio Fader la cumbia nueva de Los Salvajes de Las Heras: acá la única arma es el paso de baile y el único combate es en la pista. ¡Subí el volumen y a bailar!",
-   "from": "2026-12-11",
-   "until": "2026-12-18"
-  },
-  {
-   "_note": "Luis, 2026-12-17: estreno de «Mundo Literario» (jue 17 21:00, se repite lun 21-dic 11:00 y 21:00 MSK). Hasta la última emisión del lunes.",
-   "kicker": "Estreno · Mundo Literario",
-   "title": "Tolstói detrás de «Guerra y paz»",
-   "text": "Nuevo programa de literatura en Radio Fader. Estreno hoy jueves a las 21:00 (hora de Vinogrado); se repite el lunes a las 11:00 y a las 21:00. Entre partes, música instrumental de Luis Fader.",
-   "from": "2026-12-17",
-   "until": "2026-12-21",
-   "untilTime": "21:40"
-  },
-  {
    "_note": "Luis, 2026-12-23: estreno de «Los mitos de origen de América» en «Mundo Literario» (vie 25 21:00 MSK).",
+   "board": "mundo",
    "kicker": "Estreno · Mundo Literario",
    "title": "Los mitos de origen de América",
    "text": "Episodio nuevo del programa de literatura de Radio Fader. Estreno el viernes 25 a las 21:00 (hora de Vinogrado); después sigue en la rotación diaria, a las 11:00 y a las 21:00. Entre partes, «Los Andes».",
@@ -1802,6 +1859,7 @@
   },
   {
    "_note": "Luis, 2026-12-23: estreno del episodio 3 de «Mundo Literario» (mié 23 21:00 MSK) y programa diario.",
+   "board": "mundo",
    "kicker": "Mundo Literario · ahora todos los días",
    "title": "El Cid del poema: ley y mesura",
    "text": "El héroe del «Cantar de mio Cid» llega al programa de literatura de Radio Fader. Estreno el miércoles 23 a las 21:00 (hora de Vinogrado). Desde ahora, Mundo Literario sale todos los días a las 11:00 y a las 21:00, y los episodios se van turnando.",
@@ -1810,6 +1868,7 @@
   },
   {
    "_note": "Luis, 2026-12-18: estreno del episodio 2 de «Mundo Literario» (jue 24 21:00 MSK). Luis, 2026-12-23: desde entonces rota todos los días.",
+   "board": "mundo",
    "kicker": "Estreno · Mundo Literario",
    "title": "Por qué la cordura mató al Quijote",
    "text": "Cervantes, Alonso Quijano y por qué el caballero muere cuando recupera la razón. Estreno el jueves 24 a las 21:00 (hora de Vinogrado); después sigue en la rotación diaria del programa, a las 11:00 y a las 21:00. Entre partes, música instrumental de Luis Fader.",
@@ -1819,11 +1878,18 @@
   },
   {
    "_note": "Luis, 2026-12-21: «Tradición» con el episodio nuevo de Martín Fierro, todos los días desde el martes 22-dic. Se muestra una semana.",
+   "board": "programas",
    "kicker": "Tradición · todos los días",
    "title": "Martín Fierro: del matrero al símbolo patrio",
    "text": "Nuevo episodio de «Tradición»: el gaucho Martín Fierro, con tonadas cuyanas de Luis Fader. De lunes a sábado a las 18:00 y los domingos a las 17:00 (hora de Vinogrado).",
    "from": "2026-12-22",
-   "until": "2026-12-28"
+   "until": "2026-12-28",
+   "image": {
+    "src": "art/folclore-03.webp",
+    "alt": "Natalia canta frente al micrófono en un patio mendocino al anochecer, con un mate sobre la mesa.",
+    "width": 768,
+    "height": 512
+   }
   }
  ],
  "programSpots": [
