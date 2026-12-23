@@ -9,12 +9,16 @@
  *      "untilTime": "21:31" — el último día (until) el anuncio sale solo hasta esa hora de la radio.
  *      Con "onAir": ["id-del-spot", …] el anuncio sale solo mientras suena ese spot (la publicidad
  *      de una novela, por ejemplo), y mientras suena queda fijo: el recuadro no rota.
+ *      "board": "id" — el anuncio va a la cartelera de ese tema (Luis, 23-dic: varias carteleras por tema),
+ *      definida en station.json «announcementBoards»: [{ "id": "mistero", "title": "Notte di Mistero" }].
+ *      Sin «board» va a la principal.
  */
 (function () {
   const RF = window.RadioFader;
   if (!RF) return;
   const { S, now, lib, clock, hms, partsOf, hidden, SURPRISE, esc } = RF;
   const DAY = 86400, ANUNCIO_MS = 10000, MAX_EVENTOS = 3;
+  const MAX_DOTS = 5; // con más anuncios los puntitos no entran en el celular: va un contador «3 / 12»
   const lang = S.lang === "es" || S.lang === "it" || S.lang === "en" ? S.lang : "ru";
 
   // Mismo proyecto de Supabase que luisfadermusica/app.js (clave pública, solo lee el ranking ya contado)
@@ -172,76 +176,88 @@
           a.text ? `<p class="ad-desc">${esc(a.text)}</p>` : "",
           a.link ? `<a class="ad-link" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkText || a.link)}</a>` : "",
         ].join("");
-        return { html, live: !!a.onAir };
+        return { html, live: !!a.onAir, board: a.board, until: (a.until || "9999") + (a.untilTime || "24:00"), key: "a:" + (a.title || "") + (a.from || "") };
       });
   }
 
-  // ── El recuadro ────────────────────────────────────────────────────────────
+  // ── Los recuadros ──────────────────────────────────────────────────────────
   const nextSec = document.querySelector("#next") && document.querySelector("#next").closest("section");
   if (!nextSec) return;
   const col = document.createElement("div");
   col.className = "side-col";
   nextSec.replaceWith(col);
-  const sec = document.createElement("section");
-  sec.className = "ads";
-  sec.setAttribute("aria-roledescription", "carousel");
-  sec.innerHTML = `<div class="ad-head"><h3>${esc(TX.head)}</h3><div class="ad-nav"><button type="button" class="ad-prev" aria-label="${esc(TX.prev)}">‹</button><span class="ad-dots"></span><button type="button" class="ad-next" aria-label="${esc(TX.nextA)}">›</button></div></div><div class="ad-stage" aria-live="polite"></div>`;
-  col.append(nextSec, sec);
-  const stage = sec.querySelector(".ad-stage"), dots = sec.querySelector(".ad-dots");
+  col.append(nextSec);
 
-  let slides = [], idx = 0, timer = null, paused = false, lastKey = "";
-  function build() {
-    const ev = eventos().map(e => ({ key: e.key + (e.in <= 0 ? "L" : ""), html: eventoHTML(e) }));
-    const mine = propios(), live = mine.filter(a => a.live);
-    // está sonando el spot de un anuncio «onAir»: ese anuncio queda solo y fijo mientras dure
-    if (live.length) {
-      const cur = slides[idx] && slides[idx].key;
-      slides = live.map((a, i) => ({ key: "live" + i, html: a.html }));
-      sec.hidden = false;
-      idx = Math.max(0, slides.findIndex(s => s.key === cur));
-      show(cur !== slides[idx].key);
-      return;
+  // Una cartelera: título, flechas, puntitos (o contador) y el anuncio que va rotando.
+  // steady = todos los anuncios ocupan el mismo lugar: la altura no cambia al rotar.
+  function cartelera(title, steady) {
+    const sec = document.createElement("section");
+    sec.className = steady ? "ads ads-steady" : "ads";
+    sec.setAttribute("aria-roledescription", "carousel");
+    sec.setAttribute("aria-label", title);
+    sec.innerHTML = `<div class="ad-head"><h3>${esc(title)}</h3><div class="ad-nav"><button type="button" class="ad-prev" aria-label="${esc(TX.prev)}">‹</button><span class="ad-dots"></span><button type="button" class="ad-next" aria-label="${esc(TX.nextA)}">›</button></div></div><div class="ad-stage" aria-live="polite"></div>`;
+    sec.hidden = true;
+    col.append(sec);
+    const stage = sec.querySelector(".ad-stage"), dots = sec.querySelector(".ad-dots");
+    let slides = [], idx = 0, timer = null, paused = false, lastKey = "";
+    function show(anim) {
+      if (!slides.length) return;
+      const s = slides[idx];
+      const key = steady ? slides.map(x => x.key + "|" + x.html).join() : s.key + "|" + s.html;
+      if (key !== lastKey) {
+        lastKey = key;
+        stage.innerHTML = (steady ? slides : [s]).map(x => `<div class="ad-slide${anim && !steady ? " in" : ""}">${x.html}</div>`).join("");
+      }
+      if (steady) [...stage.children].forEach((el, i) => { el.classList.toggle("off", i !== idx); el.classList.toggle("in", anim && i === idx); });
+      dots.innerHTML = slides.length > MAX_DOTS ? `<span class="ad-count">${idx + 1} / ${slides.length}</span>` : slides.length > 1 ? slides.map((_, i) => `<button type="button" class="${i === idx ? "on" : ""}" aria-label="${esc(TX.pick(i + 1))}" data-i="${i}"></button>`).join("") : "";
+      sec.querySelector(".ad-nav").hidden = slides.length < 2;
     }
-    const own = mine.map((a, i) => ({ key: "a" + i, html: a.html }));
+    function go(d) { if (slides.length < 2) return; idx = (idx + d + slides.length) % slides.length; show(true); restart(); }
+    function restart() { clearInterval(timer); timer = setInterval(() => { if (!paused && !document.hidden) go(1); }, ANUNCIO_MS); }
+    sec.querySelector(".ad-prev").addEventListener("click", () => go(-1));
+    sec.querySelector(".ad-next").addEventListener("click", () => go(1));
+    dots.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) { idx = +b.dataset.i; show(true); restart(); } });
+    sec.addEventListener("mouseenter", () => { paused = true; });
+    sec.addEventListener("mouseleave", () => { paused = false; });
+    sec.addEventListener("focusin", () => { paused = true; });
+    sec.addEventListener("focusout", () => { paused = false; });
+    restart();
+    // cambia la lista y sigue en el mismo anuncio, si todavía está
+    return function set(list, animNew) {
+      const cur = slides[idx] && slides[idx].key;
+      slides = list;
+      sec.hidden = !slides.length;
+      const j = slides.findIndex(s => s.key === cur);
+      idx = j >= 0 ? j : animNew ? 0 : Math.min(idx, Math.max(0, slides.length - 1));
+      show(!!animNew && j < 0);
+    };
+  }
+  const setMain = cartelera(TX.head, false);
+  // carteleras por tema (station.json «announcementBoards»), debajo de la principal
+  const boards = (S.announcementBoards || []).map(b => ({ id: b.id, set: cartelera(b.title, true) }));
+  const boardIds = new Set(boards.map(b => b.id));
+
+  function build() {
+    const mine = propios(), live = mine.filter(a => a.live), rest = mine.filter(a => !a.live);
+    // en cada tema, primero lo que se termina antes (lo próximo a estrenarse)
+    for (const b of boards) b.set(rest.filter(a => a.board === b.id).sort((x, y) => x.until < y.until ? -1 : x.until > y.until ? 1 : 0).map(a => ({ key: a.key, html: a.html })));
+    // está sonando el spot de un anuncio «onAir»: ese anuncio queda solo y fijo en la principal mientras dure
+    if (live.length) { setMain(live.map((a, i) => ({ key: "live" + i, html: a.html })), true); return; }
+    const ev = eventos().map(e => ({ key: e.key + (e.in <= 0 ? "L" : ""), html: eventoHTML(e) }));
+    const own = rest.filter(a => !boardIds.has(a.board)).map(a => ({ key: a.key, html: a.html }));
     const rk = ranking ? [{ key: "rank", html: rankingHTML() }] : [];
     // intercalado: lo que viene, el ranking, los anuncios propios… así nunca hay dos rankings seguidos
     const out = [];
     if (ev[0]) out.push(ev[0]);
     out.push(...rk);
     out.push(...ev.slice(1, 2), ...own, ...ev.slice(2));
-    const cur = slides[idx] && slides[idx].key;
-    slides = out;
-    sec.hidden = !slides.length;
-    const j = slides.findIndex(s => s.key === cur);
-    idx = j >= 0 ? j : Math.min(idx, Math.max(0, slides.length - 1));
-    show(false);
+    setMain(out);
   }
-  function show(anim) {
-    if (!slides.length) return;
-    const s = slides[idx];
-    const key = s.key + "|" + s.html;
-    if (key !== lastKey) {
-      lastKey = key;
-      stage.innerHTML = `<div class="ad-slide${anim ? " in" : ""}">${s.html}</div>`;
-    }
-    dots.innerHTML = slides.length > 1 ? slides.map((_, i) => `<button type="button" class="${i === idx ? "on" : ""}" aria-label="${esc(TX.pick(i + 1))}" data-i="${i}"></button>`).join("") : "";
-    sec.querySelector(".ad-nav").hidden = slides.length < 2;
-  }
-  function go(d) { if (slides.length < 2) return; idx = (idx + d + slides.length) % slides.length; show(true); restart(); }
-  function restart() { clearInterval(timer); timer = setInterval(() => { if (!paused && !document.hidden) go(1); }, ANUNCIO_MS); }
-  sec.querySelector(".ad-prev").addEventListener("click", () => go(-1));
-  sec.querySelector(".ad-next").addEventListener("click", () => go(1));
-  dots.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) { idx = +b.dataset.i; show(true); restart(); } });
-  sec.addEventListener("mouseenter", () => { paused = true; });
-  sec.addEventListener("mouseleave", () => { paused = false; });
-  sec.addEventListener("focusin", () => { paused = true; });
-  sec.addEventListener("focusout", () => { paused = false; });
 
   // cambia lo que suena (player.js): un spot con anuncio «onAir» lo muestra al instante
   document.addEventListener("radiofader:track", () => build());
 
   build();
-  restart();
   loadRanking();
   setInterval(() => { build(); loadRanking(); }, 30000); // la cuenta regresiva y lo que viene, al día
 })();

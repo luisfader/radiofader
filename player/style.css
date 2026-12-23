@@ -71,15 +71,16 @@ body.on .listeners .ear{animation:p 1.4s infinite}
 /* «Anuncios»: recuadro rotativo debajo de «A continuación» (player/announcements.js) */
 .side-col{display:grid;gap:18px;align-content:start;min-width:0}
 .ads[hidden]{display:none}
-.ad-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
-.ad-head h3{margin:0}
-.ad-nav{display:flex;align-items:center;gap:6px}
+.ad-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.ad-head h3{margin:0;white-space:nowrap}
+.ad-nav{flex:none;display:flex;align-items:center;gap:6px}
 .ad-nav[hidden]{display:none}
 .ad-nav>button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;padding:0}
 .ad-nav>button:hover{background:rgba(255,255,255,.12)}
 .ad-dots{display:flex;gap:5px}
 .ad-dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer}
 .ad-dots button.on{background:var(--accent);width:18px;border-radius:4px}
+.ad-count{min-width:4.2em;text-align:center;white-space:nowrap;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .ad-stage{min-height:190px;position:relative}
 .ad-slide{padding:14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
 .ad-image {
@@ -90,6 +91,11 @@ body.on .listeners .ear{animation:p 1.4s infinite}
   border-radius: 8px;
 }
 .ad-slide.in{animation:adIn .45s ease}
+/* carteleras por tema: todos los anuncios en la misma celda, la altura no salta al rotar */
+.ads-steady .ad-stage{display:grid;min-height:0}
+.ads-steady .ad-slide{grid-area:1/1;min-width:0}
+.ads-steady .ad-image{aspect-ratio:3/2;object-fit:contain;background:rgba(0,0,0,.25)}
+.ads-steady .ad-slide.off{visibility:hidden}
 @keyframes adIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .ad-kicker{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
 .ad-title{margin:0 0 6px;font-size:21px;line-height:1.25}

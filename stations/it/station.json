@@ -1727,164 +1727,552 @@
    ]
   }
  },
+ "announcementBoards": [{"id": "mistero", "title": "Notte di Mistero"}, {"id": "romanzi", "title": "Romanzi alla radio"}, {"id": "programmi", "title": "Programmi"}],
  "announcements": [
-  {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "from": "2026-12-23", "until": "2026-12-31", "kicker": "Ogni giorno alle 10:40 · Novità", "title": "I silenzi che tengono viva la Bibbia", "text": "Un nuovo podcast sulla Bibbia, in tre parti con la musica nel mezzo. Ogni giorno alle 10:40 (sabato e domenica alle 10:35), in replica alle 17:05 e, di notte, alle 02:10. Orari di Mosca."},
+  {
+   "_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.",
+   "board": "programmi",
+   "from": "2026-12-23",
+   "until": "2026-12-31",
+   "kicker": "Ogni giorno alle 10:40 · Novità",
+   "title": "I silenzi che tengono viva la Bibbia",
+   "text": "Un nuovo podcast sulla Bibbia, in tre parti con la musica nel mezzo. Ogni giorno alle 10:40 (sabato e domenica alle 10:35), in replica alle 17:05 e, di notte, alle 02:10. Orari di Mosca."
+  },
   {
    "_note": "Luis, 2026-12-23: le puntate di «Filosofia in onda» ruotano. Ogni giorno, alle 12:40 e alle 21:40 MSK, due puntate diverse; il giorno dopo si va avanti di una. PUNTATA NUOVA: aggiungere il suo id in fondo a `episodes` (con catalog/podcasts.json e podcasts.split) e basta. Non più mercoledì e venerdì alle 11:00.",
+   "board": "programmi",
    "from": "2026-12-22",
    "until": "2026-12-31",
    "kicker": "Filosofia in onda · Nuova puntata",
    "title": "Che cos'è davvero l'Occidente?",
    "text": "La seconda puntata di «Filosofia in onda»: una parola che usiamo tutti, ma che cosa vuol dire davvero? Dal 23 dicembre «Filosofia in onda» torna ogni giorno alle 12:40 e alle 21:40, con le puntate a rotazione. Orari di Mosca."
   },
-    {
-      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
-      "onAir": [
-        "scrittore-1-sinea-di-notte"
-      ],
-      "kicker": "Ora in onda · La canzone del romanzo",
-      "title": "«Sinea di notte»: una strega sui tetti?",
-      "text": "Streghe nei forni, draghi nei cortili, luci verdi nel lago: a Sinea tutti hanno visto qualcosa. La giornalista Carla Sabatini bussa a ogni porta, e ogni testimone le lascia una sola parola. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
-      "image": {
-        "src": "art/lo-scrittore-sinea-di-notte.jpg",
-        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Il panettiere Bruno accanto al forno, di notte, con il fantasma di una strega.",
-        "width": 1200,
-        "height": 600
-      },
-      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
-      "linkText": "Leggi «Lo scrittore» su LitFader"
-    },
-    {
-      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
-      "onAir": [
-        "scrittore-1-i-lupi-saltarini"
-      ],
-      "kicker": "Ora in onda · La canzone del romanzo",
-      "title": "«I lupi saltarini»: non ti voltare!",
-      "text": "Una strada nel bosco, la luna piena e due lupi che inseguono la macchina. Ernesto li ha scritti lui, eppure sono lì. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
-      "image": {
-        "src": "art/lo-scrittore-i-lupi-saltarini.jpg",
-        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Due lupi inseguono un’auto nel bosco, sotto la luna piena.",
-        "width": 1200,
-        "height": 600
-      },
-      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
-      "linkText": "Leggi «Lo scrittore» su LitFader"
-    },
-    {
-      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
-      "onAir": [
-        "scrittore-1-diecimila-libri"
-      ],
-      "kicker": "Ora in onda · La canzone del romanzo",
-      "title": "«Diecimila libri»: la canzone di Morwenna",
-      "text": "Ottocento anni in una torre, diecimila libri e un anello blu. La strega Morwenna conosce il finale di ogni storia, tranne la sua. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
-      "image": {
-        "src": "art/lo-scrittore-diecimila-libri.jpg",
-        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Aurelio Vadi davanti alla strega Morwenna, sotto la luna.",
-        "width": 1200,
-        "height": 600
-      },
-      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
-      "linkText": "Leggi «Lo scrittore» su LitFader"
-    },
-    {
-      "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
-      "onAir": [
-        "scrittore-1-la-porta-aperta"
-      ],
-      "kicker": "Ora in onda · La canzone del romanzo",
-      "title": "«La porta aperta»: Carla ed Ernesto",
-      "text": "Lei cerca la verità, lui non riesce più a scrivere storie belle. Poi una porta azzurra si apre. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
-      "image": {
-        "src": "art/lo-scrittore-la-porta-aperta.jpg",
-        "alt": "La copertina di «Lo scrittore» di Roberto Fader. Carla ed Ernesto si baciano davanti al castello, sotto la luna.",
-        "width": 1200,
-        "height": 600
-      },
-      "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
-      "linkText": "Leggi «Lo scrittore» su LitFader"
-    },
-  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "from": "2026-12-22", "until": "2027-01-17", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Maschera di Venezia» in cinque puntate, alle 22:00", "text": "Una notte di Carnevale, una donna dagli occhi azzurri e una città sotto le acque. «Maschera di Venezia» di Roberto Fader, il romanzo intero letto da Isabella e Diego, con le canzoni tra un capitolo e l'altro. Da giovedì 24 dicembre alle 22:00 (ora di Mosca), ogni settimana: giovedì capitoli 1–5, venerdì 6–11, sabato 12–18, lunedì 19–25, martedì 26–30.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-maschera-1-it~1", "radioromanzo-maschera-1-it~2", "radioromanzo-maschera-1-it~3", "radioromanzo-maschera-1-it~4", "radioromanzo-maschera-1-it~5", "radioromanzo-maschera-2-it~1", "radioromanzo-maschera-2-it~2", "radioromanzo-maschera-2-it~3", "radioromanzo-maschera-2-it~4", "radioromanzo-maschera-2-it~5", "radioromanzo-maschera-2-it~6", "radioromanzo-maschera-3-it~1", "radioromanzo-maschera-3-it~2", "radioromanzo-maschera-3-it~3", "radioromanzo-maschera-3-it~4", "radioromanzo-maschera-3-it~5", "radioromanzo-maschera-3-it~6", "radioromanzo-maschera-3-it~7", "radioromanzo-maschera-4-it~1", "radioromanzo-maschera-4-it~2", "radioromanzo-maschera-4-it~3", "radioromanzo-maschera-4-it~4", "radioromanzo-maschera-4-it~5", "radioromanzo-maschera-4-it~6", "radioromanzo-maschera-4-it~7", "radioromanzo-maschera-5-it~1", "radioromanzo-maschera-5-it~2", "radioromanzo-maschera-5-it~3", "radioromanzo-maschera-5-it~4", "radioromanzo-maschera-5-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«Maschera di Venezia» di Roberto Fader", "text": "Roberto arriva a Venezia per il Carnevale e per una teoria: la città un tempo era sulla terraferma. Poi incontra Natalia, e la Loggia comincia a cercarlo. Il romanzo intero, capitolo dopo capitolo, letto da Isabella e Diego. È gratis su LitFader.", "image": {"src": "art/locandine/maschera-di-venezia.jpg", "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-23: nuova puntata di «Notte di Mistero» sulla Llorona negli Annunci, fino alla replica di mercoledì.", "from": "2026-12-23", "until": "2026-12-30", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La Llorona tra leggenda, storia e acqua", "text": "La nuova puntata di Alice: «La Llorona tra leggenda, storia e acqua». Prima assoluta martedì 29 dicembre alle 23:00, replica mercoledì 30 alle 03:00, poi a rotazione con le altre puntate: ogni notte una diversa, alle 23:00. Orari di Mosca. 🌊", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-23: nuova puntata di «Notte di Mistero» su Lilith ed Eva negli Annunci, fino alla replica di martedì.", "from": "2026-12-23", "until": "2026-12-29", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Lilith ed Eva: mito, storia e Luna Nera", "text": "La nuova puntata di Alice: «Lilith ed Eva: mito, storia e Luna Nera». Prima assoluta lunedì 28 dicembre alle 23:00, replica martedì 29 alle 03:00, poi a rotazione con le altre puntate: ogni notte una diversa, alle 23:00. Orari di Mosca. 🌑", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sulla strega negli Annunci, fino alla replica di domenica.", "from": "2026-12-22", "until": "2026-12-27", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La strega, la notte e la paura", "text": "La nuova puntata di Alice: «La strega, la notte e la paura». Prima assoluta sabato 26 dicembre alle 23:00, replica domenica 27 alle 03:00, poi a rotazione con le altre puntate. Orari di Mosca. 🧙‍♀️", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia» negli Annunci, fino alla replica di domenica.", "from": "2026-12-22", "until": "2026-12-27", "untilTime": "22:20", "kicker": "Nuovo programma", "title": "Momenti della storia", "text": "Prima puntata: «L'assedio di Costantinopoli del 1453». Prima assoluta mercoledì 23 dicembre alle 22:00, replica domenica 27 alle 22:00, poi ogni mercoledì e domenica alle 22:00. Orari di Mosca."},
-  {"_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sui vampiri negli Annunci, fino alla replica di sabato.", "from": "2026-12-22", "until": "2026-12-26", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "I vampiri: storia, decomposizione e simbolo", "text": "La nuova puntata di Alice, sui vampiri: «I vampiri: storia, decomposizione e simbolo». Prima assoluta venerdì 25 dicembre alle 23:00, replica sabato 26 alle 03:00, poi a rotazione con le altre puntate. Orari di Mosca. 🦇", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sui tarocchi negli Annunci, fino alla replica di mercoledì.", "from": "2026-12-21", "until": "2026-12-23", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Settantotto carte nella notte", "text": "La nuova puntata di Alice, sui tarocchi: «Settantotto carte nella notte». Prima assoluta martedì 22 dicembre alle 23:00, replica mercoledì 23 alle 03:00, poi a rotazione con le altre puntate. Orari di Mosca. 🃏", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla piaga del ballo negli Annunci, fino alla replica di lunedì.", "from": "2026-12-24", "until": "2026-12-28", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La piaga del ballo di Strasburgo", "text": "La nuova puntata di Alice: «La piaga del ballo di Strasburgo». Prima assoluta domenica 27 dicembre alle 23:00, replica lunedì 28 alle 03:00, poi a rotazione con le altre puntate. Da ora «Notte di Mistero» va in onda tutte le sere alle 23:00. Orari di Mosca. 💃", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-21: primo programma di Roberto negli Annunci.", "from": "2026-12-22", "until": "2026-12-28", "kicker": "Nuovo programma · con Roberto", "title": "Artefatti", "text": "Roberto, archeologo, apre il suo programma con «La Stele di Rosetta e Tutankhamon». Prima assoluta martedì 22 dicembre alle 18:30, poi ogni giorno alle 18:30, con repliche alle 00:30 e alle 09:00. Orari di Mosca. 🏺", "image": {"src": "art/locandine/artefatti.jpg", "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-22: seconda puntata di «Artefatti» negli Annunci.", "from": "2026-12-22", "until": "2026-12-28", "kicker": "Artefatti · Nuova puntata", "title": "La Sacra Sindone", "text": "La seconda puntata di Roberto: «La Sacra Sindone: storia, scienza e fede». Prima assoluta mercoledì 23 dicembre alle 18:30, repliche giovedì 24 alle 00:30 e alle 09:00. Poi ogni lunedì, mercoledì e sabato alle 18:30. Orari di Mosca.", "image": {"src": "art/locandine/artefatti.jpg", "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-22: terza puntata di «Artefatti» negli Annunci.", "from": "2026-12-22", "until": "2026-12-29", "kicker": "Artefatti · Nuova puntata", "title": "L'arma di San Giorgio", "text": "La terza puntata di Roberto: «L'arma di San Giorgio: lancia o spada?». Prima assoluta giovedì 24 dicembre alle 18:30, repliche venerdì 25 alle 00:30 e alle 09:00. Poi ogni giovedì e domenica alle 18:30. Orari di Mosca. 🐉", "image": {"src": "art/locandine/artefatti.jpg", "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla Torre di Babele negli Annunci, fino alla replica di giovedì.", "from": "2026-12-21", "until": "2026-12-24", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "La Torre di Babele: mito, storia e lingue", "text": "La nuova puntata di Alice: «La Torre di Babele: mito, storia e lingue». Prima assoluta mercoledì 23 dicembre alle 23:00, replica giovedì 24 alle 03:00, poi a rotazione con le altre puntate. Da ora «Notte di Mistero» va in onda dal lunedì al venerdì alle 23:00. Orari di Mosca. 🗼", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
-  {"_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sui draghi negli Annunci, dalla prima fino alla replica di martedì.", "from": "2026-12-21", "until": "2026-12-22", "untilTime": "03:45", "kicker": "Notte di Mistero · Nuova puntata", "title": "Che fine hanno fatto i draghi?", "text": "La nuova puntata di Alice: «Che fine hanno fatto i draghi?». Prima assoluta lunedì 21 dicembre alle 23:00. Replica martedì 22 dicembre alle 03:00, poi ogni lunedì alle 23:00. Orari di Mosca. 🐉", "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}},
+  {
+   "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+   "onAir": [
+    "scrittore-1-sinea-di-notte"
+   ],
+   "kicker": "Ora in onda · La canzone del romanzo",
+   "title": "«Sinea di notte»: una strega sui tetti?",
+   "text": "Streghe nei forni, draghi nei cortili, luci verdi nel lago: a Sinea tutti hanno visto qualcosa. La giornalista Carla Sabatini bussa a ogni porta, e ogni testimone le lascia una sola parola. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+   "image": {
+    "src": "art/lo-scrittore-sinea-di-notte.jpg",
+    "alt": "La copertina di «Lo scrittore» di Roberto Fader. Il panettiere Bruno accanto al forno, di notte, con il fantasma di una strega.",
+    "width": 1200,
+    "height": 600
+   },
+   "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+   "linkText": "Leggi «Lo scrittore» su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+   "onAir": [
+    "scrittore-1-i-lupi-saltarini"
+   ],
+   "kicker": "Ora in onda · La canzone del romanzo",
+   "title": "«I lupi saltarini»: non ti voltare!",
+   "text": "Una strada nel bosco, la luna piena e due lupi che inseguono la macchina. Ernesto li ha scritti lui, eppure sono lì. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+   "image": {
+    "src": "art/lo-scrittore-i-lupi-saltarini.jpg",
+    "alt": "La copertina di «Lo scrittore» di Roberto Fader. Due lupi inseguono un’auto nel bosco, sotto la luna piena.",
+    "width": 1200,
+    "height": 600
+   },
+   "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+   "linkText": "Leggi «Lo scrittore» su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+   "onAir": [
+    "scrittore-1-diecimila-libri"
+   ],
+   "kicker": "Ora in onda · La canzone del romanzo",
+   "title": "«Diecimila libri»: la canzone di Morwenna",
+   "text": "Ottocento anni in una torre, diecimila libri e un anello blu. La strega Morwenna conosce il finale di ogni storia, tranne la sua. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+   "image": {
+    "src": "art/lo-scrittore-diecimila-libri.jpg",
+    "alt": "La copertina di «Lo scrittore» di Roberto Fader. Aurelio Vadi davanti alla strega Morwenna, sotto la luna.",
+    "width": 1200,
+    "height": 600
+   },
+   "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+   "linkText": "Leggi «Lo scrittore» su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): la pubblicità del romanzo resta negli Annunci mentre suona la canzone.",
+   "onAir": [
+    "scrittore-1-la-porta-aperta"
+   ],
+   "kicker": "Ora in onda · La canzone del romanzo",
+   "title": "«La porta aperta»: Carla ed Ernesto",
+   "text": "Lei cerca la verità, lui non riesce più a scrivere storie belle. Poi una porta azzurra si apre. Questa canzone viene dal romanzo «Lo scrittore» di Roberto Fader. In italiano facile (A2–B1), gratis su LitFader.",
+   "image": {
+    "src": "art/lo-scrittore-la-porta-aperta.jpg",
+    "alt": "La copertina di «Lo scrittore» di Roberto Fader. Carla ed Ernesto si baciano davanti al castello, sotto la luna.",
+    "width": 1200,
+    "height": 600
+   },
+   "link": "https://luisfader.github.io/litmir/#/lo-scrittore",
+   "linkText": "Leggi «Lo scrittore» su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.",
+   "board": "romanzi",
+   "from": "2026-12-22",
+   "until": "2027-01-17",
+   "kicker": "Radioromanzo · Nuovo romanzo",
+   "title": "«Maschera di Venezia» in cinque puntate, alle 22:00",
+   "text": "Una notte di Carnevale, una donna dagli occhi azzurri e una città sotto le acque. «Maschera di Venezia» di Roberto Fader, il romanzo intero letto da Isabella e Diego, con le canzoni tra un capitolo e l'altro. Da giovedì 24 dicembre alle 22:00 (ora di Mosca), ogni settimana: giovedì capitoli 1–5, venerdì 6–11, sabato 12–18, lunedì 19–25, martedì 26–30.",
+   "image": {
+    "src": "art/locandine/maschera-di-venezia.jpg",
+    "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.",
+    "width": 1200,
+    "height": 800
+   },
+   "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude. Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-maschera-1-it~1",
+    "radioromanzo-maschera-1-it~2",
+    "radioromanzo-maschera-1-it~3",
+    "radioromanzo-maschera-1-it~4",
+    "radioromanzo-maschera-1-it~5",
+    "radioromanzo-maschera-2-it~1",
+    "radioromanzo-maschera-2-it~2",
+    "radioromanzo-maschera-2-it~3",
+    "radioromanzo-maschera-2-it~4",
+    "radioromanzo-maschera-2-it~5",
+    "radioromanzo-maschera-2-it~6",
+    "radioromanzo-maschera-3-it~1",
+    "radioromanzo-maschera-3-it~2",
+    "radioromanzo-maschera-3-it~3",
+    "radioromanzo-maschera-3-it~4",
+    "radioromanzo-maschera-3-it~5",
+    "radioromanzo-maschera-3-it~6",
+    "radioromanzo-maschera-3-it~7",
+    "radioromanzo-maschera-4-it~1",
+    "radioromanzo-maschera-4-it~2",
+    "radioromanzo-maschera-4-it~3",
+    "radioromanzo-maschera-4-it~4",
+    "radioromanzo-maschera-4-it~5",
+    "radioromanzo-maschera-4-it~6",
+    "radioromanzo-maschera-4-it~7",
+    "radioromanzo-maschera-5-it~1",
+    "radioromanzo-maschera-5-it~2",
+    "radioromanzo-maschera-5-it~3",
+    "radioromanzo-maschera-5-it~4",
+    "radioromanzo-maschera-5-it~5"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«Maschera di Venezia» di Roberto Fader",
+   "text": "Roberto arriva a Venezia per il Carnevale e per una teoria: la città un tempo era sulla terraferma. Poi incontra Natalia, e la Loggia comincia a cercarlo. Il romanzo intero, capitolo dopo capitolo, letto da Isabella e Diego. È gratis su LitFader.",
+   "image": {
+    "src": "art/locandine/maschera-di-venezia.jpg",
+    "alt": "La locandina di «Maschera di Venezia» di Roberto Fader.",
+    "width": 1200,
+    "height": 800
+   },
+   "link": "https://luisfader.github.io/litmir/#/maschera-di-venezia",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-23: nuova puntata di «Notte di Mistero» sulla Llorona negli Annunci, fino alla replica di mercoledì.",
+   "board": "mistero",
+   "from": "2026-12-23",
+   "until": "2026-12-30",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "La Llorona tra leggenda, storia e acqua",
+   "text": "La nuova puntata di Alice: «La Llorona tra leggenda, storia e acqua». Prima assoluta martedì 29 dicembre alle 23:00, replica mercoledì 30 alle 03:00, poi a rotazione con le altre puntate: ogni notte una diversa, alle 23:00. Orari di Mosca. 🌊",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-23: nuova puntata di «Notte di Mistero» su Lilith ed Eva negli Annunci, fino alla replica di martedì.",
+   "board": "mistero",
+   "from": "2026-12-23",
+   "until": "2026-12-29",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "Lilith ed Eva: mito, storia e Luna Nera",
+   "text": "La nuova puntata di Alice: «Lilith ed Eva: mito, storia e Luna Nera». Prima assoluta lunedì 28 dicembre alle 23:00, replica martedì 29 alle 03:00, poi a rotazione con le altre puntate: ogni notte una diversa, alle 23:00. Orari di Mosca. 🌑",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sulla strega negli Annunci, fino alla replica di domenica.",
+   "board": "mistero",
+   "from": "2026-12-22",
+   "until": "2026-12-27",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "La strega, la notte e la paura",
+   "text": "La nuova puntata di Alice: «La strega, la notte e la paura». Prima assoluta sabato 26 dicembre alle 23:00, replica domenica 27 alle 03:00, poi a rotazione con le altre puntate. Orari di Mosca. 🧙‍♀️",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia» negli Annunci, fino alla replica di domenica.",
+   "board": "programmi",
+   "from": "2026-12-22",
+   "until": "2026-12-27",
+   "untilTime": "22:20",
+   "kicker": "Nuovo programma",
+   "title": "Momenti della storia",
+   "text": "Prima puntata: «L'assedio di Costantinopoli del 1453». Prima assoluta mercoledì 23 dicembre alle 22:00, replica domenica 27 alle 22:00, poi ogni mercoledì e domenica alle 22:00. Orari di Mosca."
+  },
+  {
+   "_note": "Luis, 2026-12-22: nuova puntata di «Notte di Mistero» sui vampiri negli Annunci, fino alla replica di sabato.",
+   "board": "mistero",
+   "from": "2026-12-22",
+   "until": "2026-12-26",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "I vampiri: storia, decomposizione e simbolo",
+   "text": "La nuova puntata di Alice, sui vampiri: «I vampiri: storia, decomposizione e simbolo». Prima assoluta venerdì 25 dicembre alle 23:00, replica sabato 26 alle 03:00, poi a rotazione con le altre puntate. Orari di Mosca. 🦇",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla piaga del ballo negli Annunci, fino alla replica di lunedì.",
+   "board": "mistero",
+   "from": "2026-12-24",
+   "until": "2026-12-28",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "La piaga del ballo di Strasburgo",
+   "text": "La nuova puntata di Alice: «La piaga del ballo di Strasburgo». Prima assoluta domenica 27 dicembre alle 23:00, replica lunedì 28 alle 03:00, poi a rotazione con le altre puntate. Da ora «Notte di Mistero» va in onda tutte le sere alle 23:00. Orari di Mosca. 💃",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-21: primo programma di Roberto negli Annunci.",
+   "board": "programmi",
+   "from": "2026-12-22",
+   "until": "2026-12-28",
+   "kicker": "Nuovo programma · con Roberto",
+   "title": "Artefatti",
+   "text": "Roberto, archeologo, apre il suo programma con «La Stele di Rosetta e Tutankhamon». Prima assoluta martedì 22 dicembre alle 18:30, poi ogni giorno alle 18:30, con repliche alle 00:30 e alle 09:00. Orari di Mosca. 🏺",
+   "image": {
+    "src": "art/locandine/artefatti.jpg",
+    "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-22: seconda puntata di «Artefatti» negli Annunci.",
+   "board": "programmi",
+   "from": "2026-12-22",
+   "until": "2026-12-28",
+   "kicker": "Artefatti · Nuova puntata",
+   "title": "La Sacra Sindone",
+   "text": "La seconda puntata di Roberto: «La Sacra Sindone: storia, scienza e fede». Prima assoluta mercoledì 23 dicembre alle 18:30, repliche giovedì 24 alle 00:30 e alle 09:00. Poi ogni lunedì, mercoledì e sabato alle 18:30. Orari di Mosca.",
+   "image": {
+    "src": "art/locandine/artefatti.jpg",
+    "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-22: terza puntata di «Artefatti» negli Annunci.",
+   "board": "programmi",
+   "from": "2026-12-22",
+   "until": "2026-12-29",
+   "kicker": "Artefatti · Nuova puntata",
+   "title": "L'arma di San Giorgio",
+   "text": "La terza puntata di Roberto: «L'arma di San Giorgio: lancia o spada?». Prima assoluta giovedì 24 dicembre alle 18:30, repliche venerdì 25 alle 00:30 e alle 09:00. Poi ogni giovedì e domenica alle 18:30. Orari di Mosca. 🐉",
+   "image": {
+    "src": "art/locandine/artefatti.jpg",
+    "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
+   "_note": "Luis, 2026-12-21: nuova puntata di «Notte di Mistero» sulla Torre di Babele negli Annunci, fino alla replica di giovedì.",
+   "board": "mistero",
+   "from": "2026-12-21",
+   "until": "2026-12-24",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "La Torre di Babele: mito, storia e lingue",
+   "text": "La nuova puntata di Alice: «La Torre di Babele: mito, storia e lingue». Prima assoluta mercoledì 23 dicembre alle 23:00, replica giovedì 24 alle 03:00, poi a rotazione con le altre puntate. Da ora «Notte di Mistero» va in onda dal lunedì al venerdì alle 23:00. Orari di Mosca. 🗼",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
   {
    "_note": "Luis, 2026-12-20: nuova puntata di «Notte di Mistero» negli Annunci, dal 21 dicembre fino all'ultima replica.",
+   "board": "mistero",
    "from": "2026-12-21",
    "until": "2026-12-25",
    "untilTime": "03:45",
    "kicker": "Notte di Mistero · Nuova puntata",
    "title": "Dalle lapidi d'Asia alla nascita della quarantena",
    "text": "La nuova puntata di Alice: «Dalle lapidi d'Asia alla nascita della quarantena». In onda giovedì 24 dicembre alle 23:00. Replica venerdì 25 dicembre alle 03:00. Orari di Mosca.",
-   "image": {"src": "art/locandine/notte-di-mistero.jpg", "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.", "width": 1200, "height": 800}
-  },
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "21:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«Onde d'amore», prima parte, alle 20:00", "text": "Uno sguardo in un piccolo caffè, un disegno, una mano sopra un tavolo. E il tempo si ferma. «Onde d'amore» di Roberto Fader, la prima parte del romanzo (capitoli 1–10, fino alla Torre dell'Amore) in due puntate alle 20:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda (capitoli 6–10): 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/onde-d-amore-romanzo.jpg", "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/onde-d-amore", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-onde-1-it~1", "radioromanzo-onde-1-it~2", "radioromanzo-onde-1-it~3", "radioromanzo-onde-1-it~4", "radioromanzo-onde-1-it~5", "radioromanzo-onde-2-it~1", "radioromanzo-onde-2-it~2", "radioromanzo-onde-2-it~3", "radioromanzo-onde-2-it~4", "radioromanzo-onde-2-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«Onde d'amore» di Roberto Fader", "text": "Luis disegna e suona il pianoforte, Natalia canta da sempre, sottovoce. A Sinea scoprono che il loro amore crea onde di luce turchese e rosa, capaci di fermare il male. Il romanzo, un romanzo musicale con le canzoni dell'album «Onde d'amore», è gratis su LitFader.", "image": {"src": "art/locandine/onde-d-amore-romanzo.jpg", "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/onde-d-amore", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "15:10", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«La macchina dei sogni» in tre puntate", "text": "Irina non crede alla magia. Ma una notte sogna i quattro cavalieri dell'apocalisse… «La macchina dei sogni» di Roberto Fader, il romanzo intero in tre puntate alle 14:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–6): 23, 26 e 29 dicembre, 1, 4, 7, 10 e 13 gennaio. Seconda (capitoli 7–12): 24, 27 e 30 dicembre, 2, 5, 8, 11 e 14 gennaio. Terza (capitoli 13–18): 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-macchina-dei-sogni.jpg", "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-macchina-1-it~1", "radioromanzo-macchina-1-it~2", "radioromanzo-macchina-1-it~3", "radioromanzo-macchina-1-it~4", "radioromanzo-macchina-1-it~5", "radioromanzo-macchina-1-it~6", "radioromanzo-macchina-2-it~1", "radioromanzo-macchina-2-it~2", "radioromanzo-macchina-2-it~3", "radioromanzo-macchina-2-it~4", "radioromanzo-macchina-2-it~5", "radioromanzo-macchina-2-it~6", "radioromanzo-macchina-3-it~1", "radioromanzo-macchina-3-it~2", "radioromanzo-macchina-3-it~3", "radioromanzo-macchina-3-it~4", "radioromanzo-macchina-3-it~5", "radioromanzo-macchina-3-it~6"], "kicker": "Ora in onda · Radioromanzo", "title": "«La macchina dei sogni» di Roberto Fader", "text": "Irina è una psicologa a Bologna, razionale e sola. Un paziente le racconta un sogno terribile, e quella notte lei sogna la stessa cosa. Poi arriva Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Il romanzo è gratis su LitFader, con approfondimenti, grammatica ed esercizi per chi studia l'italiano (livello A2).", "image": {"src": "art/locandine/la-macchina-dei-sogni.jpg", "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).", "from": "2026-12-20", "until": "2027-01-15", "untilTime": "17:00", "kicker": "Radioromanzo · Il pomeriggio", "title": "«La città triste» in un'ora", "text": "Un sorriso è vietato? Non per Franco e Chiara! «La città triste» di Roberto Fader, il romanzo intero con le canzoni tra un capitolo e l'altro, alle 16:00 (ora di Mosca) ogni tre giorni: 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-citta-triste-it~1", "radioromanzo-citta-triste-it~2", "radioromanzo-citta-triste-it~3", "radioromanzo-citta-triste-it~4", "radioromanzo-citta-triste-it~5", "radioromanzo-citta-triste-it~6", "radioromanzo-citta-triste-it~7", "radioromanzo-citta-triste-it~8", "radioromanzo-citta-triste-it~9", "radioromanzo-citta-triste-it~10"], "kicker": "Ora in onda · Radioromanzo", "title": "«La città triste» di Roberto Fader", "text": "Nella città di Sinea il nuovo presidente vieta i sorrisi. Franco e Chiara decidono di restituire la felicità alla gente. Il romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. È gratis su LitFader, con gli esercizi per chi studia l'italiano (livello A1).", "image": {"src": "art/locandine/la-citta-triste.jpg", "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/la-citta-triste", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.", "from": "2026-12-20", "until": "2027-01-16", "untilTime": "20:00", "kicker": "Radioromanzo · Nuovo romanzo", "title": "«L'incubo di Marcella» in due puntate", "text": "Dopo «Antonio e il segreto di Roma», «Radioromanzo» porta in onda «L'incubo di Marcella» di Roberto Fader: a Roma è finita la pasta! Due puntate alle 19:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda puntata (capitoli 6–10): il giorno dopo, 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-marcella-1-it~1", "radioromanzo-marcella-1-it~2", "radioromanzo-marcella-1-it~3", "radioromanzo-marcella-1-it~4", "radioromanzo-marcella-1-it~5", "radioromanzo-marcella-2-it~1", "radioromanzo-marcella-2-it~2", "radioromanzo-marcella-2-it~3", "radioromanzo-marcella-2-it~4", "radioromanzo-marcella-2-it~5"], "kicker": "Ora in onda · Radioromanzo", "title": "«L'incubo di Marcella» di Roberto Fader", "text": "Marcella ama la pasta. Ma un giovedì, a Roma, la pasta non c'è più: è l'inizio di un incubo, tra candele colorate, sfide in cucina e un gatto nero di nome Nerone. Una storia semplice e divertente per chi studia l'italiano (livello A1). Il romanzo è gratis su LitFader, con gli esercizi e le ricette di Lucrezia.", "image": {"src": "art/locandine/l-incubo-di-marcella.jpg", "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.", "width": 683, "height": 1024}, "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.", "from": "2026-12-20", "until": "2027-01-17", "untilTime": "20:00", "kicker": "Nuovo programma · Radioromanzo", "title": "«Antonio e il segreto di Roma» in un'ora", "text": "Arriva «Radioromanzo»: un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Si comincia con «Antonio e il segreto di Roma» di Roberto Fader: Antonio, Larissa e il Calice d'Oro dei Papi sparito dai Musei Vaticani. Ogni tre giorni alle 19:00 (ora di Mosca): 21, 24, 27 e 30 dicembre, poi 2, 5, 8, 11, 14 e 17 gennaio.", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Negli Annunci il link al romanzo mentre va in onda.", "onAir": ["radioromanzo-antonio-it~1", "radioromanzo-antonio-it~2", "radioromanzo-antonio-it~3", "radioromanzo-antonio-it~4", "radioromanzo-antonio-it~5", "radioromanzo-antonio-it~6", "radioromanzo-antonio-it~7", "radioromanzo-antonio-it~8", "radioromanzo-antonio-it~9", "radioromanzo-antonio-it~10", "radioromanzo-antonio-it~11"], "kicker": "Ora in onda · Radioromanzo", "title": "«Antonio e il segreto di Roma» di Roberto Fader", "text": "Il romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Antonio fa le pizze più buone di Trastevere, ma quando dai Musei Vaticani sparisce il Calice d'Oro dei Papi, la polizia cerca proprio lui. Il romanzo è gratis su LitFader, con il lessico e gli esercizi per chi studia l'italiano (livello A1–A2).", "image": {"src": "art/locandine/antonio-e-il-segreto-di-roma.jpg", "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.", "width": 1200, "height": 800}, "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma", "linkText": "Leggi il romanzo su LitFader"},
-  {"_note": "Luis, 2026-12-19: annuncio della prima assoluta di «Il giorno più lungo dell'inverno». Solo oggi, fino all'ultimo passaggio.", "kicker": "Prima assoluta · oggi, 19 dicembre", "title": "«Il giorno più lungo dell'inverno» — Luis Fader", "text": "La nuova canzone di Luis Fader per la prima volta in onda! La neve che cade piano, il giorno più lungo dell'inverno e un amore che fa già primavera. Oggi quattro volte: alle 15:45, 19:48, 21:05 e 22:02, ora di Mosca. ❄️", "from": "2026-12-19", "until": "2026-12-19", "untilTime": "22:06"},
-  {
-   "_note": "Luis, 2026-12-18: podcast «Venezia non è nata sull'acqua» sul romanzo «Maschera di Venezia», due volte al giorno da venerdì 18 a lunedì 21 dicembre: venerdì 18 alle 22:00 MSK (la prima delle 20:30 è passata prima del merge); sabato, domenica e lunedì all'inizio di «Pagine in onda» (subito dopo l'intro delle 10:00) e alle 20:30.",
-   "from": "2026-12-18",
-   "until": "2026-12-21",
-   "kicker": "Pagine in onda · Maschera di Venezia",
-   "title": "Venezia non è nata sull'acqua",
-   "text": "Un podcast sul romanzo «Maschera di Venezia» di Roberto Fader. Stasera, venerdì 18 dicembre, alle 22:00; sabato, domenica e lunedì alle 10:00 e alle 20:30. Orari di Mosca."
-  },
- {
-  "_note": "Luis, 2026-12-18: locandina dello speciale «Notte di Mistero» sulle piramidi negli Annunci, con prima e repliche, e il PDF da scaricare per prepararsi.",
-  "from": "2026-12-18",
-  "until": "2026-12-20",
-  "untilTime": "23:30",
-  "kicker": "Notte di Mistero · Speciale piramidi d'Egitto",
-  "title": "I segreti millenari di Giza",
-  "text": "Alice ci porta tra le piramidi di Giza: prima un'introduzione sull'antico Egitto, poi «Le piramidi di Giza, tra prove e misteri». In onda venerdì 18 dicembre alle 23:00. Repliche sabato 19 e domenica 20 dicembre alle 23:00. Orari di Mosca. Preparati con il quaderno del mistero da scaricare: le tre piramidi, le prove, i misteri e un piccolo glossario.",
-  "image": {
-   "src": "art/locandine/notte-di-mistero-piramidi.webp",
-   "alt": "Alice al microfono di una radio d'epoca nel deserto, con le piramidi di Giza sotto la luna piena.",
-   "width": 864,
-   "height": 1152
-  },
-  "link": "https://luisfader.github.io/radiofader/it/pdf/notte-di-mistero-piramidi-di-giza.pdf",
-  "linkText": "Scarica il quaderno del mistero (PDF)"
- },
-  {
-   "from": "2026-12-16",
-   "until": "2026-12-18",
-   "kicker": "Notte di Mistero · Seconda puntata",
-   "title": "Da dove vengono gli angeli?",
-   "text": "Tra messaggeri celesti, cherubini e serafini, Alice racconta l’origine degli angeli e delle loro ali. In onda giovedì 17 dicembre alle 23:00. Repliche venerdì 18 dicembre alle 03:00 e alle 23:00. Orari di Mosca.",
    "image": {
-    "src": "art/locandine/da-dove-vengono-gli-angeli.webp",
-    "alt": "Alice al microfono in una carrozza di notte, con una lanterna e nuvole a forma d’ali oltre il finestrino.",
-    "width": 1536,
-    "height": 1024
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
    }
   },
   {
-   "_note": "Luis, 2026-12-15: annuncio della prima di «C'è tutto un universo in te», oggi alle 16:00 MSK. Solo oggi.",
-   "kicker": "Doppia prima · oggi alle 16:00",
-   "title": "«C'è tutto un universo in te» e «La Ragazza e il Mare» — Luis Fader",
-   "text": "Due nuove canzoni di Luis Fader vanno in onda per la prima volta oggi, martedì 15 dicembre, dalle 16:00 (ora di Mosca), una dopo l'altra, insieme a Radio Fader. Subito dopo, «La squadra invincibile».",
-   "from": "2026-12-15",
-   "until": "2026-12-15"
+   "_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella).",
+   "board": "romanzi",
+   "from": "2026-12-20",
+   "until": "2027-01-16",
+   "untilTime": "21:00",
+   "kicker": "Radioromanzo · Nuovo romanzo",
+   "title": "«Onde d'amore», prima parte, alle 20:00",
+   "text": "Uno sguardo in un piccolo caffè, un disegno, una mano sopra un tavolo. E il tempo si ferma. «Onde d'amore» di Roberto Fader, la prima parte del romanzo (capitoli 1–10, fino alla Torre dell'Amore) in due puntate alle 20:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda (capitoli 6–10): 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.",
+   "image": {
+    "src": "art/locandine/onde-d-amore-romanzo.jpg",
+    "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/onde-d-amore",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo» della sera, quinto romanzo: «Onde d'amore» di Roberto Fader, prima parte (capitoli 1–10, da «Il caffè del centro» a «La Torre dell'Amore», fino alla sconfitta di David e prima del viaggio a Verdegrado; voce Isabella, 1 h 9 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 20:00 MSK in «Serata d'amore»: prima puntata 22/12, 25/12…, seconda 23/12, 26/12…, fino al 16 gennaio (le 14:00, le 16:00 e le 19:00 sono già di «La macchina dei sogni», «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-onde-1-it~1",
+    "radioromanzo-onde-1-it~2",
+    "radioromanzo-onde-1-it~3",
+    "radioromanzo-onde-1-it~4",
+    "radioromanzo-onde-1-it~5",
+    "radioromanzo-onde-2-it~1",
+    "radioromanzo-onde-2-it~2",
+    "radioromanzo-onde-2-it~3",
+    "radioromanzo-onde-2-it~4",
+    "radioromanzo-onde-2-it~5"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«Onde d'amore» di Roberto Fader",
+   "text": "Luis disegna e suona il pianoforte, Natalia canta da sempre, sottovoce. A Sinea scoprono che il loro amore crea onde di luce turchese e rosa, capaci di fermare il male. Il romanzo, un romanzo musicale con le canzoni dell'album «Onde d'amore», è gratis su LitFader.",
+   "image": {
+    "src": "art/locandine/onde-d-amore-romanzo.jpg",
+    "alt": "Natalia, con la treccia ramata e la gonna rosa, accanto alla volpe sul tetto di una torre, sopra Sinea di notte attraversata da onde di luce turchese: la copertina di «Onde d'amore» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/onde-d-amore",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella).",
+   "board": "romanzi",
+   "from": "2026-12-20",
+   "until": "2027-01-15",
+   "untilTime": "15:10",
+   "kicker": "Radioromanzo · Nuovo romanzo",
+   "title": "«La macchina dei sogni» in tre puntate",
+   "text": "Irina non crede alla magia. Ma una notte sogna i quattro cavalieri dell'apocalisse… «La macchina dei sogni» di Roberto Fader, il romanzo intero in tre puntate alle 14:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–6): 23, 26 e 29 dicembre, 1, 4, 7, 10 e 13 gennaio. Seconda (capitoli 7–12): 24, 27 e 30 dicembre, 2, 5, 8, 11 e 14 gennaio. Terza (capitoli 13–18): 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.",
+   "image": {
+    "src": "art/locandine/la-macchina-dei-sogni.jpg",
+    "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo» del primo pomeriggio, quarto romanzo: «La macchina dei sogni» di Roberto Fader (18 capitoli, voce Isabella, 2 h 14 min) in tre puntate, capitoli 1–6, 7–12 e 13–18, con canzoni tra un capitolo e l'altro. Alle 14:00 MSK tre giorni di fila, e così ogni tre giorni: prima puntata 23/12, 26/12…, seconda 24/12, 27/12…, terza 25/12, 28/12…, fino al 15 gennaio (le 16:00 e le 19:00 sono già di «La città triste», Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-macchina-1-it~1",
+    "radioromanzo-macchina-1-it~2",
+    "radioromanzo-macchina-1-it~3",
+    "radioromanzo-macchina-1-it~4",
+    "radioromanzo-macchina-1-it~5",
+    "radioromanzo-macchina-1-it~6",
+    "radioromanzo-macchina-2-it~1",
+    "radioromanzo-macchina-2-it~2",
+    "radioromanzo-macchina-2-it~3",
+    "radioromanzo-macchina-2-it~4",
+    "radioromanzo-macchina-2-it~5",
+    "radioromanzo-macchina-2-it~6",
+    "radioromanzo-macchina-3-it~1",
+    "radioromanzo-macchina-3-it~2",
+    "radioromanzo-macchina-3-it~3",
+    "radioromanzo-macchina-3-it~4",
+    "radioromanzo-macchina-3-it~5",
+    "radioromanzo-macchina-3-it~6"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«La macchina dei sogni» di Roberto Fader",
+   "text": "Irina è una psicologa a Bologna, razionale e sola. Un paziente le racconta un sogno terribile, e quella notte lei sogna la stessa cosa. Poi arriva Pietro, con un ombrello rotto e una macchina per entrare nei sogni. Il romanzo è gratis su LitFader, con approfondimenti, grammatica ed esercizi per chi studia l'italiano (livello A2).",
+   "image": {
+    "src": "art/locandine/la-macchina-dei-sogni.jpg",
+    "alt": "Irina, con gli occhiali e un tablet in mano, davanti a un re con la corona di spine, ai cavalieri dell'apocalisse e a una scacchiera che vola sopra una città in rovina: la copertina di «La macchina dei sogni» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/la-macchina-dei-sogni",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella).",
+   "board": "romanzi",
+   "from": "2026-12-20",
+   "until": "2027-01-15",
+   "untilTime": "17:00",
+   "kicker": "Radioromanzo · Il pomeriggio",
+   "title": "«La città triste» in un'ora",
+   "text": "Un sorriso è vietato? Non per Franco e Chiara! «La città triste» di Roberto Fader, il romanzo intero con le canzoni tra un capitolo e l'altro, alle 16:00 (ora di Mosca) ogni tre giorni: 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio.",
+   "image": {
+    "src": "art/locandine/la-citta-triste.jpg",
+    "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/la-citta-triste",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo» del pomeriggio: «La città triste» di Roberto Fader letto per intero (10 capitoli, voce Isabella, 32 min) con canzoni tra un capitolo e l'altro; un'ora, alle 16:00 MSK ogni tre giorni dal 22 dicembre al 15 gennaio (le 19:00 sono già di Antonio e Marcella). Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-citta-triste-it~1",
+    "radioromanzo-citta-triste-it~2",
+    "radioromanzo-citta-triste-it~3",
+    "radioromanzo-citta-triste-it~4",
+    "radioromanzo-citta-triste-it~5",
+    "radioromanzo-citta-triste-it~6",
+    "radioromanzo-citta-triste-it~7",
+    "radioromanzo-citta-triste-it~8",
+    "radioromanzo-citta-triste-it~9",
+    "radioromanzo-citta-triste-it~10"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«La città triste» di Roberto Fader",
+   "text": "Nella città di Sinea il nuovo presidente vieta i sorrisi. Franco e Chiara decidono di restituire la felicità alla gente. Il romanzo intero, capitolo dopo capitolo, con le canzoni tra un capitolo e l'altro. È gratis su LitFader, con gli esercizi per chi studia l'italiano (livello A1).",
+   "image": {
+    "src": "art/locandine/la-citta-triste.jpg",
+    "alt": "Franco con il Risatometro e Chiara corrono tra la gente triste di Sinea, sotto lo sguardo del presidente: la copertina di «La città triste» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/la-citta-triste",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio.",
+   "board": "romanzi",
+   "from": "2026-12-20",
+   "until": "2027-01-16",
+   "untilTime": "20:00",
+   "kicker": "Radioromanzo · Nuovo romanzo",
+   "title": "«L'incubo di Marcella» in due puntate",
+   "text": "Dopo «Antonio e il segreto di Roma», «Radioromanzo» porta in onda «L'incubo di Marcella» di Roberto Fader: a Roma è finita la pasta! Due puntate alle 19:00 (ora di Mosca), con le canzoni tra un capitolo e l'altro. Prima puntata (capitoli 1–5): 22, 25, 28 e 31 dicembre, 3, 6, 9, 12 e 15 gennaio. Seconda puntata (capitoli 6–10): il giorno dopo, 23, 26 e 29 dicembre, 1, 4, 7, 10, 13 e 16 gennaio.",
+   "image": {
+    "src": "art/locandine/l-incubo-di-marcella.jpg",
+    "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: «Radioromanzo», secondo romanzo: «L'incubo di Marcella» di Roberto Fader (10 capitoli, voce Isabella, 59 min) in due puntate, capitoli 1–5 e 6–10, con canzoni tra un capitolo e l'altro. Alle 19:00 MSK nei giorni tra un «Antonio» e l'altro: prima puntata 22/12, 25/12… seconda 23/12, 26/12…, fino al 16 gennaio. Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-marcella-1-it~1",
+    "radioromanzo-marcella-1-it~2",
+    "radioromanzo-marcella-1-it~3",
+    "radioromanzo-marcella-1-it~4",
+    "radioromanzo-marcella-1-it~5",
+    "radioromanzo-marcella-2-it~1",
+    "radioromanzo-marcella-2-it~2",
+    "radioromanzo-marcella-2-it~3",
+    "radioromanzo-marcella-2-it~4",
+    "radioromanzo-marcella-2-it~5"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«L'incubo di Marcella» di Roberto Fader",
+   "text": "Marcella ama la pasta. Ma un giovedì, a Roma, la pasta non c'è più: è l'inizio di un incubo, tra candele colorate, sfide in cucina e un gatto nero di nome Nerone. Una storia semplice e divertente per chi studia l'italiano (livello A1). Il romanzo è gratis su LitFader, con gli esercizi e le ricette di Lucrezia.",
+   "image": {
+    "src": "art/locandine/l-incubo-di-marcella.jpg",
+    "alt": "Marcella con una candela rossa davanti al Colosseo di notte, con un gatto nero: la copertina di «L'incubo di Marcella» di Roberto Fader.",
+    "width": 683,
+    "height": 1024
+   },
+   "link": "https://luisfader.github.io/litmir/#/l-incubo-di-marcella",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio.",
+   "board": "romanzi",
+   "from": "2026-12-20",
+   "until": "2027-01-17",
+   "untilTime": "20:00",
+   "kicker": "Nuovo programma · Radioromanzo",
+   "title": "«Antonio e il segreto di Roma» in un'ora",
+   "text": "Arriva «Radioromanzo»: un romanzo intero in un'ora, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Si comincia con «Antonio e il segreto di Roma» di Roberto Fader: Antonio, Larissa e il Calice d'Oro dei Papi sparito dai Musei Vaticani. Ogni tre giorni alle 19:00 (ora di Mosca): 21, 24, 27 e 30 dicembre, poi 2, 5, 8, 11, 14 e 17 gennaio.",
+   "image": {
+    "src": "art/locandine/antonio-e-il-segreto-di-roma.jpg",
+    "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.",
+    "width": 1200,
+    "height": 800
+   },
+   "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma",
+   "linkText": "Leggi il romanzo su LitFader"
+  },
+  {
+   "_note": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Negli Annunci il link al romanzo mentre va in onda.",
+   "onAir": [
+    "radioromanzo-antonio-it~1",
+    "radioromanzo-antonio-it~2",
+    "radioromanzo-antonio-it~3",
+    "radioromanzo-antonio-it~4",
+    "radioromanzo-antonio-it~5",
+    "radioromanzo-antonio-it~6",
+    "radioromanzo-antonio-it~7",
+    "radioromanzo-antonio-it~8",
+    "radioromanzo-antonio-it~9",
+    "radioromanzo-antonio-it~10",
+    "radioromanzo-antonio-it~11"
+   ],
+   "kicker": "Ora in onda · Radioromanzo",
+   "title": "«Antonio e il segreto di Roma» di Roberto Fader",
+   "text": "Il romanzo intero, capitolo dopo capitolo, con la musica tra un capitolo e l'altro. Antonio fa le pizze più buone di Trastevere, ma quando dai Musei Vaticani sparisce il Calice d'Oro dei Papi, la polizia cerca proprio lui. Il romanzo è gratis su LitFader, con il lessico e gli esercizi per chi studia l'italiano (livello A1–A2).",
+   "image": {
+    "src": "art/locandine/antonio-e-il-segreto-di-roma.jpg",
+    "alt": "Antonio, il pizzaiolo di Trastevere, davanti al forno a legna con un biglietto in mano: la locandina di «Antonio e il segreto di Roma» su Onda alla Fader.",
+    "width": 1200,
+    "height": 800
+   },
+   "link": "https://luisfader.github.io/litmir/#/antonio-e-il-segreto-di-roma",
+   "linkText": "Leggi il romanzo su LitFader"
   },
   {
    "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro. Negli Annunci il link al romanzo mentre va in onda.",
@@ -1908,23 +2296,12 @@
    "linkText": "Leggi il romanzo su LitFader"
   },
   {
-   "_note": "Luis, 2026-12-15: «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori» (audio da LitFader), ogni giorno da martedì 15 a sabato 19 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
-   "from": "2026-12-15",
-   "until": "2026-12-19",
-   "title": "Ogni giorno alle 12:00 · Leggiamo in italiano",
-   "text": "Da martedì 15 a sabato 19 dicembre, ogni giorno alle 12:00 (ora di Mosca): «Leggiamo in italiano», la lettura lenta dei romanzi di Roberto Fader. Questa settimana i capitoli 1–5 di «Ladro di cuori», con canzoni italiane tra un capitolo e l'altro. Ascolta, leggi e pensa.",
-   "image": {
-    "src": "art/ladro-di-cuori.jpg",
-    "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
-    "width": 1024,
-    "height": 1447
-   },
-   "link": "https://luisfader.github.io/litmir/#/ladro-di-cuori",
-   "linkText": "Leggi il romanzo su LitFader"
-  },
-  {
    "_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo.",
-   "onAir": ["ladro-di-cuori-podcast-it~1", "ladro-di-cuori-podcast-it~2", "ladro-di-cuori-podcast-it~3"],
+   "onAir": [
+    "ladro-di-cuori-podcast-it~1",
+    "ladro-di-cuori-podcast-it~2",
+    "ladro-di-cuori-podcast-it~3"
+   ],
    "kicker": "Ora in onda · Ladro di cuori · Il podcast",
    "title": "«Ladro di cuori» di Roberto Fader",
    "text": "Un'introduzione e due puntate di analisi sul romanzo di Roberto Fader. Il romanzo è gratis su LitFader, con il lessico e le attività per chi studia l'italiano.",
@@ -1939,6 +2316,7 @@
   },
   {
    "_note": "Luis, 2026-12-20: «Ladro di cuori · Il podcast» sul romanzo di Roberto Fader (introduzione + due puntate di analisi, 12:48) ogni giorno da domenica 20 a giovedì 24 dicembre alle 17:30 MSK, in tre parti con «Il sorriso proibito» e «Perché ti amo» nel mezzo. Luis, 2026-12-20: di nuovo in onda «Leggiamo in italiano», lettura lenta dei capitoli 1–5 di «Ladro di cuori», ogni giorno da domenica 20 a giovedì 24 dicembre alle 12:00 MSK, con canzoni italiane tra un capitolo e l'altro.",
+   "board": "romanzi",
    "from": "2026-12-20",
    "until": "2026-12-24",
    "title": "«Ladro di cuori» · ogni giorno alle 12:00 e alle 17:30",
@@ -1954,57 +2332,22 @@
   },
   {
    "_note": "Luis, 2026-12-14: mentre va in onda il podcast su «La squadra invincibile», negli Annunci il link al romanzo su LitFader (onAir).",
-   "onAir": ["spie-e-calcetto-it~1", "spie-e-calcetto-it~2", "spie-e-calcetto-it~3"],
+   "onAir": [
+    "spie-e-calcetto-it~1",
+    "spie-e-calcetto-it~2",
+    "spie-e-calcetto-it~3"
+   ],
    "kicker": "Ora in onda · il romanzo su LitFader",
    "title": "«La squadra invincibile» di Roberto Fader",
    "text": "Fabio, portiere dei Leoni, perde 5-1 contro le ragazze delle Aquile e vuole scoprire il loro segreto. Un romanzo in italiano che parte semplice e cresce capitolo dopo capitolo: perfetto per chi comincia a studiare la lingua. Leggilo gratis su LitFader.",
-   "image": { "src": "art/la-squadra-invincibile.jpg", "alt": "Copertina del romanzo «La squadra invincibile» di Roberto Fader: un portiere con il pallone tra le ragazze delle Aquile, in uno stadio illuminato.", "width": 1024, "height": 1447 },
-   "link": "https://luisfader.github.io/litmir/#/la-squadra-invincibile",
-   "linkText": "Leggi il romanzo su LitFader"
-  },
-  {
-   "_note": "Luis, 2026-12-14: promo della settimana: il podcast su «La squadra invincibile» ogni giorno alle 16:00 MSK, dal 15 al 20 dicembre, con link al romanzo.",
-   "from": "2026-12-15",
-   "until": "2026-12-20",
-   "title": "Ogni giorno alle 16:00 · La squadra invincibile",
-   "text": "Questa settimana, ogni giorno dal 15 al 20 dicembre alle 16:00 (ora di Mosca): «Spie e calcetto», il podcast su «La squadra invincibile» di Roberto Fader. Spie, rivalità e calcio in un romanzo per chi studia l'italiano. Chiude la puntata la canzone del romanzo, «Vinceremo (Tutti per uno)».",
-   "image": { "src": "art/la-squadra-invincibile.jpg", "alt": "Copertina del romanzo «La squadra invincibile» di Roberto Fader: un portiere con il pallone tra le ragazze delle Aquile, in uno stadio illuminato.", "width": 1024, "height": 1447 },
-   "link": "https://luisfader.github.io/litmir/#/la-squadra-invincibile",
-   "linkText": "Leggi il romanzo su LitFader"
-  },
-  {
-   "from": "2026-12-13",
-   "until": "2026-12-13",
-   "title": "Oggi alle 19:00 · Ladro di cuori",
-   "text": "Puntata speciale su «Ladro di cuori» di Roberto Fader, il romanzo per chi studia l'italiano. Giulia presenta il libro e racconta come aiuta a imparare la lingua; poi «Cuore di ladro» di Laura e l'analisi del romanzo con i nostri relatori. Domenica 13 dicembre alle 19:00, ora di Mosca, subito dopo «A tavola con Lucrezia».",
    "image": {
-    "src": "art/ladro-di-cuori.jpg",
-    "alt": "Copertina del romanzo «Ladro di cuori» di Roberto Fader.",
+    "src": "art/la-squadra-invincibile.jpg",
+    "alt": "Copertina del romanzo «La squadra invincibile» di Roberto Fader: un portiere con il pallone tra le ragazze delle Aquile, in uno stadio illuminato.",
     "width": 1024,
     "height": 1447
-   }
-  },
-  {
-   "from": "2026-12-10",
-   "until": "2026-12-11",
-   "title": "Nuova canzone · I tuoi occhi",
-   "text": "Natalia canta «I tuoi occhi» in prima assoluta su Onda alla Fader. Nella notte tra giovedì 10 e venerdì 11 dicembre, alle 00:00 (ora di Mosca), subito dopo «Notte di mistero». A seguire, «Il violoncello nella fortezza».",
-   "image": {
-    "src": "art/i-tuoi-occhi.jpg",
-    "alt": "Natalia con una maschera veneziana e uno scialle celeste. Sullo sfondo, Roberto accanto a un ponte.",
-    "width": 1122,
-    "height": 1402
-   }
-  },
-  {
-   "title": "In onda ogni giovedì alle 23:00",
-   "text": "In replica ogni venerdì alle 03:00 e alle 23:00. Orari di Mosca.",
-   "image": {
-    "src": "art/locandine/notte-di-mistero.jpg",
-    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
-    "width": 1200,
-    "height": 800
-   }
+   },
+   "link": "https://luisfader.github.io/litmir/#/la-squadra-invincibile",
+   "linkText": "Leggi il romanzo su LitFader"
   }
  ],
  "_tzNote": "Luis, 2026-12-08: la stazione usa l'ora di Mosca (i suoi studenti sono russi); sulla pagina «In onda da Venezia · ora di Mosca». La griglia (dayparts, fixed) è in ora di Mosca."
