@@ -200,6 +200,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "mondo-letterario-02-dante-it",
    "silenzi-bibbia-it",
    "filosofia-02-occidente-it",
     "momenti-della-storia-01-costantinopoli-it",
@@ -333,26 +334,11 @@
     "at": "01:00",
     "highlight": true
    },
-   {
-    "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
-    "id": "mondo-letterario-01-guerra-e-pace-it",
-    "days": [
-     6
-    ],
-    "at": "11:00",
-    "highlight": true
-   },
-   {
-    "id": "mondo-letterario-01-guerra-e-pace-it",
-    "days": [
-     0
-    ],
-    "at": "11:00",
-    "highlight": true,
-    "rerun": true
-   }
+   {"_note": "Luis, 2026-12-23: seconda puntata di «Mondo letterario», «Dante, dall'esilio alle stelle» (NotebookLM, 21:19): ogni sabato alle 11:00 MSK, prima assoluta sabato 26 dicembre; la domenica alle 11:00 resta «Il tormento dietro Guerra e pace». In tre parti (tagli nelle pause a 7:13 e 13:47) con «Nel deserto» e «Torneremo» nel mezzo, poi «Pace». Musica, tagli e giorni scelti da Claude.", "id": "mondo-letterario-02-dante-it", "days": [6], "at": "11:00", "highlight": true, "after": [{"type": "song", "id": "misterio-1-08-paz"}]},
+   {"_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo. Dal 26 dicembre 2026 solo la domenica: il sabato c'è Dante.", "id": "mondo-letterario-01-guerra-e-pace-it", "days": [0], "at": "11:00", "highlight": true}
   ],
   "split": {
+   "mondo-letterario-02-dante-it": {"_note": "Luis, 2026-12-23: seconda puntata di «Mondo letterario», «Dante, dall'esilio alle stelle» (NotebookLM, 21:19): ogni sabato alle 11:00 MSK, prima assoluta sabato 26 dicembre; la domenica alle 11:00 resta «Il tormento dietro Guerra e pace». In tre parti (tagli nelle pause a 7:13 e 13:47) con «Nel deserto» e «Torneremo» nel mezzo, poi «Pace». Musica, tagli e giorni scelti da Claude.", "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/dante-esilio-stelle-it-1.mp3", "duration": 433.61}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/dante-esilio-stelle-it-2.mp3", "duration": 394.08}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/dante-esilio-stelle-it-3.mp3", "duration": 449.33}], "between": ["predchuvstvie-1-01-v-pustyne", "predchuvstvie-1-03-my-vernyomsya"]},
    "silenzi-bibbia-it": {"_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.", "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/silenzi-bibbia-it-1.mp3", "duration": 441.03}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/silenzi-bibbia-it-2.mp3", "duration": 397.3}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/silenzi-bibbia-it-3.mp3", "duration": 297.38}], "between": ["predchuvstvie-1-05-oblaka-na-gorizonte", "volny-5-08-bol-i-lyubov-vo-mne-fortepiano"]},
    "filosofia-02-occidente-it": {
     "_note": "Luis, 2026-12-22: seconda puntata di «Filosofia in onda», «Che cos'è davvero l'Occidente?» (12:20), tutti i giorni due volte: alle 12:40 (prima di pranzo) e alle 21:40 MSK, dal 23 dicembre. In due parti (taglio nella pausa a 6:34) con «Le Ande» (strumentale) nel mezzo. Orari precisi e musica scelti da Claude. La prima puntata resta mercoledì e venerdì alle 11:00.",
@@ -1184,20 +1170,8 @@
    "program": "a-tavola-con-lucrezia",
    "interleave": true
   },
-  {
-   "_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.",
-   "days": [
-    6,
-    0
-   ],
-   "from": "11:00",
-   "to": "12:00",
-   "name": "Mondo letterario",
-   "desc": "I grandi libri e chi li ha scritti. Questa settimana: «Il tormento dietro Guerra e pace», la storia di Tolstoj e del suo romanzo, in due parti con un pianoforte nel mezzo. Il sabato alle 11:00, replica la domenica.",
-   "moods": "LA",
-   "instrumental": 0.3,
-   "podcasts": 0
-  }
+  {"_note": "Luis, 2026-12-23: seconda puntata di «Mondo letterario», «Dante, dall'esilio alle stelle» (NotebookLM, 21:19): ogni sabato alle 11:00 MSK, prima assoluta sabato 26 dicembre; la domenica alle 11:00 resta «Il tormento dietro Guerra e pace». In tre parti (tagli nelle pause a 7:13 e 13:47) con «Nel deserto» e «Torneremo» nel mezzo, poi «Pace». Musica, tagli e giorni scelti da Claude.", "days": [6], "from": "11:00", "to": "12:00", "name": "Mondo letterario", "moods": "LA", "instrumental": 0.3, "podcasts": 0, "desc": "I grandi libri e chi li ha scritti. Oggi: «Dante, dall'esilio alle stelle», in tre parti con la musica nel mezzo. Domani, alla stessa ora, Tolstoj."},
+  {"_note": "Luis, 2026-12-17: «Mondo letterario», prima puntata «Il tormento dietro Guerra e pace» (Tolstoj): ogni sabato alle 11:00 MSK in «Pagine in onda», replica la domenica alle 11:00. In due parti (taglio nella pausa a 13:52) con «Плач с севера (для фортепиано)» (strumentale) nel mezzo.", "days": [0], "from": "11:00", "to": "12:00", "name": "Mondo letterario", "moods": "LA", "instrumental": 0.3, "podcasts": 0, "desc": "I grandi libri e chi li ha scritti. Oggi: «Il tormento dietro Guerra e pace», la storia di Tolstoj e del suo romanzo, in due parti con un pianoforte nel mezzo. Il sabato, alla stessa ora, Dante."}
  ],
  "sections": {
   "Radioromanzo": {
@@ -1729,6 +1703,7 @@
  },
  "announcementBoards": [{"id": "mistero", "title": "Notte di Mistero"}, {"id": "romanzi", "title": "Romanzi alla radio"}, {"id": "programmi", "title": "Programmi"}],
  "announcements": [
+  {"_note": "Luis, 2026-12-23: seconda puntata di «Mondo letterario», «Dante, dall'esilio alle stelle» (NotebookLM, 21:19): ogni sabato alle 11:00 MSK, prima assoluta sabato 26 dicembre; la domenica alle 11:00 resta «Il tormento dietro Guerra e pace». In tre parti (tagli nelle pause a 7:13 e 13:47) con «Nel deserto» e «Torneremo» nel mezzo, poi «Pace». Musica, tagli e giorni scelti da Claude.", "board": "programmi", "from": "2026-12-23", "until": "2027-01-02", "kicker": "Mondo letterario · Nuova puntata", "title": "Dante, dall'esilio alle stelle", "text": "Una puntata su Dante, in tre parti con la musica nel mezzo. Prima assoluta sabato 26 dicembre alle 11:00, poi ogni sabato alla stessa ora. La domenica alle 11:00 c'è Tolstoj. Orari di Mosca."},
   {
    "_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.",
    "board": "programmi",

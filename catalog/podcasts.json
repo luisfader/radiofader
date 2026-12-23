@@ -1407,6 +1407,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/mitos-origen-america/mitos-origen-america-es-1.mp3"
   },
   {
+   "id": "mondo-letterario-02-dante-it",
+   "lang": "it",
+   "series": "Mondo letterario",
+   "title": "Dante, dall'esilio alle stelle",
+   "issue": "Mondo letterario · Puntata 2 · 26 dicembre 2026",
+   "duration": 1277.02,
+   "desc": "Dante, dall'esilio alle stelle: una puntata in tre parti con la musica nel mezzo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/mondo-letterario/dante-esilio-stelle-it-1.mp3"
+  },
+  {
    "id": "mondo-letterario-01-guerra-e-pace-it",
    "lang": "it",
    "series": "Mondo letterario",
