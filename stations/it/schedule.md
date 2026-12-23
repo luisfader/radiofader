@@ -2935,9 +2935,12 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 
 **Mondo letterario**
 
-- 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (13:52)
-- 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (15:53)
+- 11:00 🎙 **Mondo letterario: «Dante, dall'esilio alle stelle · parte 1 di 3»** (7:14)
+- 11:07 𝄞 Nel deserto · _Presentimento_ (3:07)
+- 11:10 🎙 **Mondo letterario: «Dante, dall'esilio alle stelle · parte 2 di 3»** (6:34)
+- 11:17 𝄞 Torneremo · _Presentimento_ (4:02)
+- 11:21 🎙 **Mondo letterario: «Dante, dall'esilio alle stelle · parte 3 di 3»** (7:29)
+- 11:28 𝄞 Pace · _El misterio de los Fader_ (4:04)
 
 **Mondo letterario**
 
@@ -3462,9 +3465,9 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 
 **Mondo letterario**
 
-- 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (replica) (13:52)
+- 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (13:52)
 - 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (replica) (15:53)
+- 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (15:53)
 
 **Mondo letterario**
 
