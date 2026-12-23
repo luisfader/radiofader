@@ -312,8 +312,33 @@
    "anglijskij-skvoz-vremya-ru",
    "karta-chuvstv-sinei-ru",
    "pochemu-drakony-ru",
-   "malenkij-princ-ru"
+   "malenkij-princ-ru",
+   "krepost-v-polumrake-audioroman-01-ru",
+   "krepost-v-polumrake-audioroman-02-ru",
+   "krepost-v-polumrake-audioroman-03-ru",
+   "krepost-v-polumrake-audioroman-04-ru",
+   "krepost-v-polumrake-audioroman-05-ru",
+   "krepost-v-polumrake-audioroman-06-ru",
+   "krepost-v-polumrake-audioroman-07-ru",
+   "krepost-v-polumrake-audioroman-08-ru",
+   "krepost-v-polumrake-audioroman-09-ru",
+   "krepost-v-polumrake-audioroman-10-ru",
+   "krepost-v-polumrake-audioroman-11-ru",
+   "krepost-v-polumrake-audioroman-12-ru",
+   "krepost-v-polumrake-audioroman-13-ru",
+   "krepost-v-polumrake-audioroman-14-ru",
+   "krepost-v-polumrake-audioroman-15-ru",
+   "krepost-v-polumrake-audioroman-16-ru",
+   "krepost-v-polumrake-audioroman-17-ru",
+   "krepost-v-polumrake-audioroman-18-ru",
+   "krepost-v-polumrake-audioroman-19-ru",
+   "krepost-v-polumrake-audioroman-20-ru",
+   "krepost-v-polumrake-audioroman-21-ru",
+   "krepost-v-polumrake-audioroman-22-ru",
+   "krepost-v-polumrake-audioroman-23-ru",
+   "krepost-v-polumrake-audioroman-24-ru"
   ],
+  "_noteExcludeKrepost": "2026-12-23: главы аудиоромана «Крепость в полумраке» — только на «Волнах любви», по порядку (stations/onde), в ротацию Radio Fader не идут.",
   "_noteExcludePrinc": "Луис, 2026-12-22: выпуск 2 «Литературного понедельника» («Маленький принц») заменён выпуском 3 («Мартин Фьерро») и в ротацию не идёт.",
   "_noteExcludeKarta": "Луис, 2026-12-20: «Волны любви: карта чувств города Синеи» — только вечером с 20 по 27.12 (datedOverrides), в ротацию не идёт.",
   "_noteExcludeAnglijskij": "Луис, 2026-12-20: подкаст «Английский сквозь время» — только вс 20, пн 21, вт 22 и ср 23.12 в 15:00 МСК (datedOverrides), в ротацию не идёт.",
@@ -1483,7 +1508,7 @@
    ]
   },
   "2026-12-24": {"podcastsAdd": [{"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:04:05", "highlight": true}]},
-  "2026-12-25": {"podcastsAdd": [{"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:25:30", "highlight": true}]},
+  "2026-12-25": {"podcastsAdd": [{"_note": "Луис, 2026-12-23: повтор «Литературного понедельника» (выпуск 2, «Маленький принц») — разово, пт 25.12 в 11:00 и 16:00 МСК.", "id": "malenkij-princ-ru", "at": "11:00", "highlight": true}, {"id": "malenkij-princ-ru", "at": "16:00", "highlight": true}, {"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:25:30", "highlight": true}]},
   "2026-12-26": {"podcastsAdd": [{"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "22:04:05", "highlight": true}]},
   "2026-12-27": {"podcastsAdd": [{"_note": "Луис, 2026-12-20: подкаст «Волны любви: карта чувств города Синеи» («Час размышлений») — на этой неделе каждый вечер, с вс 20 по вс 27.12.", "id": "karta-chuvstv-sinei-ru", "at": "21:00", "highlight": true}]}
  },
@@ -2163,6 +2188,16 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Луис, 2026-12-23: анонс повтора «Маленького принца» (пт 25.12 в 11:00 и 16:00 МСК) с рисунком, который прислал Луис. Показывается до конца второго эфира.",
+   "kicker": "Литературный понедельник · повтор в пятницу",
+   "title": "Механика человеческой души в «Маленьком принце»",
+   "text": "В пятницу, 25 декабря, снова в эфире — два раза: в 11:00 и в 16:00 по Москве. Разговор о «Маленьком принце» Антуана де Сент-Экзюпери, а между частями — музыка Луиса Фадера. 🌹⭐",
+   "from": "2026-12-23",
+   "until": "2026-12-25",
+   "untilTime": "16:25",
+   "image": {"src": "art/malenkij-princ.webp", "alt": "Рисунок: Маленький принц в зелёном костюме на своей серой планете среди жёлтых звёзд, рядом роза под стеклянным колпаком.", "width": 994, "height": 623}
+  },
   {
    "_note": "Луис, 2026-12-23: анонс «Дон Кихота». Показывается до конца эфира в понедельник 28.12.",
    "kicker": "Литературный понедельник · новый выпуск",
