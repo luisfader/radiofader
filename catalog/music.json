@@ -1199,6 +1199,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-lyubvi/abrazos-de-cristal.mp3"
   },
   {
+   "id": "volny-1-sharf-vmesto-shpagi",
+   "title": "Шарф вместо шпаги",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Волны любви",
+   "discNames": {
+    "es": "Волны любви",
+    "ru": "Волны любви",
+    "en": "Волны любви",
+    "it": "Волны любви"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-lyubvi/sharf-vmesto-shpagi.mp3"
+  },
+  {
    "id": "volny-2-01-verdegrad",
    "title": "Вердеград",
    "world": "volny",
@@ -1685,6 +1703,24 @@
    "src": "https://luisfader.github.io/volny/audio/17-stolko-lyubvi.mp3"
   },
   {
+   "id": "volny-3-12-nemnogo-eto-mnogo",
+   "title": "Немного — это много",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 161,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-gorod-bez-ulybok/12-nemnogo-eto-mnogo.mp3"
+  },
+  {
    "id": "volny-4-01-narisovannyj-mir",
    "title": "Нарисованный мир",
    "world": "volny",
@@ -1845,6 +1881,42 @@
    "mood": "F",
    "duration": 169,
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-narisovannyj-mir/09-buri-serdca.mp3"
+  },
+  {
+   "id": "volny-4-10-chashka-s-nezabudkami",
+   "title": "Чашка с незабудками",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 177,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-narisovannyj-mir/10-chashka-s-nezabudkami.mp3"
+  },
+  {
+   "id": "volny-4-11-imya-dlya-zvezdy",
+   "title": "Имя для звезды",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 162,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-narisovannyj-mir/11-imya-dlya-zvezdy.mp3"
   },
   {
    "id": "volny-5-01-v-chetyre-ruki",
@@ -2045,6 +2117,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-v-chetyre-ruki/11-odna-stroka.mp3"
   },
   {
+   "id": "volny-5-12-perlamutrovaya-pugovitsa",
+   "title": "Перламутровая пуговица",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 170,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-v-chetyre-ruki/12-perlamutrovaya-pugovitsa.mp3"
+  },
+  {
    "id": "volny-6-01-pautina-razocharovaniya",
    "title": "Паутина разочарования",
    "world": "volny",
@@ -2133,6 +2223,60 @@
    "mood": "A",
    "duration": 180,
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/05-za-chto-ya-lyublyu-tebya.mp3"
+  },
+  {
+   "id": "volny-6-09-chetvyortaya-nit",
+   "title": "Четвёртая нить",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 146,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/09-chetvyortaya-nit.mp3"
+  },
+  {
+   "id": "volny-6-10-tishina-na-dvoih",
+   "title": "Тишина на двоих",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 197,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/10-tishina-na-dvoih.mp3"
+  },
+  {
+   "id": "volny-6-11-tretij-etazh",
+   "title": "Третий этаж",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Паутина разочарования",
+   "discNames": {
+    "es": "Паутина разочарования",
+    "ru": "Паутина разочарования",
+    "en": "Паутина разочарования",
+    "it": "Паутина разочарования"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 185,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/11-tretij-etazh.mp3"
   },
   {
    "id": "predchuvstvie-1-ty-moya-krepost",

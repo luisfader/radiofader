@@ -199,7 +199,8 @@
   "_noteDaily20261220": "Луис, 2026-12-20: «И пошли волны любви» (новая версия «Волны над Синеей») — на «Волны любви», хотя бы раз в день",
   "_noteDaily20261220b": "Луис, 2026-12-20: «Amore di notte» (Luis Fader, на итальянском) — на «Волны любви», хотя бы раз в день",
   "_noteDailyMin20261223": "Луис, 2026-12-23: «Птица на башне» — на «Волны любви» и русское Радио Фадер, три раза в день (утром, днём и вечером).",
-  "dailyMin": {"ru-new-ptitsa-na-bashne": 3},
+  "_noteDailyMin20261223b": "Луис, 2026-12-23: восемь новых песен саги (диски «Волны любви», «Город без улыбок», «Нарисованный мир», «В четыре руки», «Паутина разочарования») — на «Волны любви», не реже трёх раз в день.",
+  "dailyMin": {"ru-new-ptitsa-na-bashne": 3, "volny-1-sharf-vmesto-shpagi": 3, "volny-3-12-nemnogo-eto-mnogo": 3, "volny-4-10-chashka-s-nezabudkami": 3, "volny-4-11-imya-dlya-zvezdy": 3, "volny-5-12-perlamutrovaya-pugovitsa": 3, "volny-6-09-chetvyortaya-nit": 3, "volny-6-10-tishina-na-dvoih": 3, "volny-6-11-tretij-etazh": 3},
   "dailyTracks": ["ru-new-i-poshli-volny-lyubvi", "it-new-amore-di-notte"],
   "trackRules": [
    {
