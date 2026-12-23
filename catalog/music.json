@@ -2351,42 +2351,6 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/09-chetvyortaya-nit.mp3"
   },
   {
-   "id": "volny-6-10-tishina-na-dvoih",
-   "title": "Тишина на двоих",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Паутина разочарования",
-   "discNames": {
-    "es": "Паутина разочарования",
-    "ru": "Паутина разочарования",
-    "en": "Паутина разочарования",
-    "it": "Паутина разочарования"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "A",
-   "duration": 197,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/10-tishina-na-dvoih.mp3"
-  },
-  {
-   "id": "volny-6-11-tretij-etazh",
-   "title": "Третий этаж",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Паутина разочарования",
-   "discNames": {
-    "es": "Паутина разочарования",
-    "ru": "Паутина разочарования",
-    "en": "Паутина разочарования",
-    "it": "Паутина разочарования"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "E",
-   "duration": 185,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/11-tretij-etazh.mp3"
-  },
-  {
    "id": "volny-7-01-vanil-i-zhelezo",
    "title": "Ваниль и железо",
    "world": "volny",
@@ -2403,6 +2367,114 @@
    "mood": "M",
    "duration": 188,
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-labirint-zabveniya/01-vanil-i-zhelezo.mp3"
+  },
+  {
+   "id": "volny-8-shest-dvadtsat",
+   "title": "Шесть двадцать",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 210,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/shest-dvadtsat.mp3"
+  },
+  {
+   "id": "volny-8-rasstroennyj-royal",
+   "title": "Расстроенный рояль",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/rasstroennyj-royal.mp3"
+  },
+  {
+   "id": "volny-8-vitrina-bez-menya",
+   "title": "Витрина без меня",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 170,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/vitrina-bez-menya.mp3"
+  },
+  {
+   "id": "volny-8-stena-kotoraya-poyot",
+   "title": "Стена, которая поёт",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 202,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/stena-kotoraya-poyot.mp3"
+  },
+  {
+   "id": "volny-8-10-tishina-na-dvoih",
+   "title": "Тишина на двоих",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 197,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/10-tishina-na-dvoih.mp3"
+  },
+  {
+   "id": "volny-8-11-tretij-etazh",
+   "title": "Третий этаж",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 185,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/11-tretij-etazh.mp3"
   },
   {
    "id": "predchuvstvie-1-ty-moya-krepost",
@@ -12373,78 +12445,6 @@
    "mood": "A",
    "duration": 168,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/ptitsa-na-bashne.mp3"
-  },
-  {
-   "id": "ru-new-shest-dvadtsat",
-   "title": "Шесть двадцать",
-   "artist": "Волны любви",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Новые песни",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни",
-    "it": "Nuove canzoni"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "M",
-   "duration": 210,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/shest-dvadtsat.mp3"
-  },
-  {
-   "id": "ru-new-rasstroennyj-royal",
-   "title": "Расстроенный рояль",
-   "artist": "Волны любви",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Новые песни",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни",
-    "it": "Nuove canzoni"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "E",
-   "duration": 192,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/rasstroennyj-royal.mp3"
-  },
-  {
-   "id": "ru-new-vitrina-bez-menya",
-   "title": "Витрина без меня",
-   "artist": "Волны любви",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Новые песни",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни",
-    "it": "Nuove canzoni"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "F",
-   "duration": 170,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/vitrina-bez-menya.mp3"
-  },
-  {
-   "id": "ru-new-stena-kotoraya-poyot",
-   "title": "Стена, которая поёт",
-   "artist": "Волны любви",
-   "world": "volny",
-   "worldTitle": "Волны любви",
-   "disc": "Новые песни",
-   "discNames": {
-    "es": "Nuevos temas",
-    "ru": "Новые песни",
-    "it": "Nuove canzoni"
-   },
-   "worldLang": "ru",
-   "voice": "song",
-   "mood": "E",
-   "duration": 202,
-   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/stena-kotoraya-poyot.mp3"
   }
  ]
 }
