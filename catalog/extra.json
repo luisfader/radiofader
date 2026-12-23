@@ -7146,6 +7146,78 @@
    "mood": "A",
    "duration": 168,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/ptitsa-na-bashne.mp3"
+  },
+  {
+   "id": "it-new-guardala-per-me",
+   "title": "Guardala per me",
+   "artist": "Luis Fader",
+   "world": "onde",
+   "worldTitle": "Onde d'amore",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 197,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/guardala-per-me.mp3"
+  },
+  {
+   "id": "it-new-alla-fontana-dei-baci",
+   "title": "Alla fontana dei baci",
+   "artist": "Luis Fader",
+   "world": "onde",
+   "worldTitle": "Onde d'amore",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 171,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/alla-fontana-dei-baci.mp3"
+  },
+  {
+   "id": "it-new-il-foglio-bianco",
+   "title": "Il foglio bianco",
+   "artist": "Luis Fader",
+   "world": "onde",
+   "worldTitle": "Onde d'amore",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 184,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/il-foglio-bianco.mp3"
+  },
+  {
+   "id": "it-new-l-ultima-nota-la-tieni-tu",
+   "title": "L'ultima nota la tieni tu",
+   "artist": "Luis Fader",
+   "world": "onde",
+   "worldTitle": "Onde d'amore",
+   "disc": "Nuove canzoni",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 203,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/lultima-nota-la-tieni-tu.mp3"
   }
  ],
  "blocked": [
