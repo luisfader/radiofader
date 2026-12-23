@@ -1459,6 +1459,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/che-cos-e-l-occidente-it-1.mp3"
   },
   {
+   "id": "silenzi-bibbia-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "I silenzi che tengono viva la Bibbia",
+   "issue": "Pagine in onda · 23 dicembre 2026",
+   "duration": 1135.71,
+   "desc": "Un podcast sulla Bibbia, in tre parti con la musica nel mezzo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/silenzi-bibbia-it-1.mp3"
+  },
+  {
    "id": "filosofia-01-oltre-i-muri-it",
    "lang": "it",
    "series": "Filosofia in onda",
