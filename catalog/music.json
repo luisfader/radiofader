@@ -1217,6 +1217,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-lyubvi/sharf-vmesto-shpagi.mp3"
   },
   {
+   "id": "volny-1-lozhki-ne-zvenyat",
+   "title": "Ложки не звенят",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Волны любви",
+   "discNames": {
+    "es": "Волны любви",
+    "ru": "Волны любви",
+    "en": "Волны любви",
+    "it": "Волны любви"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 186,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-lyubvi/lozhki-ne-zvenyat.mp3"
+  },
+  {
    "id": "volny-2-01-verdegrad",
    "title": "Вердеград",
    "world": "volny",
@@ -1487,6 +1505,24 @@
    "src": "https://luisfader.github.io/volny/audio/16-volny-ostalis.mp3"
   },
   {
+   "id": "volny-2-21-dvoe-iz-elektrichki",
+   "title": "Двое из электрички",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Крепость в полумраке",
+   "discNames": {
+    "es": "Крепость в полумраке",
+    "ru": "Крепость в полумраке",
+    "en": "Крепость в полумраке",
+    "it": "Крепость в полумраке"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 215,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-krepost-v-polumrake/21-dvoe-iz-elektrichki.mp3"
+  },
+  {
    "id": "volny-3-09-odnazhdy-my-poedem-k-moryu",
    "title": "Однажды мы поедем к морю",
    "world": "volny",
@@ -1721,6 +1757,42 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-gorod-bez-ulybok/12-nemnogo-eto-mnogo.mp3"
   },
   {
+   "id": "volny-3-13-dva-sharika-lavandy",
+   "title": "Два шарика лаванды",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 137,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-gorod-bez-ulybok/13-dva-sharika-lavandy.mp3"
+  },
+  {
+   "id": "volny-3-14-most-na-poslednej-stranitse",
+   "title": "Мост на последней странице",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Город без улыбок",
+   "discNames": {
+    "es": "Город без улыбок",
+    "ru": "Город без улыбок",
+    "en": "Город без улыбок",
+    "it": "Город без улыбок"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 200,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-gorod-bez-ulybok/14-most-na-poslednej-stranitse.mp3"
+  },
+  {
    "id": "volny-4-01-narisovannyj-mir",
    "title": "Нарисованный мир",
    "world": "volny",
@@ -1917,6 +1989,24 @@
    "mood": "L",
    "duration": 162,
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-narisovannyj-mir/11-imya-dlya-zvezdy.mp3"
+  },
+  {
+   "id": "volny-4-12-risunok-pod-dozhdyom",
+   "title": "Рисунок под дождём",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Нарисованный мир",
+   "discNames": {
+    "es": "Нарисованный мир",
+    "ru": "Нарисованный мир",
+    "en": "Нарисованный мир",
+    "it": "Нарисованный мир"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "L",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-narisovannyj-mir/12-risunok-pod-dozhdyom.mp3"
   },
   {
    "id": "volny-5-01-v-chetyre-ruki",
@@ -2135,6 +2225,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-v-chetyre-ruki/12-perlamutrovaya-pugovitsa.mp3"
   },
   {
+   "id": "volny-5-13-ya-skazala-nikto",
+   "title": "Я сказала «никто»",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "В четыре руки",
+   "discNames": {
+    "es": "В четыре руки",
+    "ru": "В четыре руки",
+    "en": "В четыре руки",
+    "it": "В четыре руки"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "A",
+   "duration": 184,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-v-chetyre-ruki/13-ya-skazala-nikto.mp3"
+  },
+  {
    "id": "volny-6-01-pautina-razocharovaniya",
    "title": "Паутина разочарования",
    "world": "volny",
@@ -2277,6 +2385,24 @@
    "mood": "E",
    "duration": 185,
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-pautina-razocharovaniya/11-tretij-etazh.mp3"
+  },
+  {
+   "id": "volny-7-01-vanil-i-zhelezo",
+   "title": "Ваниль и железо",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Лабиринт забвения",
+   "discNames": {
+    "es": "Лабиринт забвения",
+    "ru": "Лабиринт забвения",
+    "en": "Лабиринт забвения",
+    "it": "Лабиринт забвения"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 188,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-labirint-zabveniya/01-vanil-i-zhelezo.mp3"
   },
   {
    "id": "predchuvstvie-1-ty-moya-krepost",
@@ -12247,6 +12373,78 @@
    "mood": "A",
    "duration": 168,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/ptitsa-na-bashne.mp3"
+  },
+  {
+   "id": "ru-new-shest-dvadtsat",
+   "title": "Шесть двадцать",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 210,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/shest-dvadtsat.mp3"
+  },
+  {
+   "id": "ru-new-rasstroennyj-royal",
+   "title": "Расстроенный рояль",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/rasstroennyj-royal.mp3"
+  },
+  {
+   "id": "ru-new-vitrina-bez-menya",
+   "title": "Витрина без меня",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 170,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/vitrina-bez-menya.mp3"
+  },
+  {
+   "id": "ru-new-stena-kotoraya-poyot",
+   "title": "Стена, которая поёт",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 202,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/stena-kotoraya-poyot.mp3"
   }
  ]
 }

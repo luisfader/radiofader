@@ -7146,6 +7146,78 @@
    "mood": "A",
    "duration": 168,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/ptitsa-na-bashne.mp3"
+  },
+  {
+   "id": "ru-new-shest-dvadtsat",
+   "title": "Шесть двадцать",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "M",
+   "duration": 210,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/shest-dvadtsat.mp3"
+  },
+  {
+   "id": "ru-new-rasstroennyj-royal",
+   "title": "Расстроенный рояль",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/rasstroennyj-royal.mp3"
+  },
+  {
+   "id": "ru-new-vitrina-bez-menya",
+   "title": "Витрина без меня",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 170,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/vitrina-bez-menya.mp3"
+  },
+  {
+   "id": "ru-new-stena-kotoraya-poyot",
+   "title": "Стена, которая поёт",
+   "artist": "Волны любви",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 202,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/stena-kotoraya-poyot.mp3"
   }
  ],
  "blocked": [
