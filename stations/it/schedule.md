@@ -258,18 +258,22 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:26 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
 - 10:28 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
 - 10:31 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:34 ♪ Ti amo in silenzio · _Ti amo in silenzio_ (3:14)
-- 10:38 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 10:42 📻 _Sigla · Il tocco della verità_
-- 10:42 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
-- 10:45 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 10:48 𝄞 Verdegrado · _Onde d'amore_ (3:38)
-- 10:51 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 10:54 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
-- 10:57 𝄞 Anime ribelli · _Presentimento_ (4:17)
-- 11:01 📻 _Sigla · Penombra misteriosa_
-- 11:01 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 11:05 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
+- 10:34 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
+- 10:36 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:39 📻 _Sigla · Il tocco della verità_
+- 10:40 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:47 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:50 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:57 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:59 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Pagine in onda**
+
+- 11:04 📻 _Sigla · Penombra misteriosa_
+- 11:05 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
 - 11:09 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
 - 11:14 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
 - 11:18 𝄞 Alba — Luis Fader · _Trentatré_ (2:19)
@@ -781,18 +785,22 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:27 ♪ Tre fermate dopo — Franco · _Momento musicale_ (3:18)
 - 10:30 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
 - 10:34 ♪ Tu sai amare · _Il canto delle sirene_ (2:58)
-- 10:37 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
-- 10:40 ♪ Sorrido senza paura — Chiara · _Momento musicale_ (2:45)
-- 10:43 📻 _Sigla · La profondità dell'amore_
-- 10:43 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
-- 10:46 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 10:49 ♪ La vita è bella con te · _Onde d'amore_ (3:53)
-- 10:53 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
-- 10:56 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 11:00 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
-- 11:03 📻 _Sigla · La pioggia_
-- 11:03 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
-- 11:07 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
+- 10:37 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:39 📻 _Sigla · La profondità dell'amore_
+- 10:40 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:47 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:50 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:57 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:59 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Pagine in onda**
+
+- 11:04 📻 _Sigla · La pioggia_
+- 11:05 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
+- 11:08 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
 - 11:11 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
 - 11:14 𝄞 Inno di Verdegrado · _Onde d'amore_ (3:08)
 - 11:17 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
@@ -1297,19 +1305,21 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:21 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
 - 10:23 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
 - 10:28 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:31 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 10:35 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 10:38 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 10:41 📻 _Sigla · Inno di Verdegrado_
-- 10:41 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
-- 10:46 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 10:48 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 10:51 ♪ Canzone di Francesca — Francesca · _Nuove canzoni_ (2:49)
-- 10:54 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 10:57 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 10:59 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 11:03 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 11:06 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
+- 10:31 ♪ Penso a te — Jennifer · _Nuove canzoni_ (3:22)
+- 10:34 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:39 📻 _Sigla · Inno di Verdegrado_
+- 10:40 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:47 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:50 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:57 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:59 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Pagine in onda**
+
+- 11:04 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
 - 11:09 𝄞 Nevica — Luis Fader · _Trentatré_ (7:39)
 - 11:17 📻 _Sigla · La pioggia_
 - 11:17 ♪ Addio con le lacrime negli occhi — Atmosfera italiana · _Nuove canzoni_ (3:30)
@@ -1827,20 +1837,24 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:21 📻 _Sigla · Maschera di Venezia (II)_
 - 10:21 ♪ Tu sai amare · _Il canto delle sirene_ (2:58)
 - 10:24 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 10:28 ♪ Mi senti? · _Onde d'amore_ (4:37)
-- 10:32 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 10:36 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:39 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 10:42 📻 _Sigla · Onde d'amore (tema)_
-- 10:42 ♪ Diecimila libri — Luis Fader · _Lo scrittore_ (3:08)
-- 10:45 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 10:49 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 10:52 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 10:55 ♪ L'unica — La Donna in Rosa · _Nuove canzoni_ (3:04)
-- 10:58 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 11:01 📻 _Sigla · La profondità dell'amore_
-- 11:02 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 11:05 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 10:28 ♪ Diecimila libri — Luis Fader · _Lo scrittore_ (3:08)
+- 10:31 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+- 10:34 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 10:37 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:39 📻 _Sigla · Onde d'amore (tema)_
+- 10:40 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:47 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:50 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:57 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:59 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Pagine in onda**
+
+- 11:04 📻 _Sigla · La profondità dell'amore_
+- 11:05 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
 - 11:08 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
 - 11:11 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
 - 11:15 𝄞 Ricominciare · _Presentimento_ (3:54)
@@ -2349,24 +2363,28 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:25 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
 - 10:30 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
 - 10:33 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 10:36 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
-- 10:40 📻 _Sigla · Penombra misteriosa_
-- 10:41 𝄞 Buon risveglio · _El misterio de los Fader_ (3:28)
-- 10:44 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 10:47 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 10:50 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
-- 10:55 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 10:57 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
-- 10:59 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 11:04 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 11:08 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 10:36 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:39 📻 _Sigla · Penombra misteriosa_
+- 10:40 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:47 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:50 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:57 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:59 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Pagine in onda**
+
+- 11:04 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
+- 11:09 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
 - 11:12 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
 - 11:17 📻 _Sigla · Onde d'amore (tema)_
 - 11:17 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
 - 11:20 📻 _Sigla · La profondità dell'amore_
 - 11:20 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
 - 11:24 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
-- 11:27 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 11:27 𝄞 La donna di petali · _La donna di petali_ (2:43)
 - 11:29 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
 - 11:32 ♪ Il mondo senza te — Antitango · _Nuove canzoni_ (3:05)
 - 11:35 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
@@ -2863,16 +2881,20 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:21 📻 _Sigla · Inno di Verdegrado_
 - 10:21 ♪ Tu sai amare · _Il canto delle sirene_ (2:58)
 - 10:24 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
-- 10:28 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 10:32 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:35 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
-- 10:38 ♪ Primavera · _Anima italiana_ (3:27)
-- 10:41 📻 _Sigla · Maschera di Venezia (II)_
-- 10:42 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 10:46 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 10:48 ♪ L’amore è sorridere — Chiara · _Momento musicale_ (2:56)
-- 10:51 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 10:55 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
+- 10:28 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
+- 10:31 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:34 📻 _Sigla · Maschera di Venezia (II)_
+- 10:35 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:42 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:45 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:52 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:54 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Mondo letterario**
+
 - 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (13:52)
 - 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
 - 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (15:53)
@@ -3378,17 +3400,21 @@ Discoteca della stazione: 215 brani (131 canzoni, 84 strumentali), 11 h 50 min d
 - 10:16 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
 - 10:19 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
 - 10:22 📻 _Sigla · La pioggia_
-- 10:22 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 10:26 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
-- 10:30 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
-- 10:33 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 10:37 𝄞 Ricominciare · _Presentimento_ (3:54)
-- 10:41 📻 _Sigla · Il segreto verde_
-- 10:42 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 10:45 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
-- 10:50 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 10:52 𝄞 Il nostro mattino · _El misterio de los Fader_ (3:49)
-- 10:56 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
+- 10:22 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
+- 10:26 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
+- 10:31 🎙 **Pagine in onda: «Antonio e il segreto di Roma»** (3:04)
+
+**I silenzi che tengono viva la Bibbia**
+
+- 10:34 📻 _Sigla · Il segreto verde_
+- 10:35 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 1 di 3»** (7:21)
+- 10:42 𝄞 Nuvole all'orizzonte · _Presentimento_ (3:05)
+- 10:45 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 2 di 3»** (6:37)
+- 10:52 𝄞 Dolore e amore in me (pianoforte) · _A quattro mani_ (2:43)
+- 10:54 🎙 **Pagine in onda: «I silenzi che tengono viva la Bibbia · parte 3 di 3»** (4:57)
+
+**Mondo letterario**
+
 - 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (replica) (13:52)
 - 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
 - 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (replica) (15:53)
