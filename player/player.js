@@ -13,6 +13,15 @@
     try { [S, G] = await Promise.all([getJSON("station.json"), getJSON("schedule.json")]); break; }
     catch (e) { await new Promise(r => setTimeout(r, Math.min(30000, 2000 * 2 ** k))); }
   }
+  // Volumen parejo (stations/<id>/levels.json, opcional; tools/build-levels.mjs): lo que suena más fuerte
+  // que target se baja aquí, sin tocar los MP3. En iPhone y iPad el sistema no deja que una página cambie el volumen.
+  let levels = null;
+  if (S.levels) getJSON("levels.json").then(l => { levels = l; setVolume(); }).catch(() => {});
+  const fileOf = x => levels?.files?.[x.src]?.src || x.src;
+  const gainOf = x => {
+    const lufs = x && (levels?.files?.[x.src]?.lufs ?? levels?.lufs?.[x.src]);
+    return lufs == null ? 1 : Math.min(1, 10 ** ((levels.target - lufs) / 20));
+  };
   const T = S.strings, DAY = 86400;
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -92,7 +101,8 @@
 
   const audio = new Audio();
   audio.preload = "auto";
-  let on = false, cur = null, retry = null, nextSrc = null;
+  let on = false, cur = null, retry = null, nextSrc = null, playing = null;
+  function setVolume() { audio.volume = $("#vol").value * gainOf(playing); }
 
   // Programa al día: una pestaña abierta durante horas vuelve a pedir schedule.json
   // (cada 15 min y al volver a la pestaña), así no pide archivos que ya cambiaron.
@@ -134,7 +144,8 @@
     if (!pool.length) { hold(ms); return; }
     const y = pool[Math.floor(Math.random() * pool.length)];
     audio.loop = false;
-    audio.src = y.src;
+    playing = y; setVolume();
+    audio.src = fileOf(y);
     play();
     guard();
   }
@@ -186,7 +197,8 @@
     cur = L;
     $("#status").textContent = T.loading;
     audio.loop = false;
-    audio.src = x.src;
+    playing = x; setVolume();
+    audio.src = fileOf(x);
     const seek = () => {
       const off = now().s - L.item[0];
       // el archivo real es más corto que lo que dice el catálogo: no lo repetimos en bucle, esperamos al siguiente
@@ -199,7 +211,7 @@
     // заранее подгружаем следующий трек, чтобы он начался без задержки
     // (recién cuando el actual ya suena, para no robarle ancho de banda en conexiones lentas)
     const items = dayItems(L.wd, L.date), nx = items[L.i + 1];
-    nextSrc = nx ? lib(nx[1]).src : null;
+    nextSrc = nx ? fileOf(lib(nx[1])) : null;
     render();
   }
 
@@ -238,8 +250,8 @@
   audio.addEventListener("pause", () => { if (on && !audio.ended && audio.src !== SILENCE && !audio.error && audio.readyState > 2) toggle(false); });
   const vol = $("#vol");
   vol.value = localStorage.getItem("rf-vol") ?? 0.9;
-  audio.volume = vol.value;
-  vol.addEventListener("input", () => { audio.volume = vol.value; localStorage.setItem("rf-vol", vol.value); });
+  setVolume();
+  vol.addEventListener("input", () => { setVolume(); localStorage.setItem("rf-vol", vol.value); });
 
   function render() {
     const L = cur || locate(now());

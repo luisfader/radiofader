@@ -4,6 +4,7 @@
  "timezone": "Europe/Moscow",
  "seed": 1861,
  "name": "Onda alla Fader",
+ "levels": true,
  "tagline": "La musica e le storie di Luis Fader, 24 ore su 24",
  "strings": {
   "listen": "Ascolta",
