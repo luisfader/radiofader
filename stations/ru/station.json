@@ -1034,9 +1034,9 @@
  "rules": {
   "_noteDailyMin": "Луис, 2026-12-17: «Ты — моя волна» — хотя бы два раза в день.",
   "_noteDailyMin2": "Луис, 2026-12-18: «Эхо двух сердец» (Резонанс любви) — три раза в день.",
-  "_noteDailyMin20261225": "Луис, 2026-12-25: «Меня» («Встреча с самой собой») — на «Волны любви» и русское Радио Фадер, три раза в день (частоту выбрал Claude).",
+  "_noteDailyMin20261225": "Луис, 2026-12-25: «Меня» и «Буквы на стекле» («Встреча с самой собой») — на «Волны любви» и русское Радио Фадер, три раза в день (частоту выбрал Claude).",
   "_noteDailyMin20261223": "Луис, 2026-12-23: «Птица на башне» — на «Волны любви» и русское Радио Фадер, три раза в день (утром, днём и вечером).",
-  "dailyMin": {"it-new-straniero": 3, "maschera-1-17-sale-e-gelsomino": 3, "maschera-1-18-moretta": 3, "maschera-1-19-indovina-il-mio-nome": 3, "ru-new-ptitsa-na-bashne": 3, "volny-8-menya": 3, "es-new-fuerte-amor": 2, "es-new-pasion-en-el-frio": 2, "es-new-recuerdos-en-la-niebla": 2, "es-new-mirada-de-mujer": 2, "ru-new-gody-bez-tebya": 2, "es-new-manana-con-vos-en-mis-suenos": 3, "ru-new-ty-moya-volna": 2, "rezonans-1-ekho-dvukh-serdec": 3},
+  "dailyMin": {"it-new-straniero": 3, "maschera-1-17-sale-e-gelsomino": 3, "maschera-1-18-moretta": 3, "maschera-1-19-indovina-il-mio-nome": 3, "ru-new-ptitsa-na-bashne": 3, "volny-8-bukvy-na-stekle": 3, "volny-8-menya": 3, "es-new-fuerte-amor": 2, "es-new-pasion-en-el-frio": 2, "es-new-recuerdos-en-la-niebla": 2, "es-new-mirada-de-mujer": 2, "ru-new-gody-bez-tebya": 2, "es-new-manana-con-vos-en-mis-suenos": 3, "ru-new-ty-moya-volna": 2, "rezonans-1-ekho-dvukh-serdec": 3},
   "dailyTracks": [
    "duhi-1-14-igram-i-ja",
    "duhi-1-15-igram-i-ja-ii",

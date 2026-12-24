@@ -2495,6 +2495,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/menya.mp3"
   },
   {
+   "id": "volny-8-bukvy-na-stekle",
+   "title": "Буквы на стекле",
+   "world": "volny",
+   "worldTitle": "Волны любви",
+   "disc": "Встреча с самой собой",
+   "discNames": {
+    "es": "Встреча с самой собой",
+    "ru": "Встреча с самой собой",
+    "en": "Встреча с самой собой",
+    "it": "Встреча с самой собой"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "E",
+   "duration": 196,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/volny-novye-pesni/bukvy-na-stekle.mp3"
+  },
+  {
    "id": "predchuvstvie-1-ty-moya-krepost",
    "title": "Ты — моя крепость",
    "world": "predchuvstvie",
