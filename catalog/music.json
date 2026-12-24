@@ -3839,6 +3839,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/21-maschera-nera.mp3"
   },
   {
+   "id": "maschera-1-22-dell-amore-parliamo-dopo",
+   "title": "Dell'amore parliamo dopo",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 165,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/22-dell-amore-parliamo-dopo.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
