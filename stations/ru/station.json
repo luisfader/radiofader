@@ -379,6 +379,32 @@
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "braziliya-kultura-iz-protivorechij-ru": {
+    "_note": "Луис, 2026-12-24: «Бразилия» — 4 части (разрез по паузам: 4:40, 9:24, 11:52), под голосом тихо (23 дБ ниже) инструменталы Луиса Фадера: 1 — «Danza del amor», «Brillos»; 2 — «Insistente», «Amor sin límites»; 3 — «Беги со мной»; 4 — «Las tres Marías», «Recuerdos en la niebla». Общая длина с песнями — как у «Аргентины», поэтому выпуски взаимозаменяемы в сетке.",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/braziliya/braziliya-kultura-iz-protivorechij-ru-1.mp3",
+      "duration": 289.63
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/braziliya/braziliya-kultura-iz-protivorechij-ru-2.mp3",
+      "duration": 293.46
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/braziliya/braziliya-kultura-iz-protivorechij-ru-3.mp3",
+      "duration": 156.66
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/braziliya/braziliya-kultura-iz-protivorechij-ru-4.mp3",
+      "duration": 301.69
+     }
+    ],
+    "between": [
+     "es-new-explorarte",
+     "es-new-aire",
+     "es-new-enamorada-natalia"
+    ]
+   },
    "argentina-ot-tango-do-futbola-ru": {
     "_note": "Луис, 2026-12-24: «Аргентина: от танго до футбола» — 4 части (разрез по паузам: 4:08, 7:55, 10:56), под голосом тихо (23 дБ ниже) музыка «El misterio de los Fader» Луиса Фадера: 1 — «Otoño mendocino», «Amor»; 2 — «Caen las hojas», «Aquella vez»; 3 — «Día de invierno»; 4 — «Paz», «Susurros de mujer».",
     "parts": [
@@ -878,17 +904,31 @@
     "highlight": true
    },
    {
-    "_note": "Луис, 2026-12-24: «Культурное путешествие» теперь каждый день — в 11:30 (чт — 11:32, пн — 12:10, после урока английского) и повтор в 21:30 МСК, с заставкой. Сейчас — выпуск 2 (Аргентина). Для нового выпуска поменять id здесь и в split.",
+    "_note": "Луис, 2026-12-24: «Культурное путешествие» каждый день — в 11:30 (чт — 11:32, пн — 12:10, после урока английского) и повтор в 21:30 МСК, с заставкой. Выпуски чередуются по дням недели: Аргентина — пн, ср, чт, сб; Бразилия — вт, пт, вс (премьера 25.12). Новый выпуск: добавить в split и забрать себе дни здесь.",
     "id": "argentina-ot-tango-do-futbola-ru",
     "days": [
-     0,
-     2,
      3,
-     5,
      6
     ],
     "at": "11:30:21",
     "since": "2026-12-24",
+    "highlight": true,
+    "before": [
+     {
+      "type": "song",
+      "id": "ru-kulturnoe-puteshestvie-zastavka"
+     }
+    ]
+   },
+   {
+    "id": "braziliya-kultura-iz-protivorechij-ru",
+    "days": [
+     0,
+     2,
+     5
+    ],
+    "at": "11:30:21",
+    "since": "2026-12-25",
     "highlight": true,
     "before": [
      {
@@ -930,16 +970,31 @@
    {
     "id": "argentina-ot-tango-do-futbola-ru",
     "days": [
-     0,
      1,
-     2,
      3,
      4,
-     5,
      6
     ],
     "at": "21:30:21",
     "since": "2026-12-24",
+    "highlight": true,
+    "rerun": true,
+    "before": [
+     {
+      "type": "song",
+      "id": "ru-kulturnoe-puteshestvie-zastavka"
+     }
+    ]
+   },
+   {
+    "id": "braziliya-kultura-iz-protivorechij-ru",
+    "days": [
+     0,
+     2,
+     5
+    ],
+    "at": "21:30:21",
+    "since": "2026-12-25",
     "highlight": true,
     "rerun": true,
     "before": [
@@ -2210,11 +2265,26 @@
  "announcementBoards": [{"id": "literatura", "title": "Литература"}, {"id": "noch", "title": "Таинственная ночь"}, {"id": "podcasts", "title": "Подкасты"}],
  "announcements": [
   {
+   "_note": "Луис, 2026-12-24: выпуск о Бразилии, премьера в пятницу 25.12.",
+   "board": "podcasts",
+   "kicker": "Культурное путешествие · новый выпуск",
+   "title": "Как Бразилия создаёт культуру из противоречий",
+   "text": "Премьера в пятницу, 25 декабря, в 11:30 и 21:30 по Москве. Потом — по вторникам, пятницам и воскресеньям в то же время. 🇧🇷",
+   "from": "2026-12-24",
+   "until": "2027-01-03",
+   "image": {
+    "src": "art/programas/kulturnoe-puteshestvie.jpg",
+    "alt": "Культурное путешествие с Алисией Гомес. Алисия у микрофона с мате в руках.",
+    "width": 800,
+    "height": 1000
+   }
+  },
+  {
    "_note": "Луис, 2026-12-24: «Культурное путешествие» каждый день, новый выпуск об Аргентине.",
    "board": "podcasts",
    "kicker": "Культурное путешествие · теперь каждый день",
    "title": "Аргентина: от танго до футбола",
-   "text": "Новый выпуск «Культурного путешествия» — каждый день в 11:30 (по понедельникам в 12:10) и в 21:30 по Москве. Между частями — музыка Луиса Фадера. 🇦🇷⚽",
+   "text": "Выпуск «Культурного путешествия» об Аргентине — по понедельникам, средам, четвергам и субботам в 11:30 (по понедельникам в 12:10) и в 21:30 по Москве. Между частями — музыка Луиса Фадера. 🇦🇷⚽",
    "from": "2026-12-24",
    "until": "2027-01-03",
    "image": {
