@@ -3749,6 +3749,60 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/i-tuoi-occhi.mp3"
   },
   {
+   "id": "maschera-1-17-sale-e-gelsomino",
+   "title": "Sale e gelsomino",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 176,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/17-sale-e-gelsomino.mp3"
+  },
+  {
+   "id": "maschera-1-18-moretta",
+   "title": "Moretta",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 150,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/18-moretta.mp3"
+  },
+  {
+   "id": "maschera-1-19-indovina-il-mio-nome",
+   "title": "Indovina il mio nome",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 152,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/19-indovina-il-mio-nome.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
