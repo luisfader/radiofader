@@ -76,3 +76,10 @@ node tools/build-schedule.mjs ru      # rehace la programación de la estación 
 1. Copiar `stations/ru/station.json` a `stations/es/station.json`: traducir `name`, `tagline`, `strings` y los nombres de las franjas; poner `"lang": "es"`, la zona horaria (p. ej. `America/Argentina/Mendoza`), `"worldLangs": ["es"]` y `"podcasts": {"langs": ["es"]}`.
 2. `node tools/build-schedule.mjs es`
 3. Copiar `ru/index.html` a `es/index.html` y cambiar `data-station="../stations/es/"` y los textos fijos.
+
+## Estudio: salir al aire con la voz
+
+- `estudio/` es la página privada: se elige la radio, se toca «Al aire» y la voz interrumpe la programación. Se entra con una clave (una sola vez por navegador); en el repositorio la clave de firma está cifrada.
+- `player/live.js` va en cada reproductor: recibe la voz por el mismo broker MQTT público que cuenta los oyentes, comprueba la firma, baja o corta la música y, al terminar, la devuelve al punto que corresponde a la hora.
+- El broker es público y gratuito, sin garantías: sirve para probar y para pocos oyentes. Para algo más grande hay que cambiar `BROKER` en `player/live.js`.
+- Para sumar una radio de otro repositorio: conectar `live.js` en su reproductor como en `player/player.js` y ponerla con `ready: true` en `estudio/studio.js`.
