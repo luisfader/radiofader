@@ -1457,6 +1457,17 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
   },
   {
+   "id": "literaturnaya-anomaliya-roberta-fadera-ru",
+   "lang": "ru",
+   "series": "Ночные страницы",
+   "title": "Литературная аномалия Роберта Фадера",
+   "issue": "Ночные страницы · Выпуск 3 · 26 декабря 2026",
+   "duration": 1083.48,
+   "desc": "Ночной разговор о творчестве Роберта Фадера. Под голосом тихо звучат инструменталы из его романов.",
+   "credit": "Музыка: Luis Fader — «Облака на горизонте», «Глубина любви», «Мелодия-призрак», «Paz», «Хрустальные сны», «Сердце дракона».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/literaturnaya-anomaliya/literaturnaya-anomaliya-roberta-fadera-ru.mp3"
+  },
+  {
    "id": "pravda-pod-venecianskoj-maskoj-ru",
    "lang": "ru",
    "series": "Ночные страницы",
