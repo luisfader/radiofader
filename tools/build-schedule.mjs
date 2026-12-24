@@ -83,6 +83,8 @@ const rotationSpecials = (S.podcasts.rotations || []).filter(r => r.part).flatMa
 }));
 const rotationIds = (S.podcasts.rotations || []).flatMap(r => r.episodes);
 const fixedPodcasts = [...(S.podcasts.fixed || []), ...rotationFixed].flatMap(f => {
+  // f.since: "ГГГГ-ММ-ДД" — в вариантах на более ранние даты этого выпуска ещё нет (Луис, 2026-12-24: «Культурное путешествие» каждый день)
+  if (dated && f.since && date < f.since) return [];
   const change = dated?.podcasts?.find(x => x.id === f.id && x.at === f.at && f.days.includes(datedWeekday));
   if (!change) return [soundtrack && f.soundtrackAt ? { ...f, at: f.soundtrackAt } : f];
   // без moveTo — выпуск в этот день не звучит (Луис, 2026-12-18: в пт 23:00 вместо повтора «ангелов» — введение о Египте)
