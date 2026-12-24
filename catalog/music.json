@@ -3821,6 +3821,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/20-due-meta.mp3"
   },
   {
+   "id": "maschera-1-21-maschera-nera",
+   "title": "Maschera nera",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/21-maschera-nera.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
