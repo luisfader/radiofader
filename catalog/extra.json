@@ -7218,6 +7218,25 @@
    "mood": "A",
    "duration": 203,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/lultima-nota-la-tieni-tu.mp3"
+  },
+  {
+   "id": "it-new-straniero",
+   "title": "Straniero",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 198,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/straniero.mp3"
   }
  ],
  "blocked": [
