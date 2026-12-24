@@ -1457,6 +1457,18 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
   },
   {
+   "id": "pravda-pod-venecianskoj-maskoj-ru",
+   "lang": "ru",
+   "series": "Ночные страницы",
+   "title": "Правда под Венецианской маской",
+   "issue": "Ночные страницы · Выпуск 2 · 25 декабря 2026",
+   "novel": "venecianskaya-maska",
+   "duration": 586.14,
+   "desc": "Ночной разговор о романе Роберта Фадера «Венецианская маска». Под голосом тихо звучит музыка из романа.",
+   "credit": "Музыка: Luis Fader — «Notte di mistero», «Maschera di Venezia».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/venecianskaya-maska/pravda-pod-venecianskoj-maskoj-ru.mp3"
+  },
+  {
    "id": "kak-dozhd-razlada-ru",
    "lang": "ru",
    "series": "Ночные страницы",
