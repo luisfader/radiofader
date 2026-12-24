@@ -1489,6 +1489,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/filosofia/che-cos-e-l-occidente-it-1.mp3"
   },
   {
+   "id": "un-anno-tra-mondi-e-lingue-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "Robert Fader: un anno tra mondi e lingue",
+   "issue": "Pagine in onda · 25 dicembre 2026",
+   "duration": 1383.42,
+   "desc": "Un podcast su Robert Fader, in tre parti con la musica nel mezzo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/un-anno-tra-mondi-e-lingue-it-1.mp3"
+  },
+  {
    "id": "silenzi-bibbia-it",
    "lang": "it",
    "series": "Pagine in onda",
