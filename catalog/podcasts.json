@@ -648,6 +648,16 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/kulturnoe-puteshestvie-01-ru.mp3"
   },
   {
+   "id": "argentina-ot-tango-do-futbola-ru",
+   "lang": "ru",
+   "series": "Культурное путешествие",
+   "title": "Аргентина: от танго до футбола",
+   "issue": "Культурное путешествие · Выпуск 2 · 24 декабря 2026",
+   "duration": 952.44,
+   "desc": "Второй выпуск «Культурного путешествия» — Аргентина, от танго до футбола. Между частями — «Regreso a Buenos Aires», «Las dos reinas» и «Abuelo Roberto» Луиса Фадера.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/argentina/argentina-ot-tango-do-futbola-ru-1.mp3"
+  },
+  {
    "id": "goryachij-efir-01-ru",
    "lang": "ru",
    "series": "Горячий эфир",
