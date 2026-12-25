@@ -856,6 +856,7 @@
    "maschera-1-22-dell-amore-parliamo-dopo": 3,
    "maschera-1-23-lume-blu": 3,
    "maschera-1-24-tango-in-laguna": 3,
+   "maschera-1-25-se-mi-senti": 3,
    "scrittore-1-sinea-di-notte": 2, "scrittore-1-i-lupi-saltarini": 2, "scrittore-1-diecimila-libri": 2, "scrittore-1-la-porta-aperta": 2, "maska-2-18-tu-sai-amare": 3, "it-new-guardala-per-me": 3, "it-new-alla-fontana-dei-baci": 3, "it-new-il-foglio-bianco": 3, "it-new-l-ultima-nota-la-tieni-tu": 3},
   "_noteTuSaiAmare": "Luis, 2026-12-23: «Tu sai amare» (Luis Fader, «Песнь сирен») in rotazione, tre volte al giorno: mattina, pomeriggio e sera. Orari scelti da Claude.",
   "_noteLoScrittore": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): due volte al giorno ciascuna, di giorno e di sera, ad almeno 4 ore dalla propria replica. Frequenza e orari scelti da Claude.",
@@ -864,7 +865,7 @@
    {"_note": "Luis, 2026-12-24: «Straniero» (Итальянское настроение, romanzo «Maschera di Venezia») tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["it-new-straniero"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-24: canzoni nuove del romanzo «Maschera di Venezia» (Luis Fader) tre volte al giorno ciascuna: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.",
-    "ids": ["maschera-1-17-sale-e-gelsomino", "maschera-1-18-moretta", "maschera-1-19-indovina-il-mio-nome", "maschera-1-20-due-meta", "maschera-1-21-maschera-nera", "maschera-1-22-dell-amore-parliamo-dopo", "maschera-1-23-lume-blu", "maschera-1-24-tango-in-laguna"],
+    "ids": ["maschera-1-17-sale-e-gelsomino", "maschera-1-18-moretta", "maschera-1-19-indovina-il-mio-nome", "maschera-1-20-due-meta", "maschera-1-21-maschera-nera", "maschera-1-22-dell-amore-parliamo-dopo", "maschera-1-23-lume-blu", "maschera-1-24-tango-in-laguna", "maschera-1-25-se-mi-senti"],
     "from": "07:00",
     "to": "24:00",
     "maxPerDay": 3,
