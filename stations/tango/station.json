@@ -63,6 +63,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "maschera-1-24-tango-in-laguna",
    "it-new-straniero",
    "corazonada-2-12-pasiones-turquesas",
    "es-new-ingrata-y-traicionera",
@@ -142,8 +143,9 @@
    7
   ],
   "gapSec": 3,
-  "dailyMin": {"it-new-straniero": 3},
+  "dailyMin": {"maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
   "trackRules": [
+   {"_note": "Luis, 2026-12-25: «Tango in laguna» (novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-24-tango-in-laguna"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-24: «Straniero» (Итальянское настроение, novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["it-new-straniero"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-13: versión nueva de «El tango de la confusión» (no reemplaza la original): solo por la tarde (13–20 MSK), hasta 2 veces por día (separadas 3 h) y lo más lejos posible de la original (acá la original suena casi cada hora, así que 25 min es lo máximo que entra).",
