@@ -847,6 +847,7 @@
   "_noteDamaDiVelluto": "Luis, 2026-12-20: «La Dama di Velluto» (Luis Fader), nuova canzone: almeno una volta al giorno.",
   "dailyMin": {
    "it-new-straniero": 3,
+   "it-new-benvenuto-a-casa-mia": 3,
    "maschera-1-17-sale-e-gelsomino": 3,
    "maschera-1-18-moretta": 3,
    "maschera-1-19-indovina-il-mio-nome": 3,
@@ -858,6 +859,7 @@
   "_noteTuSaiAmare": "Luis, 2026-12-23: «Tu sai amare» (Luis Fader, «Песнь сирен») in rotazione, tre volte al giorno: mattina, pomeriggio e sera. Orari scelti da Claude.",
   "_noteLoScrittore": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): due volte al giorno ciascuna, di giorno e di sera, ad almeno 4 ore dalla propria replica. Frequenza e orari scelti da Claude.",
   "trackRules": [
+   {"_note": "Luis, 2026-12-25: «Benvenuto a casa mia» (Luis Fader) tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["it-new-benvenuto-a-casa-mia"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-24: «Straniero» (Итальянское настроение, romanzo «Maschera di Venezia») tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["it-new-straniero"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-24: canzoni nuove del romanzo «Maschera di Venezia» (Luis Fader) tre volte al giorno ciascuna: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.",
