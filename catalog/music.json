@@ -3929,6 +3929,24 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/24-tango-in-laguna.mp3"
   },
   {
+   "id": "maschera-1-25-se-mi-senti",
+   "title": "Se mi senti",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "L",
+   "duration": 205,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/25-se-mi-senti.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
