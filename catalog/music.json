@@ -3947,6 +3947,78 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/25-se-mi-senti.mp3"
   },
   {
+   "id": "maschera-1-27-piu-dell-oro",
+   "title": "Più dell'oro",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/27-piu-dell-oro.mp3"
+  },
+  {
+   "id": "maschera-1-28-mongolfiera",
+   "title": "Mongolfiera",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 209,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/28-mongolfiera.mp3"
+  },
+  {
+   "id": "maschera-1-29-stretta-a-te",
+   "title": "Stretta a te",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 176,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/29-stretta-a-te.mp3"
+  },
+  {
+   "id": "maschera-1-30-il-volo-della-principessa",
+   "title": "Il volo della principessa",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "F",
+   "duration": 180,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/30-il-volo-della-principessa.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
