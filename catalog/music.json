@@ -4038,6 +4038,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/33-perche-mi-hai-baciato.mp3"
   },
   {
+   "id": "maschera-1-34-carezza-di-luce",
+   "title": "Carezza di luce",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 187,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/34-carezza-di-luce.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
