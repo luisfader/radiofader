@@ -200,7 +200,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:41 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
 - 08:45 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
 - 08:48 ♪ Amanecer de invierno — Luis Fader · _Nuevos temas_ (5:11)
-- 08:53 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 08:53 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 08:57 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 
 **La Guardia Vieja**
@@ -311,7 +311,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:06 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
 - 14:10 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 14:13 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 14:15 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
+- 14:15 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:19 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 14:22 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
 - 14:25 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
@@ -432,7 +432,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 19:49 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
 - 19:52 ♪ Abuelo Roberto — Luis Fader · _Tango argentino_ (2:30)
 - 19:55 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
-- 19:58 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 19:58 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 
 **Electrotango**
 
@@ -707,7 +707,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:20 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
 - 08:23 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 08:26 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
-- 08:30 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
+- 08:30 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 08:33 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 - 08:37 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 08:39 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
@@ -830,7 +830,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:19 ♪ Mujer misteriosa — Adriana · _Tango argentino_ (3:39)
 - 14:23 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 - 14:26 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
-- 14:29 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 14:29 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:33 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 14:36 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 14:40 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
@@ -976,7 +976,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 20:57 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
 - 21:00 📻 _Identificación · bandoneón de «La sonámbula» (Juan Maglio «Pacho», 1912)_
 - 21:01 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 21:05 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 21:05 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 21:08 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 21:11 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 21:14 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
@@ -1227,7 +1227,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:37 ♪ Desde afuera — Luis Fader · _Tango argentino_ (1:52)
 - 08:39 ♪ Danzando en las estrellas — Luis Fader · _Tango argentino_ (2:26)
 - 08:41 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 08:45 ♪ Natalia la rusa — Luis Fader · _Tango argentino_ (3:24)
+- 08:45 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 08:48 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
 - 08:51 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 08:54 ♪ Terremoto — La Donna in Rosa · _Nuevos temas_ (4:04)
@@ -1350,7 +1350,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:33 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
 - 14:36 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
 - 14:39 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
-- 14:42 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
+- 14:42 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:45 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 14:48 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 14:52 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
@@ -1486,7 +1486,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 20:43 ♪ Regreso a Buenos Aires — Luis Fader · _Tango argentino_ (3:01)
 - 20:46 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
 - 20:50 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 20:52 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 20:52 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:56 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 20:59 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
 - 21:03 📻 _Identificación · bandoneón de «La sonámbula» (Juan Maglio «Pacho», 1912)_
@@ -1735,7 +1735,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:21 ♪ Alma de Natalia — Luis Fader · _Tango argentino_ (1:55)
 - 08:23 ♪ Ladra di cuori — Luis Fader · _Tango argentino_ (4:00)
 - 08:27 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:30 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 08:30 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 08:33 ♪ Amanecer de invierno — Luis Fader · _Nuevos temas_ (5:11)
 - 08:38 ♪ Tu recuerdo en la mañana — Antitango · _Nuevos temas_ (3:17)
 - 08:42 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
@@ -1860,7 +1860,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:25 ♪ Formaggio e vino rosso — Luis Fader · _Tango argentino_ (2:48)
 - 14:28 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 - 14:31 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
-- 14:34 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 14:34 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:38 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 14:40 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
 - 14:44 ♪ Straniero — Atmósfera italiana · _Maschera di Venezia_ (3:18)
@@ -2001,7 +2001,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 20:41 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 20:44 ♪ Danzando en las estrellas — Luis Fader · _Tango argentino_ (2:26)
 - 20:46 ♪ Ingrata y traicionera — Antitango · _Nuevos temas_ (3:08)
-- 20:49 ♪ Natalia la rusa — Luis Fader · _Tango argentino_ (3:24)
+- 20:49 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:53 ♪ El encanto de la soledad — Luis Fader · _Tango argentino_ (4:00)
 - 20:57 ♪ Tu amor es de mentira · _Antitango: Milonga del fin del mundo_ (3:06)
 - 21:00 📻 _Identificación · bandoneón de «La sonámbula» (Juan Maglio «Pacho», 1912)_
@@ -2256,7 +2256,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:38 ♪ Ladra di cuori — Luis Fader · _Tango argentino_ (4:00)
 - 08:42 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 08:45 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:48 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 08:48 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 08:51 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
 - 08:55 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
 - 08:58 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
@@ -2377,7 +2377,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:26 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
 - 14:30 ♪ Ladra di cuori — Luis Fader · _Tango argentino_ (4:00)
 - 14:34 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
-- 14:38 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:38 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:42 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 14:45 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 14:48 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
@@ -2511,7 +2511,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 20:30 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
 - 20:33 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 20:36 ♪ Il mondo senza te — Antitango · _Nuevos temas_ (3:05)
-- 20:39 ♪ Natalia la rusa — Luis Fader · _Tango argentino_ (3:24)
+- 20:39 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:42 ♪ Alma de Natalia — Luis Fader · _Tango argentino_ (1:55)
 - 20:44 ♪ Terremoto — La Donna in Rosa · _Nuevos temas_ (4:04)
 - 20:49 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
@@ -2773,7 +2773,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:47 ♪ Mujer misteriosa — Adriana · _Tango argentino_ (3:39)
 - 08:51 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 08:54 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 08:57 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
+- 08:57 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 
 **La Guardia Vieja**
 
@@ -2891,7 +2891,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:25 ♪ El encanto de la soledad — Luis Fader · _Tango argentino_ (4:00)
 - 14:29 ♪ Un rinconcito en tu corazón — Antitango · _Nuevos temas_ (2:58)
 - 14:32 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 14:35 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
+- 14:35 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:38 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
 - 14:41 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
 - 14:44 ♪ Ladra di cuori — Luis Fader · _Tango argentino_ (4:00)
@@ -3022,7 +3022,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 **Abrazo milonguero**
 
 - 20:30 ♪ Náufrago de tu amor · _Antitango: Milonga del fin del mundo_ (2:58)
-- 20:33 ♪ Aquella vez · _Antitango: Milonga del fin del mundo_ (3:27)
+- 20:33 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:37 ♪ Danzando en las estrellas — Luis Fader · _Tango argentino_ (2:26)
 - 20:39 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
 - 20:42 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
@@ -3287,7 +3287,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 08:48 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
 - 08:51 ♪ Alma de Natalia — Luis Fader · _Tango argentino_ (1:55)
 - 08:53 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
-- 08:57 ♪ Tango de piedra — Luis Fader · _Tango argentino_ (3:29)
+- 08:57 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 
 **La Guardia Vieja**
 
@@ -3399,7 +3399,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 - 14:08 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
 - 14:12 ♪ Natalia la rusa — Luis Fader · _Tango argentino_ (3:24)
 - 14:16 ♪ Mi locura te inventó — Antitango · _Nuevos temas_ (3:34)
-- 14:19 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
+- 14:19 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:23 ♪ Regreso a Buenos Aires — Luis Fader · _Tango argentino_ (3:01)
 - 14:26 ♪ Dos minutos de destino · _Antitango: Milonga del fin del mundo_ (2:51)
 - 14:29 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
@@ -3539,7 +3539,7 @@ Fonoteca de la estación: 43 temas (42 canciones, 1 instrumentales), 2 h 17 min 
 **Abrazo milonguero**
 
 - 20:30 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
-- 20:34 ♪ Natalia la rusa — Luis Fader · _Tango argentino_ (3:24)
+- 20:34 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:37 ♪ Estrellas de julio — Luis Fader · _Nuevos temas_ (3:25)
 - 20:41 ♪ Ladra di cuori — Luis Fader · _Tango argentino_ (4:00)
 - 20:45 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)

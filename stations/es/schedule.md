@@ -250,7 +250,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 08:49 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
 - 08:52 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
 - 08:55 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 08:58 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 08:58 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 09:01 📻 _Identificación · Buen despertar_
 - 09:01 ♪ Amor doloroso — Sofía · _Nuevos temas_ (2:28)
 - 09:04 📻 _Identificación · Almas rebeldes_
@@ -404,7 +404,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 15:01 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
 - 15:04 📻 _Identificación · Motivación 38_
 - 15:04 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
-- 15:08 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 15:08 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 15:11 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
 - 15:14 𝄞 Los justos · _La Corazonada_ (3:24)
 - 15:18 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:07)
@@ -601,7 +601,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 23:04 𝄞 Himno de Verdegrado · _La fortaleza en la penumbra_ (3:08)
 - 23:07 ♪ La dueña de la noche — Luis Fader · _Nuevos temas_ (4:11)
 - 23:12 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
-- 23:14 ♪ Духи гор · _Дикий час: Духи гор_ (3:24)
+- 23:14 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 23:18 𝄞 Amor y arte · _El misterio de los Fader_ (3:31)
 - 23:21 📻 _Identificación · Otoño mendocino_
 - 23:22 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
@@ -860,7 +860,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 09:22 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
 - 09:26 ♪ Dos minutos — Antitango · _Nuevos temas_ (2:36)
 - 09:29 ♪ Ti si moj vetar · _La hora salvaje_ (2:26)
-- 09:31 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 09:31 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 09:35 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
 - 09:38 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 09:41 📻 _Identificación · Otoño mendocino_
@@ -1017,7 +1017,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 15:47 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
 - 15:51 📻 _Identificación · Los justos_
 - 15:51 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 15:54 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 15:54 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 15:58 ♪ Mujer intrigadora · _Antitango: Milonga del fin del mundo_ (4:04)
 - 16:02 📻 _Identificación · Buen despertar_
 - 16:02 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
@@ -1124,7 +1124,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:09 ♪ Besos sabor a miel — Luis Fader · _Nuevos temas_ (2:37)
 - 20:11 ♪ Perdido en tu mirada — Luis Fader · _Nuevos temas_ (2:29)
 - 20:14 ♪ A tu lado — Luis Fader · _Nuevos temas_ (3:29)
-- 20:17 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
+- 20:17 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:21 📻 _Identificación · Motivación 38_
 - 20:21 ♪ Distanciamiento — Luis Fader · _Nuevos temas_ (4:10)
 - 20:25 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
@@ -1401,7 +1401,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 07:27 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
 - 07:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 07:33 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 07:36 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 07:36 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 07:39 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 07:42 📻 _Identificación · Motivación 38_
 - 07:43 ♪ Mañana siempre es mejor (versión para Oxana) — La Corazonada · _Nuevos temas_ (3:34)
@@ -1569,7 +1569,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 14:23 ♪ The Rain That Remembers — Waves of Love · _Nuevos temas_ (3:20)
 - 14:26 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
 - 14:30 📻 _Identificación · Un rincón en tu corazón_
-- 14:30 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 14:30 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:34 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
 - 14:36 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
 - 14:57 📻 _Identificación · Motivación 38_
@@ -1702,7 +1702,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:00 📻 _Identificación · Buen despertar_
 - 20:00 ♪ Lágrimas de miel — Luis Fader · _Nuevos temas_ (3:06)
 - 20:03 📻 _Identificación · Empezar de nuevo_
-- 20:03 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 20:03 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:07 📻 _Identificación · Los justos_
 - 20:07 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
 - 20:12 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
@@ -2028,7 +2028,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 09:20 📻 _Identificación · Noche sin calma_
 - 09:20 𝄞 Invierno tímido — Luis Fader · _Nuevos temas_ (4:50)
 - 09:25 ♪ La reina · _Дикий час: Духи гор_ (3:15)
-- 09:28 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 09:28 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 09:32 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
 - 09:34 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 09:39 ♪ Mañana — Luis Fader · _Nuevos temas_ (3:20)
@@ -2135,7 +2135,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 - 13:59 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
 - 14:02 📻 _Identificación · Buen despertar_
-- 14:02 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 14:02 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:06 📻 _Identificación · Noche sin calma_
 - 14:06 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
 - 14:10 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
@@ -2282,7 +2282,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 **Noches de amor**
 
 - 20:00 📻 _Identificación · Buen despertar_
-- 20:00 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 20:00 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 20:03 📻 _Identificación · Noche sin calma_
 - 20:04 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
 - 20:07 📻 _Identificación · Los justos_
@@ -2597,7 +2597,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 09:01 📻 _Identificación · Buen despertar_
 - 09:01 ♪ Amor doloroso — Sofía · _Nuevos temas_ (2:28)
 - 09:04 📻 _Identificación · Los Andes_
-- 09:04 ♪ En medio de la tormenta · _Ondas de amor_ (3:27)
+- 09:04 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 09:07 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
 - 09:10 ♪ Te amo una vez más — Antitango · _Nuevos temas_ (3:14)
 - 09:13 ♪ Soy tuya — Enamorada · _Nuevos temas_ (2:34)
@@ -2771,7 +2771,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 16:04 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
 - 16:07 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
 - 16:09 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 16:13 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
+- 16:13 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 16:17 ♪ Revenge — Luis Fader · _Nuevos temas_ (3:04)
 - 16:20 📻 _Identificación · Buen despertar_
 - 16:20 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
@@ -3211,7 +3211,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 10:04 📻 _Identificación · Noche sin calma_
 - 10:04 𝄞 El regalo · _La ciudad sin sonrisas_ (2:45)
 - 10:07 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
-- 10:09 ♪ Hay todo un mundo por descubrir — Jennifer · _Nuevos temas_ (3:27)
+- 10:09 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 10:13 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 10:16 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
 - 10:19 ♪ Nuestro San Jorge · _Proyecto R: Nuestra Utopía_ (3:00)
@@ -3316,7 +3316,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 14:35 🎙 **Páginas al aire: «Cómo un tren fantasma enseña español»** (20:59)
 - 14:56 📻 _Identificación · Noche sin calma_
 - 14:56 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
-- 14:58 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 14:58 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 15:02 📻 _Identificación · Buen despertar_
 - 15:02 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
 - 15:05 📻 _Identificación · Empezar de nuevo_
@@ -3521,7 +3521,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 23:14 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
 - 23:17 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
 - 23:20 📻 _Identificación · Otoño mendocino_
-- 23:21 ♪ Духи гор · _Дикий час: Духи гор_ (3:24)
+- 23:21 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 23:24 𝄞 Tu llamado · _Amor del norte_ (3:01)
 - 23:27 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
 - 23:30 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
@@ -3777,7 +3777,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 09:15 ♪ Ay, Mendoza — Luis Fader · _Tradición · folklore cuyano_ (4:06)
 - 09:19 ♪ Madrugada de ensueño — Luis Fader · _Nuevos temas_ (3:36)
 - 09:22 📻 _Identificación · Otoño mendocino_
-- 09:23 ♪ Mañana siempre es mejor (versión rap) · _Proyecto R: Nuestra Utopía_ (3:23)
+- 09:23 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 09:26 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
 - 09:29 𝄞 Invierno tímido — Luis Fader · _Nuevos temas_ (4:50)
 - 09:34 𝄞 Amor estelar · _Romance estelar_ (2:24)
@@ -3897,7 +3897,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 14:07 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
 - 14:11 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
 - 14:15 ♪ Ay, Mendoza — Luis Fader · _Tradición · folklore cuyano_ (4:06)
-- 14:19 ♪ Al mejor postor · _Proyecto R: Nuestra Utopía_ (3:26)
+- 14:19 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
 - 14:22 📻 _Identificación · Los Andes_
 - 14:22 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
 - 14:26 ♪ El espejo · _La chica del retrato_ (3:38)
