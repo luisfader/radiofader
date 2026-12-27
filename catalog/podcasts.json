@@ -658,6 +658,16 @@
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/argentina/argentina-ot-tango-do-futbola-ru-1.mp3"
   },
   {
+   "id": "eldorado-byl-chelovekom-ru",
+   "lang": "ru",
+   "series": "Культурное путешествие",
+   "title": "Эльдорадо был человеком, а не городом",
+   "issue": "Культурное путешествие · 27 декабря 2026",
+   "duration": 1363.62,
+   "desc": "Выпуск «Культурного путешествия» о легенде Эльдорадо: он был человеком, а не городом. Между частями — «Ледяные объятия» и «Зов» Луиса Фадера.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/eldorado/eldorado-byl-chelovekom-ru-1.mp3"
+  },
+  {
    "id": "braziliya-kultura-iz-protivorechij-ru",
    "lang": "ru",
    "series": "Культурное путешествие",
@@ -1265,6 +1275,16 @@
    "duration": 616.36,
    "desc": "Notte di Mistero con Alice: «Dalle lapidi d'Asia alla nascita della quarantena».",
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/notte-di-mistero/notte-di-mistero-06-quarantena-it-1.mp3"
+  },
+  {
+   "id": "artefatti-04-el-dorado-it",
+   "lang": "it",
+   "series": "Artefatti",
+   "title": "El Dorado: il rito dietro la leggenda",
+   "issue": "Artefatti · Puntata 4 · 27 dicembre 2026",
+   "duration": 849.42,
+   "desc": "Artefatti: «El Dorado: il rito dietro la leggenda».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/artefatti/artefatti-04-el-dorado-it-1.mp3"
   },
   {
    "id": "artefatti-03-san-giorgio-it",
