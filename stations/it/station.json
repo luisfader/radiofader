@@ -208,6 +208,7 @@
     "momenti-della-storia-01-costantinopoli-it",
    "segreti-dei-reperti-01-stele-tutankhamon-it",
    "artefatti-02-sacra-sindone-it",
+   "artefatti-04-el-dorado-it",
    "artefatti-03-san-giorgio-it",
    "notte-di-mistero-15-puente-del-inca-it",
    "notte-di-mistero-14-llorona-it",
@@ -313,12 +314,15 @@
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-3-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [6], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-4-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [1], "at": "22:00", "highlight": true},
    {"_note": "Luis, 2026-12-22: «Radioromanzo» della notte, sesto romanzo: «Maschera di Venezia» di Roberto Fader letto per intero (30 capitoli, voci Isabella e Diego, 2 h 29 min) in cinque puntate, con le canzoni del romanzo tra un capitolo e l'altro. Alle 22:00 MSK, ogni settimana: giovedì (capitoli 1–5), venerdì (6–11), sabato (12–18), lunedì (19–25) e martedì (26–30); prima assoluta giovedì 24 dicembre. Mercoledì e domenica alle 22:00 c'è «Momenti della storia». Orario scelto da Claude.", "id": "radioromanzo-maschera-5-it", "before": [{"type": "spot", "id": "spot-it-radioromanzo"}], "days": [2], "at": "22:00", "highlight": true},
-   {"_note": "Luis, 2026-12-22: terza puntata di «Artefatti», «L'arma di San Giorgio: lancia o spada?» (7:41): giovedì e domenica alle 18:30 MSK, repliche il giorno dopo alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 3:18) con «Cuore di drago» (strumentale) nel mezzo. Prima assoluta giovedì 24 dicembre.", "id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 4], "at": "18:30", "highlight": true},
-   {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 5], "at": "00:30", "highlight": true, "rerun": true},
-   {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 5], "at": "09:00", "highlight": true, "rerun": true},
+   {"_note": "Luis, 2026-12-27: quarta puntata di «Artefatti», «El Dorado: il rito dietro la leggenda» (14:09): la domenica alle 18:30 MSK, repliche il lunedì alle 00:30 e alle 09:00 (programma e orari scelti da Claude). In due parti (taglio nella pausa a 6:02) con «Miraggi» (strumentale) nel mezzo. Prima assoluta domenica 27 dicembre.", "id": "artefatti-04-el-dorado-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0], "at": "18:30", "highlight": true},
+   {"id": "artefatti-04-el-dorado-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1], "at": "00:30", "highlight": true, "rerun": true},
+   {"id": "artefatti-04-el-dorado-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1], "at": "09:00", "highlight": true, "rerun": true},
+   {"_note": "Luis, 2026-12-22: terza puntata di «Artefatti», «L'arma di San Giorgio: lancia o spada?» (7:41): giovedì alle 18:30 MSK, repliche il giorno dopo alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 3:18) con «Cuore di drago» (strumentale) nel mezzo. Prima assoluta giovedì 24 dicembre.", "id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [4], "at": "18:30", "highlight": true},
+   {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [5], "at": "00:30", "highlight": true, "rerun": true},
+   {"id": "artefatti-03-san-giorgio-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [5], "at": "09:00", "highlight": true, "rerun": true},
    {"_note": "Luis, 2026-12-22: nuovo programma «Momenti della storia». Prima puntata «L'assedio di Costantinopoli del 1453» (NotebookLM, 12:14), ogni mercoledì alle 22:00 MSK (prima assoluta mercoledì 23 dicembre), replica la domenica alle 22:00. In due parti (taglio nella pausa a 7:40) con «La città insidiata» (strumentale) nel mezzo, poi «Sotto la luna». Dura circa 20 minuti, non un'ora.", "id": "momenti-della-storia-01-costantinopoli-it", "days": [3], "at": "22:00", "highlight": true, "after": [{"type": "song", "id": "severnaya-1-06"}]},
    {"id": "momenti-della-storia-01-costantinopoli-it", "days": [0], "at": "22:00", "highlight": true, "after": [{"type": "song", "id": "severnaya-1-06"}], "rerun": true},
-   {"_note": "Luis, 2026-12-22: seconda puntata di «Artefatti», «La Sacra Sindone: storia, scienza e fede» (5:23, con musica propria, −18 LUFS), dal 24 dicembre lunedì, mercoledì e sabato alle 18:30 MSK, repliche il giorno dopo alle 00:30 e alle 09:00. La prima («La Stele di Rosetta e Tutankhamon») martedì e venerdì, la terza («L'arma di San Giorgio») giovedì e domenica. Prima assoluta mercoledì 23 dicembre.", "id": "artefatti-02-sacra-sindone-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 3, 6], "at": "18:30", "highlight": true},
+   {"_note": "Luis, 2026-12-22: seconda puntata di «Artefatti», «La Sacra Sindone: storia, scienza e fede» (5:23, con musica propria, −18 LUFS), dal 24 dicembre lunedì, mercoledì e sabato alle 18:30 MSK, repliche il giorno dopo alle 00:30 e alle 09:00. La prima («La Stele di Rosetta e Tutankhamon») martedì e venerdì, la terza («L'arma di San Giorgio») giovedì, la quarta («El Dorado») domenica. Prima assoluta mercoledì 23 dicembre.", "id": "artefatti-02-sacra-sindone-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [1, 3, 6], "at": "18:30", "highlight": true},
    {"id": "artefatti-02-sacra-sindone-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 2, 4], "at": "00:30", "highlight": true, "rerun": true},
    {"id": "artefatti-02-sacra-sindone-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [0, 2, 4], "at": "09:00", "highlight": true, "rerun": true},
    {"_note": "Luis, 2026-12-21: primo programma di Roberto, «Artefatti» (storie e misteri dell'archeologia): «La Stele di Rosetta e Tutankhamon» (8:34), ogni giorno alle 18:30 MSK, repliche alle 00:30 e alle 09:00. In due parti (taglio nella pausa a 4:52) con «Nel deserto» (strumentale misterioso) nel mezzo. Prima assoluta martedì 22 dicembre alle 18:30.", "id": "segreti-dei-reperti-01-stele-tutankhamon-it", "before": [{"type": "spot", "id": "spot-it-artefatti"}], "days": [2, 5], "at": "18:30", "highlight": true},
@@ -362,6 +366,7 @@
      "misterio-1-04-los-andes"
     ]
    },
+   "artefatti-04-el-dorado-it": {"_note": "Luis, 2026-12-27: «Artefatti», quarta puntata (portata a −18 LUFS), in due parti con «Miraggi» nel mezzo.", "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/artefatti/artefatti-04-el-dorado-it-1.mp3", "duration": 361.69}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/artefatti/artefatti-04-el-dorado-it-2.mp3", "duration": 487.73}], "between": ["volny-4-04-mirazhi"]},
    "artefatti-03-san-giorgio-it": {"_note": "Luis, 2026-12-22: «Artefatti», terza puntata (portata a −18 LUFS), in due parti con «Cuore di drago» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/artefatti/artefatti-03-san-giorgio-it-1.mp3", "duration": 198.4}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/artefatti/artefatti-03-san-giorgio-it-2.mp3", "duration": 262.4}], "between": ["drakon-1-01-serdce-drakona"]},
    "momenti-della-storia-01-costantinopoli-it": {"_note": "Luis, 2026-12-22: «Momenti della storia» (portato a −18 LUFS), in due parti (taglio nella pausa a 7:40) con «La città insidiata» nel mezzo.", "parts": [{"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/momenti-della-storia/momenti-della-storia-01-costantinopoli-it-1.mp3", "duration": 459.95}, {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/momenti-della-storia/momenti-della-storia-01-costantinopoli-it-2.mp3", "duration": 274.35}], "between": ["golos-1-01-la-ciudad-acechada"]},
    "notte-di-mistero-15-puente-del-inca-it": {"_note": "Luis, 2026-12-25: «Notte di Mistero», «Il Puente del Inca tra mito e pietra» (NotebookLM, voce a −18 LUFS), in due parti (taglio in una pausa, a 2:37) con «Il Sole (Arcano XIX)» nel mezzo.", "parts": [{"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-15-puente-del-inca-it-1.mp3", "duration": 156.94}, {"src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-15-puente-del-inca-it-2.mp3", "duration": 121.5}], "between": ["tarot-19-solntse"]},
@@ -2049,13 +2054,28 @@
    }
   },
   {
+   "_note": "Luis, 2026-12-27: quarta puntata di «Artefatti» negli Annunci.",
+   "board": "programmi",
+   "from": "2026-12-27",
+   "until": "2027-01-10",
+   "kicker": "Artefatti · Nuova puntata",
+   "title": "El Dorado",
+   "text": "La quarta puntata: «El Dorado: il rito dietro la leggenda». Prima assoluta domenica 27 dicembre alle 18:30, repliche lunedì 28 alle 00:30 e alle 09:00. Poi ogni domenica alle 18:30. Orari di Mosca. ✨",
+   "image": {
+    "src": "art/locandine/artefatti.jpg",
+    "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.",
+    "width": 1200,
+    "height": 800
+   }
+  },
+  {
    "_note": "Luis, 2026-12-22: terza puntata di «Artefatti» negli Annunci.",
    "board": "programmi",
    "from": "2026-12-22",
    "until": "2026-12-29",
    "kicker": "Artefatti · Nuova puntata",
    "title": "L'arma di San Giorgio",
-   "text": "La terza puntata di Roberto: «L'arma di San Giorgio: lancia o spada?». Prima assoluta giovedì 24 dicembre alle 18:30, repliche venerdì 25 alle 00:30 e alle 09:00. Poi ogni giovedì e domenica alle 18:30. Orari di Mosca. 🐉",
+   "text": "La terza puntata di Roberto: «L'arma di San Giorgio: lancia o spada?». Prima assoluta giovedì 24 dicembre alle 18:30, repliche venerdì 25 alle 00:30 e alle 09:00. Poi ogni giovedì alle 18:30. Orari di Mosca. 🐉",
    "image": {
     "src": "art/locandine/artefatti.jpg",
     "alt": "Artefatti. Roberto, archeologo, presenta un antico reperto accanto al microfono.",

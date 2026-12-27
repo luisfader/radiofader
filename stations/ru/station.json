@@ -394,6 +394,27 @@
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "eldorado-byl-chelovekom-ru": {
+    "_note": "Луис, 2026-12-27: «Эльдорадо был человеком, а не городом» — 3 части (разрез по паузам: 7:30, 14:43), под голосом тихо (23 дБ ниже) музыка «El misterio de los Fader» Луиса Фадера: 1 — «Los Andes», «Instantes de eternidad»; 2 — «Paz», «Caen las hojas»; 3 — «Día de invierno», «Otoño mendocino».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/eldorado/eldorado-byl-chelovekom-ru-1.mp3",
+      "duration": 464.04
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/eldorado/eldorado-byl-chelovekom-ru-2.mp3",
+      "duration": 446.77
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/eldorado/eldorado-byl-chelovekom-ru-3.mp3",
+      "duration": 452.81
+     }
+    ],
+    "between": [
+     "severnaya-1-07",
+     "volny-6-02-zov"
+    ]
+   },
    "braziliya-kultura-iz-protivorechij-ru": {
     "_note": "Луис, 2026-12-24: «Бразилия» — 4 части (разрез по паузам: 4:40, 9:24, 11:52), под голосом тихо (23 дБ ниже) инструменталы Луиса Фадера: 1 — «Danza del amor», «Brillos»; 2 — «Insistente», «Amor sin límites»; 3 — «Беги со мной»; 4 — «Las tres Marías», «Recuerdos en la niebla». Общая длина с песнями — как у «Аргентины», поэтому выпуски взаимозаменяемы в сетке.",
     "parts": [
@@ -952,7 +973,7 @@
     "highlight": true
    },
    {
-    "_note": "Луис, 2026-12-24: «Культурное путешествие» каждый день — в 11:30 (чт — 11:32, пн — 12:10, после урока английского) и повтор в 21:30 МСК, с заставкой. Выпуски чередуются по дням недели: Аргентина — пн, ср, чт, сб; Бразилия — вт, пт, вс (премьера 25.12). Новый выпуск: добавить в split и забрать себе дни здесь.",
+    "_note": "Луис, 2026-12-24: «Культурное путешествие» каждый день — в 11:30 (чт — 11:32, пн — 12:10, после урока английского) и повтор в 21:30 МСК, с заставкой. Выпуски чередуются по дням недели: Аргентина — пн, ср, чт, сб; Бразилия — вт, пт (премьера 25.12); Эльдорадо — вс (премьера 27.12). Новый выпуск: добавить в split и забрать себе дни здесь.",
     "id": "argentina-ot-tango-do-futbola-ru",
     "days": [
      3,
@@ -969,9 +990,23 @@
     ]
    },
    {
+    "id": "eldorado-byl-chelovekom-ru",
+    "days": [
+     0
+    ],
+    "at": "11:30:21",
+    "since": "2026-12-27",
+    "highlight": true,
+    "before": [
+     {
+      "type": "song",
+      "id": "ru-kulturnoe-puteshestvie-zastavka"
+     }
+    ]
+   },
+   {
     "id": "braziliya-kultura-iz-protivorechij-ru",
     "days": [
-     0,
      2,
      5
     ],
@@ -1035,9 +1070,24 @@
     ]
    },
    {
+    "id": "eldorado-byl-chelovekom-ru",
+    "days": [
+     0
+    ],
+    "at": "21:30:21",
+    "since": "2026-12-27",
+    "highlight": true,
+    "rerun": true,
+    "before": [
+     {
+      "type": "song",
+      "id": "ru-kulturnoe-puteshestvie-zastavka"
+     }
+    ]
+   },
+   {
     "id": "braziliya-kultura-iz-protivorechij-ru",
     "days": [
-     0,
      2,
      5
     ],
@@ -2356,11 +2406,26 @@
    }
   },
   {
+   "_note": "Луис, 2026-12-27: выпуск об Эльдорадо, по воскресеньям, премьера 27.12.",
+   "board": "podcasts",
+   "kicker": "Культурное путешествие · новый выпуск",
+   "title": "Эльдорадо был человеком, а не городом",
+   "text": "Премьера в воскресенье, 27 декабря, в 11:30 и 21:30 по Москве. Потом — каждое воскресенье в то же время. ✨",
+   "from": "2026-12-27",
+   "until": "2027-01-10",
+   "image": {
+    "src": "art/programas/kulturnoe-puteshestvie.jpg",
+    "alt": "Культурное путешествие с Алисией Гомес. Алисия у микрофона с мате в руках.",
+    "width": 800,
+    "height": 1000
+   }
+  },
+  {
    "_note": "Луис, 2026-12-24: выпуск о Бразилии, премьера в пятницу 25.12.",
    "board": "podcasts",
    "kicker": "Культурное путешествие · новый выпуск",
    "title": "Как Бразилия создаёт культуру из противоречий",
-   "text": "Премьера в пятницу, 25 декабря, в 11:30 и 21:30 по Москве. Потом — по вторникам, пятницам и воскресеньям в то же время. 🇧🇷",
+   "text": "Премьера в пятницу, 25 декабря, в 11:30 и 21:30 по Москве. Потом — по вторникам и пятницам в то же время. 🇧🇷",
    "from": "2026-12-24",
    "until": "2027-01-03",
    "image": {

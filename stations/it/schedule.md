@@ -35,15 +35,14 @@ Discoteca della stazione: 234 brani (150 canzoni, 84 strumentali), 12 h 49 min d
 - 00:24 𝄞 Pianto dal nord · _Pianto dal nord_ (3:02)
 - 00:27 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 00:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 00:30 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 1 di 2»** (replica) (3:18)
-- 00:33 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 00:36 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 2 di 2»** (replica) (4:22)
-- 00:40 📻 _Sigla · Onde d'amore (tema)_
-- 00:41 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
-- 00:43 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
-- 00:48 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 00:52 𝄞 L'amore del drago · _Cuore di drago_ (3:41)
-- 00:56 𝄞 Amore senza limiti — Luis Fader · _Nuovi brani_ (3:03)
+- 00:30 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 1 di 2»** (replica) (6:02)
+- 00:36 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 00:39 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 2 di 2»** (replica) (8:08)
+- 00:47 📻 _Sigla · Onde d'amore (tema)_
+- 00:47 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
+- 00:50 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 00:52 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
+- 00:57 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
 - 01:00 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 1 di 4»** (5:41)
 - 01:05 ♪ Cade la pioggia · _Onde d'amore_ (3:28)
 - 01:09 🎙 **Pagine in onda: «La pioggia nera della rabbia inespressa · parte 2 di 4»** (6:37)
@@ -226,25 +225,23 @@ Discoteca della stazione: 234 brani (150 canzoni, 84 strumentali), 12 h 49 min d
 - 08:54 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
 - 08:56 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
 - 08:59 📻 _Sigla · Artefatti · sigla · Roberto_
-- 09:00 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 1 di 2»** (replica) (3:18)
-- 09:03 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 09:06 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 2 di 2»** (replica) (4:22)
-- 09:10 📻 _Sigla · Maschera di Venezia (II)_
-- 09:11 ♪ Dell'amore parliamo dopo · _Maschera di Venezia_ (2:45)
-- 09:13 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 09:15 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
-- 09:19 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
-- 09:23 📻 _Sigla · Onde d'amore (tema)_
-- 09:23 ♪ Ciao, amore · _Onde d'amore_ (4:15)
-- 09:27 ♪ La donna delle piante — Marco · _Nuove canzoni_ (3:45)
-- 09:31 ♪ Moretta · _Maschera di Venezia_ (2:30)
-- 09:34 ♪ Se mi senti · _Maschera di Venezia_ (3:25)
-- 09:37 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
-- 09:40 📻 _Sigla · La profondità dell'amore_
-- 09:41 ♪ Donna misteriosa · _Anima italiana_ (2:40)
-- 09:43 ♪ Più dell'oro · _Maschera di Venezia_ (2:58)
-- 09:46 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
-- 09:50 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 09:00 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 1 di 2»** (replica) (6:02)
+- 09:06 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 09:09 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 2 di 2»** (replica) (8:08)
+- 09:17 📻 _Sigla · Maschera di Venezia (II)_
+- 09:17 ♪ Dell'amore parliamo dopo · _Maschera di Venezia_ (2:45)
+- 09:20 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
+- 09:22 ♪ Mille baci — Donna da Paradiso · _Nuove canzoni_ (3:43)
+- 09:26 📻 _Sigla · Onde d'amore (tema)_
+- 09:26 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
+- 09:29 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 09:34 ♪ Moretta · _Maschera di Venezia_ (2:30)
+- 09:36 ♪ Se mi senti · _Maschera di Venezia_ (3:25)
+- 09:40 ♪ Comincia il bene — Anna e Lisa · _Nuove canzoni_ (3:11)
+- 09:43 𝄞 Alba — Luis Fader · _Trentatré_ (2:19)
+- 09:45 ♪ Donna misteriosa · _Anima italiana_ (2:40)
+- 09:48 ♪ Più dell'oro · _Maschera di Venezia_ (2:58)
+- 09:51 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
 - 09:55 𝄞 Torneremo · _Presentimento_ (4:02)
 - 10:00 📻 _Onda alla Fader_
 
@@ -3633,16 +3630,14 @@ Discoteca della stazione: 234 brani (150 canzoni, 84 strumentali), 12 h 49 min d
 - 18:24 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
 - 18:27 𝄞 Le Zemlianikas · _El misterio de los Fader_ (2:12)
 - 18:29 📻 _Sigla · Artefatti · sigla · Roberto_
-- 18:30 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 1 di 2»** (3:18)
-- 18:33 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
-- 18:36 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 2 di 2»** (4:22)
-- 18:40 📻 _Sigla · Maschera di Venezia (II)_
-- 18:41 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
-- 18:43 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 18:46 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
+- 18:30 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 1 di 2»** (6:02)
+- 18:36 𝄞 Miraggi · _Il mondo dipinto_ (2:58)
+- 18:39 🎙 **Artefatti: «El Dorado: il rito dietro la leggenda · parte 2 di 2»** (8:08)
+- 18:47 📻 _Sigla · Maschera di Venezia (II)_
+- 18:47 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
 - 18:50 ♪ Besos secretos — Luis Fader · _Nuove canzoni_ (3:14)
-- 18:53 ♪ Il volo del mio bacio — Jennifer · _Nuove canzoni_ (2:33)
-- 18:56 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:53 ♪ Quasi amore — Atmosfera italiana · _Nuove canzoni_ (3:11)
+- 18:57 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
 - 18:59 𝄞 Divino incanto · _Presentimento_ (3:33)
 
 **Serata d'amore**
