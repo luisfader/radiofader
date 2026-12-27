@@ -63,6 +63,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "es-new-pasiones-silenciosas",
    "maschera-1-24-tango-in-laguna",
    "it-new-straniero",
    "corazonada-2-12-pasiones-turquesas",
@@ -143,8 +144,9 @@
    7
   ],
   "gapSec": 3,
-  "dailyMin": {"maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
+  "dailyMin": {"es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
   "trackRules": [
+   {"_note": "Luis, 2026-12-27: «Pasiones silenciosas» (Luis Fader, instrumental) tres veces por día: mañana, tarde y noche. Cantidad y horario elegidos por Claude.", "ids": ["es-new-pasiones-silenciosas"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-25: «Tango in laguna» (novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-24-tango-in-laguna"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-24: «Straniero» (Итальянское настроение, novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["it-new-straniero"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {
