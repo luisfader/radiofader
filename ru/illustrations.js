@@ -30,4 +30,9 @@ rotateIllustrations("Europe/Moscow", [
   { src: "art/romance-04.webp", alt: "Алессио и Лаура держатся за руки у венецианского канала в сумерках." },
   { src: "art/lucecita-01.webp", alt: "Девочка с косой пьёт горячий чай у заснеженного окна; рядом — открытый футляр со скрипкой.",
     tracks: ["es-new-lucecita"], at: ["19:30", "22:00", "00:30", "03:00", "05:30"] },
+  { src: "../art/natalia-veneziana-radio/01.webp", alt: "Венецианская Наталья читает «Maschera di Venezia» у окна венецианского дворца и слушает Radio Fader в наушниках." },
+  { src: "../art/natalia-veneziana-radio/02.webp", alt: "Венецианская Наталья читает «Maschera di Venezia» на террасе у канала и слушает Radio Fader в наушниках." },
+  { src: "../art/natalia-veneziana-radio/03.webp", alt: "Венецианская Наталья читает «Maschera di Venezia» в старинной библиотеке и слушает Radio Fader в наушниках." },
+  { src: "../art/natalia-veneziana-radio/04.webp", alt: "Венецианская Наталья читает «Maschera di Venezia» в кафе у дождливого окна и слушает Radio Fader в наушниках." },
+  { src: "../art/natalia-veneziana-radio/05.webp", alt: "Венецианская Наталья читает «Maschera di Venezia» на балконе под луной и слушает Radio Fader в наушниках." },
 ]);
