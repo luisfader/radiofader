@@ -515,22 +515,21 @@ Discoteca della stazione: 235 brani (151 canzoni, 84 strumentali), 12 h 52 min d
 - 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
-- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (4:18)
-- 22:04 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
-- 22:08 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (3:31)
-- 22:12 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 22:16 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (3:59)
-- 22:20 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (3:27)
-- 22:27 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
-- 22:30 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (5:46)
-- 22:36 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
-- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (6:05)
-- 22:46 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 22:48 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (5:01)
-- 22:54 📻 _Sigla · La pioggia_
-- 22:54 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 22:56 𝄞 Quella volta · _El misterio de los Fader_ (2:30)
+
+**Maschera di Venezia**
+
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (3:47)
+- 22:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (8:40)
+- 22:16 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
+- 22:19 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:17)
+- 22:24 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
+- 22:28 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (6:35)
+- 22:34 ♪ Balla con me · _Maschera di Venezia_ (4:09)
+- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (5:25)
+- 22:44 📻 _Sigla · Inno di Verdegrado_
+- 22:45 🎙 **Pagine in onda: «Venezia non è nata sull'acqua»** (11:56)
+- 22:56 𝄞 Abbracci di ghiaccio · _Amore del nord_ (2:15)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
@@ -1049,21 +1048,25 @@ Discoteca della stazione: 235 brani (151 canzoni, 84 strumentali), 12 h 52 min d
 - 21:54 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:57 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
-- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (6:10)
-- 22:06 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 22:10 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (4:44)
-- 22:15 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
-- 22:18 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:34)
-- 22:23 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 22:26 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (5:41)
-- 22:32 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
-- 22:34 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (7:03)
-- 22:41 📻 _Sigla · La pioggia_
-- 22:42 ♪ Pioggia segreta · _Onde d'amore_ (2:32)
-- 22:44 𝄞 Risonanza d'amore · _Risonanza d'amore_ (2:57)
-- 22:47 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 22:51 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 22:56 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
+
+**Maschera di Venezia**
+
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 6»** (4:24)
+- 22:04 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 6»** (5:30)
+- 22:13 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
+- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 6»** (3:47)
+- 22:19 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
+- 22:23 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 6»** (7:47)
+- 22:30 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
+- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 6»** (3:52)
+- 22:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 22:41 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 6»** (4:10)
+- 22:45 📻 _Sigla · Maschera di Venezia (II)_
+- 22:46 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
+- 22:49 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 22:52 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 22:56 ♪ Dove sei, amore mio? — La donna in rosa · _Nuove canzoni_ (2:43)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
@@ -2120,20 +2123,26 @@ Discoteca della stazione: 235 brani (151 canzoni, 84 strumentali), 12 h 52 min d
 - 21:54 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 21:55 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
-- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (3:47)
-- 22:03 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
-- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (8:40)
-- 22:16 ♪ Chi sono io · _Maschera di Venezia_ (3:27)
-- 22:19 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:17)
-- 22:24 ♪ Tra le Acque e il Silenzio · _Maschera di Venezia_ (3:23)
-- 22:28 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (6:35)
-- 22:34 ♪ Balla con me · _Maschera di Venezia_ (4:09)
-- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (5:25)
-- 22:44 📻 _Sigla · Onde d'amore (tema)_
-- 22:44 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
-- 22:47 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
-- 22:51 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 22:54 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
+
+**Maschera di Venezia**
+
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (3:34)
+- 22:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
+- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (4:00)
+- 22:12 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (4:57)
+- 22:20 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
+- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (4:52)
+- 22:28 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
+- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (3:45)
+- 22:37 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
+- 22:40 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (2:59)
+- 22:44 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 22:47 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (2:54)
+- 22:50 📻 _Sigla · La pioggia_
+- 22:50 ♪ Maschera nera · _Maschera di Venezia_ (3:24)
+- 22:53 ♪ Il giorno più lungo dell'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:24)
+- 22:57 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
@@ -2647,21 +2656,24 @@ Discoteca della stazione: 235 brani (151 canzoni, 84 strumentali), 12 h 52 min d
 - 21:50 🎙 **Filosofia in onda: «Che cos'è davvero l'Occidente? · parte 2 di 2»** (5:45)
 - 21:56 ♪ Revenge — Luis Fader · _Nuove canzoni_ (3:04)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
-- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 6»** (4:24)
-- 22:04 ♪ Sono il passato · _Maschera di Venezia_ (3:10)
-- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 6»** (5:30)
-- 22:13 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
-- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 6»** (3:47)
-- 22:19 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 22:23 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 6»** (7:47)
-- 22:30 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 6»** (3:52)
-- 22:37 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
-- 22:41 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 6»** (4:10)
-- 22:45 📻 _Sigla · La pioggia_
-- 22:46 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 22:50 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 22:55 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+
+**Maschera di Venezia**
+
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (4:18)
+- 22:04 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
+- 22:08 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (3:31)
+- 22:12 ♪ Matevirus · _Maschera di Venezia_ (3:51)
+- 22:16 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (3:59)
+- 22:20 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
+- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (3:27)
+- 22:27 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
+- 22:30 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (5:46)
+- 22:36 ♪ Ti ricordi? · _Il canto delle sirene_ (3:43)
+- 22:39 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (6:05)
+- 22:46 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 22:48 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (5:01)
+- 22:54 📻 _Sigla · Il tocco della verità_
+- 22:54 ♪ La nostra occasione — La Donna in Rosa · _Nuove canzoni_ (4:52)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
@@ -3176,22 +3188,19 @@ Discoteca della stazione: 235 brani (151 canzoni, 84 strumentali), 12 h 52 min d
 - 21:54 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 21:55 ♪ Écoute la voix — Luis Fader · _Chansons_ (3:22)
 - 21:59 📻 _Sigla · Radioromanzo · sigla · Natalia Veneziana_
-- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 7»** (3:34)
-- 22:03 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 22:07 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 7»** (4:00)
-- 22:12 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 22:15 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 7»** (4:57)
-- 22:20 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:43)
-- 22:24 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 7»** (4:52)
-- 22:28 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
-- 22:33 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 7»** (3:45)
-- 22:37 ♪ Le donne di fuoco · _Maschera di Venezia_ (3:33)
-- 22:40 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 6 di 7»** (2:59)
-- 22:44 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
-- 22:47 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 7 di 7»** (2:54)
-- 22:50 📻 _Sigla · Onde d'amore (tema)_
-- 22:50 ♪ Il volo dell'angelo — La Donna in Rosa · _Nuove canzoni_ (4:01)
-- 22:54 ♪ Notte di mistero · _Maschera di Venezia_ (4:50)
+
+**Maschera di Venezia**
+
+- 22:00 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 1 di 5»** (6:10)
+- 22:06 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
+- 22:10 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 2 di 5»** (4:44)
+- 22:15 ♪ Io, il sindaco · _Il canto delle sirene_ (2:50)
+- 22:18 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 3 di 5»** (5:34)
+- 22:23 ♪ Il mistero più grande (lei) · _Il canto delle sirene_ (4:20)
+- 22:28 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 4 di 5»** (5:41)
+- 22:34 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 22:36 🎙 **Radioromanzo: «Radioromanzo · «Maschera di Venezia» · capitolo 5 di 5»** (7:03)
+- 22:43 🎙 **Pagine in onda: «Maschera di Venezia: dal Carnevale al coprifuoco»** (15:34)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 
 **Notte di Mistero**
