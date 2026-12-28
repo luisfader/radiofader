@@ -4076,6 +4076,63 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/35-sotto-la-cupola-di-vetro.mp3"
   },
   {
+   "id": "maschera-1-39-cicatrice",
+   "title": "Cicatrice",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 206,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/39-cicatrice.mp3"
+  },
+  {
+   "id": "maschera-1-40-dieci-minuti",
+   "title": "Dieci minuti",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 189,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/40-dieci-minuti.mp3"
+  },
+  {
+   "id": "maschera-1-41-polvere-d-oro",
+   "title": "Polvere d'oro",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 194,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/41-polvere-d-oro.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
