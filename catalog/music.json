@@ -4133,6 +4133,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/41-polvere-d-oro.mp3"
   },
   {
+   "id": "maschera-1-42-dita-di-ghiaccio",
+   "title": "Dita di ghiaccio",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/42-dita-di-ghiaccio.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
