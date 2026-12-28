@@ -11013,6 +11013,44 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/ladrodicuori/01-ora-siamo-amici.mp3"
   },
   {
+   "id": "ladro-1-02-era-solo-un-gatto",
+   "title": "Era solo un gatto",
+   "artist": "Luis Fader",
+   "world": "ladro",
+   "worldTitle": "Ladro di cuori",
+   "disc": "Ladro di cuori",
+   "discNames": {
+    "es": "Ladro di cuori",
+    "ru": "Ladro di cuori",
+    "en": "Ladro di cuori",
+    "it": "Ladro di cuori"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/ladrodicuori/02-era-solo-un-gatto.mp3"
+  },
+  {
+   "id": "ladro-1-03-nessuno-me-l-ha-mai-detto",
+   "title": "Nessuno me l'ha mai detto",
+   "artist": "Luis Fader",
+   "world": "ladro",
+   "worldTitle": "Ladro di cuori",
+   "disc": "Ladro di cuori",
+   "discNames": {
+    "es": "Ladro di cuori",
+    "ru": "Ladro di cuori",
+    "en": "Ladro di cuori",
+    "it": "Ladro di cuori"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 180,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/ladrodicuori/03-nessuno-me-l-ha-mai-detto.mp3"
+  },
+  {
    "id": "es-new-la-duena-de-la-noche",
    "title": "La dueña de la noche",
    "artist": "Luis Fader",
