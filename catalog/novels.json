@@ -31,6 +31,7 @@
     "extra-il-treno-fantasma": { "novel": "il-treno-fantasma", "emoji": "🚂" },
     "extra-la-nevicata-rosa":  { "novel": "la-nevicata-rosa",  "emoji": "🌨️" },
     "extra-la-squadra-invincibile": { "novel": "la-squadra-invincibile", "emoji": "⚽" },
-    "scrittore":    { "novel": "lo-scrittore", "emoji": "🖋️" }
+    "scrittore":    { "novel": "lo-scrittore", "emoji": "🖋️" },
+    "ladro":        { "novel": "ladro-di-cuori", "emoji": "💘" }
   }
 }
