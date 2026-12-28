@@ -10994,6 +10994,25 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/la-porta-aperta.mp3"
   },
   {
+   "id": "ladro-1-01-ora-siamo-amici",
+   "title": "Ora siamo amici",
+   "artist": "Luis Fader",
+   "world": "ladro",
+   "worldTitle": "Ladro di cuori",
+   "disc": "Ladro di cuori",
+   "discNames": {
+    "es": "Ladro di cuori",
+    "ru": "Ladro di cuori",
+    "en": "Ladro di cuori",
+    "it": "Ladro di cuori"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "M",
+   "duration": 213,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/ladrodicuori/01-ora-siamo-amici.mp3"
+  },
+  {
    "id": "es-new-la-duena-de-la-noche",
    "title": "La dueña de la noche",
    "artist": "Luis Fader",
