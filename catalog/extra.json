@@ -7311,6 +7311,25 @@
    "mood": "A",
    "duration": 238,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/credo-in-te.mp3"
+  },
+  {
+   "id": "it-new-guardavo-te",
+   "title": "Guardavo te",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 218,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/guardavo-te.mp3"
   }
  ],
  "blocked": [
