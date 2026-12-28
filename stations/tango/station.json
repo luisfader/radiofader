@@ -63,6 +63,9 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "it-new-credo-in-te",
+   "ondas-1-caricias",
+   "maschera-1-39-cicatrice",
    "es-new-pasiones-silenciosas",
    "maschera-1-24-tango-in-laguna",
    "it-new-straniero",
@@ -144,8 +147,11 @@
    7
   ],
   "gapSec": 3,
-  "dailyMin": {"es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
+  "dailyMin": {"it-new-credo-in-te": 3, "ondas-1-caricias": 3, "maschera-1-39-cicatrice": 3, "es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
   "trackRules": [
+   {"_note": "Luis, 2026-12-28: «Credo in te» (tango épico, novela «Maschera di Venezia») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["it-new-credo-in-te"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
+   {"_note": "Luis, 2026-12-28: «Caricias» (electrotango instrumental, «Ondas de amor») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["ondas-1-caricias"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
+   {"_note": "Luis, 2026-12-28: «Cicatrice» (reggaetón y tango, novela «Maschera di Venezia») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-39-cicatrice"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-27: «Pasiones silenciosas» (Luis Fader, instrumental) tres veces por día: mañana, tarde y noche. Cantidad y horario elegidos por Claude.", "ids": ["es-new-pasiones-silenciosas"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-25: «Tango in laguna» (novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-24-tango-in-laguna"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-24: «Straniero» (Итальянское настроение, novela «Maschera di Venezia»): tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["it-new-straniero"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
@@ -520,6 +526,7 @@
    "instrumental": 1,
    "podcasts": 0,
    "tracks": [
+    "ondas-1-caricias",
     "corazonada-2-12-pasiones-turquesas",
     "es-new-la-tragedia",
     "predchuvstvie-pasiones-presentimiento",
