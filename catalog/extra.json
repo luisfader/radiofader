@@ -7330,6 +7330,25 @@
    "mood": "A",
    "duration": 218,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/guardavo-te.mp3"
+  },
+  {
+   "id": "it-new-sottomarino",
+   "title": "Sottomarino",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 199,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/sottomarino.mp3"
   }
  ],
  "blocked": [
