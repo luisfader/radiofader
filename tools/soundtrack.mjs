@@ -13,7 +13,8 @@ export function buildSoundtrack(station, tracks, date) {
 
   const start = seconds(config.from), end = seconds(config.to), length = end - start;
   const cost = track => Math.ceil(track.duration + config.gapSec);
-  const playable = tracks.filter(track => track.duration > 0 && !track.program && !track.intlOnly);
+  const playable = tracks.filter(track => track.duration > 0 && !track.program && !track.intlOnly &&
+    !(config.excludeTracks || []).includes(track.id));
   const albumsInOrder = station.soundtrackAlbums || config.albums;
   const albumTracks = albumsInOrder.map(key => {
     const album = playable.filter(track => track.id.startsWith(key + "-"));
@@ -65,8 +66,22 @@ export function buildSoundtrack(station, tracks, date) {
     const moods = new Set(album.map(track => track.mood));
     const additions = supplements.filter(track => !inAlbum.has(track.id) &&
       (station.soundtrackAlbums || track.world === world || (track.voice === "instrumental" && moods.has(track.mood))));
-    const filler = fit(additions, left, track => track.world === world ? cost(track) :
+    let filler = fit(additions, left, track => track.world === world ? cost(track) :
       station.soundtrackAlbums && track.voice === "instrumental" && moods.has(track.mood) ? 1 : 0);
+    // Avoid ending the hour with silence: allow any instrumental, and in an alternate episode
+    // give up one track that already aired in the main one.
+    const spent = list => list.reduce((total, track) => total + cost(track), 0);
+    if (!station.soundtrackAlbums && left - spent(filler) > 30) {
+      const wider = supplements.filter(track => !inAlbum.has(track.id) && (track.world === world || track.voice === "instrumental"));
+      const refill = () => fit(wider, left, track => track.world === world ? cost(track) : moods.has(track.mood) ? 1 : 0);
+      filler = refill();
+      const repeated = selected.findIndex(track => reverse && !preferred.has(track.id));
+      if (left - spent(filler) > 30 && repeated >= 0) {
+        left += cost(selected[repeated]);
+        selected.splice(repeated, 1);
+        filler = refill();
+      }
+    }
     let time = start;
     return [...selected, ...filler].map(track => {
       used.set(track.id, track);

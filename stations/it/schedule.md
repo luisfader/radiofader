@@ -660,7 +660,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 04:27 𝄞 Il richiamo · _La ragnatela della delusione_ (2:34)
 - 04:30 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
 - 04:34 𝄞 Semplici mortali · _Presentimento_ (2:17)
-- 04:36 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 04:36 ♪ Inno di Sinea — La città triste · _Momento musicale_ (2:56)
 - 04:39 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
 - 04:44 📻 _Sigla · La pioggia_
 - 04:44 𝄞 Presentimento — Natalia (violoncello) · _Orizzonte splendente_ (2:32)
@@ -1726,7 +1726,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 04:10 𝄞 Passioni · _Presentimento_ (2:53)
 - 04:13 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
 - 04:16 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 04:18 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 04:18 𝄞 La pioggia · _Onde d'amore_ (2:56)
 - 04:21 📻 _Sigla · La pioggia_
 - 04:21 𝄞 La statua piange · _Amore del nord_ (2:29)
 - 04:23 𝄞 Slancio — Luis Fader · _Trentatré_ (3:19)
@@ -2422,7 +2422,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 11:17 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
 - 11:20 📻 _Sigla · La profondità dell'amore_
 - 11:20 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
-- 11:24 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 11:24 𝄞 La pioggia · _Onde d'amore_ (2:56)
 - 11:27 ♪ Perché mi hai baciato? — Atmosfera italiana · _Maschera di Venezia_ (2:40)
 - 11:29 ♪ Dieci minuti — Atmosfera italiana · _Maschera di Venezia_ (3:09)
 - 11:32 ♪ Era solo un gatto — Luis Fader · _Ladro di cuori_ (2:58)
@@ -3478,7 +3478,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 **Mondo letterario**
 
 - 11:00 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 1 di 2»** (13:52)
-- 11:13 𝄞 Pianto dal nord (per pianoforte) · _Pianto dal nord_ (2:56)
+- 11:13 𝄞 La pioggia · _Onde d'amore_ (2:56)
 - 11:16 🎙 **Mondo letterario: «Il tormento dietro Guerra e pace · parte 2 di 2»** (15:53)
 
 **Mondo letterario**

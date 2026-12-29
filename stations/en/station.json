@@ -65,7 +65,7 @@
    "tango-electrotango",
    "tango-argentino"
   ],
-  "excludeTracks": [
+  "excludeTracks": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-02-dlya-fortepiano", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", 
    "es-new-pasion-en-el-frio",
    "es-new-recuerdos-en-la-niebla",
    "es-new-fuerte-amor",
