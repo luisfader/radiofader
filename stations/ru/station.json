@@ -47,7 +47,7 @@
    "tango-argentino"
   ],
   "_noteExclude20261223": "Луис, 2026-12-23: девятнадцать новых песен саги «Волны любви» (первые в этом списке) — в ротации только на радио «Волны любви» (здесь — лишь в составе своих альбомов в часе «Саундтрек!»).",
-  "excludeTracks": [
+  "excludeTracks": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-02-dlya-fortepiano", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", 
    "maschera-1-44-per-la-prima-volta",
    "maschera-1-43-promettilo",
    "ladro-1-01-ora-siamo-amici",
@@ -96,7 +96,7 @@
   "_noteExclude": "Луис, 2026-12-08: «Ядерный взрыв» (Таракан) и «Мы вдвоём» — только на Faderok, не на Radio Fader.",
   "minDuration": 90,
   "_noteRotation20261215": "Луис, 2026-12-15: песни, которых не было в ротации, — в ротацию, хотя бы раз в день",
-  "allowShort": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
+  "allowShort": [],
   "rotateProgramTracks": ["ru-new-spasibo-druzya"],
   "_note": "onde: итальянские названия тех же инструменталов, что уже есть в «Волнах любви» fr: песни на французском тоже звучат на русской станции (решение Луиса). tr: песни на турецком звучат на обеих станциях (решение Луиса).",
   "homeLangs": [
@@ -1179,7 +1179,7 @@
   "dailyTracks": [
    "duhi-1-14-igram-i-ja",
    "duhi-1-15-igram-i-ja-ii",
-   "it-new-amore-celeste", "predchuvstvie-pasiones-presentimiento", "predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "severnaya-2-melodiya-nebesnaya", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias", "it-new-terremoto", "ru-new-nezhnye-chuvstva", "ru-new-vzryvnaya-lyubov", "en-new-paper-fox", "en-new-the-rain-that-remembers", "en-new-two-staircases", "en-new-glass-silence", "en-new-waves-of-love", "ru-new-volny-nad-sineej", "it-new-amore-di-notte"],
+   "it-new-amore-celeste", "predchuvstvie-pasiones-presentimiento", "predchuvstvie-2-3-tu-regreso", "predchuvstvie-2-3-ausente-y-presente", "es-new-la-cumbia-de-combate", "es-new-ataque-de-nieve", "ru-new-spasibo-druzya", "es-new-la-duena-de-la-noche", "ru-new-v-tebe-celaya-vselennaya", "es-new-tiernos-abrazos", "es-new-perdido-en-tu-mirada", "es-new-amorosa-adorable", "es-new-besos-sabor-a-miel", "ru-new-medovye-slyozy", "ru-new-otdalenie", "ru-new-luchi-lyubvi", "es-new-las-tres-marias", "it-new-terremoto", "ru-new-nezhnye-chuvstva", "ru-new-vzryvnaya-lyubov", "en-new-paper-fox", "en-new-the-rain-that-remembers", "en-new-two-staircases", "en-new-glass-silence", "en-new-waves-of-love", "ru-new-volny-nad-sineej", "it-new-amore-di-notte"],
   "trackRules": [
    {"_note": "Луис, 2026-12-28: «Dita di ghiaccio» (роман «Maschera di Venezia») — до трёх раз в день: утром, днём и вечером. Частоту и время выбрал Claude.", "ids": ["maschera-1-42-dita-di-ghiaccio"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Луис, 2026-12-28: «Cicatrice», «Dieci minuti», «Polvere d'oro» (роман «Maschera di Venezia») — до трёх раз в день: утром, днём и вечером. Частоту и время выбрал Claude.", "ids": ["maschera-1-39-cicatrice"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},

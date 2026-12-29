@@ -60,7 +60,7 @@
   ],
   "instrumentalsFromAllWorlds": true,
   "excludeWorlds": ["tango-dominio-publico", "tango-electrotango", "tango-argentino"],
-  "excludeTracks": [
+  "excludeTracks": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-02-dlya-fortepiano", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", 
    "duhi-1-14-igram-i-ja",
    "duhi-1-15-igram-i-ja-ii",
    "es-new-pasion-en-el-frio",
@@ -725,7 +725,7 @@
      {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3", "duration": 832.03},
      {"src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-2.mp3", "duration": 953.16}
     ],
-    "between": ["severnaya-2-02-dlya-fortepiano"]
+    "between": ["onde-1-18-la-pioggia"]
    },
    "notte-di-mistero-08-babele-it": {
     "_note": "Luis, 2026-12-21: «Notte di Mistero», «La Torre di Babele: mito, storia e lingue» (NotebookLM, 10:48, portato a −18 LUFS), in due parti (taglio nella pausa a 6:07) con «La fortezza nella penombra» nel mezzo. Dal 2026-12-23 la musica è quella dei tarocchi (Luis).",

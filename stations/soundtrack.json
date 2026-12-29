@@ -4,6 +4,8 @@
  "to": "20:00",
  "name": "Саундтрек!",
  "gapSec": 3,
+ "_noteExclude": "Луис, 2026-12-30: из «Плач с севера» звучит только главная тема; остальные треки диска убраны и из «Саундтрека!»",
+ "excludeTracks": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-02-dlya-fortepiano", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie"],
  "albums": [
   "predchuvstvie-1", "misterio-1", "volny-1", "maschera-1", "horizonte-1", "corazonada-2", "severnaya-1",
   "volny-2", "ondas-1", "maska-1", "momento-1", "drakon-1", "corazonada-3", "dikij-1",
