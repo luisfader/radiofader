@@ -48,6 +48,46 @@
   },
   "2026-12-24": {
    "_note": "«Mundo Literario»: Tolstói a las 11:00 y estreno del Quijote a las 21:00 (podcasts.rotations → dates)."
+  },
+  "2027-01-01": {
+   "_note": "«Desde Rusia para vos»: emisión extra de Año Nuevo.",
+   "podcastsAdd": [
+    {
+     "id": "cuando-el-ano-no-empezaba-en-enero-es",
+     "at": "20:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-02": {
+   "_note": "«Desde Rusia para vos»: repetición de la extra del viernes.",
+   "podcastsAdd": [
+    {
+     "id": "cuando-el-ano-no-empezaba-en-enero-es",
+     "at": "03:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-04": {
+   "_note": "«Desde Rusia para vos»: emisión extra de fiestas.",
+   "podcastsAdd": [
+    {
+     "id": "cuando-el-ano-no-empezaba-en-enero-es",
+     "at": "20:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-05": {
+   "_note": "«Desde Rusia para vos»: repetición de la extra del lunes.",
+   "podcastsAdd": [
+    {
+     "id": "cuando-el-ano-no-empezaba-en-enero-es",
+     "at": "03:00",
+     "highlight": true
+    }
+   ]
   }
  },
  "soundtrack": "Cada día, la banda sonora de una novela.",
@@ -443,6 +483,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "cuando-el-ano-no-empezaba-en-enero-es",
    "verbos-reflexivos-es",
    "tolstoi-guerra-y-paz-es",
    "mitos-eslavos-taiga-es",
@@ -454,6 +495,23 @@
    "ciudad-de-los-cesares-es"
   ],
   "fixed": [
+   {
+    "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. Jueves 20:00 MSK (14:00 en Argentina) y repetición el viernes 03:00 MSK (jueves 21:00 en Argentina). Para un episodio nuevo cambiar el id acá, en specials y en split.",
+    "id": "cuando-el-ano-no-empezaba-en-enero-es",
+    "days": [
+     4
+    ],
+    "at": "20:00",
+    "highlight": true
+   },
+   {
+    "id": "cuando-el-ano-no-empezaba-en-enero-es",
+    "days": [
+     5
+    ],
+    "at": "03:00",
+    "highlight": true
+   },
    {
     "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.",
     "id": "misterio-fader-novela-1-es",
@@ -618,6 +676,22 @@
    }
   ],
   "split": {
+   "cuando-el-ano-no-empezaba-en-enero-es": {
+    "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. 2 partes (corte en la pausa de 10:50), voz a −18 LUFS, fondo 23 dB más abajo: 1 — «Día de invierno», «La mujer que espera», «Bajo la luna»; 2 — «Amor del norte», «Llanto del norte (para piano)», «La isla del norte», «Llanto del norte».",
+    "parts": [
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/podcasts/es/desde-rusia-para-vos/cuando-el-ano-no-empezaba-en-enero-1.mp3",
+      "duration": 656.9
+     },
+     {
+      "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/podcasts/es/desde-rusia-para-vos/cuando-el-ano-no-empezaba-en-enero-2.mp3",
+      "duration": 620.77
+     }
+    ],
+    "between": [
+     "es-new-las-tres-marias"
+    ]
+   },
    "verbos-reflexivos-es": {
     "_note": "Luis, 2026-12-23: «Verbos reflexivos» (audio de Luis, 19 min, llevado a −18 LUFS), solo hoy a las 16:00 MSK, en cinco bloques cortados en pausas largas, con instrumentales de «El misterio de los Fader» entre bloques. Termina a las 16:31.",
     "parts": [
@@ -1683,6 +1757,65 @@
  "_logic": "Lógica del día (igual en las tres radios): mañana alegre (E), tarde movida (F), tardecita y cena muy románticas (A, se pueden repetir), 01–05 noche: 4 instrumentales + 1 canción.",
  "specials": [
   {
+   "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. ",
+   "days": [
+    4
+   ],
+   "from": "20:00",
+   "to": "20:25",
+   "name": "Desde Rusia para vos",
+   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "moods": "LA",
+   "instrumental": 0.5,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    5
+   ],
+   "from": "03:00",
+   "to": "03:25",
+   "name": "Desde Rusia para vos",
+   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "moods": "LA",
+   "instrumental": 0.5,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    5,
+    1
+   ],
+   "dates": [
+    "2027-01-01",
+    "2027-01-04"
+   ],
+   "from": "20:00",
+   "to": "20:25",
+   "name": "Desde Rusia para vos",
+   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "moods": "LA",
+   "instrumental": 0.5,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    6,
+    2
+   ],
+   "dates": [
+    "2027-01-02",
+    "2027-01-05"
+   ],
+   "from": "03:00",
+   "to": "03:25",
+   "name": "Desde Rusia para vos",
+   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "moods": "LA",
+   "instrumental": 0.5,
+   "podcasts": 0
+  },
+  {
    "_note": "Luis, 2026-12-23: «Verbos reflexivos» (audio de Luis, 19 min, llevado a −18 LUFS), solo hoy a las 16:00 MSK, en cinco bloques cortados en pausas largas, con instrumentales de «El misterio de los Fader» entre bloques. Termina a las 16:31.",
    "days": [
     3
@@ -2081,6 +2214,24 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. ",
+   "board": "programas",
+   "kicker": "Programa nuevo · Desde Rusia para vos",
+   "title": "Cuando el año no empezaba en enero",
+   "text": "Estreno el jueves 31 de diciembre a las 20:00 (hora de Vinogrado; 14:00 en Argentina), con repetición a las 03:00 (21:00 en Argentina). El viernes 1 y el lunes 4, otra vez a las mismas horas. ❄️",
+   "from": "2026-12-31",
+   "until": "2027-01-05"
+  },
+  {
+   "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. ",
+   "board": "programas",
+   "kicker": "Todos los jueves · 20:00",
+   "title": "Desde Rusia para vos",
+   "text": "«Cuando el año no empezaba en enero», los jueves a las 20:00 (hora de Vinogrado; 14:00 en Argentina), con repetición a las 03:00 (21:00 en Argentina).",
+   "from": "2027-01-06",
+   "until": "2027-01-15"
+  },
   {
    "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.",
    "board": "programas",
