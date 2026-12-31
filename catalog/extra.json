@@ -7349,6 +7349,24 @@
    "mood": "A",
    "duration": 199,
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/sottomarino.mp3"
+  },
+  {
+   "id": "ru-new-tma-i-svet",
+   "title": "Тьма и свет",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader-ru",
+   "worldTitle": "Luis Fader",
+   "disc": "Новые песни",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни",
+    "it": "Nuove canzoni"
+   },
+   "worldLang": "ru",
+   "voice": "song",
+   "mood": "F",
+   "duration": 178,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/ru/tma-i-svet.mp3"
   }
  ],
  "blocked": [
