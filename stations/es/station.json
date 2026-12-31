@@ -1385,6 +1385,7 @@
  },
  "rules": {
   "dailyMin": {
+   "maschera-1-47-seda-azul-noche": 3,
    "tangotriste-1-01-nunca-me-sacaste-a-bailar": 3,
    "es-new-pasiones-silenciosas": 3,
    "es-new-fuerte-amor": 2,
@@ -1422,6 +1423,7 @@
    "tango-tradicion-corazon-de-hojalata"
   ],
   "trackRules": [
+   {"_note": "Luis, 2026-12-31: «Seda azul noche» (tango épico cantado en español, novela «Maschera di Venezia») en Radio Fader en español: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-47-seda-azul-noche"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Nunca me sacaste a bailar» (tango cantado, novela «La hora salvaje: El tango más triste») en Radio Fader en español: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["tangotriste-1-01-nunca-me-sacaste-a-bailar"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {
     "_note": "Luis, 2026-12-27: «Pasiones silenciosas» (Luis Fader, instrumental) tres veces por día: mañana, tarde y noche. Cantidad y horario elegidos por Claude.",

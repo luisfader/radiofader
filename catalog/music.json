@@ -4266,6 +4266,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/46-a-febbraio-torneremo.mp3"
   },
   {
+   "id": "maschera-1-47-seda-azul-noche",
+   "title": "Seda azul noche",
+   "artist": "Luis Fader",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 244,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/47-seda-azul-noche.mp3"
+  },
+  {
    "id": "future-1-come-with-me-to-the-future-baby",
    "title": "Come with me to the future, baby!",
    "world": "future",
