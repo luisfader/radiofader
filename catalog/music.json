@@ -3496,6 +3496,25 @@
    "src": "https://luisfader.github.io/momentomusicale/audio/07-inno-di-sinea.mp3"
   },
   {
+   "id": "momento-1-08-ragazza-della-metro",
+   "title": "Ragazza della metro",
+   "artist": "Franco",
+   "world": "momento",
+   "worldTitle": "La città triste",
+   "disc": "Momento musicale",
+   "discNames": {
+    "es": "Momento musicale",
+    "ru": "Momento musicale",
+    "en": "Momento musicale",
+    "it": "Momento musicale"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/momentomusicale/08-ragazza-della-metro.mp3"
+  },
+  {
    "id": "maschera-1-01-maschera-di-venezia",
    "title": "Maschera di Venezia",
    "world": "maschera",
