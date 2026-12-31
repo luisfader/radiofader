@@ -313,7 +313,8 @@
    "radioromanzo-onde-1-it",
    "radioromanzo-onde-2-it",
    "citta-dei-cesari-it",
-   "alle-origini-natale-it"
+   "alle-origini-natale-it",
+   "oltre-il-carnevale-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -497,6 +498,38 @@
    }
   ],
   "fixed": [
+   {
+    "_note": "Luis, 2027-01-01: «Oltre il Carnevale: le maschere di Venezia» (NotebookLM, 5:40), una parte sola: ogni giorno alle 07:30 MSK, replica alle 13:30. Orari scelti da Claude.",
+    "id": "oltre-il-carnevale-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "07:30",
+    "highlight": true,
+    "since": "2027-01-01"
+   },
+   {
+    "id": "oltre-il-carnevale-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "13:30",
+    "highlight": true,
+    "since": "2027-01-01",
+    "rerun": true
+   },
    {
     "_note": "Luis, 2026-12-23: «I silenzi che tengono viva la Bibbia» (NotebookLM, 18:57) alle 10:40 MSK, in tre parti (tagli nelle pause a 7:21 e 13:58) con «Nuvole all'orizzonte» e «Dolore e amore in me (pianoforte)» nel mezzo. Sabato e domenica alle 10:35, per finire prima di «Mondo letterario» (11:00). Musica, tagli e orario del fine settimana scelti da Claude.",
     "id": "silenzi-bibbia-it",
@@ -5190,6 +5223,14 @@
   }
  ],
  "announcements": [
+  {
+   "board": "programmi",
+   "from": "2027-01-01",
+   "until": "2027-02-09",
+   "kicker": "Pagine in onda · Novità",
+   "title": "Oltre il Carnevale",
+   "text": "«Oltre il Carnevale: le maschere di Venezia», un podcast breve sulle maschere della laguna. Ogni giorno alle 07:30, in replica alle 13:30. Orari di Mosca."
+  },
   {
    "board": "programmi",
    "from": "2026-12-31",

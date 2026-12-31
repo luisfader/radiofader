@@ -1751,6 +1751,16 @@
    "duration": 1150.72,
    "desc": "The Origin of Christmas: History, Mystery, and Tradition. A holiday special in two parts with music by Luis Fader.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/christmas/christmas-1.mp3"
+  },
+  {
+   "id": "oltre-il-carnevale-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "Oltre il Carnevale: le maschere di Venezia",
+   "issue": "Pagine in onda · 1 gennaio 2027",
+   "duration": 339.64,
+   "desc": "Un podcast breve sulle maschere di Venezia, oltre il Carnevale.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/oltre-il-carnevale-it.mp3"
   }
  ]
 }
