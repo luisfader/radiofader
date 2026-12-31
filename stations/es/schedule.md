@@ -2229,28 +2229,25 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 19:54 𝄞 Las Zemlianikas · _El misterio de los Fader_ (2:12)
 - 19:56 𝄞 Pasiones (Presentimiento) — Luis Fader · _La Corazonada_ (3:38)
 
+**Desde Rusia para vos**
+
+- 20:00 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 1 de 2»** (10:57)
+- 20:10 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
+- 20:13 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 2 de 2»** (10:21)
+- 20:23 📻 _Identificación · Buen despertar_
+- 20:24 ♪ Besos secretos — Luis Fader · _Nuevos temas_ (3:14)
+
 **Noches de amor**
 
-- 20:00 📻 _Identificación · Buen despertar_
-- 20:00 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
-- 20:03 📻 _Identificación · Noche sin calma_
-- 20:04 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
-- 20:07 📻 _Identificación · Los justos_
-- 20:08 ♪ Besos secretos — Luis Fader · _Nuevos temas_ (3:14)
-- 20:11 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 20:14 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
-- 20:17 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
-- 20:21 📻 _Identificación · Empezar de nuevo_
-- 20:21 𝄞 Fuerte amor — Luis Fader · _Nuevos temas_ (3:53)
-- 20:25 𝄞 Pasión en el frío — Luis Fader · _Nuevos temas_ (4:12)
-- 20:29 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
-- 20:32 📻 _Identificación · Un rincón en tu corazón_
-- 20:32 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 20:37 ♪ Duelo de amor · _Дикий час: Духи гор_ (3:37)
-- 20:41 📻 _Identificación · Almas rebeldes_
-- 20:41 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
-- 20:44 ♪ Tiernos abrazos — Luis Fader · _Nuevos temas_ (3:08)
-- 20:47 ♪ Lágrimas de miel — Luis Fader · _Nuevos temas_ (3:06)
+- 20:27 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
+- 20:30 📻 _Identificación · Empezar de nuevo_
+- 20:30 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 20:34 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
+- 20:37 📻 _Identificación · Un rincón en tu corazón_
+- 20:38 𝄞 Fuerte amor — Luis Fader · _Nuevos temas_ (3:53)
+- 20:42 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
+- 20:44 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
+- 20:47 ♪ Tiernos abrazos — Luis Fader · _Nuevos temas_ (3:08)
 - 20:50 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 - 20:53 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
 - 20:56 𝄞 La profundidad del amor · _Ondas de amor_ (3:05)
@@ -2390,34 +2387,35 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 02:28 𝄞 Corazón de dragón · _Corazón de dragón_ (2:54)
 - 02:31 📻 _Identificación · Un rincón en tu corazón_
 - 02:31 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
-- 02:35 𝄞 Anhelo — Luis Fader · _Treinta y tres_ (3:19)
-- 02:38 𝄞 La mujer que espera · _Amor del norte_ (4:20)
-- 02:42 📻 _Identificación · Otoño mendocino_
-- 02:43 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
-- 02:46 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
-- 02:49 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
-- 02:51 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 02:55 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
-- 02:58 ♪ Perdido en tu mirada — Luis Fader · _Nuevos temas_ (2:29)
-- 03:01 📻 _Identificación · Buen despertar_
-- 03:01 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
-- 03:04 📻 _Identificación · Los Andes_
-- 03:04 𝄞 Pasión en el frío — Luis Fader · _Nuevos temas_ (4:12)
-- 03:08 𝄞 Tu llamado · _Amor del norte_ (3:01)
-- 03:11 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
-- 03:14 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
-- 03:18 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
-- 03:21 📻 _Identificación · Otoño mendocino_
-- 03:21 𝄞 Sueños de cristal · _Romance estelar_ (3:49)
-- 03:25 𝄞 Amor · _El misterio de los Fader_ (3:07)
-- 03:28 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
-- 03:32 𝄞 Ausente y presente — Luis Fader · _Предчувствие 2.3_ (3:55)
-- 03:36 𝄞 El amor del dragón · _Corazón de dragón_ (3:41)
-- 03:40 📻 _Identificación · Los Andes_
-- 03:40 𝄞 La fortaleza en la penumbra · _La fortaleza en la penumbra_ (2:57)
-- 03:43 ♪ Amor por las acequias · _Ondas de amor_ (4:02)
-- 03:47 𝄞 La ciudad acechada · _La voz_ (3:28)
-- 03:51 📻 _Identificación · Los justos_
+- 02:35 𝄞 La mujer que espera · _Amor del norte_ (4:20)
+- 02:39 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
+- 02:42 𝄞 Penumbra misteriosa · _La fortaleza en la penumbra_ (2:58)
+- 02:45 📻 _Identificación · Otoño mendocino_
+- 02:45 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
+- 02:48 𝄞 Caos romántico · _La Corazonada_ (3:14)
+- 02:51 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
+- 02:55 ♪ Perdido en tu mirada — Luis Fader · _Nuevos temas_ (2:29)
+- 02:57 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
+
+**Desde Rusia para vos**
+
+- 03:00 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 1 de 2»** (10:57)
+- 03:10 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
+- 03:13 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 2 de 2»** (10:21)
+- 03:23 📻 _Identificación · Buen despertar_
+- 03:24 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
+
+**Trasnoche**
+
+- 03:27 𝄞 Pasión en el frío — Luis Fader · _Nuevos temas_ (4:12)
+- 03:31 📻 _Identificación · Otoño mendocino_
+- 03:31 𝄞 Tu llamado · _Amor del norte_ (3:01)
+- 03:34 ♪ El misterio del retrato — Los Desertores · _Nuevos temas_ (3:07)
+- 03:37 📻 _Identificación · Los Andes_
+- 03:38 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 03:41 𝄞 Llanto del norte · _Llanto del norte_ (3:02)
+- 03:44 𝄞 Amor · _El misterio de los Fader_ (3:07)
+- 03:48 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
 - 03:51 𝄞 La isla del norte · _Amor del norte_ (2:34)
 - 03:54 𝄞 Fuerte amor — Luis Fader · _Nuevos temas_ (3:53)
 - 03:58 𝄞 Caricias · _Ondas de amor_ (3:39)
