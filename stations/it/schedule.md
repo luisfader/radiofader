@@ -1582,21 +1582,25 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 22:11 🎙 **Momenti della storia: «L'assedio di Costantinopoli del 1453 · parte 2 di 2»** (4:34)
 - 22:15 𝄞 Sotto la luna · _Amore del nord_ (3:20)
 
+
 **Notte di insonnia**
 
-- 22:19 ♪ La donna nelle ombre · _Maschera di Venezia_ (3:16)
-- 22:22 📻 _Sigla · Onde d'amore (tema)_
-- 22:22 ♪ Stretta a te · _Maschera di Venezia_ (2:56)
-- 22:25 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 22:28 ♪ La porta aperta — Luis Fader · _Lo scrittore_ (2:52)
-- 22:31 ♪ Se mi senti · _Maschera di Venezia_ (3:25)
-- 22:34 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
-- 22:39 𝄞 Giorno d'inverno · _El misterio de los Fader_ (4:40)
-- 22:43 📻 _Sigla · La profondità dell'amore_
-- 22:44 ♪ Ora siamo amici — Luis Fader · _Ladro di cuori_ (3:33)
-- 22:47 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
-- 22:50 ♪ L'ultima nota la tieni tu — Luis Fader · _Nuove canzoni_ (3:23)
-- 22:53 ♪ Sotto la cupola di vetro — Atmosfera italiana · _Maschera di Venezia_ (3:36)
+- 22:19 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
+- 22:21 ♪ L'ultima nota la tieni tu — Luis Fader · _Nuove canzoni_ (3:23)
+
+**Alle origini**
+
+- 22:25 🎙 **Alle origini: «L'origine del Natale: tra storia e tradizione · parte 1 di 2»** (8:55)
+- 22:33 𝄞 Alba — Luis Fader · _Trentatré_ (2:19)
+- 22:36 𝄞 Amore stellare · _Romanzo stellare_ (2:24)
+- 22:38 🎙 **Alle origini: «L'origine del Natale: tra storia e tradizione · parte 2 di 2»** (10:31)
+- 22:49 📻 _Sigla · Onde d'amore (tema)_
+- 22:49 ♪ Stretta a te · _Maschera di Venezia_ (2:56)
+
+**Notte di insonnia**
+
+- 22:52 ♪ Il mistero più grande · _Il canto delle sirene_ (4:20)
+- 22:57 📻 _Sigla · La profondità dell'amore_
 - 22:57 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 22:59 📻 _Sigla · Notte di Mistero · sigla · Alice_
 

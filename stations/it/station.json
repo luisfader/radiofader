@@ -310,7 +310,8 @@
    "radioromanzo-macchina-3-it",
    "radioromanzo-onde-1-it",
    "radioromanzo-onde-2-it",
-   "citta-dei-cesari-it"
+   "citta-dei-cesari-it",
+   "alle-origini-natale-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -909,6 +910,14 @@
      4
     ],
     "at": "18:00",
+    "highlight": true
+   },
+   {
+    "id": "alle-origini-natale-it",
+    "days": [
+     3
+    ],
+    "at": "22:25",
     "highlight": true
    }
   ],
@@ -1964,6 +1973,24 @@
      [
       "misterio-1-04-los-andes",
       "onde-1-10-penombra-misteriosa"
+     ]
+    ]
+   },
+   "alle-origini-natale-it": {
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/alle-origini/natale-1.mp3",
+      "duration": 535.04
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/alle-origini/natale-2.mp3",
+      "duration": 630.62
+     }
+    ],
+    "between": [
+     [
+      "ru-new-rassvet",
+      "zvezdy-1-zvyozdnaya-lyubov"
      ]
     ]
    }
@@ -3415,6 +3442,18 @@
    "name": "Città nascoste",
    "desc": "La città dei Cesari: il miraggio patagonico. Una città leggendaria tra storia e mistero, in due parti, con «Le Ande» e «Penombra misteriosa» di Luis Fader.",
    "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    3
+   ],
+   "from": "22:25",
+   "to": "22:50",
+   "name": "Alle origini",
+   "desc": "Con Alice, alla scoperta delle origini di feste, leggende, usanze e credenze. In questa puntata: l'origine del Natale, tra storia e tradizione, in due parti con musica di Luis Fader.",
+   "moods": "L",
    "instrumental": 0.6,
    "podcasts": 0
   }
@@ -5141,6 +5180,14 @@
   }
  ],
  "announcements": [
+  {
+   "board": "programmi",
+   "from": "2026-12-31",
+   "until": "2027-01-13",
+   "kicker": "Nuovo programma di Alice · mercoledì 22:25",
+   "title": "Alle origini – L’origine del Natale",
+   "text": "Alice ci accompagna alla scoperta delle origini di feste, leggende, usanze e credenze. Prima puntata mercoledì 6 gennaio alle 22:25 (ora di Mosca): L’origine del Natale, tra storia e tradizione, con la musica di Luis Fader."
+  },
   {
    "_note": "Luis, 2026-12-25: «Robert Fader: un anno tra mondi e lingue» (NotebookLM, 23:04) in «Pagine in onda»: ogni giorno alle 12:00 MSK dal 25 dicembre al 6 gennaio, replica la notte dopo alle 04:05. In tre parti (tagli nelle pause a 7:30 e 14:42) con «Autunno mendocino» e «Ricominciare» nel mezzo. Programma, orari, date, musica e tagli scelti da Claude.",
    "board": "programmi",
