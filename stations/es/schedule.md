@@ -2,7 +2,7 @@
 - 20:29 𝄞 Promesa de amor (Magia del atardecer) · _La Corazonada_ (2:30)
 # Radio Fader — programación
 
-Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35 min de música; podcasts: 3.
+Fonoteca de la estación: 270 temas (176 canciones, 94 instrumentales), 14 h 33 min de música; podcasts: 3.
 
 Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35 min de música; podcasts: 3.
 
@@ -224,7 +224,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 08:05 ♪ Come with me to the future, baby! · _A Man from the Future_ (3:27)
 - 08:09 ♪ Baila sin parar — Luis Fader · _Nuevos temas_ (2:56)
 - 08:12 ♪ Madrugada de ensueño — Luis Fader · _Nuevos temas_ (3:36)
-- 08:16 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:16 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 08:20 📻 _Identificación · Noche sin calma_
 - 08:20 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 08:23 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
@@ -333,7 +333,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 12:41 📻 _Identificación · Motivación 38_
 - 12:41 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
 - 12:44 𝄞 La mujer de pétalos · _La mujer de pétalos_ (2:43)
-- 12:47 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 12:47 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 12:51 ♪ Prisionero de tu alma — Antitango · _Nuevos temas_ (3:14)
 - 12:54 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 12:59 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
@@ -517,8 +517,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:06 📻 _Identificación · Los justos_
 - 20:07 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
 - 20:10 𝄞 Fuerte amor — Luis Fader · _Nuevos temas_ (3:53)
-- 20:14 ♪ Виноградники · _Дикий час: Духи гор_ (2:11)
-- 20:16 𝄞 Te amaré — Luis Fader · _Nuevos temas_ (4:49)
+- 20:14 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 20:18 ♪ Eres mi luz — La Enamorada · _Nuevos temas_ (2:56)
 - 20:21 📻 _Identificación · Empezar de nuevo_
 - 20:21 𝄞 Al día siguiente · _El misterio de los Fader_ (3:22)
 - 20:25 𝄞 Pasión en el frío — Luis Fader · _Nuevos temas_ (4:12)
@@ -855,9 +855,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 10:02 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 - 10:05 📻 _Identificación · Los Andes_
 - 10:06 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
-- 10:09 ♪ Ljubav i bol · _La hora salvaje_ (2:42)
-- 10:11 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
-- 10:13 ♪ Te espero — La Luna Roja · _Nuevos temas_ (3:26)
+- 10:09 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 10:13 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
+- 10:15 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
 - 10:17 ♪ Mi corazonada (versión melódica) · _Proyecto R: Nuestra Utopía_ (4:00)
 - 10:21 📻 _Identificación · Buen despertar_
 - 10:21 ♪ Sos mi felicidad — Antitango · _Nuevos temas_ (2:35)
@@ -989,9 +989,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 15:35 ♪ Виноградники · _Дикий час: Духи гор_ (2:11)
 - 15:37 𝄞 Motivación 38 · _La Corazonada_ (2:57)
 - 15:40 📻 _Identificación · Empezar de nuevo_
-- 15:40 ♪ Mi corazonada · _Proyecto R: Nuestra Utopía_ (3:43)
-- 15:44 ♪ La cumbia de combate — Los Salvajes de Las Heras · _Nuevos temas_ (3:05)
-- 15:47 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 15:40 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 15:45 𝄞 Lágrimas del cielo — Luis Fader · _Treinta y tres_ (3:31)
+- 15:48 ♪ Furia en Los Andes · _Дикий час: Духи гор_ (2:45)
 - 15:51 📻 _Identificación · Los justos_
 - 15:51 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
 - 15:54 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
@@ -1105,8 +1105,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:25 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
 - 20:29 ♪ Mañana con vos en mis sueños — Luis Fader · _Nuevos temas_ (3:11)
 - 20:32 📻 _Identificación · Un rincón en tu corazón_
-- 20:33 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
-- 20:37 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
+- 20:33 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 20:37 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
 - 20:40 📻 _Identificación · Otoño mendocino_
 - 20:41 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
 - 20:44 ♪ Pálpitos — Luis Fader · _Nuevos temas_ (2:42)
@@ -1390,9 +1390,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 08:35 ♪ True Friends — Luis Fader · _Nuevos temas_ (2:37)
 - 08:38 ♪ Epidemia de rechazos — Los Desertores · _Nuevos temas_ (3:05)
 - 08:41 📻 _Identificación · Buen despertar_
-- 08:42 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 08:44 ♪ Are You Available? · _A Man from the Future_ (3:33)
-- 08:48 ♪ It's Hard to Lose Somebody — Luis Fader · _Nuevos temas_ (3:01)
+- 08:42 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 08:46 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 08:48 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 08:51 ♪ Eterno — Luis Fader · _Nuevos temas_ (3:10)
 - 08:54 ♪ La línea del horizonte — N Immortal · _Nuevos temas_ (3:12)
 - 08:57 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
@@ -1563,9 +1563,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 16:00 📻 _Identificación · Buen despertar_
 - 16:00 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 16:03 📻 _Identificación · Noche sin calma_
-- 16:04 ♪ Bajo un cielo turquesa — Natalia · _Las canciones de Natalia_ (3:53)
+- 16:04 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 16:08 ♪ Enamorada — Natalia de Arte · _Nuevos temas_ (2:18)
-- 16:10 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
+- 16:10 ♪ Moja tajna · _La hora salvaje_ (2:40)
 - 16:13 ♪ Tu silencio — Natalia de Arte · _Nuevos temas_ (2:59)
 - 16:16 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 16:18 ♪ Líneas finas — Natalia de Arte · _Nuevos temas_ (2:27)
@@ -1681,9 +1681,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:36 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
 - 20:40 📻 _Identificación · Motivación 38_
 - 20:40 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
-- 20:43 ♪ La puerta abierta — Natalia · _Las canciones de Natalia_ (3:28)
-- 20:47 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
-- 20:50 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
+- 20:43 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 20:48 ♪ La encantadora — Luis Fader · _Nuevos temas_ (2:31)
+- 20:50 𝄞 Susurros de mujer · _El misterio de los Fader_ (2:15)
 - 20:52 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
 - 20:56 ♪ Besos sabor a miel — Luis Fader · _Nuevos temas_ (2:37)
 - 20:59 📻 _Identificación · Mundo Literario_
@@ -1988,7 +1988,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 09:34 ♪ Mañana siempre es mejor — Natalia · _Las canciones de Natalia_ (4:37)
 - 09:39 ♪ Mañana — Luis Fader · _Nuevos temas_ (3:20)
 - 09:43 📻 _Identificación · Empezar de nuevo_
-- 09:43 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 09:43 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 09:47 ♪ La cumbia de combate — Los Salvajes de Las Heras · _Nuevos temas_ (3:05)
 - 09:50 📻 _Identificación · Los justos_
 - 09:51 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
@@ -2080,8 +2080,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 13:38 ♪ El tren fantasma y Alicia — Antitango · _Nuevos temas_ (3:15)
 - 13:41 📻 _Identificación · Buen despertar_
 - 13:42 ♪ Nevada justiciera — Luis Fader · _Nuevos temas_ (2:52)
-- 13:45 ♪ Lamento de un dragón olvidado — Proyecto R · _Nuevos temas_ (2:46)
-- 13:47 ♪ En tu corazón — Los Enamorados · _Nuevos temas_ (4:22)
+- 13:45 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 13:49 ♪ La tragedia de amarte — Antitango · _Nuevos temas_ (3:05)
 - 13:52 📻 _Identificación · Los justos_
 - 13:52 𝄞 Almas rebeldes · _La Corazonada_ (4:17)
 - 13:57 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
@@ -2197,9 +2197,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 **Noches de amor**
 
 - 18:22 📻 _Identificación · Los Andes_
-- 18:23 ♪ Pensando en vos (Remix I) — Natalia de Arte · _Nuevos temas_ (1:42)
-- 18:24 ♪ L'Ombre de toi — Jennifer · _Canciones en francés_ (4:37)
-- 18:29 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
+- 18:23 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 18:27 ♪ Pensando en vos (Remix I) — Natalia de Arte · _Nuevos temas_ (1:42)
+- 18:29 ♪ Плен твоей любви — Luis Fader · _Nuevos temas_ (3:42)
 - 18:32 📻 _Identificación · Un rincón en tu corazón_
 - 18:33 ♪ Princesa del encanto — Buena Onda · _Nuevos temas_ (2:49)
 - 18:36 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
@@ -2534,8 +2534,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 08:34 ♪ Amanecer de invierno — Luis Fader · _Nuevos temas_ (5:11)
 - 08:39 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
 - 08:42 📻 _Identificación · Otoño mendocino_
-- 08:42 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
-- 08:45 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 08:42 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 08:46 ♪ Labios de poesía — Proyecto R · _Nuevos temas_ (3:09)
 - 08:50 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:07)
 - 08:52 𝄞 En la cumbre de tu amor · _El misterio de los Fader_ (2:53)
 - 08:55 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
@@ -2653,9 +2653,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 13:21 📻 _Identificación · Otoño mendocino_
 - 13:21 ♪ Corazón de invierno — Luis Fader · _Nuevos temas_ (2:44)
 - 13:24 ♪ Kralica · _Дикий час: Духи гор_ (2:54)
-- 13:27 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
-- 13:30 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
-- 13:32 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 13:27 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 13:31 ♪ Forgive and Forget — Luis Fader · _Nuevos temas_ (3:00)
+- 13:34 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
 - 13:36 ♪ Tempestad amorosa — Elisa · _Nuevos temas_ (2:38)
 - 13:39 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
 - 13:42 📻 _Identificación · Los Andes_
@@ -2826,8 +2826,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 20:29 ♪ Danza con las estrellas — Luis Fader · _Nuevos temas_ (3:32)
 - 20:32 📻 _Identificación · Un rincón en tu corazón_
 - 20:33 𝄞 Recuerdos en la niebla — Luis Fader · _Nuevos temas_ (2:59)
-- 20:36 ♪ Te conozco de antes · _Ondas de amor_ (3:12)
-- 20:39 ♪ What Love Can Do — Luis Fader · _Nuevos temas_ (2:47)
+- 20:36 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 20:40 ♪ Aire — Natalia de Arte · _Nuevos temas_ (1:54)
 - 20:42 📻 _Identificación · Empezar de nuevo_
 - 20:42 ♪ Acequias · _Дикий час: Духи гор_ (2:45)
 - 20:45 ♪ Abrazos nocturnos II — Luis Fader · _Nuevos temas_ (3:07)
@@ -3154,7 +3154,7 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 10:30 ♪ Mañana de invierno — Frío diciembre · _★ ¡ESTRENO! Nuevo tema_ (3:02)
 - 10:33 📻 _Identificación · Un rincón en tu corazón_
 - 10:33 ♪ Madrugada de ensueño — Luis Fader · _Nuevos temas_ (3:36)
-- 10:37 ♪ Greda y cardón — Martín Hierro · _Nuevos temas_ (4:03)
+- 10:37 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 10:41 📻 _Identificación · Almas rebeldes_
 - 10:41 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
 - 10:45 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
@@ -3237,9 +3237,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 14:05 📻 _Identificación · Los Andes_
 - 14:06 ♪ Reyes bajo tierra · _Proyecto R: Nuestra Utopía_ (3:49)
 - 14:09 ♪ Glass Silence — Waves of Love · _Nuevos temas_ (2:52)
-- 14:12 ♪ Baila sin parar — Luis Fader · _Nuevos temas_ (2:56)
-- 14:15 ♪ В горах · _Дикий час: Духи гор_ (2:42)
-- 14:18 ♪ La reina · _Дикий час: Духи гор_ (3:15)
+- 14:12 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 14:16 ♪ В горах · _Дикий час: Духи гор_ (2:42)
+- 14:19 ♪ Winter in Denmark — Luis Fader · _Nuevos temas_ (2:08)
 - 14:21 📻 _Identificación · Buen despertar_
 - 14:22 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
 - 14:25 ♪ El tren de los pobres pecadores — El Tren Fantasma · _Nuevos temas_ (2:59)
@@ -3337,9 +3337,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 - 18:20 📻 _Identificación · Motivación 38_
 - 18:20 ♪ Somos las nubes — Natalia de Arte · _Nuevos temas_ (3:00)
-- 18:23 ♪ Dame tu fantasía — Antitango · _Nuevos temas_ (3:19)
+- 18:23 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
 - 18:27 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
-- 18:29 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:55)
+- 18:30 ♪ Виноградники · _Дикий час: Духи гор_ (2:11)
 - 18:32 📻 _Identificación · Un rincón en tu corazón_
 - 18:33 ♪ Estás — Luis Fader · _Nuevos temas_ (2:54)
 - 18:36 ♪ Todo un universo en ti — Ondas de amor · _Nuevos temas_ (3:28)
@@ -3755,9 +3755,9 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 11:28 📻 _Identificación · Motivación 38_
 - 11:28 𝄞 Pasiones (versión de combate) · _La Corazonada_ (2:18)
 - 11:31 ♪ Mi inspiración — Luis Fader · _Nuevos temas_ (4:22)
-- 11:35 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
-- 11:38 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:37)
-- 11:40 ♪ Los que sí sueñan · _Proyecto R: Nuestra Utopía_ (4:02)
+- 11:35 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 11:39 ♪ Niebla esperanzadora — Luis Fader · _Nuevos temas_ (2:36)
+- 11:42 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:37)
 - 11:45 ♪ La sangre tiene un río — Luis Fader · _Tradición · folklore cuyano_ (4:30)
 - 11:49 ♪ Pasión para dos — Luis Fader · _Nuevos temas_ (3:06)
 - 11:52 𝄞 Abrazos de las almas · _La Corazonada_ (4:51)
@@ -3860,9 +3860,8 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 - 16:15 ♪ La sangre tiene un río — Luis Fader · _Tradición · folklore cuyano_ (4:30)
 - 16:19 ♪ Cuando no estás — Natalia de Arte · _Nuevos temas_ (3:28)
 - 16:23 📻 _Identificación · Otoño mendocino_
-- 16:23 ♪ Demostración empírica — Enamoradiza · _Nuevos temas_ (2:40)
-- 16:26 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:05)
-- 16:28 ♪ Two Wrongs Don't Make a Right — Luis Fader · _Nuevos temas_ (2:37)
+- 16:23 ♪ Nunca me sacaste a bailar — Luis Fader · _La hora salvaje: El tango más triste_ (4:03)
+- 16:27 ♪ Rutas · _Proyecto R: Nuestra Utopía_ (3:22)
 - 16:30 📻 _Identificación · Un rincón en tu corazón_
 - 16:31 ♪ El malón — Antitango · _Nuevos temas_ (2:31)
 - 16:34 ♪ ¿De dónde saliste? — Antitango · _Nuevos temas_ (3:28)
