@@ -1487,6 +1487,18 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
   },
   {
+   "id": "vygoranie-mashina-snov-ru",
+   "lang": "ru",
+   "series": "Ночные страницы",
+   "title": "Выгорание и коллективный кошмар в «Машине снов»",
+   "issue": "Ночные страницы · Выпуск 4 · 31 декабря 2026",
+   "novel": "mashina-snov",
+   "duration": 1141.45,
+   "desc": "Ночной разговор о романе Роберта Фадера «Машина снов». Под голосом тихо звучат инструменталы Луиса Фадера.",
+   "credit": "Музыка: Luis Fader — «Мелодия-призрак», «Хрустальные сны», «Penombra misteriosa», «Облака на горизонте», «Paz», «La fortezza nella penombra», «Глубина любви».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/mashina-snov/vygoranie-mashina-snov-ru.mp3"
+  },
+  {
    "id": "literaturnaya-anomaliya-roberta-fadera-ru",
    "lang": "ru",
    "series": "Ночные страницы",
