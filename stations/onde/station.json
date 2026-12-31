@@ -2,6 +2,7 @@
  "id": "onde",
  "lang": "ru",
  "timezone": "Europe/Moscow",
+ "_saludosNovyjGod": "Luis, 2026-12-31: saludos de Año Nuevo spot-ru-novyj-god-2027-pozhelanie y -rob (alternándose, uno por hora) hasta el 15.01.2027 inclusive, solo en datedDays de schedule.json. Al regenerar, conservar esos días.",
  "seed": 1913,
  "_noteKrepost": "Луис, 2026-12-23: аудиороман «Волны любви. Крепость в полумраке» целиком (23 главы и эпилог, голос Светлана, тихо фоном саундтрек романа) каждый день в 20:00 МСК: одна глава в день («Es mejor un capítulo por día»), глава разделена на две части, в паузе — песня и инструментал. 24 дня: 24.12–16.01, без повтора. В эти дни аудиороман «Волны любви» (music.fixed 20:00) не звучит, с 17.01 он возвращается сам.",
  "datedOverrides": {
