@@ -63,6 +63,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "maschera-1-46-a-febbraio-torneremo",
    "tangotriste-1-01-nunca-me-sacaste-a-bailar",
    "it-new-credo-in-te",
    "ondas-1-caricias",
@@ -148,8 +149,9 @@
    7
   ],
   "gapSec": 3,
-  "dailyMin": {"tangotriste-1-01-nunca-me-sacaste-a-bailar": 3, "it-new-credo-in-te": 3, "ondas-1-caricias": 3, "maschera-1-39-cicatrice": 3, "es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
+  "dailyMin": {"maschera-1-46-a-febbraio-torneremo": 3, "tangotriste-1-01-nunca-me-sacaste-a-bailar": 3, "it-new-credo-in-te": 3, "ondas-1-caricias": 3, "maschera-1-39-cicatrice": 3, "es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
   "trackRules": [
+   {"_note": "Luis, 2026-12-31: «A febbraio torneremo» (tango épico y reggaetón, novela «Maschera di Venezia») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-46-a-febbraio-torneremo"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Nunca me sacaste a bailar» (tango cantado, novela «La hora salvaje: El tango más triste») en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["tangotriste-1-01-nunca-me-sacaste-a-bailar"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-28: «Credo in te» (tango épico, novela «Maschera di Venezia») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["it-new-credo-in-te"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-28: «Caricias» (electrotango instrumental, «Ondas de amor») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["ondas-1-caricias"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
