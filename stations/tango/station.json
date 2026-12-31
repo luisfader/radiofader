@@ -63,6 +63,7 @@
   ],
   "intlAllDay": false,
   "includeTracks": [
+   "es-new-cisnes-de-cristal",
    "maschera-1-47-seda-azul-noche",
    "maschera-1-46-a-febbraio-torneremo",
    "tangotriste-1-01-nunca-me-sacaste-a-bailar",
@@ -150,8 +151,9 @@
    7
   ],
   "gapSec": 3,
-  "dailyMin": {"maschera-1-47-seda-azul-noche": 3, "maschera-1-46-a-febbraio-torneremo": 3, "tangotriste-1-01-nunca-me-sacaste-a-bailar": 3, "it-new-credo-in-te": 3, "ondas-1-caricias": 3, "maschera-1-39-cicatrice": 3, "es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
+  "dailyMin": {"es-new-cisnes-de-cristal": 3, "maschera-1-47-seda-azul-noche": 3, "maschera-1-46-a-febbraio-torneremo": 3, "tangotriste-1-01-nunca-me-sacaste-a-bailar": 3, "it-new-credo-in-te": 3, "ondas-1-caricias": 3, "maschera-1-39-cicatrice": 3, "es-new-pasiones-silenciosas": 3, "maschera-1-24-tango-in-laguna": 3, "it-new-straniero": 3},
   "trackRules": [
+   {"_note": "Luis, 2026-12-31: «Cisnes de cristal» (Luis Fader) en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["es-new-cisnes-de-cristal"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Seda azul noche» (tango épico cantado en español, novela «Maschera di Venezia») en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-47-seda-azul-noche"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «A febbraio torneremo» (tango épico y reggaetón, novela «Maschera di Venezia») también en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["maschera-1-46-a-febbraio-torneremo"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Nunca me sacaste a bailar» (tango cantado, novela «La hora salvaje: El tango más triste») en Radio Tango: tres veces por día, de mañana, de tarde y de noche. Cantidad y horario elegidos por Claude.", "ids": ["tangotriste-1-01-nunca-me-sacaste-a-bailar"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},

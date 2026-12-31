@@ -6523,6 +6523,23 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/invierno-timido.mp3"
   },
   {
+   "id": "es-new-cisnes-de-cristal",
+   "title": "Cisnes de cristal",
+   "artist": "Luis Fader",
+   "world": "extra-luis-fader",
+   "worldTitle": "Luis Fader",
+   "disc": "Nuevos temas",
+   "discNames": {
+    "es": "Nuevos temas",
+    "ru": "Новые песни"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "A",
+   "duration": 238,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica-es/audio/music/es/cisnes-de-cristal.mp3"
+  },
+  {
    "id": "es-new-pasiones-silenciosas",
    "title": "Pasiones silenciosas",
    "artist": "Luis Fader",
