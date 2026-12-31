@@ -3515,6 +3515,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/momentomusicale/08-ragazza-della-metro.mp3"
   },
   {
+   "id": "momento-1-09-risatomat",
+   "title": "Risatomat",
+   "artist": "Chiara",
+   "world": "momento",
+   "worldTitle": "La città triste",
+   "disc": "Momento musicale",
+   "discNames": {
+    "es": "Momento musicale",
+    "ru": "Momento musicale",
+    "en": "Momento musicale",
+    "it": "Momento musicale"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "E",
+   "duration": 206,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/momentomusicale/09-risatomat.mp3"
+  },
+  {
    "id": "maschera-1-01-maschera-di-venezia",
    "title": "Maschera di Venezia",
    "world": "maschera",
