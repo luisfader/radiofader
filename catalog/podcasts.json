@@ -1703,6 +1703,15 @@
    "duration": 761.62,
    "desc": "La Ciudad de los Césares: una ciudad legendaria de la Patagonia. Dos partes con «Los Andes» y «Noche sin calma», música instrumental de Luis Fader.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/ciudades-ocultas/cesares-1.mp3"
+  },
+  {
+   "id": "citta-dei-cesari-it",
+   "lang": "it",
+   "series": "Città nascoste",
+   "title": "La città dei Cesari: il miraggio patagonico",
+   "duration": 846.39,
+   "desc": "La città dei Cesari: il miraggio patagonico. Una città leggendaria tra storia e mistero, in due parti, con «Le Ande» e «Penombra misteriosa» di Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/citta-nascoste/cesari-1.mp3"
   }
  ]
 }

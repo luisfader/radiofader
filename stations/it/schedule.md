@@ -2023,25 +2023,26 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 17:32 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
 - 17:37 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
 - 17:40 📻 _Sigla · Penombra misteriosa_
-- 17:40 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
-- 17:43 ♪ Il volo della principessa · _Maschera di Venezia_ (3:00)
-- 17:46 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
-- 17:50 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
-- 17:54 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
-- 17:57 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 17:40 ♪ Il volo della principessa · _Maschera di Venezia_ (3:00)
+- 17:43 𝄞 Amore e arte · _El misterio de los Fader_ (3:31)
+- 17:47 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
+- 17:50 ♪ Pioggia di felicità — Presentimento · _Nuove canzoni_ (3:20)
+- 17:53 📻 _Sigla · Inno di Verdegrado_
+- 17:53 ♪ L'ultima nota la tieni tu — Luis Fader · _Nuove canzoni_ (3:23)
+- 17:57 📻 _Sigla · Maschera di Venezia (II)_
+- 17:57 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+**Città nascoste**
 
+- 18:00 🎙 **Città nascoste: «La città dei Cesari: il miraggio patagonico · parte 1 di 2»** (7:21)
+- 18:07 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
+- 18:11 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
+- 18:14 🎙 **Città nascoste: «La città dei Cesari: il miraggio patagonico · parte 2 di 2»** (6:45)
+- 18:20 📻 _Sigla · Onde d'amore (tema)_
+- 18:21 𝄞 Semplici mortali · _Presentimento_ (2:17)
 **Serata d'amore**
 
-- 18:00 📻 _Sigla · Inno di Verdegrado_
-- 18:00 ♪ L'ultima nota la tieni tu — Luis Fader · _Nuove canzoni_ (3:23)
-- 18:04 ♪ Credo in te — Atmosfera italiana · _Maschera di Venezia_ (3:58)
-- 18:08 ♪ Duecento anni · _Maschera di Venezia_ (4:02)
-- 18:12 ♪ I lupi saltarini — Luis Fader · _Lo scrittore_ (2:30)
-- 18:15 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
-- 18:18 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 18:23 📻 _Sigla · Maschera di Venezia (II)_
-- 18:23 ♪ Cicatrice — Atmosfera italiana · _Maschera di Venezia_ (3:26)
-- 18:27 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 18:23 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
+- 18:27 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 18:29 📻 _Sigla · Artefatti · sigla · Roberto_
 - 18:30 🎙 **Artefatti: «L'arma di San Giorgio: lancia o spada? · parte 1 di 2»** (3:18)
 - 18:33 𝄞 Cuore di drago · _Cuore di drago_ (2:54)
