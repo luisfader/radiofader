@@ -2,7 +2,7 @@
 
 La musica e le storie di Luis Fader, 24 ore su 24. In onda da Venezia · ora di Mosca.
 
-Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min di musica; podcast: 3.
+Discoteca della stazione: 251 brani (168 canzoni, 83 strumentali), 13 h 45 min di musica; podcast: 3.
 
 ## Palinsesto
 
@@ -199,8 +199,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 07:43 📻 _Sigla · Il segreto verde_
 - 07:43 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
 - 07:48 ♪ Guardala per me — Luis Fader · _Nuove canzoni_ (3:17)
-- 07:51 ♪ Madrugada de ensueño — Luis Fader · _Nuove canzoni_ (3:36)
-- 07:55 ♪ Gondola senza gondoliere · _Maschera di Venezia_ (3:56)
+- 07:51 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 07:55 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
 - 07:59 ♪ Sogni di stella — Marina · _Nuove canzoni_ (2:49)
 - 08:02 📻 _Sigla · Il tocco della verità_
 - 08:02 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
@@ -276,8 +276,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 11:04 📻 _Sigla · Penombra misteriosa_
 - 11:05 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
 - 11:09 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
-- 11:14 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
-- 11:18 𝄞 Alba — Luis Fader · _Trentatré_ (2:19)
+- 11:14 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 11:17 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
 - 11:21 📻 _Sigla · Inno di Verdegrado_
 - 11:21 ♪ Mongolfiera · _Maschera di Venezia_ (3:29)
 - 11:25 ♪ Dieci minuti — Atmosfera italiana · _Maschera di Venezia_ (3:09)
@@ -333,7 +333,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 13:41 📻 _Sigla · Penombra misteriosa_
 - 13:41 ♪ Sale e gelsomino · _Maschera di Venezia_ (2:56)
 - 13:44 ♪ Il volo della principessa · _Maschera di Venezia_ (3:00)
-- 13:47 𝄞 Il giorno dopo · _El misterio de los Fader_ (3:22)
+- 13:47 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
 - 13:50 ♪ Indovina il mio nome · _Maschera di Venezia_ (2:32)
 - 13:53 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
 - 13:57 𝄞 Vola · _Cuore di drago_ (2:39)
@@ -380,8 +380,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 15:56 ♪ Cuore di ladro — Laura · _Nuove canzoni_ (4:00)
 - 16:00 📻 _Sigla · Il tocco della verità_
 - 16:01 ♪ I lupi saltarini — Luis Fader · _Lo scrittore_ (2:30)
-- 16:03 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
-- 16:06 ♪ Il mistero del nostro amore — Marco · _Nuove canzoni_ (4:00)
+- 16:03 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 16:06 𝄞 La donna che aspetta · _Amore del nord_ (4:20)
 - 16:10 ♪ Perché mi hai baciato? — Atmosfera italiana · _Maschera di Venezia_ (2:40)
 - 16:13 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
 - 16:15 ♪ Il mate farsa · _Maschera di Venezia_ (2:48)
@@ -459,8 +459,9 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 19:22 ♪ Lume blu · _Maschera di Venezia_ (3:10)
 - 19:25 𝄞 Un angolo nel tuo cuore · _Amore del nord_ (4:19)
 - 19:30 ♪ L'ultima nota la tieni tu — Luis Fader · _Nuove canzoni_ (3:23)
-- 19:33 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
-- 19:38 ♪ Balla con me · _Maschera di Venezia_ (4:10)
+- 19:33 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 19:36 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 19:39 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
 - 19:42 📻 _Sigla · Maschera di Venezia (II)_
 - 19:43 ♪ Moretta · _Maschera di Venezia_ (2:30)
 - 19:45 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
@@ -725,8 +726,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 07:20 ♪ Se mi senti · _Maschera di Venezia_ (3:25)
 - 07:24 𝄞 Penombra misteriosa · _Onde d'amore_ (2:58)
 - 07:27 ♪ Alla fontana dei baci — Luis Fader · _Nuove canzoni_ (2:51)
-- 07:30 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 07:33 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
+- 07:30 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 07:33 ♪ Nessuno ci ha visto · _Il canto delle sirene_ (4:32)
 - 07:38 🎙 **Pagine in onda: «I sorrisi di Sinea»** (8:36)
 - 07:46 📻 _Sigla · Onde d'amore (tema)_
 - 07:47 ♪ Moretta · _Maschera di Venezia_ (2:30)
@@ -781,8 +782,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 10:00 📻 _Sigla · Maschera di Venezia (II)_
 - 10:01 ♪ Diecimila libri — Luis Fader · _Lo scrittore_ (3:08)
 - 10:04 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
-- 10:07 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
-- 10:09 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 10:07 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 10:10 𝄞 Sono felice con te · _El misterio de los Fader_ (1:59)
 - 10:12 ♪ Lume blu · _Maschera di Venezia_ (3:10)
 - 10:15 ♪ Benvenuto a casa mia — Luis Fader · _Nuove canzoni_ (3:06)
 - 10:18 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
@@ -854,8 +855,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 13:03 ♪ Dell'amore parliamo dopo · _Maschera di Venezia_ (2:45)
 - 13:06 ♪ Se mi senti · _Maschera di Venezia_ (3:25)
 - 13:09 ♪ Credo in te — Atmosfera italiana · _Maschera di Venezia_ (3:58)
-- 13:13 ♪ Il Silenzio Dei Tuoi Labbri — La Donna in Rosa · _Nuove canzoni_ (4:08)
-- 13:17 𝄞 Verdegrado · _Onde d'amore_ (3:38)
+- 13:13 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 13:17 ♪ Il quaderno · _Onde d'amore_ (4:22)
 - 13:21 📻 _Sigla · La profondità dell'amore_
 - 13:21 ♪ Alla fontana dei baci — Luis Fader · _Nuove canzoni_ (2:51)
 - 13:24 ♪ Moretta · _Maschera di Venezia_ (2:30)
@@ -864,8 +865,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 13:34 ♪ Promettilo — Atmosfera italiana · _Maschera di Venezia_ (3:23)
 - 13:37 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
 - 13:42 📻 _Sigla · La pioggia_
-- 13:42 ♪ Controcorrente · _Onde d'amore_ (2:48)
-- 13:45 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
+- 13:42 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 13:45 ♪ Dare passione — Atmosfera italiana · _Nuove canzoni_ (3:11)
 - 13:48 ♪ Sotto la cupola di vetro — Atmosfera italiana · _Maschera di Venezia_ (3:36)
 - 13:51 ♪ Dieci minuti — Atmosfera italiana · _Maschera di Venezia_ (3:09)
 - 13:55 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
@@ -1002,7 +1003,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 19:56 ♪ Guardavo te — Atmosfera italiana · _Maschera di Venezia_ (3:38)
 - 20:00 📻 _Sigla · Penombra misteriosa_
 - 20:00 ♪ La provocatrice — Luis Fader · _Nuove canzoni_ (2:37)
-- 20:03 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 20:03 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 20:05 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 20:07 ♪ Presentimenti — Luis Fader · _Nuove canzoni_ (2:42)
 - 20:10 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
 - 20:13 ♪ Sotto la cupola di vetro — Atmosfera italiana · _Maschera di Venezia_ (3:36)
@@ -1272,15 +1274,15 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 08:04 ♪ Benvenuto a casa mia — Luis Fader · _Nuove canzoni_ (3:06)
 - 08:07 𝄞 Le tre Marie — Luis Fader · _Nuovi brani_ (2:32)
 - 08:10 ♪ Mongolfiera · _Maschera di Venezia_ (3:29)
-- 08:13 𝄞 Amore del nord · _Amore del nord_ (3:16)
-- 08:16 ♪ Donna misteriosa — Atmosfera italiana · _Nuove canzoni_ (3:13)
+- 08:13 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 08:16 ♪ Sei la mia ispirazione · _Anima italiana_ (3:59)
 - 08:20 📻 _Sigla · Maschera di Venezia (II)_
 - 08:20 ♪ Straniero — Atmosfera italiana · _Maschera di Venezia_ (3:18)
 - 08:23 ♪ Sottomarino — Atmosfera italiana · _Maschera di Venezia_ (3:19)
 - 08:27 ♪ Tu sei il mio segreto · _Anima italiana_ (2:25)
 - 08:29 ♪ Guardala per me — Luis Fader · _Nuove canzoni_ (3:17)
-- 08:32 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 08:36 𝄞 Torneremo · _Presentimento_ (4:02)
+- 08:32 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 08:36 ♪ Dal finestrino · _Ti amo in silenzio_ (4:18)
 - 08:40 📻 _Sigla · Onde d'amore (tema)_
 - 08:41 ♪ Carezza di luce — Atmosfera italiana · _Maschera di Venezia_ (3:07)
 - 08:44 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
@@ -1364,9 +1366,9 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 12:21 📻 _Sigla · Onde d'amore (tema)_
 - 12:22 ♪ Il castigo — Atmosfera italiana · _Nuove canzoni_ (4:04)
 - 12:26 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
-- 12:31 ♪ L'estate nel tuo cuore — Marco · _Nuove canzoni_ (3:00)
-- 12:34 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
-- 12:36 ♪ Sotto le stelle — Luciano Pauroso · _Nuove canzoni_ (2:54)
+- 12:31 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 12:33 𝄞 Onde d'amore (tema) · _Onde d'amore_ (2:34)
+- 12:36 𝄞 I giusti · _Presentimento_ (3:24)
 
 **Filosofia in onda**
 
@@ -1436,8 +1438,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 15:37 ♪ Il sorriso proibito — La Città Triste · _Nuove canzoni_ (3:40)
 - 15:41 📻 _Sigla · La pioggia_
 - 15:41 ♪ Più dell'oro · _Maschera di Venezia_ (2:58)
-- 15:44 ♪ Baci fantasma · _Maschera di Venezia_ (3:35)
-- 15:48 ♪ Sì, sono una strega — Il Treno Fantasma · _Nuove canzoni_ (3:16)
+- 15:44 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 15:48 ♪ Nella nebbia — La Rosa Rossa · _Nuove canzoni_ (3:27)
 - 15:51 ♪ Maschera di Venezia (II) · _Maschera di Venezia_ (3:28)
 - 15:55 𝄞 Le Ande · _El misterio de los Fader_ (3:41)
 - 15:59 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
@@ -1506,7 +1508,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 18:43 📻 _Sigla · Il segreto verde_
 - 18:43 ♪ Ciao, amore · _Onde d'amore_ (4:15)
 - 18:47 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
-- 18:52 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 18:52 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 18:54 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 18:57 ♪ Balla con me · _Maschera di Venezia_ (4:09)
 - 19:01 📻 _Sigla · Il tocco della verità_
 - 19:01 ♪ Diecimila libri — Luis Fader · _Lo scrittore_ (3:08)
@@ -1839,7 +1842,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 09:05 ♪ Manoscritto d'acqua · _Maschera di Venezia_ (2:50)
 - 09:08 ♪ Amore lunare · _Maschera di Venezia_ (2:43)
 - 09:11 ♪ Sottomarino — Atmosfera italiana · _Maschera di Venezia_ (3:19)
-- 09:14 ♪ Due parole potenti · _Onde d'amore_ (2:31)
+- 09:14 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
 - 09:17 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
 - 09:20 📻 _Sigla · Il tocco della verità_
 - 09:20 ♪ Due metà · _Maschera di Venezia_ (3:03)
@@ -1896,7 +1899,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 11:28 ♪ Carezza di luce — Atmosfera italiana · _Maschera di Venezia_ (3:07)
 - 11:31 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
 - 11:36 ♪ Perché mi hai baciato? — Atmosfera italiana · _Maschera di Venezia_ (2:40)
-- 11:39 𝄞 I giusti · _Presentimento_ (3:24)
+- 11:39 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
 - 11:42 📻 _Sigla · Il segreto verde_
 - 11:42 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
 - 11:45 ♪ Il tuo nome magico II — Marco · _Nuove canzoni_ (4:16)
@@ -1974,7 +1977,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 15:07 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
 - 15:11 ♪ Indovina il mio nome · _Maschera di Venezia_ (2:32)
 - 15:13 ♪ Terremoto — La Donna in Rosa · _Nuove canzoni_ (4:04)
-- 15:17 ♪ Credimi — La Donna in Rosa · _Nuove canzoni_ (4:39)
+- 15:17 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 15:20 𝄞 Bacio di fuoco · _Cuore di drago_ (2:07)
 - 15:22 📻 _Sigla · Inno di Verdegrado_
 - 15:22 ♪ Maschera nera · _Maschera di Venezia_ (3:24)
 - 15:26 ♪ Maschera di Venezia · _Maschera di Venezia_ (3:28)
@@ -2005,9 +2009,9 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 16:43 📻 _Sigla · La pioggia_
 - 16:43 ♪ La gioia vincerà — La Città Triste · _Nuove canzoni_ (2:40)
 - 16:46 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
-- 16:50 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
-- 16:52 ♪ Pizza al salmone — Annapizza · _Nuove canzoni_ (2:53)
-- 16:55 ♪ Più veloce del vento · _Il canto delle sirene_ (3:11)
+- 16:50 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 16:53 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
+- 16:56 ♪ Donna misteriosa · _Anima italiana_ (2:40)
 - 16:58 ♪ Corsa nella notte — La città triste · _Momento musicale_ (2:50)
 - 17:01 📻 _Sigla · Il segreto verde_
 - 17:01 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
@@ -2099,7 +2103,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 20:46 ♪ Abbracci notturni II — Luis Fader · _Nuove canzoni_ (3:07)
 - 20:49 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
 - 20:52 ♪ Guardavo te — Atmosfera italiana · _Maschera di Venezia_ (3:38)
-- 20:56 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 20:56 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
 - 20:59 ♪ Amore lunare · _Maschera di Venezia_ (2:42)
 
 **L'ora internazionale**
@@ -2378,8 +2382,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 09:10 📻 _Sigla · Onde d'amore (tema)_
 - 09:11 ♪ Più dell'oro · _Maschera di Venezia_ (2:58)
 - 09:14 ♪ Credo in te — Atmosfera italiana · _Maschera di Venezia_ (3:58)
-- 09:18 ♪ Sotto la pioggia · _Anima italiana_ (2:27)
-- 09:20 ♪ Duecento inverni · _Maschera di Venezia_ (2:36)
+- 09:18 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 09:20 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
 - 09:23 📻 _Sigla · La profondità dell'amore_
 - 09:23 ♪ Sotto la cupola di vetro — Atmosfera italiana · _Maschera di Venezia_ (3:36)
 - 09:27 𝄞 In cima al tuo amore · _El misterio de los Fader_ (2:53)
@@ -2421,10 +2425,10 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 **Pagine in onda**
 
 - 11:04 𝄞 Inverno timido — Luis Fader · _Nuovi brani_ (4:50)
-- 11:09 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
-- 11:12 𝄞 Ti amerò — Luis Fader · _Nuovi brani_ (4:49)
+- 11:09 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 11:13 ♪ L'amore rimbomba nel tempo · _Ti amo in silenzio_ (4:03)
 - 11:17 📻 _Sigla · Onde d'amore (tema)_
-- 11:17 ♪ Non piangere! — Marco · _Nuove canzoni_ (2:30)
+- 11:17 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
 - 11:20 📻 _Sigla · La profondità dell'amore_
 - 11:20 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
 - 11:24 𝄞 La pioggia · _Onde d'amore_ (2:56)
@@ -2537,9 +2541,9 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 16:22 ♪ Notte di insonnia · _Maschera di Venezia_ (2:26)
 - 16:24 ♪ Polvere d'oro — Atmosfera italiana · _Maschera di Venezia_ (3:14)
 - 16:28 ♪ Per la prima volta — Atmosfera italiana · _Maschera di Venezia_ (3:27)
-- 16:31 𝄞 La profondità dell'amore · _Onde d'amore_ (3:05)
-- 16:34 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
-- 16:38 ♪ Corsa nella notte (II) — La città triste · _Momento musicale_ (3:01)
+- 16:31 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 16:35 ♪ Perché ti amo — Il Lupo · _Nuove canzoni_ (3:44)
+- 16:38 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
 - 16:41 📻 _Sigla · Il tocco della verità_
 - 16:41 ♪ Era solo un gatto — Luis Fader · _Ladro di cuori_ (2:58)
 - 16:44 ♪ Il canto delle sirene · _Il canto delle sirene_ (3:56)
@@ -2620,7 +2624,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 20:09 ♪ I lupi saltarini — Luis Fader · _Lo scrittore_ (2:30)
 - 20:12 ♪ Sale e gelsomino · _Maschera di Venezia_ (2:56)
 - 20:15 ♪ Dell'amore parliamo dopo · _Maschera di Venezia_ (2:45)
-- 20:17 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 20:17 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 20:20 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 20:22 📻 _Sigla · Maschera di Venezia (II)_
 - 20:23 ♪ Perché mi hai baciato? — Atmosfera italiana · _Maschera di Venezia_ (2:40)
 - 20:25 ♪ Pazzi d'amore — Luis Fader · _Nuove canzoni_ (2:47)
@@ -3009,8 +3014,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 13:16 ♪ Vinceremo (Tutti per uno) — Luis Fader · _Nuove canzoni_ (4:22)
 - 13:20 📻 _Sigla · Il tocco della verità_
 - 13:21 ♪ Alla fontana dei baci — Luis Fader · _Nuove canzoni_ (2:51)
-- 13:23 ♪ Se si spegne, canta! — Chiara · _Momento musicale_ (2:42)
-- 13:26 ♪ Cuore puro · _Maschera di Venezia_ (2:37)
+- 13:23 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 13:26 ♪ Controcorrente · _Onde d'amore_ (2:48)
 - 13:29 ♪ Moretta · _Maschera di Venezia_ (2:30)
 - 13:31 ♪ Indovina il mio nome · _Maschera di Venezia_ (2:32)
 - 13:34 ♪ Un dramma non scritto — La Nevicata Rosa · _Nuove canzoni_ (4:07)
@@ -3063,7 +3068,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 16:03 📻 _Sigla · Il tocco della verità_
 - 16:03 ♪ Lume blu · _Maschera di Venezia_ (3:10)
 - 16:06 ♪ Stretta a te · _Maschera di Venezia_ (2:56)
-- 16:09 𝄞 I giusti · _Presentimento_ (3:24)
+- 16:09 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
 - 16:13 ♪ Tu sai amare · _Il canto delle sirene_ (2:58)
 - 16:16 ♪ Sotto la cupola di vetro — Atmosfera italiana · _Maschera di Venezia_ (3:36)
 - 16:19 𝄞 Cuore guarito · _Cuore di drago_ (3:19)
@@ -3111,7 +3116,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 18:01 📻 _Sigla · La pioggia_
 - 18:02 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
 - 18:05 ♪ I lupi saltarini — Luis Fader · _Lo scrittore_ (2:30)
-- 18:08 ♪ Innamoramento — Marco · _Nuove canzoni_ (4:48)
+- 18:08 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 18:10 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 18:13 ♪ Non stanotte · _Il canto delle sirene_ (4:09)
 - 18:17 ♪ Duecento inverni e un'estate · _Maschera di Venezia_ (4:24)
 - 18:21 📻 _Sigla · Il segreto verde_
@@ -3414,7 +3420,7 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 07:55 ♪ Asso di coppe — Atmosfera italiana · _Maschera di Venezia_ (3:12)
 - 07:58 ♪ Era solo un gatto — Luis Fader · _Ladro di cuori_ (2:58)
 - 08:01 📻 _Sigla · Il segreto verde_
-- 08:01 ♪ La encantadora — Luis Fader · _Nuove canzoni_ (2:31)
+- 08:01 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
 - 08:04 ♪ Alla fontana dei baci — Luis Fader · _Nuove canzoni_ (2:51)
 - 08:07 ♪ Maschera nera · _Maschera di Venezia_ (3:24)
 - 08:10 ♪ Finestre preziose — Luis Fader · _Nuove canzoni_ (3:33)
@@ -3543,8 +3549,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 13:42 ♪ Due parole potenti · _Onde d'amore_ (2:31)
 - 13:45 ♪ Il fuoco dell'anima — Presentimento · _Nuove canzoni_ (3:29)
 - 13:48 ♪ Polvere d'oro — Atmosfera italiana · _Maschera di Venezia_ (3:14)
-- 13:52 ♪ Matevirus · _Maschera di Venezia_ (3:51)
-- 13:56 𝄞 Vola · _Cuore di drago_ (2:39)
+- 13:52 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 13:54 ♪ Non credere a Hollywood — La Donna in Rosa · _Nuove canzoni_ (4:00)
 - 13:58 ♪ Primavera · _Anima italiana_ (3:27)
 
 **Pomeriggio a tutto ritmo**
@@ -3622,8 +3628,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 
 - 17:29 📻 _Sigla · Il tocco della verità_
 - 17:30 ♪ Il volo della principessa · _Maschera di Venezia_ (3:00)
-- 17:33 ♪ Amare a duecento anni · _Maschera di Venezia_ (3:39)
-- 17:37 𝄞 Passioni (versione da battaglia) · _Presentimento_ (2:18)
+- 17:33 ♪ A febbraio torneremo — Atmosfera italiana · _Maschera di Venezia_ (3:24)
+- 17:36 ♪ Maschera di Venezia · _Maschera di Venezia_ (2:33)
 - 17:39 ♪ Carezza di luce — Atmosfera italiana · _Maschera di Venezia_ (3:07)
 - 17:42 📻 _Sigla · Penombra misteriosa_
 - 17:42 𝄞 L'isola del nord · _Amore del nord_ (2:34)
@@ -3695,7 +3701,8 @@ Discoteca della stazione: 250 brani (166 canzoni, 84 strumentali), 13 h 42 min d
 - 20:36 ♪ Alla fontana dei baci — Luis Fader · _Nuove canzoni_ (2:51)
 - 20:39 𝄞 Sussurri di donna · _El misterio de los Fader_ (2:15)
 - 20:41 📻 _Sigla · Penombra misteriosa_
-- 20:42 ♪ Ciao, amore · _Onde d'amore_ (4:15)
+- 20:42 ♪ Richiamo argentino — Atmosfera italiana · _Maschera di Venezia_ (2:30)
+- 20:44 ♪ True Friends — Luis Fader · _Nuove canzoni_ (1:42)
 - 20:46 ♪ Amore d'inverno — Luis Fader · _★ PRIMA ASSOLUTA! Nuova canzone_ (3:07)
 - 20:49 ♪ Tango in laguna · _Maschera di Venezia_ (3:42)
 - 20:53 ♪ Credo in te — Atmosfera italiana · _Maschera di Venezia_ (3:58)
