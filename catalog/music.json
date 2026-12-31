@@ -5565,6 +5565,25 @@
    "src": "https://luisfader.github.io/luisfadermusica/audio/dikij-chas-tajna-piramid/04-probuzhdenie-lyubvi.mp3"
   },
   {
+   "id": "tangotriste-1-01-nunca-me-sacaste-a-bailar",
+   "title": "Nunca me sacaste a bailar",
+   "artist": "Luis Fader",
+   "world": "tangotriste",
+   "worldTitle": "La hora salvaje: El tango más triste",
+   "disc": "La hora salvaje: El tango más triste",
+   "discNames": {
+    "es": "La hora salvaje: El tango más triste",
+    "ru": "La hora salvaje: El tango más triste",
+    "en": "La hora salvaje: El tango más triste",
+    "it": "La hora salvaje: El tango más triste"
+   },
+   "worldLang": "es",
+   "voice": "song",
+   "mood": "L",
+   "duration": 243,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/la-hora-salvaje-tango/01-nunca-me-sacaste-a-bailar.mp3"
+  },
+  {
    "id": "lepestki-1-01-zhenshchina-iz-lepestkov",
    "title": "Женщина из лепестков",
    "world": "lepestki",
