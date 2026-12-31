@@ -4,6 +4,27 @@ Radio Fader in English, around the clock. Moscow time.
 
 Station library: 115 tracks (27 songs, 88 instrumentals), 6 h 3 min of music; podcasts: 0.
 
+## Christmas Special (December 31 – January 13, inclusive)
+
+The Origin of Christmas: History, Mystery, and Tradition. In two parts, with «Dawn» and «Starry Love» by Luis Fader between parts. All times Moscow.
+
+| Date | Time | Show |
+|---|---|---|
+| 2026-12-31 | 21:00 | Christmas Special |
+| 2027-01-01 | 10:30 | Christmas Special |
+| 2027-01-02 | 21:00 | Christmas Special |
+| 2027-01-03 | 10:30 | Christmas Special |
+| 2027-01-04 | 21:00 | Christmas Special |
+| 2027-01-05 | 10:30 | Christmas Special |
+| 2027-01-06 | 21:00 | Christmas Special |
+| 2027-01-07 | 10:30 | Christmas Special |
+| 2027-01-08 | 21:00 | Christmas Special |
+| 2027-01-09 | 10:30 | Christmas Special |
+| 2027-01-10 | 21:00 | Christmas Special |
+| 2027-01-11 | 10:30 | Christmas Special |
+| 2027-01-12 | 21:00 | Christmas Special |
+| 2027-01-13 | 10:30 | Christmas Special |
+
 ## Grid
 
 | Time | Show | What's on |

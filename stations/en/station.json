@@ -65,7 +65,17 @@
    "tango-electrotango",
    "tango-argentino"
   ],
-  "excludeTracks": ["severnaya-2-melodiya-nebesnaya", "severnaya-2-02-dlya-fortepiano", "severnaya-2-03-faterpediya", "severnaya-2-04-doroga-edinorogov", "severnaya-2-05-nevidimaya-volna", "severnaya-2-06-kolybelnaya", "severnaya-2-07-hranitelnitsa", "severnaya-2-08-skripka-i-shchit", "severnaya-2-09-sveta", "severnaya-2-10-severnoe-siyanie", 
+  "excludeTracks": [
+   "severnaya-2-melodiya-nebesnaya",
+   "severnaya-2-02-dlya-fortepiano",
+   "severnaya-2-03-faterpediya",
+   "severnaya-2-04-doroga-edinorogov",
+   "severnaya-2-05-nevidimaya-volna",
+   "severnaya-2-06-kolybelnaya",
+   "severnaya-2-07-hranitelnitsa",
+   "severnaya-2-08-skripka-i-shchit",
+   "severnaya-2-09-sveta",
+   "severnaya-2-10-severnoe-siyanie",
    "es-new-pasion-en-el-frio",
    "es-new-recuerdos-en-la-niebla",
    "es-new-fuerte-amor",
@@ -105,7 +115,9 @@
   "langs": [],
   "bigEpisodeMin": 600,
   "repeatShort": false,
-  "exclude": [],
+  "exclude": [
+   "origin-of-christmas-en"
+  ],
   "fixed": [
    {
     "id": "english-on-radio-fader-02-ru",
@@ -572,6 +584,24 @@
      [],
      []
     ]
+   },
+   "origin-of-christmas-en": {
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/christmas/christmas-1.mp3",
+      "duration": 558.81
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/christmas/christmas-2.mp3",
+      "duration": 591.91
+     }
+    ],
+    "between": [
+     [
+      "ru-new-rassvet",
+      "zvezdy-1-zvyozdnaya-lyubov"
+     ]
+    ]
    }
   },
   "_noteTheDate": "Luis, 2026-12-19: podcast sobre la novela «The Date» en «Novels», todos los días 16:00 MSK (hora elegida por Claude) + special 16:00–16:30."
@@ -711,8 +741,21 @@
   }
  ],
  "timeNote": "Moscow time",
- "announcementBoards": [{"id": "shows", "title": "Shows and stories"}],
+ "announcementBoards": [
+  {
+   "id": "shows",
+   "title": "Shows and stories"
+  }
+ ],
  "announcements": [
+  {
+   "board": "shows",
+   "from": "2026-12-31",
+   "until": "2027-01-13",
+   "kicker": "Christmas Special · Until January 13",
+   "title": "The Origin of Christmas",
+   "text": "History, mystery, and tradition in two parts, with music by Luis Fader. On air daily until January 13, alternating 9:00 p.m. and 10:30 a.m. Moscow time."
+  },
   {
    "_note": "Luis, 2026-12-22: audionovela completa «A Man from the Future» de Luis Fader en Fader Waves (10 capítulos, voces Andrew y Ava, ritmo pausado para alumnos), con música instrumental muy bajita de fondo (la novela solo tiene dos canciones, cantadas); después del capítulo 3 suena entera «Come with me to the future, baby!» y después del 5, «Are You Available?», como pausa. Todas las semanas a las 19:00 MSK, sin fecha de fin: mié caps. 1–2, jue 3–4, vie 5–6, sáb 7–8, dom 9–10, lun 1–5 seguidos, mar 6–10 seguidos; a las 09:00 se repite lo de la tarde anterior. Estreno el miércoles 23-dic. Reemplaza al capítulo 1 suelto. Reparto en días y repetición elegidos por Claude. En Anuncios mientras está al aire.",
    "onAir": [
@@ -1060,6 +1103,60 @@
    "pattern": "SSI",
    "instrumental": 0.33,
    "podcasts": 0
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "dates": [
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-08",
+    "2027-01-10",
+    "2027-01-12"
+   ],
+   "from": "21:00",
+   "to": "21:25",
+   "name": "Christmas Special",
+   "desc": "The Origin of Christmas: History, Mystery, and Tradition. A holiday special in two parts with music by Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "dates": [
+    "2027-01-01",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-13"
+   ],
+   "from": "10:30",
+   "to": "10:55",
+   "name": "Christmas Special",
+   "desc": "The Origin of Christmas: History, Mystery, and Tradition. A holiday special in two parts with music by Luis Fader.",
+   "moods": "L",
+   "instrumental": 0.6,
+   "podcasts": 0
   }
  ],
  "datedOverrides": {
@@ -1074,6 +1171,132 @@
     {
      "id": "a-man-from-the-future-simple-en",
      "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2026-12-31": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-01": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-02": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-03": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-04": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-05": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-06": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-07": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-08": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-09": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-10": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-11": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-12": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "21:00",
+     "highlight": true
+    }
+   ]
+  },
+  "2027-01-13": {
+   "podcastsAdd": [
+    {
+     "id": "origin-of-christmas-en",
+     "at": "10:30",
      "highlight": true
     }
    ]

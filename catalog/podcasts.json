@@ -1721,6 +1721,15 @@
    "duration": 1165.66,
    "desc": "Con Alice, alla scoperta delle origini di feste, leggende, usanze e credenze. In questa puntata: l'origine del Natale, tra storia e tradizione, in due parti con musica di Luis Fader.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/alle-origini/natale-1.mp3"
+  },
+  {
+   "id": "origin-of-christmas-en",
+   "lang": "en",
+   "series": "Christmas Special",
+   "title": "The Origin of Christmas: History, Mystery, and Tradition",
+   "duration": 1150.72,
+   "desc": "The Origin of Christmas: History, Mystery, and Tradition. A holiday special in two parts with music by Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/christmas/christmas-1.mp3"
   }
  ]
 }
