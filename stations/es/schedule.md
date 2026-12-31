@@ -2293,29 +2293,34 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 **Hora tranquila**
 
-- 23:00 𝄞 Nuestra mañana · _El misterio de los Fader_ (3:49)
 - 23:04 📻 _Identificación · Buen despertar_
-- 23:04 ♪ La dueña de la noche — Luis Fader · _Nuevos temas_ (4:11)
-- 23:08 ♪ Explosión de amor — Elisa · _Nuevos temas_ (2:55)
-- 23:11 ♪ Despertame por la noche — Antitango · _Nuevos temas_ (3:37)
-- 23:15 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
-- 23:18 ♪ True Friends — Luis Fader · _Nuevos temas_ (1:42)
-- 23:19 ♪ Disuelto en tu alma — Proyecto R · _Nuevos temas_ (2:44)
-- 23:22 📻 _Identificación · Otoño mendocino_
-- 23:23 𝄞 Caos romántico · _La Corazonada_ (3:14)
-- 23:26 ♪ Canción criogénica — Proyecto R · _Nuevos temas_ (3:23)
-- 23:29 ♪ El tango de la confusión · _Antitango: Milonga del fin del mundo_ (2:46)
-- 23:32 ♪ Perdido en tu mirada — Luis Fader · _Nuevos temas_ (2:29)
-- 23:35 𝄞 Abrazos de cristal · _Ondas de amor_ (2:50)
-- 23:38 ♪ Always Say I Love You — Luis Fader · _Nuevos temas_ (2:27)
-- 23:40 📻 _Identificación · Los Andes_
-- 23:40 ♪ L'amour n'est pas une utopie — Camille · _Rêve_ (3:52)
-- 23:44 𝄞 Mirada de mujer — Luis Fader · _Nuevos temas_ (4:23)
-- 23:49 𝄞 Noche profunda · _Ondas de amor_ (4:25)
-- 23:53 📻 _Identificación · Los justos_
-- 23:54 ♪ Una noche con vos — Antitango · _Nuevos temas_ (2:33)
-- 23:56 𝄞 El llamado · _La telaraña del desencanto_ (2:34)
-- 23:59 ♪ Los cisnes enamorados — La Corazonada · _Nuevos temas_ (4:00)
+- 23:04 𝄞 Aquella vez · _El misterio de los Fader_ (2:30)
+- 23:07 📻 _Identificación · Otoño mendocino_
+- 23:07 𝄞 Simples mortales · _La Corazonada_ (2:17)
+- 23:10 🎙 **Ciudades ocultas: «La Ciudad de los Césares · parte 1 de 2»** (6:10)
+- 23:16 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 23:19 𝄞 Noche sin calma · _El misterio de los Fader_ (2:54)
+- 23:22 🎙 **Ciudades ocultas: «La Ciudad de los Césares · parte 2 de 2»** (6:31)
+
+**Ciudades ocultas**
+
+- 23:29 📻 _Identificación · Los Andes_
+- 23:29 𝄞 La isla del norte · _Amor del norte_ (2:34)
+
+**Hora tranquila**
+
+- 23:32 📻 _Identificación · Los justos_
+- 23:32 ♪ La dueña de la noche — Luis Fader · _Nuevos temas_ (4:11)
+- 23:37 📻 _Identificación · Un rincón en tu corazón_
+- 23:37 𝄞 Años sin vos — Luis Fader · _Nuevos temas_ (3:21)
+- 23:41 📻 _Identificación · Otoño mendocino_
+- 23:41 ♪ Canto al encanto — Antitango · _Nuevos temas_ (2:45)
+- 23:44 ♪ Kad me pogledaš · _La hora salvaje_ (3:16)
+- 23:47 𝄞 Pasiones silenciosas — Luis Fader · _Nuevos temas_ (3:24)
+- 23:51 📻 _Identificación · Los justos_
+- 23:51 ♪ La mujer de mi vida — Antitango · _Nuevos temas_ (3:20)
+- 23:54 𝄞 Pasión en el frío — Luis Fader · _Nuevos temas_ (4:12)
+- 23:59 𝄞 A cuatro manos (piano) · _A cuatro manos_ (2:41)
 
 ## Viernes
 

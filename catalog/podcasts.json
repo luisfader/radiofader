@@ -1694,6 +1694,42 @@
    "duration": 1127.42,
    "desc": "«Verbos reflexivos»: la clase en cinco bloques, con música instrumental de «El misterio de los Fader» entre bloque y bloque.",
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/es/verbos-reflexivos/verbos-reflexivos-es-1.mp3"
+  },
+  {
+   "id": "ciudad-de-los-cesares-es",
+   "lang": "es",
+   "series": "Ciudades ocultas",
+   "title": "La Ciudad de los Césares",
+   "duration": 761.62,
+   "desc": "La Ciudad de los Césares: una ciudad legendaria de la Patagonia. Dos partes con «Los Andes» y «Noche sin calma», música instrumental de Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/es/ciudades-ocultas/cesares-1.mp3"
+  },
+  {
+   "id": "citta-dei-cesari-it",
+   "lang": "it",
+   "series": "Città nascoste",
+   "title": "La città dei Cesari: il miraggio patagonico",
+   "duration": 846.39,
+   "desc": "La città dei Cesari: il miraggio patagonico. Una città leggendaria tra storia e mistero, in due parti, con «Le Ande» e «Penombra misteriosa» di Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/citta-nascoste/cesari-1.mp3"
+  },
+  {
+   "id": "alle-origini-natale-it",
+   "lang": "it",
+   "series": "Alle origini",
+   "title": "L'origine del Natale: tra storia e tradizione",
+   "duration": 1165.66,
+   "desc": "Con Alice, alla scoperta delle origini di feste, leggende, usanze e credenze. In questa puntata: l'origine del Natale, tra storia e tradizione, in due parti con musica di Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/alle-origini/natale-1.mp3"
+  },
+  {
+   "id": "origin-of-christmas-en",
+   "lang": "en",
+   "series": "Christmas Special",
+   "title": "The Origin of Christmas: History, Mystery, and Tradition",
+   "duration": 1150.72,
+   "desc": "The Origin of Christmas: History, Mystery, and Tradition. A holiday special in two parts with music by Luis Fader.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/en/christmas/christmas-1.mp3"
   }
  ]
 }
