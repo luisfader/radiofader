@@ -1780,6 +1780,16 @@
    "duration": 1153.59,
    "desc": "Il podcast «La città sotto Venezia», in due parti con «Sottomarino» nel mezzo.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/la-citta-sotto-venezia-it-1.mp3"
+  },
+  {
+   "id": "duecento-anni-e-una-domenica-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "Duecento anni e una domenica",
+   "issue": "Pagine in onda · 2 gennaio 2027",
+   "duration": 332.77,
+   "desc": "Il podcast breve «Duecento anni e una domenica».",
+   "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/podcast/duecento-anni-e-una-domenica-it.mp3"
   }
  ]
 }
