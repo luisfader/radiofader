@@ -2231,9 +2231,11 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 **Desde Rusia para vos**
 
-- 20:00 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 1 de 2»** (10:57)
-- 20:10 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
-- 20:13 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 2 de 2»** (10:21)
+- 20:00 🎙 **Desde Rusia para vos: «Maslénitsa: crepes solares, siete días y fuego»** (11:32)
+- 20:11 ♪ Vuelves en primavera — Jennifer · _Nuevos temas_ (4:18)
+- 20:15 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
+- 20:18 ♪ Fuegos artificiales — Elisa · _Nuevos temas_ (2:57)
+- 20:21 𝄞 Amor estelar · _Romance estelar_ (2:24)
 - 20:23 📻 _Identificación · Buen despertar_
 - 20:24 ♪ Besos secretos — Luis Fader · _Nuevos temas_ (3:14)
 
@@ -2399,9 +2401,11 @@ Fonoteca de la estación: 278 temas (175 canciones, 103 instrumentales), 14 h 35
 
 **Desde Rusia para vos**
 
-- 03:00 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 1 de 2»** (10:57)
-- 03:10 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
-- 03:13 🎙 **Desde Rusia para vos: «Cuando el año no empezaba en enero · parte 2 de 2»** (10:21)
+- 03:00 🎙 **Desde Rusia para vos: «Maslénitsa: crepes solares, siete días y fuego»** (11:32)
+- 03:11 𝄞 Las tres Marías — Luis Fader · _Nuevos temas_ (2:32)
+- 03:14 𝄞 Amanecer — Luis Fader · _Treinta y tres_ (2:19)
+- 03:16 𝄞 Los Andes · _El misterio de los Fader_ (3:41)
+- 03:20 𝄞 Verdegrado · _La fortaleza en la penumbra_ (3:38)
 - 03:23 📻 _Identificación · Buen despertar_
 - 03:24 𝄞 Tormentas del corazón · _El mundo pintado_ (2:49)
 
