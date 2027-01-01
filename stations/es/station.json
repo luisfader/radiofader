@@ -484,6 +484,7 @@
   "bigEpisodeMin": 600,
   "repeatShort": true,
   "exclude": [
+   "maslenitsa-crepes-solares-es",
    "cuando-el-ano-no-empezaba-en-enero-es",
    "verbos-reflexivos-es",
    "tolstoi-guerra-y-paz-es",
@@ -498,7 +499,7 @@
   "fixed": [
    {
     "_note": "Luis, 2026-12-31: programa nuevo «Desde Rusia para vos»; el horario lo dejó a elección de Claude. Jueves 20:00 MSK (14:00 en Argentina) y repetición el viernes 03:00 MSK (jueves 21:00 en Argentina). Para un episodio nuevo cambiar el id acá, en specials y en split.",
-    "id": "cuando-el-ano-no-empezaba-en-enero-es",
+    "id": "maslenitsa-crepes-solares-es",
     "days": [
      4
     ],
@@ -506,7 +507,7 @@
     "highlight": true
    },
    {
-    "id": "cuando-el-ano-no-empezaba-en-enero-es",
+    "id": "maslenitsa-crepes-solares-es",
     "days": [
      5
     ],
@@ -1767,7 +1768,7 @@
    "from": "20:00",
    "to": "20:25",
    "name": "Desde Rusia para vos",
-   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "desc": "«Maslénitsa: crepes solares, siete días y fuego». Con música instrumental de Luis Fader de fondo y canciones después.",
    "moods": "LA",
    "instrumental": 0.5,
    "podcasts": 0
@@ -1779,7 +1780,7 @@
    "from": "03:00",
    "to": "03:25",
    "name": "Desde Rusia para vos",
-   "desc": "«Cuando el año no empezaba en enero». Dos partes, con «Las tres Marías» en el medio y música instrumental de Luis Fader.",
+   "desc": "«Maslénitsa: crepes solares, siete días y fuego». Con música instrumental de Luis Fader de fondo y canciones después.",
    "moods": "LA",
    "instrumental": 0.5,
    "podcasts": 0
@@ -2231,9 +2232,9 @@
    "board": "programas",
    "kicker": "Todos los jueves · 20:00",
    "title": "Desde Rusia para vos",
-   "text": "«Cuando el año no empezaba en enero», los jueves a las 20:00 (hora de Vinogrado; 14:00 en Argentina), con repetición a las 03:00 (21:00 en Argentina).",
+   "text": "Episodio nuevo desde el 7 de enero: «Maslénitsa: crepes solares, siete días y fuego», los jueves a las 20:00 (hora de Vinogrado; 14:00 en Argentina), con repetición a las 03:00 (21:00 en Argentina).",
    "from": "2027-01-06",
-   "until": "2027-01-15"
+   "until": "2027-01-21"
   },
   {
    "_note": "Luis, 2026-12-22: audionovela «El misterio de los Fader» de Roberto Fader, completa (55 capítulos, voces Elena y Tomás, 4 h 41 min), con la banda sonora de la novela muy bajita de fondo; cuando un capítulo tiene relación con una canción, la canción suena entera después, como pausa. Seis entregas a las 22:00 MSK, todas las semanas: miércoles, jueves, viernes, sábado, lunes y martes; estreno el miércoles 23-dic. El domingo a las 22:00 no hay (La sangre tiene un río es fija a las 22:15). Miércoles y viernes termina antes de «Noche misteriosa» (23:00). Horario elegido por Claude.",
