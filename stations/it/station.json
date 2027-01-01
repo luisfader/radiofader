@@ -315,7 +315,8 @@
    "radioromanzo-onde-2-it",
    "citta-dei-cesari-it",
    "alle-origini-natale-it",
-   "oltre-il-carnevale-it"
+   "oltre-il-carnevale-it",
+   "la-citta-sotto-venezia-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -499,6 +500,36 @@
    }
   ],
   "fixed": [
+   {
+    "_note": "Luis, 2027-01-01: «La città sotto Venezia» (NotebookLM, 19:13): ogni giorno alle 09:20 MSK, replica alle 17:45 tranne giovedì e domenica (alle 18:00 ci sono altri programmi); prima assoluta venerdì 1 gennaio alle 17:45. In due parti (taglio nella pausa a 9:44) con «Sottomarino» nel mezzo. Orari, musica e taglio scelti da Claude.",
+    "id": "la-citta-sotto-venezia-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "09:20",
+    "highlight": true,
+    "since": "2027-01-02"
+   },
+   {
+    "id": "la-citta-sotto-venezia-it",
+    "days": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "at": "17:45",
+    "highlight": true,
+    "since": "2027-01-01",
+    "rerun": true
+   },
    {
     "_note": "Luis, 2027-01-01: «Oltre il Carnevale: le maschere di Venezia» (NotebookLM, 5:40), una parte sola: ogni giorno alle 07:30 MSK, replica alle 13:30. Orari scelti da Claude.",
     "id": "oltre-il-carnevale-it",
@@ -998,6 +1029,22 @@
     "between": [
      "predchuvstvie-1-01-v-pustyne",
      "predchuvstvie-1-03-my-vernyomsya"
+    ]
+   },
+   "la-citta-sotto-venezia-it": {
+    "_note": "Luis, 2027-01-01: «La città sotto Venezia» (NotebookLM, 19:13): ogni giorno alle 09:20 MSK, replica alle 17:45 tranne giovedì e domenica (alle 18:00 ci sono altri programmi); prima assoluta venerdì 1 gennaio alle 17:45. In due parti (taglio nella pausa a 9:44) con «Sottomarino» nel mezzo. Orari, musica e taglio scelti da Claude.",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/la-citta-sotto-venezia-it-1.mp3",
+      "duration": 583.97
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/la-citta-sotto-venezia-it-2.mp3",
+      "duration": 569.63
+     }
+    ],
+    "between": [
+     "it-new-sottomarino"
     ]
    },
    "silenzi-bibbia-it": {
@@ -2693,6 +2740,40 @@
    "desc": "Replica: il podcast «Robert Fader: un anno tra mondi e lingue», in tre parti con «Autunno mendocino» e «Ricominciare» nel mezzo.",
    "moods": "MLA",
    "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "from": "09:20",
+   "to": "09:45",
+   "name": "La città sotto Venezia",
+   "desc": "Il podcast «La città sotto Venezia», in due parti con «Sottomarino» nel mezzo.",
+   "moods": "EA",
+   "instrumental": 0.4,
+   "podcasts": 0
+  },
+  {
+   "days": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "from": "17:45",
+   "to": "18:10",
+   "name": "La città sotto Venezia",
+   "desc": "Replica: il podcast «La città sotto Venezia», in due parti con «Sottomarino» nel mezzo.",
+   "moods": "EA",
+   "instrumental": 0.4,
    "podcasts": 0
   },
   {
@@ -5224,6 +5305,14 @@
   }
  ],
  "announcements": [
+  {
+   "board": "programmi",
+   "from": "2027-01-01",
+   "until": "2027-02-09",
+   "kicker": "Pagine in onda · Novità",
+   "title": "La città sotto Venezia",
+   "text": "«La città sotto Venezia», un nuovo podcast in due parti, con «Sottomarino» nel mezzo. Prima assoluta venerdì 1 gennaio alle 17:45; poi ogni giorno alle 09:20, in replica alle 17:45 (tranne giovedì e domenica). Orari di Mosca."
+  },
   {
    "board": "programmi",
    "from": "2027-01-01",
