@@ -1770,6 +1770,16 @@
    "duration": 339.64,
    "desc": "Un podcast breve sulle maschere di Venezia, oltre il Carnevale.",
    "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/oltre-il-carnevale-it.mp3"
+  },
+  {
+   "id": "la-citta-sotto-venezia-it",
+   "lang": "it",
+   "series": "Pagine in onda",
+   "title": "La città sotto Venezia",
+   "issue": "Pagine in onda · 1 gennaio 2027",
+   "duration": 1153.59,
+   "desc": "Il podcast «La città sotto Venezia», in due parti con «Sottomarino» nel mezzo.",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/la-citta-sotto-venezia-it-1.mp3"
   }
  ]
 }
