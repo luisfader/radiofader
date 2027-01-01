@@ -2137,6 +2137,7 @@
    "it-new-straniero": 3,
    "it-new-asso-di-coppe": 3,
    "it-new-guardavo-te": 3,
+   "it-new-stella-d-inverno": 3,
    "it-new-sottomarino": 3,
    "it-new-credo-in-te": 3,
    "maschera-1-39-cicatrice": 3,
@@ -2179,6 +2180,7 @@
   "_noteTuSaiAmare": "Luis, 2026-12-23: «Tu sai amare» (Luis Fader, «Песнь сирен») in rotazione, tre volte al giorno: mattina, pomeriggio e sera. Orari scelti da Claude.",
   "_noteLoScrittore": "Luis, 2026-12-22: canzoni del romanzo «Lo scrittore» di Roberto Fader (Luis Fader): due volte al giorno ciascuna, di giorno e di sera, ad almeno 4 ore dalla propria replica. Frequenza e orari scelti da Claude.",
   "trackRules": [
+   {"_note": "Luis, 2027-01-01: «Stella d'inverno» (Luis Fader), gran prima: venerdì 1 gennaio alle 22:54 MSK; poi fino a tre volte al giorno. Frequenza e orari scelti da Claude.", "ids": ["it-new-stella-d-inverno"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Risatomat» (romanzo «La città triste») fino a tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["momento-1-09-risatomat"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «Ragazza della metro» (romanzo «La città triste») fino a tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["momento-1-08-ragazza-della-metro"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
    {"_note": "Luis, 2026-12-31: «A febbraio torneremo» (romanzo «Maschera di Venezia») fino a tre volte al giorno: mattina, pomeriggio e sera. Frequenza e orari scelti da Claude.", "ids": ["maschera-1-46-a-febbraio-torneremo"], "from": "07:00", "to": "24:00", "maxPerDay": 3, "selfMin": 240},
@@ -5338,6 +5340,14 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Luis, 2027-01-01: gran prima di «Stella d'inverno» (Luis Fader), venerdì 1 gennaio alle 22:54 MSK; sabato 2 alle 07:12, 13:35 e 20:49. Orari e testo di Claude.",
+   "from": "2027-01-01",
+   "until": "2027-01-10",
+   "kicker": "★ Gran prima · Prima assoluta",
+   "title": "Stella d'inverno",
+   "text": "La nuova canzone di Luis Fader, in prima assoluta su Onda alla Fader: una lanterna nel bosco innevato, un fiore d'argento sotto la neve e qualcuno da salvare prima dell'alba. Venerdì 1 gennaio alle 22:54; sabato 2 alle 07:12, 13:35 e 20:49. Poi ogni giorno in programma. Orari di Mosca."
+  },
   {
    "board": "programmi",
    "from": "2027-01-01",
