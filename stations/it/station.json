@@ -316,7 +316,8 @@
    "citta-dei-cesari-it",
    "alle-origini-natale-it",
    "oltre-il-carnevale-it",
-   "la-citta-sotto-venezia-it"
+   "la-citta-sotto-venezia-it",
+   "duecento-anni-e-una-domenica-it"
   ],
   "_noteExcludeRadioromanzo": "Luis, 2026-12-20: nuovo programma «Radioromanzo»: il romanzo «Antonio e il segreto di Roma» di Roberto Fader letto per intero (11 capitoli, voce Isabella), con musica tra un capitolo e l'altro; un'ora, alle 19:00 MSK ogni tre giorni dal 21 dicembre al 17 gennaio. Solo nelle date di datedOverrides, non in rotazione.",
   "_noteExcludeDante": "Luis, 2026-12-16: dal 17 dicembre «Notte di Mistero» trasmette la seconda puntata; le due puntate su Dante non entrano in rotazione.",
@@ -500,6 +501,38 @@
    }
   ],
   "fixed": [
+   {
+    "_note": "Luis, 2027-01-01: «Duecento anni e una domenica» (5:33), una parte sola: ogni giorno alle 11:40 MSK, replica alle 20:50 (qualche giorno con pochi minuti di scarto). MP3 in radiomaschera/audio/podcast/. Orari scelti da Claude.",
+    "id": "duecento-anni-e-una-domenica-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "11:40",
+    "highlight": true,
+    "since": "2027-01-02"
+   },
+   {
+    "id": "duecento-anni-e-una-domenica-it",
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "at": "20:50",
+    "highlight": true,
+    "since": "2027-01-02",
+    "rerun": true
+   },
    {
     "_note": "Luis, 2027-01-01: «La città sotto Venezia» (NotebookLM, 19:13): ogni giorno alle 09:20 MSK, replica alle 17:45 tranne giovedì e domenica (alle 18:00 ci sono altri programmi); prima assoluta venerdì 1 gennaio alle 17:45. In due parti (taglio nella pausa a 9:44) con «Sottomarino» nel mezzo. Orari, musica e taglio scelti da Claude.",
     "id": "la-citta-sotto-venezia-it",
@@ -5305,6 +5338,14 @@
   }
  ],
  "announcements": [
+  {
+   "board": "programmi",
+   "from": "2027-01-01",
+   "until": "2027-02-09",
+   "kicker": "Pagine in onda · Novità",
+   "title": "Duecento anni e una domenica",
+   "text": "«Duecento anni e una domenica», un nuovo podcast breve. Dal 2 gennaio, ogni giorno verso le 11:40, in replica verso le 20:50. Orari di Mosca."
+  },
   {
    "board": "programmi",
    "from": "2027-01-01",
