@@ -1337,6 +1337,16 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/momenti-della-storia/momenti-della-storia-01-costantinopoli-it-1.mp3"
   },
   {
+   "id": "notte-di-mistero-16-magi-it",
+   "lang": "it",
+   "series": "Notte di Mistero",
+   "title": "L'enigma dei Magi",
+   "issue": "Notte di Mistero · Puntata 14 · 5 gennaio 2027",
+   "duration": 1250.88,
+   "desc": "Notte di Mistero con Alice: «L'enigma dei Magi».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-16-magi-it-1.mp3"
+  },
+  {
    "id": "notte-di-mistero-15-puente-del-inca-it",
    "lang": "it",
    "series": "Notte di Mistero",
@@ -1687,6 +1697,16 @@
    "duration": 849.34,
    "desc": "Первая часть — «Дом Астерия» Хорхе Луиса Борхеса. Вторая — история бандонеона: от немецкого Крефельда до души аргентинского танго. Между частями — музыкальная пауза: «Misterio argentino» и «Malambo».",
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/ru/notas-argentinas/notas-argentinas-01-ru-1.mp3"
+  },
+  {
+   "id": "kem-byli-volhvy-ru",
+   "lang": "ru",
+   "series": "Таинственная ночь",
+   "title": "Кем на самом деле были волхвы",
+   "issue": "Таинственная ночь · Выпуск 6 · 6 января 2027",
+   "duration": 961.41,
+   "desc": "Кем на самом деле были волхвы. Под рассказ тихо звучит таинственная музыка Луиса Фадера, а между двумя частями — «В пустыне».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/volhvy/kem-byli-volhvy-ru-1.mp3"
   },
   {
    "id": "pochemu-drakony-ru",

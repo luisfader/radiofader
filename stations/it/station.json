@@ -281,6 +281,7 @@
    "artefatti-02-sacra-sindone-it",
    "artefatti-04-el-dorado-it",
    "artefatti-03-san-giorgio-it",
+   "notte-di-mistero-16-magi-it",
    "notte-di-mistero-15-puente-del-inca-it",
    "notte-di-mistero-14-llorona-it",
    "notte-di-mistero-13-lilith-it",
@@ -348,7 +349,7 @@
    {
     "_note": "Luis, 2026-12-23: le puntate di «Notte di Mistero» ruotano, una per notte alle 23:00 MSK, con replica alle 03:00 della stessa notte; nessuna esce, la rotazione cresce. Il giorno startDate va in onda la prima della lista, poi si va avanti di una ogni notte. PUNTATA NUOVA: metterla in cima, con startDate = giorno della prima, e far seguire le altre nell'ordine in cui sarebbero andate in onda; aggiungere la sua riga in `shows`. MUSICA: dal 2026-12-23 la musica del programma sono i 22 brani dei tarocchi di Luis Fader (id tarot-*, program notte-di-mistero): tra le parti, dopo la puntata e fino a fine ora (part.tracks). Brano nuovo: aggiungerlo a part.tracks.",
     "series": "Notte di Mistero",
-    "startDate": "2026-12-30",
+    "startDate": "2027-01-05",
     "at": [
      "23:00"
     ],
@@ -361,18 +362,28 @@
     ],
     "highlight": true,
     "episodes": [
+     "notte-di-mistero-16-magi-it",
+     "notte-di-mistero-12-strega-it",
+     "notte-di-mistero-09-piaga-del-ballo-it",
+     "notte-di-mistero-13-lilith-it",
+     "notte-di-mistero-14-llorona-it",
      "notte-di-mistero-15-puente-del-inca-it",
      "notte-di-mistero-07-draghi-it",
      "notte-di-mistero-10-tarocchi-it",
      "notte-di-mistero-08-babele-it",
      "notte-di-mistero-06-quarantena-it",
-     "notte-di-mistero-11-vampiri-it",
-     "notte-di-mistero-12-strega-it",
-     "notte-di-mistero-09-piaga-del-ballo-it",
-     "notte-di-mistero-13-lilith-it",
-     "notte-di-mistero-14-llorona-it"
+     "notte-di-mistero-11-vampiri-it"
     ],
     "shows": {
+     "notte-di-mistero-16-magi-it": {
+      "after": [
+       {
+        "type": "song",
+        "id": "tarot-05-verhovnyj-zhrets"
+       }
+      ],
+      "desc": "«L'enigma dei Magi», in due parti con «La Stella (Arcano XVII)» nel mezzo, poi «Il Papa (Arcano V)»"
+     },
      "notte-di-mistero-15-puente-del-inca-it": {
       "after": [
        {
@@ -1163,6 +1174,22 @@
     ],
     "between": [
      "golos-1-01-la-ciudad-acechada"
+    ]
+   },
+   "notte-di-mistero-16-magi-it": {
+    "_note": "Luis, 2027-01-02: «Notte di Mistero», «L'enigma dei Magi» (NotebookLM, voce a −18 LUFS), in due parti (taglio in una pausa, a 10:06) con «La Stella (Arcano XVII)» nel mezzo.",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-16-magi-it-1.mp3",
+      "duration": 606.15
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/notte-di-mistero/notte-di-mistero-16-magi-it-2.mp3",
+      "duration": 644.73
+     }
+    ],
+    "between": [
+     "tarot-17-zvezda"
     ]
    },
    "notte-di-mistero-15-puente-del-inca-it": {
@@ -5340,6 +5367,22 @@
   }
  ],
  "announcements": [
+  {
+   "_note": "Luis, 2027-01-02: nuova puntata di «Notte di Mistero» sui Magi negli Annunci, fino alla replica di mercoledì.",
+   "board": "mistero",
+   "from": "2027-01-02",
+   "until": "2027-01-06",
+   "untilTime": "03:45",
+   "kicker": "Notte di Mistero · Nuova puntata",
+   "title": "L'enigma dei Magi",
+   "text": "La nuova puntata di Alice per la notte dell'Epifania: «L'enigma dei Magi». Prima assoluta martedì 5 gennaio alle 23:00, replica mercoledì 6 alle 03:00, poi a rotazione con le altre puntate: ogni notte una diversa, alle 23:00. Orari di Mosca. ⭐",
+   "image": {
+    "src": "art/locandine/notte-di-mistero.jpg",
+    "alt": "Notte di Mistero. Alice al microfono in una carrozza ferroviaria illuminata da una lanterna.",
+    "width": 1200,
+    "height": 800
+   }
+  },
   {
    "_note": "Luis, 2027-01-01: gran prima di «Stella d'inverno» (Luis Fader), venerdì 1 gennaio alle 22:54 MSK; sabato 2 alle 07:12, 13:35 e 20:49. Orari e testo di Claude.",
    "from": "2027-01-01",
