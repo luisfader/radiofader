@@ -3,7 +3,7 @@
 (function () {
   const here = document.currentScript ? document.currentScript.src : location.href;
   const STATIONS = [
-    { id: "ru", path: "../ru/", name: "Radio Fader", note: "по-русски" },
+    { id: "ru", path: "../ru/", name: "Радио Фадер", note: "по-русски" },
     { id: "es", path: "../es/", name: "Radio Fader", note: "en español" },
     { id: "it", path: "../it/", name: "Onda alla Fader", note: "in italiano" },
     { id: "onde", path: "../onde/", name: "Волны любви", note: "музыка романа" },
