@@ -1487,6 +1487,17 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/mondo-letterario/guerra-e-pace-it-1.mp3"
   },
   {
+   "id": "pochemu-shepot-apatii-ru",
+   "lang": "ru",
+   "series": "Шёпот волн",
+   "title": "Почему шёпот апатии опаснее драконов",
+   "issue": "Шёпот волн · Выпуск 1 · 2 января 2027",
+   "duration": 1158.48,
+   "desc": "Ночной разговор о том, почему тихое безразличие страшнее самых грозных драконов. Под голосом тихо звучат инструменталы «Волн любви».",
+   "credit": "Музыка: Luis Fader — «Дождь», «Глубина любви», «Noche profunda», «Миражи», «Зов», «Misterio en tus lágrimas», «Abrazos de cristal».",
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/shepot-apatii/pochemu-shepot-apatii-ru.mp3"
+  },
+  {
    "id": "vygoranie-mashina-snov-ru",
    "lang": "ru",
    "series": "Ночные страницы",
