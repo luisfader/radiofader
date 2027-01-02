@@ -362,6 +362,7 @@
   "bigEpisodeMin": 600,
   "_noteExclude20261224": "Луис, 2026-12-24: «Горячий эфир», «Интервью с Робертом Фадером», «Интервью Франко», «Идеи для завтрака» и «Кошки» больше не звучат (первые пять в exclude); у «Музыкального вторника» убран повтор в 14:00.",
   "exclude": [
+   "kem-byli-volhvy-ru",
    "kulturnoe-puteshestvie-01-ru",
    "goryachij-efir-01-ru",
    "intervyu-robert-fader-ru",
@@ -418,6 +419,22 @@
   "repeatShort": true,
   "_note": "Короткие выпуски звучат дважды в день (первый эфир и повтор через ~7 часов), большие — один раз.",
   "split": {
+   "kem-byli-volhvy-ru": {
+    "_note": "Луис, 2027-01-02: «Acá te doy dos podcasts para poner en Noche de misterio, tanto rusa como italiana». 2 части (разрез по паузе: 8:56), под голосом тихо (23 дБ ниже) таинственная музыка Луиса Фадера: 1 — «Таинственный полумрак», «Зелёная тайна», «Миражи», «Paz»; 2 — «Мелодия-призрак», «Хрустальные сны», «Крепость в полумраке».",
+    "parts": [
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/volhvy/kem-byli-volhvy-ru-1.mp3",
+      "duration": 544.78
+     },
+     {
+      "src": "https://luisfader.github.io/radiofader/audio/podcasts/ru/volhvy/kem-byli-volhvy-ru-2.mp3",
+      "duration": 416.63
+     }
+    ],
+    "between": [
+     "predchuvstvie-1-01-v-pustyne"
+    ]
+   },
    "paititi-tajnyj-gorod-inkov-ru": {
     "_note": "Луис, 2026-12-27: «Пайтити и реальная история тайного города инков» — 3 части (разрез по паузам: 9:06, 16:33), под голосом тихо (23 дБ ниже) музыка «El misterio de los Fader» Луиса Фадера: 1 — «Instantes de eternidad», «Los Andes», «Susurros vespertinos»; 2 — «Día de invierno», «Otoño mendocino»; 3 — «Paz», «Al día siguiente», «Aquella vez».",
     "parts": [
@@ -1006,10 +1023,25 @@
     "at": "10:00"
    },
    {
+    "_note": "Луис, 2027-01-02: «Acá te doy dos podcasts para poner en Noche de misterio, tanto rusa como italiana». Волхвы — каждую среду в 23:00 МСК, премьера 6.01 (в рождественский сочельник), вместо повтора «Инженерных секретов» (они остаются пт 23:00 и вс 22:00).",
+    "id": "kem-byli-volhvy-ru",
+    "days": [
+     3
+    ],
+    "at": "23:00",
+    "since": "2027-01-06",
+    "before": [
+     {
+      "type": "spot",
+      "id": "spot-ru-tainstvennaya-noch"
+     }
+    ],
+    "highlight": true
+   },
+   {
     "_note": "Луис, 2026-12-13: «Таинственная ночь» (русская версия «Notte di Mistero» / «Noche misteriosa») — по средам и пятницам в 23:00 МСК, по воскресеньям в 22:00 (в 23:00 воскресенья — «Романтический вечер»). Выпуск разрезан на 4 части по паузам, между частями — инструментальная музыка; потом таинственная музыка до конца часа.",
     "id": "inzhenernye-sekrety-ru",
     "days": [
-     3,
      5
     ],
     "at": "23:00",
@@ -1890,7 +1922,7 @@
   {
    "id": "spot-ru-kulturnoe-puteshestvie",
    "at": "12:59",
-   "approx": 2,
+   "approx": 4,
    "title": "Реклама · «Культурное путешествие»",
    "duration": 25.13,
    "src": "https://luisfader.github.io/radiofader/audio/spots/ru/spot-ru-kulturnoe-puteshestvie.mp3"
@@ -2170,15 +2202,27 @@
    "podcasts": 0
   },
   {
+   "_note": "Луис, 2027-01-02: «Acá te doy dos podcasts para poner en Noche de misterio, tanto rusa como italiana». Среда — волхвы.",
+   "days": [
+    3
+   ],
+   "from": "23:00",
+   "to": "24:00",
+   "name": "Таинственная ночь",
+   "desc": "По средам в 23:00: кем на самом деле были волхвы. Под рассказ тихо звучит таинственная музыка Луиса Фадера, между частями — «В пустыне». Потом таинственная музыка до конца часа.",
+   "moods": "M",
+   "instrumental": 0.6,
+   "podcasts": 0
+  },
+  {
    "_note": "Луис, 2026-12-13: «Таинственная ночь» (русская версия «Notte di Mistero» / «Noche misteriosa») — по средам и пятницам в 23:00 МСК, по воскресеньям в 22:00 (в 23:00 воскресенья — «Романтический вечер»). Выпуск разрезан на 4 части по паузам, между частями — инструментальная музыка; потом таинственная музыка до конца часа.",
    "days": [
-    3,
     5
    ],
    "from": "23:00",
    "to": "24:00",
    "name": "Таинственная ночь",
-   "desc": "По средам и пятницам в 23:00 (по воскресеньям в 22:00) — тайны, загадки и легенды, а между рассказами инструментальная музыка. Сейчас: тайны древних империй — инженерные секреты ацтеков, майя и инков. Потом таинственная музыка до конца часа.",
+   "desc": "По пятницам в 23:00 (по воскресеньям в 22:00) — тайны, загадки и легенды, а между рассказами инструментальная музыка. Сейчас: тайны древних империй — инженерные секреты ацтеков, майя и инков. Потом таинственная музыка до конца часа.",
    "moods": "M",
    "instrumental": 0.6,
    "podcasts": 0
@@ -2480,6 +2524,21 @@
  ],
  "announcementBoards": [{"id": "literatura", "title": "Литература"}, {"id": "noch", "title": "Таинственная ночь"}, {"id": "podcasts", "title": "Подкасты"}],
  "announcements": [
+  {
+   "_note": "Луис, 2027-01-02: «Acá te doy dos podcasts para poner en Noche de misterio, tanto rusa como italiana». Волхвы в «Таинственной ночи».",
+   "board": "noch",
+   "kicker": "Таинственная ночь · новый выпуск",
+   "title": "Кем на самом деле были волхвы",
+   "text": "Премьера в среду, 6 января, в 23:00 по Москве — в ночь перед Рождеством. Потом — каждую среду в 23:00. Под рассказ тихо звучит таинственная музыка Луиса Фадера. ⭐",
+   "from": "2027-01-02",
+   "until": "2027-01-13",
+   "image": {
+    "src": "art/misterio-02.webp",
+    "alt": "Мужчина за столом рассматривает старинный конверт при свете лампы.",
+    "width": 768,
+    "height": 512
+   }
+  },
   {
    "_note": "Луис, 2027-01-02: «Esto va a Radio Fader ruso y Волны любви. Inventa un programa en Волны любви». Выпуск 5 «Ночных страниц».",
    "board": "literatura",
