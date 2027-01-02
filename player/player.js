@@ -91,7 +91,7 @@
 
   // botón «Cambiar de radio» (player/switcher.js)
   const sw = document.createElement("script");
-  sw.src = new URL("switcher.js?v=20261219faderwaves", here).href;
+  sw.src = new URL("switcher.js?v=20270102radiofader", here).href;
   document.head.appendChild(sw);
 
   // app instalable (manifest.webmanifest + sw.js en la raíz del sitio)

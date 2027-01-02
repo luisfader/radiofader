@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Radio Fader",
   "short_name": "Radio Fader",
-  "description": "Todas las emisoras de Luis Fader en una app: Radio Fader по-русски, en español, Onda alla Fader, Волны любви y Faderok.",
+  "description": "Todas las emisoras de Luis Fader en una app: Радио Фадер, en español, Onda alla Fader, Волны любви y Faderok.",
   "lang": "es",
   "start_url": "./?app=1",
   "scope": "./",
@@ -42,7 +42,7 @@
   ],
   "shortcuts": [
     {
-      "name": "Radio Fader по-русски",
+      "name": "Радио Фадер",
       "short_name": "По-русски",
       "url": "ru/",
       "icons": [
