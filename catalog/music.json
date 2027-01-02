@@ -13240,6 +13240,25 @@
    "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/asso-di-coppe.mp3"
   },
   {
+   "id": "it-new-il-labirinto-dei-tuoi-baci",
+   "title": "Il labirinto dei tuoi baci",
+   "artist": "Итальянское настроение",
+   "world": "maschera",
+   "worldTitle": "Maschera di Venezia",
+   "disc": "Maschera di Venezia",
+   "discNames": {
+    "es": "Maschera di Venezia",
+    "ru": "Maschera di Venezia",
+    "en": "Maschera di Venezia",
+    "it": "Maschera di Venezia"
+   },
+   "worldLang": "it",
+   "voice": "song",
+   "mood": "A",
+   "duration": 220,
+   "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/il-labirinto-dei-tuoi-baci.mp3"
+  },
+  {
    "id": "it-new-credo-in-te",
    "title": "Credo in te",
    "artist": "Итальянское настроение",
